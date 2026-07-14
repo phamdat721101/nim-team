@@ -35,8 +35,9 @@ aws-credentials*
 # ============================================================
 # Build / compiled / generated artifacts
 # ============================================================
-# Auto-generated content bundle for the dashboard (rebuild: python3 tools/build-research-data.py)
-research-data.js
+# NOTE: research-data.js (the dashboard's static content bundle) is intentionally COMMITTED
+# so index.html works immediately on clone (no build step). Rebuild it after changing
+# research/ with: python3 tools/build-research-data.py
 
 # JS / Node
 node_modules/
