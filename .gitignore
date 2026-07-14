@@ -1,0 +1,97 @@
+# ============================================================
+# Credentials / secrets — NEVER commit
+# ============================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.p12
+*.pfx
+*.keystore
+*.jks
+id_rsa*
+id_ed25519*
+*.ppk
+.npmrc
+.netrc
+.pypirc
+*.token
+*token.json
+*credential*
+*credentials*
+*secret*
+secrets.*
+service-account*.json
+gcp-*.json
+aws-credentials*
+.aws/
+.ssh/
+*.env.local
+
+# ============================================================
+# Build / compiled / generated artifacts
+# ============================================================
+# Auto-generated content bundle for the dashboard (rebuild: python3 tools/build-research-data.py)
+research-data.js
+
+# JS / Node
+node_modules/
+dist/
+build/
+out/
+.next/
+.nuxt/
+.turbo/
+.cache/
+.parcel-cache/
+coverage/
+*.tsbuildinfo
+.eslintcache
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Rust / Go / native compiled
+target/
+*.o
+*.a
+*.class
+*.jar
+*.war
+
+# Logs / temp
+*.log
+logs/
+tmp/
+*.tmp
+
+# ============================================================
+# Local-only workspace state (never pushed)
+# ============================================================
+# nim-skill harness runtime trace exporter
+.nim/
+# Gitignored nim-skill effectiveness ledger (operator's private instrument)
+_nim-memory/
+
+# ============================================================
+# OS / editor noise
+# ============================================================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

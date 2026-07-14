@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "notionApi": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@notionhq/notion-mcp-server"
+      ],
+      "env": {
+        "NOTION_TOKEN": "TODO_replace_with_your_Notion_internal_integration_token"
+      }
+    },
+    "brain-skill-knowledge": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "brain-skill-mcp-server"
+      ],
+      "env": {
+        "BRAIN_KNOWLEDGE_DIR": "/Users/phamdat/biz-team/bd-team/_ingest"
+      }
+    }
+  }
+}

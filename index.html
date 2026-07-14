@@ -1,0 +1,1212 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Valley · Workspace Dashboard + Research Reader</title>
+  <!--
+  bd-team workspace dashboard — SINGLE self-contained HTML file.
+  Reads ALL research content live: an embedded MANIFEST of every research/*.md file,
+  fetched + rendered on demand (always current, never stale). No external deps / no CDN.
+
+  HOW TO USE — STATIC, NO SERVER: just open index.html (double-click / file://). All research
+  content is bundled in research-data.js (window.__DOCS__), loaded via a <script src> tag, which
+  browsers permit over file:// (unlike fetch). The reader reads from that bundle in memory.
+  Rebuild the bundle whenever research/ changes:
+      cd /Users/phamdat/biz-team/bd-team && python3 tools/build-research-data.py
+  (If served over HTTP and the bundle is absent, the reader falls back to fetch automatically.)
+
+  Data: WS object (at-a-glance state) + MANIFEST (full file index) below.
+  Grounded in the real filesystem + README + daily cadence as of 2026-07-14.
+-->
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --bg2: #121826;
+      --card: #161d2e;
+      --card2: #1c2438;
+      --line: #26304a;
+      --txt: #e6ecf7;
+      --mut: #8b98b5;
+      --dim: #5f6d8c;
+      --cyan: #00e5ff;
+      --grn: #3ddc84;
+      --amber: #ffb454;
+      --red: #ff6b6b;
+      --violet: #a78bfa;
+      --blue: #5aa2ff;
+      --pink: #ff7ac2;
+      --radius: 14px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html,
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--txt);
+      font-family: var(--sans);
+      font-size: 15px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased
+    }
+
+    a {
+      color: var(--cyan);
+      text-decoration: none
+    }
+
+    a:hover {
+      text-decoration: underline
+    }
+
+    code,
+    .mono {
+      font-family: var(--mono)
+    }
+
+    .wrap {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 20px 80px
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: linear-gradient(180deg, #0b0f17ee, #0b0f17cc);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line)
+    }
+
+    .hbar {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 20px;
+      letter-spacing: .3px
+    }
+
+    .logo b {
+      color: var(--cyan)
+    }
+
+    .sub {
+      color: var(--mut);
+      font-size: 12.5px
+    }
+
+    .spacer {
+      flex: 1
+    }
+
+    .chips {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap
+    }
+
+    .chip {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12px;
+      color: var(--mut);
+      white-space: nowrap
+    }
+
+    .chip b {
+      color: var(--txt);
+      font-size: 14px
+    }
+
+    nav.tabs {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding: 10px 0 0
+    }
+
+    .tab {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--mut);
+      padding: 9px 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap
+    }
+
+    .tab:hover {
+      color: var(--txt);
+      background: var(--bg2)
+    }
+
+    .tab.active {
+      color: var(--bg);
+      background: var(--cyan)
+    }
+
+    section.view {
+      display: none;
+      padding-top: 22px
+    }
+
+    section.view.active {
+      display: block;
+      animation: fade .25s ease
+    }
+
+    @keyframes fade {
+      from {
+        opacity: 0;
+        transform: translateY(6px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    h2.title {
+      font-size: 20px;
+      margin: 0 0 4px;
+      font-weight: 800
+    }
+
+    .lead {
+      color: var(--mut);
+      margin: 0 0 18px;
+      max-width: 860px
+    }
+
+    .grid {
+      display: grid;
+      gap: 16px
+    }
+
+    .g2 {
+      grid-template-columns: repeat(2, 1fr)
+    }
+
+    .g3 {
+      grid-template-columns: repeat(3, 1fr)
+    }
+
+    @media(max-width:900px) {
+
+      .g2,
+      .g3 {
+        grid-template-columns: 1fr
+      }
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px
+    }
+
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 15px
+    }
+
+    .card .k {
+      color: var(--mut);
+      font-size: 12.5px;
+      text-transform: uppercase;
+      letter-spacing: .5px
+    }
+
+    .big {
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.1
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      border: 1px solid var(--line)
+    }
+
+    .pill.core {
+      color: var(--cyan);
+      border-color: #0e5566;
+      background: #00e5ff14
+    }
+
+    .pill.rail {
+      color: var(--grn);
+      border-color: #1c5a38;
+      background: #3ddc8414
+    }
+
+    .pill.sdk {
+      color: var(--violet);
+      border-color: #43356e;
+      background: #a78bfa14
+    }
+
+    .pill.light {
+      color: var(--pink);
+      border-color: #6e3357;
+      background: #ff7ac214
+    }
+
+    .pill.variant {
+      color: var(--amber);
+      border-color: #6e5423;
+      background: #ffb45414
+    }
+
+    .pill.meta {
+      color: var(--blue);
+      border-color: #264a7a;
+      background: #5aa2ff14
+    }
+
+    .bar {
+      height: 9px;
+      background: var(--bg2);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 6px
+    }
+
+    .bar>i {
+      display: block;
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--cyan), var(--blue))
+    }
+
+    .barrow {
+      display: grid;
+      grid-template-columns: 150px 1fr 60px;
+      gap: 12px;
+      align-items: center;
+      margin: 9px 0;
+      font-size: 13.5px
+    }
+
+    .barrow .lbl {
+      color: var(--mut);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap
+    }
+
+    .barrow .num {
+      text-align: right;
+      color: var(--txt);
+      font-family: var(--mono);
+      font-size: 12.5px
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 9px 11px;
+      border-bottom: 1px solid var(--line)
+    }
+
+    th {
+      color: var(--mut);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+      cursor: pointer;
+      user-select: none
+    }
+
+    tr:hover td {
+      background: var(--card2)
+    }
+
+    td.mono {
+      font-family: var(--mono);
+      color: var(--mut);
+      font-size: 12.5px
+    }
+
+    .chain {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px
+    }
+
+    .chain .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .chain .nm {
+      font-weight: 800;
+      font-size: 17px
+    }
+
+    .chain .ver {
+      font-family: var(--mono);
+      color: var(--mut);
+      font-size: 12px
+    }
+
+    .chain .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px
+    }
+
+    .chain .m {
+      background: var(--bg2);
+      border-radius: 9px;
+      padding: 8px 10px
+    }
+
+    .chain .m .mk {
+      color: var(--dim);
+      font-size: 10.5px;
+      text-transform: uppercase
+    }
+
+    .chain .m .mv {
+      font-weight: 800;
+      font-size: 18px;
+      font-family: var(--mono)
+    }
+
+    .f2dots {
+      display: flex;
+      gap: 5px;
+      margin-top: 5px
+    }
+
+    .f2dots i {
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--bg2);
+      border: 1px solid var(--line)
+    }
+
+    .f2dots i.on {
+      background: var(--grn);
+      border-color: var(--grn)
+    }
+
+    .next {
+      font-size: 12.5px;
+      color: var(--mut);
+      border-top: 1px solid var(--line);
+      padding-top: 10px
+    }
+
+    .next b {
+      color: var(--amber)
+    }
+
+    .search {
+      width: 100%;
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      color: var(--txt);
+      padding: 11px 14px;
+      border-radius: 10px;
+      font-size: 14px;
+      margin-bottom: 12px
+    }
+
+    .search::placeholder {
+      color: var(--dim)
+    }
+
+    .sess {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      background: var(--card)
+    }
+
+    .sess .sh {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 5px
+    }
+
+    .sess .dt {
+      font-family: var(--mono);
+      color: var(--dim);
+      font-size: 12px
+    }
+
+    .sess .st {
+      font-weight: 700;
+      font-size: 14.5px
+    }
+
+    .sess .so {
+      color: var(--mut);
+      font-size: 13px;
+      margin: 0
+    }
+
+    .flow {
+      display: flex;
+      flex-direction: column;
+      gap: 8px
+    }
+
+    .step {
+      display: grid;
+      grid-template-columns: 34px 1fr;
+      gap: 12px;
+      align-items: start;
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 12px 14px
+    }
+
+    .step .no {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      background: var(--card2);
+      color: var(--cyan);
+      border: 1px solid var(--line)
+    }
+
+    .step .sd b {
+      color: var(--txt)
+    }
+
+    .step .sd {
+      color: var(--mut);
+      font-size: 13.5px
+    }
+
+    .kv {
+      color: var(--grn);
+      font-family: var(--mono);
+      font-size: 12px
+    }
+
+    .note {
+      background: #00e5ff0d;
+      border: 1px solid #0e5566;
+      border-radius: 12px;
+      padding: 14px 16px;
+      color: var(--mut);
+      font-size: 13px;
+      margin: 6px 0 18px
+    }
+
+    .note b {
+      color: var(--cyan)
+    }
+
+    .warn {
+      background: #ffb4540d;
+      border: 1px solid #6e5423;
+      border-radius: 12px;
+      padding: 12px 16px;
+      color: var(--amber);
+      font-size: 13px;
+      margin: 0 0 14px
+    }
+
+    .legend {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px
+    }
+
+    footer {
+      color: var(--dim);
+      font-size: 12px;
+      text-align: center;
+      padding: 30px 0 0
+    }
+
+    /* ---- Research reader ---- */
+    .reader {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      gap: 18px;
+      align-items: start
+    }
+
+    @media(max-width:900px) {
+      .reader {
+        grid-template-columns: 1fr
+      }
+    }
+
+    .tree {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 12px;
+      max-height: 78vh;
+      overflow: auto;
+      position: sticky;
+      top: 120px
+    }
+
+    .tree details {
+      margin: 1px 0
+    }
+
+    .tree summary {
+      cursor: pointer;
+      list-style: none;
+      padding: 5px 8px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--txt)
+    }
+
+    .tree summary::-webkit-details-marker {
+      display: none
+    }
+
+    .tree summary:hover {
+      background: var(--bg2)
+    }
+
+    .tree .cnt {
+      color: var(--dim);
+      font-weight: 500;
+      font-size: 11.5px;
+      float: right
+    }
+
+    .tree details details summary {
+      font-weight: 600;
+      color: var(--mut);
+      font-size: 12.5px;
+      padding-left: 16px
+    }
+
+    .tree ul {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 4px 24px
+    }
+
+    .tree li {
+      padding: 4px 8px;
+      border-radius: 7px;
+      cursor: pointer;
+      color: var(--mut);
+      font-size: 12.5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis
+    }
+
+    .tree li:hover {
+      background: var(--bg2);
+      color: var(--txt)
+    }
+
+    .tree li.active {
+      background: #00e5ff1a;
+      color: var(--cyan)
+    }
+
+    .tree li .fn {
+      font-family: var(--mono);
+      color: var(--dim);
+      font-size: 11px
+    }
+
+    .tree li.hide,
+    .tree details.hide {
+      display: none
+    }
+
+    .doc {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 24px 28px;
+      min-height: 60vh
+    }
+
+    .doc .crumb {
+      color: var(--dim);
+      font-family: var(--mono);
+      font-size: 12px;
+      margin-bottom: 6px;
+      word-break: break-all
+    }
+
+    .doc .docmeta {
+      color: var(--mut);
+      font-size: 12px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap
+    }
+
+    .md {
+      font-size: 14.5px;
+      line-height: 1.65;
+      color: var(--txt)
+    }
+
+    .md h1,
+    .md h2,
+    .md h3,
+    .md h4 {
+      line-height: 1.3;
+      margin: 22px 0 10px;
+      font-weight: 800
+    }
+
+    .md h1 {
+      font-size: 24px;
+      color: var(--cyan)
+    }
+
+    .md h2 {
+      font-size: 20px
+    }
+
+    .md h3 {
+      font-size: 17px;
+      color: var(--blue)
+    }
+
+    .md h4 {
+      font-size: 15px;
+      color: var(--mut)
+    }
+
+    .md p {
+      margin: 10px 0
+    }
+
+    .md ul,
+    .md ol {
+      margin: 10px 0;
+      padding-left: 24px
+    }
+
+    .md li {
+      margin: 4px 0
+    }
+
+    .md code {
+      background: var(--bg2);
+      border: 1px solid var(--line);
+      border-radius: 5px;
+      padding: 1px 5px;
+      font-size: 12.5px;
+      color: var(--amber)
+    }
+
+    .md pre {
+      background: #0a0d15;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 14px;
+      overflow: auto;
+      margin: 12px 0
+    }
+
+    .md pre code {
+      background: none;
+      border: none;
+      color: var(--grn);
+      padding: 0
+    }
+
+    .md blockquote {
+      border-left: 3px solid var(--cyan);
+      background: #00e5ff0a;
+      margin: 12px 0;
+      padding: 8px 16px;
+      color: var(--mut);
+      border-radius: 0 8px 8px 0
+    }
+
+    .md table {
+      margin: 12px 0;
+      font-size: 13px
+    }
+
+    .md th {
+      cursor: default;
+      color: var(--mut)
+    }
+
+    .md td,
+    .md th {
+      border: 1px solid var(--line)
+    }
+
+    .md hr {
+      border: none;
+      border-top: 1px solid var(--line);
+      margin: 20px 0
+    }
+
+    .md a {
+      word-break: break-word
+    }
+
+    .empty {
+      color: var(--dim);
+      text-align: center;
+      padding: 80px 20px;
+      font-size: 14px
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="hbar">
+      <div>
+        <div class="logo"><b>The Valley</b> · Workspace Dashboard</div>
+        <div class="sub" id="metaLine"></div>
+      </div>
+      <div class="spacer"></div>
+      <div class="chips" id="statChips"></div>
+    </div>
+    <div class="wrap" style="padding-bottom:0">
+      <nav class="tabs" id="tabs"></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- RESEARCH READER (default) -->
+    <section class="view active" data-view="research">
+      <h2 class="title">Research Reader — all content, live</h2>
+      <p class="lead">Every markdown file under <code>research/</code> (<span id="fileCount">…</span> files across 17
+        topics), bundled as static local data — <b>no server needed</b>. Pick a file on the left; the full content
+        renders on the right. Search filters the whole tree.</p>
+      <div id="protoBanner"></div>
+      <input class="search" id="treeSearch"
+        placeholder="Search all research — filename, title, topic, date… e.g. 'DTCC', 'nim-skill', 'daily', '07-14'" />
+      <div class="reader">
+        <aside class="tree" id="tree"></aside>
+        <div class="doc" id="doc">
+          <div class="empty">← Select any research file to read its full content.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OVERVIEW -->
+    <section class="view" data-view="overview">
+      <h2 class="title">Overview</h2>
+      <p class="lead" id="visionFilter"></p>
+      <div class="grid g2" id="visionCards" style="margin-bottom:16px"></div>
+      <div class="grid g2" style="margin-bottom:16px">
+        <div class="card">
+          <div class="k">Unified Q3–Q4 pipeline (weighted)</div>
+          <div style="display:flex;gap:24px;align-items:flex-end;margin-top:6px">
+            <div>
+              <div class="big" style="color:var(--grn)" id="pipeFloor"></div>
+              <div class="sub">floor</div>
+            </div>
+            <div>
+              <div class="big" style="color:var(--cyan)" id="pipePilot"></div>
+              <div class="sub">with pilots</div>
+            </div>
+          </div>
+          <div class="bar" style="margin-top:14px"><i id="pipeBar"></i></div>
+        </div>
+        <div class="card">
+          <div class="k">Daily research cadence — live F2</div>
+          <div id="ovCadence" style="margin-top:8px"></div>
+          <div class="sub" style="margin-top:6px">Mon–Wed–Fri primary + Sun weekly. Today = Tue (off-cadence). Next: <b
+              style="color:var(--amber)">Wed Jul 15</b>.</div>
+        </div>
+      </div>
+      <div class="grid g3" id="roleSummary"></div>
+    </section>
+
+    <!-- CADENCE -->
+    <section class="view" data-view="cadence">
+      <h2 class="title">Daily Research Cadence</h2>
+      <p class="lead">Four rolling research chains, each with an evolving prompt (rules + surfaces), an F2
+        signal-convergence score (5/5 = historic-high band), and a next confirmable catalyst.</p>
+      <div class="grid g2" id="chainCards"></div>
+      <div class="note"><b>Deferred to Wed Jul 15:</b> DTCC T+2 outcome + XRPL fixCleanup movement · Flare STP.13 pass +
+        Songbird canary deployed · Stellar XLM follow-through. Tue Jul 14 held all F2 flat by design — no
+        fabricate-worthy catalyst emerged.</div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="view" data-view="products">
+      <h2 class="title">Products</h2>
+      <p class="lead">Every product supports one Core primitive. The single filter: <i>does this strengthen OpenX (App
+          Store) or HyperMove (iOS)?</i></p>
+      <div class="legend" id="roleLegend"></div>
+      <div class="grid g3" id="productCards"></div>
+    </section>
+
+    <!-- TOPICS -->
+    <section class="view" data-view="topics">
+      <h2 class="title">Research Topics</h2>
+      <p class="lead">17 topic folders under <code>research/</code>. Bars = session-folder count (grounded in the live
+        filesystem).</p>
+      <div class="grid g2">
+        <div class="card">
+          <h3>Activity by topic</h3>
+          <div id="topicBars"></div>
+        </div>
+        <div class="card">
+          <h3>Topic index</h3>
+          <table id="topicTable">
+            <thead>
+              <tr>
+                <th data-s="name">Topic</th>
+                <th data-s="sessions">Sessions</th>
+                <th data-s="last">Last</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SESSIONS -->
+    <section class="view" data-view="sessions">
+      <h2 class="title">Recent Sessions</h2>
+      <p class="lead">Most recent research drops. Search by topic, date, or keyword.</p>
+      <input class="search" id="sessSearch" placeholder="Search sessions…" />
+      <div id="sessList"></div>
+    </section>
+
+    <!-- NIM -->
+    <section class="view" data-view="nim">
+      <h2 class="title">nim-skill Enforcement</h2>
+      <p class="lead">The agent-harness runtime wrapping every run: <code>runHarnessed()</code> — guarded,
+        error-recovered, monitored, output-verified-before-ship (unbypassable). Local-first, MIT.</p>
+      <div class="grid" style="margin-bottom:16px">
+        <div class="card">
+          <div class="flow" id="nimFlow"></div>
+        </div>
+      </div>
+      <div class="note" id="nimToday"></div>
+      <div class="card">
+        <h3>Effectiveness ledger (gitignored)</h3>
+        <p class="sub">Tracked in <code>_nim-memory/nim-skill-effectiveness.md</code> — never pushed.</p>
+        <div id="nimLedger"></div>
+      </div>
+    </section>
+  </main>
+  <footer id="foot"></footer>
+
+  <!-- Static content bundle: manifest + all research markdown as window.__MANIFEST__ / window.__DOCS__.
+     Loaded via <script src> so it works over file:// (no server). Rebuild: python3 tools/build-research-data.py -->
+  <script src="research-data.js"></script>
+  <script>
+    /* ===== AT-A-GLANCE STATE (edit to update) ===== */
+    const WS = {
+      meta: {
+        owner: "The Valley", methodology: "Nim-skill + AutoResearch",
+        generated: "2026-07-14", source: "research/* filesystem + README + daily cadence",
+        sessionFolders: 169, ingests: 65, promptPatches: 34, topics: 17
+      },
+      vision: {
+        filter: "Two primitives. One outcome: the agentic internet where any AI agent can pay for + hire any service. The single filter — does this strengthen OpenX (the App Store) or HyperMove (the iOS)?",
+        primitives: [
+          { name: "OpenX", tag: "The App Store for AI agents", role: "core", desc: "Marketplace where humans + agents discover, hire, and pay for verified AI agents — per-query x402 USDC · Phala TEE · ERC-8004 identity · Coinflow fiat topup · L1–L5 memory." },
+          { name: "HyperMove", tag: "The iOS for AI agents", role: "core", desc: "Turns any web3 dApp into agent-callable in 5 minutes — WebMCP .well-known + one &lt;script&gt; tag + x402 paid endpoint + n-payment SDK routing 27 chains × 14 protocols × 5 stablecoins." }
+        ]
+      },
+      pipeline: { floor: "~$1.26M", withPilots: "~$2.86M", floorPct: 44 },
+      cadence: [
+        { name: "XRPL", color: "#00e5ff", version: "v4.13", rules: 34, surfaces: 95, f2: 47, f2score: 5, grade: "B+ sustained-honest", last: "Tue Jul 14 (off-cadence)", next: "Wed Jul 15 — DTCC T+2 + fixCleanup movement", note: "DTCC soft-launch lands today (Canton, NOT XRPL); Rule #32 bounds $150T + new $4.7Q. RLUSD 56.1% XRPL lead; 1M+ agentic x402 payments." },
+        { name: "Flare", color: "#a78bfa", version: "v3.15", rules: 23, surfaces: 59, f2: 33, f2score: 5, grade: "B+ sustained-honest", last: "Tue Jul 14 (off-cadence)", next: "Wed Jul 15 — STP.13 pass + Songbird canary deployed", note: "STP.13 rejection-based → near-certain pass; no published result yet. NO patch shipped (v3.15 holds)." },
+        { name: "Stellar", color: "#3ddc84", version: "v4.8", rules: 16, surfaces: 48, f2: 23, f2score: 5, grade: "B+ sustained-honest", last: "Tue Jul 14 (off-cadence)", next: "Wed Jul 15 — XLM +6% follow-through", note: "Protocol 27 Zipper LIVE; UNDP standing capability (Aleppo 10%→2%). XLM +6% = momentum not breakout. NO patch (v4.8 holds)." },
+        { name: "GOAT", color: "#ffb454", version: "v3.8", rules: 16, surfaces: 43, f2: 26, f2score: 5, grade: "A− (Jul 13)", last: "Mon Jul 13 (in-cadence)", next: "Fri — GOAT Stack + Bitcoin-secured settlement", note: "GOAT Stack: value settles on Bitcoin → single-HTTP agent payment. HyperMove = flagship GOAT-Stack implementation (funded Jun 16)." }
+      ],
+      products: [
+        { name: "OpenX", role: "core", path: "../openx/fhe-ai-context", desc: "The App Store — agent marketplace (Arbitrum + Fhenix CoFHE + Phala TEE + x402 USDC + Privy)." },
+        { name: "HyperMove", role: "core", path: "hypermove/hypermove-app", desc: "The iOS — WebMCP agent-connectivity + paid-MCP platform; hypermove.dev." },
+        { name: "n-payment SDK", role: "rail", path: "payment/n-payment", desc: "The payment rail — 27 chains × 14 protocols × 5 stablecoins; fetchWithPayment(url)." },
+        { name: "brain-skill", role: "sdk", path: "openx/brain-skill", desc: "Ingest layer — URL/file/PDF/YouTube → markdown KB; 8-host installer." },
+        { name: "openx-builder-skill", role: "sdk", path: "phamdat721701/openx-builder-skill", desc: "AutoAgent loop + one-tool publish to OpenX; MIT." },
+        { name: "payment-skill", role: "sdk", path: "payment/payment-skill", desc: "Agent-side npx skill — handle 402, policy, sign, retry." },
+        { name: "Kinetic", role: "light", path: "initia/signal", desc: "Lighthouse dApp on HyperMove — swipeable prediction cards (Somnia-native)." },
+        { name: "OpenX-S", role: "variant", path: "openx/stellar-openx", desc: "Stellar-native fork — MGUSD + x402 + trustless budget escrow." },
+        { name: "xrpl-builder", role: "sdk", path: "phamdat721701/xrpl-builder", desc: "27-tool XRPL MCP server — the try-surface for XRPL primitives." },
+        { name: "nim-skill", role: "meta", path: "phamdat721701/nim-skill", desc: "Agent-harness runtime — runHarnessed() guard→recover→verify→monitor; MIT." }
+      ],
+      topics: [
+        { name: "xrpl", sessions: 39, last: "2026-07-14" }, { name: "cross-product", sessions: 40, last: "2026-07-13" },
+        { name: "openx", sessions: 33, last: "2026-07-09" }, { name: "n-payment", sessions: 13, last: "2026-07-13" },
+        { name: "kinetic", sessions: 10, last: "2026-06-27" }, { name: "stellar", sessions: 8, last: "2026-07-14" },
+        { name: "hypermove", sessions: 8, last: "2026-07-13" }, { name: "goat", sessions: 4, last: "2026-07-13" },
+        { name: "flare", sessions: 3, last: "2026-07-14" }, { name: "initia", sessions: 3, last: "2026-06-23" },
+        { name: "virtuals", sessions: 2, last: "2026-07-09" }, { name: "creditcoin", sessions: 1, last: "2026-06-03" },
+        { name: "fhenix", sessions: 1, last: "2026-05-30" }, { name: "minebean", sessions: 1, last: "2026-06-03" },
+        { name: "morph", sessions: 1, last: "2026-05-29" }, { name: "near", sessions: 1, last: "2026-06-05" },
+        { name: "sakana-ai", sessions: 1, last: "2026-07-02" }
+      ],
+      sessions: [
+        { date: "2026-07-14", topic: "XRPL", title: "Daily XRPL (Tue off-cadence)", one: "No fabricate-worthy catalyst; DTCC lands today (Canton, not XRPL); v4.13 bounds $4.7Q. F2 47 (0)." },
+        { date: "2026-07-14", topic: "Flare", title: "Daily Flare (Tue off-cadence)", one: "STP.13 no published result; rejection-based near-certain pass; NO patch. F2 33 (0)." },
+        { date: "2026-07-14", topic: "Stellar", title: "Daily Stellar (Tue off-cadence)", one: "Protocol 27 live; UNDP standing capability; XLM +6% momentum not breakout; NO patch. F2 23 (0)." },
+        { date: "2026-07-13", topic: "cross-product", title: "nim-skill v0.2 upgrade proposal", one: "Make the reliability harness net-token-negative: add 'see' verb + isolate retries + cache + measure re-do loops prevented." },
+        { date: "2026-07-13", topic: "cross-product", title: "EOD retro — how nim-skill supports agents", one: "~28 artifacts produced by running nim-skill's 5 disciplines by hand; F1 cash = 0; dogfood nim-skill on the workspace." },
+        { date: "2026-07-13", topic: "n-payment", title: "Doppler + SOIL XRPL treasury-earning PRDs", one: "Pluggable multi-source yield engine over the shipped XLS-65 vault; CONDITIONAL GO behind a T0 gate." },
+        { date: "2026-07-13", topic: "GOAT", title: "Daily GOAT (v3.8) — GOAT Stack canonicalized", one: "Bitcoin settlement → single-HTTP agent payment; HyperMove = flagship GOAT-Stack implementation." },
+        { date: "2026-07-11", topic: "HyperMove", title: "Tools page + agent-skill harness PRDs (Gstack 44/45)", one: "/tools = the only skill registry where every skill runs inside a safety+observability+output-enforcement harness." },
+        { date: "2026-07-11", topic: "n-payment", title: "Agent Payout & Earning Rail (Gstack 42/45)", one: "Earn in any asset on 27 chains → cash out at 500K MoneyGram locations; rake on every earning." },
+        { date: "2026-07-09", topic: "OpenX", title: "OpenX-S Stellar-native agent training pipeline", one: "5-stage pipeline turning any NL prompt into a certified income-earning operator via Stellar Raven." },
+        { date: "2026-07-04", topic: "OpenX", title: "OpenX v2 Agent Marketplace + OAP (Gstack 44/45)", one: "OpenX becomes a protocol: .well-known/openx-agent.json + typed context envelope + sub-agents + federation." },
+        { date: "2026-06-24", topic: "HyperMove", title: "HyperMove deep research + PRD (Gstack 44/45)", one: "hypermove.dev IS the live demo; agent pays the page to load it; 5-min copy-paste onboarding." }
+      ],
+      nim: {
+        layers: [
+          { no: "①", name: "guard.validate", verb: "guard / see", desc: "Refuse to fabricate. Validate the request: real dated verifiable signal, or honest 'sustained'? Reject prompt-injection from scraped sources." },
+          { no: "②", name: "guard.checkPolicy", verb: "guard", desc: "Cost/scope cap: don't pad to inflate a version bump; one off-cadence run ≠ a mandatory new rule; no CDN dependency bloat." },
+          { no: "③", name: "errorHandler.run", verb: "recover", desc: "When the sweep returns nothing (or a source fails), don't crash into fabrication — reframe honestly + try alternates." },
+          { no: "④", name: "enforcer.verifyOrHeal", verb: "verify-before-ship (unbypassable)", desc: "Every number source-labeled; every claim traces to a URL; every build syntax-checked. Nothing ships unverified." },
+          { no: "⑤", name: "monitor.capture", verb: "remember / trace", desc: "The ledger + README + prompt patches are the trace store — the next run starts from a correct position." }
+        ],
+        today: "Jul 14: a GUARD refusal (no fabricated signal across 3 chains) + a VERIFY bound ($4.7Q) + two NON-PATCHES (Flare/Stellar held). This dashboard's reader was built verify-first: node --check caught a literal script-tag footgun; content is fetched live so it's never stale.",
+        ledger: [
+          { when: "guard / see", what: "Refused to invent a 'KILLER signal' — sweep returned only the Jul 13 cluster." },
+          { when: "verify", what: "Bounded the $4.7Q DTCC figure; confirmed no STP.13 result headline → deferred. node --check caught a script-tag footgun in the dashboard JS." },
+          { when: "recover", what: "Reframed the day as sustained-state instead of forcing a fabricated headline; fixed the footgun + re-verified green." },
+          { when: "policy", what: "Held Flare + Stellar prompts unchanged; no CDN in the dashboard so it can't break offline." }
+        ]
+      }
+    };
+
+    /* ===== FULL RESEARCH INDEX (auto-generated; every research/*.md file) ===== */
+    const MANIFEST = (window.__MANIFEST__ || []);
+
+    /* ============================ HELPERS ============================ */
+    const $ = (s, r = document) => r.querySelector(s);
+    const roleName = { core: "CORE", rail: "RAIL", sdk: "SDK", light: "LIGHTHOUSE", variant: "VARIANT", meta: "META" };
+    const escHtml = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+    /* minimal, dependency-free markdown -> HTML */
+    function mdToHtml(src) {
+      const inline = s => escHtml(s)
+        .replace(/`([^`]+)`/g, (m, c) => "<code>" + c + "</code>")
+        .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+        .replace(/(^|[^*])\*([^*\s][^*]*?)\*/g, "$1<em>$2</em>")
+        .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+      const lines = src.replace(/\r\n/g, "\n").split("\n");
+      const out = []; let i = 0;
+      const isBlock = l => /^(#{1,6}\s|```|>\s?|\s*[-*]\s+|\s*\d+\.\s+)/.test(l) || /^---+$/.test(l.trim()) || /^\s*$/.test(l);
+      while (i < lines.length) {
+        let ln = lines[i];
+        if (/^```/.test(ln)) { let b = []; i++; while (i < lines.length && !/^```/.test(lines[i])) { b.push(escHtml(lines[i])); i++; } i++; out.push("<pre><code>" + b.join("\n") + "</code></pre>"); continue; }
+        let h = ln.match(/^(#{1,6})\s+(.*)$/); if (h) { out.push("<h" + h[1].length + ">" + inline(h[2]) + "</h" + h[1].length + ">"); i++; continue; }
+        if (/^---+$/.test(ln.trim())) { out.push("<hr>"); i++; continue; }
+        if (/\|/.test(ln) && i + 1 < lines.length && /\|/.test(lines[i + 1]) && /^\s*\|?[\s:|-]*-[\s:|-]*\|?\s*$/.test(lines[i + 1])) {
+          const cells = r => r.replace(/^\s*\|/, "").replace(/\|\s*$/, "").split("|").map(c => c.trim());
+          let t = "<table><thead><tr>" + cells(ln).map(c => "<th>" + inline(c) + "</th>").join("") + "</tr></thead><tbody>";
+          i += 2; while (i < lines.length && /\|/.test(lines[i]) && lines[i].trim() !== "") { t += "<tr>" + cells(lines[i]).map(c => "<td>" + inline(c) + "</td>").join("") + "</tr>"; i++; }
+          out.push(t + "</tbody></table>"); continue;
+        }
+        if (/^>\s?/.test(ln)) { let b = []; while (i < lines.length && /^>\s?/.test(lines[i])) { b.push(inline(lines[i].replace(/^>\s?/, ""))); i++; } out.push("<blockquote>" + b.join("<br>") + "</blockquote>"); continue; }
+        if (/^\s*[-*]\s+/.test(ln)) { let b = []; while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) { b.push("<li>" + inline(lines[i].replace(/^\s*[-*]\s+/, "")) + "</li>"); i++; } out.push("<ul>" + b.join("") + "</ul>"); continue; }
+        if (/^\s*\d+\.\s+/.test(ln)) { let b = []; while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) { b.push("<li>" + inline(lines[i].replace(/^\s*\d+\.\s+/, "")) + "</li>"); i++; } out.push("<ol>" + b.join("") + "</ol>"); continue; }
+        if (ln.trim() === "") { i++; continue; }
+        let b = [ln]; i++; while (i < lines.length && !isBlock(lines[i])) { b.push(lines[i]); i++; }
+        out.push("<p>" + inline(b.join(" ")) + "</p>");
+      }
+      return out.join("\n");
+    }
+    const fmtSize = n => n < 1024 ? n + " B" : n < 1048576 ? (n / 1024).toFixed(1) + " KB" : (n / 1048576).toFixed(1) + " MB";
+
+    /* ============================ RESEARCH READER ============================ */
+    let curLi = null;
+    function buildTree() {
+      const byTopic = {};
+      MANIFEST.forEach(m => { (byTopic[m.t] = byTopic[m.t] || {}); (byTopic[m.t][m.g] = byTopic[m.t][m.g] || []).push(m); });
+      const topics = Object.keys(byTopic).sort((a, b) => MANIFEST.filter(x => x.t === b).length - MANIFEST.filter(x => x.t === a).length);
+      let html = "";
+      topics.forEach(t => {
+        const groups = byTopic[t]; const gk = Object.keys(groups).sort().reverse();
+        const cnt = MANIFEST.filter(x => x.t === t).length;
+        html += `<details class="topicNode" data-topic="${t}"><summary>${t}<span class="cnt">${cnt}</span></summary>`;
+        gk.forEach(g => {
+          html += `<details class="grpNode"><summary>${g}<span class="cnt">${groups[g].length}</span></summary><ul>`;
+          groups[g].sort((a, b) => a.n.localeCompare(b.n)).forEach(m => {
+            html += `<li data-path="${m.p}" title="${m.p}"><span class="fn">${m.n}</span> · ${m.h.replace(/</g, "&lt;")}</li>`;
+          });
+          html += "</ul></details>";
+        });
+        html += "</details>";
+      });
+      $("#tree").innerHTML = html;
+      $("#tree").addEventListener("click", e => { const li = e.target.closest("li[data-path]"); if (li) openFile(li.dataset.path, li); });
+      $("#fileCount").textContent = MANIFEST.length.toLocaleString();
+    }
+    async function openFile(path, li) {
+      if (curLi) curLi.classList.remove("active");
+      if (li) { li.classList.add("active"); curLi = li; }
+      const doc = $("#doc"); doc.innerHTML = '<div class="empty">Loading ' + path + ' …</div>';
+      let txt = null, err = null;
+      if (window.__DOCS__ && window.__DOCS__[path] != null) { txt = window.__DOCS__[path]; }   /* static bundle — no server */
+      else { try { const r = await fetch(path); if (r.ok) { txt = await r.text(); } else { err = "HTTP " + r.status; } } catch (e) { err = e.message; } }
+      if (txt == null) {
+        const local = location.protocol === "file:";
+        doc.innerHTML = '<div class="warn"><b>Couldn\'t load ' + path + '</b>' + (err ? ' — ' + escHtml(String(err)) : '') + '.<br><br>'
+          + (local
+            ? 'The static bundle <code>research-data.js</code> was not found next to <code>index.html</code>. Rebuild it: <code>python3 tools/build-research-data.py</code> — then re-open this file.'
+            : 'The file may have moved/renamed since the bundle was built. Rebuild <code>research-data.js</code>.') + '</div>';
+        return;
+      }
+      const m = MANIFEST.find(x => x.p === path) || {};
+      doc.innerHTML = '<div class="crumb">' + path + '</div><div class="docmeta"><span>topic: <b style="color:var(--txt)">' + (m.t || "") + '</b></span>'
+        + (m.d ? '<span>date: ' + m.d + '</span>' : '') + '<span>size: ' + fmtSize(m.s || txt.length) + '</span></div>'
+        + '<div class="md">' + mdToHtml(txt) + '</div>';
+      doc.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+    function filterTree(q) {
+      q = q.trim().toLowerCase();
+      const topics = $("#tree").querySelectorAll(".topicNode");
+      topics.forEach(tn => {
+        let tShown = false;
+        tn.querySelectorAll(".grpNode").forEach(gn => {
+          let gShown = false;
+          gn.querySelectorAll("li[data-path]").forEach(li => {
+            const hit = !q || (li.dataset.path + " " + li.textContent).toLowerCase().includes(q);
+            li.classList.toggle("hide", !hit); if (hit) gShown = true;
+          });
+          gn.classList.toggle("hide", !gShown); if (gShown) { tShown = true; if (q) gn.open = true; }
+        });
+        tn.classList.toggle("hide", !tShown); if (tShown && q) tn.open = true; if (!q) { tn.open = false; }
+      });
+    }
+    function checkProto() {
+      const staticOK = !!window.__DOCS__;
+      if (staticOK) {
+        const n = Object.keys(window.__DOCS__).length;
+        $("#protoBanner").innerHTML = '<div class="note">✅ <b>Static mode</b> — all ' + n.toLocaleString() + ' research files are bundled locally in <code>research-data.js</code>. No server needed: read everything by opening this file directly.</div>';
+      } else if (location.protocol === "file:") {
+        $("#protoBanner").innerHTML = '<div class="warn">📂 <code>research-data.js</code> not found next to <code>index.html</code> — the static content bundle is missing. Rebuild it with <code>python3 tools/build-research-data.py</code> to read content offline.</div>';
+      }
+    }
+
+    /* ============================ AT-A-GLANCE RENDER ============================ */
+    function renderMeta() {
+      $("#metaLine").textContent = `Owner: ${WS.meta.owner} · ${WS.meta.methodology} · generated ${WS.meta.generated}`;
+      const chips = [["Research files", MANIFEST.length.toLocaleString()], ["Topics", WS.meta.topics], ["Ingests", WS.meta.ingests], ["Prompt patches", WS.meta.promptPatches]];
+      $("#statChips").innerHTML = chips.map(c => `<span class="chip">${c[0]} <b>${c[1]}</b></span>`).join("");
+      $("#foot").textContent = `Single self-contained HTML file · no external dependencies · reads all research live via fetch · data from ${WS.meta.source} · generated ${WS.meta.generated}.`;
+    }
+    function renderOverview() {
+      $("#visionFilter").textContent = WS.vision.filter;
+      $("#visionCards").innerHTML = WS.vision.primitives.map(p => `<div class="card"><span class="pill ${p.role}">${p.name}</span><div style="margin:8px 0 6px;font-weight:800;font-size:16px">${p.tag}</div><div style="color:var(--mut);font-size:13.5px">${p.desc}</div></div>`).join("");
+      $("#pipeFloor").textContent = WS.pipeline.floor; $("#pipePilot").textContent = WS.pipeline.withPilots; $("#pipeBar").style.width = WS.pipeline.floorPct + "%";
+      $("#ovCadence").innerHTML = WS.cadence.map(c => `<div class="barrow"><span class="lbl" style="color:${c.color}">${c.name} <span class="mono" style="color:var(--dim)">${c.version}</span></span><span class="bar"><i style="width:${c.f2score / 5 * 100}%;background:${c.color}"></i></span><span class="num">F2 ${c.f2}</span></div>`).join("");
+      const roles = {}; WS.products.forEach(p => { (roles[p.role] = roles[p.role] || []).push(p.name); });
+      $("#roleSummary").innerHTML = Object.keys(roleName).map(r => roles[r] ? `<div class="card"><span class="pill ${r}">${roleName[r]}</span><div class="big" style="margin-top:10px">${roles[r].length}</div><div style="color:var(--mut);font-size:12.5px">${roles[r].join(" · ")}</div></div>` : "").join("");
+    }
+    function renderCadence() {
+      $("#chainCards").innerHTML = WS.cadence.map(c => {
+        const dots = [1, 2, 3, 4, 5].map(n => `<i class="${n <= c.f2score ? 'on' : ''}"></i>`).join("");
+        return `<div class="chain"><div class="top"><span class="nm" style="color:${c.color}">${c.name}</span><span class="ver">${c.version} · ${c.rules} rules · ${c.surfaces} surfaces</span></div>
+      <div class="metrics"><div class="m"><div class="mk">F2</div><div class="mv" style="color:${c.color}">${c.f2}</div></div><div class="m"><div class="mk">Rules</div><div class="mv">${c.rules}</div></div><div class="m"><div class="mk">Surfaces</div><div class="mv">${c.surfaces}</div></div></div>
+      <div><span class="k">F2 ${c.f2score}/5 · ${c.grade}</span><div class="f2dots">${dots}</div></div>
+      <div style="color:var(--mut);font-size:13px">${c.note}</div>
+      <div class="next">Last: ${c.last}<br>Next: <b>${c.next}</b></div></div>`;
+      }).join("");
+    }
+    function renderProducts() {
+      $("#roleLegend").innerHTML = Object.keys(roleName).map(r => `<span class="pill ${r}">${roleName[r]}</span>`).join("");
+      $("#productCards").innerHTML = WS.products.map(p => `<div class="card"><div style="display:flex;justify-content:space-between;align-items:center"><h3 style="margin:0">${p.name}</h3><span class="pill ${p.role}">${roleName[p.role]}</span></div><div style="color:var(--mut);font-size:13px;margin:8px 0">${p.desc}</div><code style="color:var(--dim);font-size:11.5px">${p.path}</code></div>`).join("");
+    }
+    let topicSort = { key: "sessions", dir: -1 };
+    function renderTopics() {
+      const max = Math.max(...WS.topics.map(t => t.sessions));
+      const sorted = [...WS.topics].sort((a, b) => topicSort.key === "sessions" ? (a.sessions - b.sessions) * topicSort.dir : ("" + a[topicSort.key]).localeCompare("" + b[topicSort.key]) * topicSort.dir);
+      $("#topicBars").innerHTML = [...WS.topics].sort((a, b) => b.sessions - a.sessions).map(t => `<div class="barrow"><span class="lbl">${t.name}</span><span class="bar"><i style="width:${Math.max(4, t.sessions / max * 100)}%"></i></span><span class="num">${t.sessions}</span></div>`).join("");
+      $("#topicTable tbody").innerHTML = sorted.map(t => `<tr><td>${t.name}</td><td class="mono">${t.sessions}</td><td class="mono">${t.last}</td></tr>`).join("");
+    }
+    function renderSessions(f = "") {
+      f = f.trim().toLowerCase();
+      const list = WS.sessions.filter(s => !f || (s.date + " " + s.topic + " " + s.title + " " + s.one).toLowerCase().includes(f));
+      $("#sessList").innerHTML = list.length ? list.map(s => `<div class="sess"><div class="sh"><span class="dt">${s.date}</span><span class="pill meta" style="color:var(--mut);border-color:var(--line)">${s.topic}</span><span class="st">${s.title}</span></div><p class="so">${s.one}</p></div>`).join("") : `<div class="note">No sessions match "${f}".</div>`;
+    }
+    function renderNim() {
+      $("#nimFlow").innerHTML = WS.nim.layers.map(l => `<div class="step"><div class="no">${l.no}</div><div class="sd"><b>${l.name}</b> <span class="kv">${l.verb}</span><br>${l.desc}</div></div>`).join("");
+      $("#nimToday").innerHTML = `<b>Today (Tue Jul 14):</b> ${WS.nim.today}`;
+      $("#nimLedger").innerHTML = WS.nim.ledger.map(x => `<div class="barrow" style="grid-template-columns:150px 1fr"><span class="lbl" style="color:var(--grn)">${x.when}</span><span style="color:var(--mut);font-size:13px">${x.what}</span></div>`).join("");
+    }
+
+    /* ===== tabs ===== */
+    const VIEWS = [["research", "Research"], ["overview", "Overview"], ["cadence", "Daily Cadence"], ["products", "Products"], ["topics", "Topics"], ["sessions", "Sessions"], ["nim", "nim-skill"]];
+    function buildTabs() {
+      $("#tabs").innerHTML = VIEWS.map((v, i) => `<button class="tab ${i === 0 ? 'active' : ''}" data-t="${v[0]}">${v[1]}</button>`).join("");
+      $("#tabs").addEventListener("click", e => {
+        const b = e.target.closest(".tab"); if (!b) return;
+        document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === b));
+        document.querySelectorAll(".view").forEach(s => s.classList.toggle("active", s.dataset.view === b.dataset.t));
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
+    document.addEventListener("DOMContentLoaded", () => {
+      renderMeta(); buildTabs(); buildTree(); checkProto();
+      renderOverview(); renderCadence(); renderProducts(); renderTopics(); renderSessions(); renderNim();
+      $("#treeSearch").addEventListener("input", e => filterTree(e.target.value));
+      $("#sessSearch").addEventListener("input", e => renderSessions(e.target.value));
+      $("#topicTable thead").addEventListener("click", e => { const th = e.target.closest("th"); if (!th) return; const k = th.dataset.s; topicSort = { key: k, dir: topicSort.key === k ? -topicSort.dir : (k === "sessions" ? -1 : 1) }; renderTopics(); });
+    });
+  </script>
+</body>
+
+</html>

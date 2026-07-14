@@ -1,0 +1,2082 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vice Heist — Risk-to-Earn on Initia</title>
+<meta name="description" content="A 3-to-5 minute pixel-art GTA-VI heist on Initia. Buy one Vice Key, run the heist, bank or push for more. The only R2E game with an agentic-payment AI Crew." />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+  :root {
+    --vice-midnight: #0A0518;
+    --deep-royal: #1F0D3F;
+    --velvet: #3D1E5F;
+    --vice-pink: #FF6BB5;
+    --vice-teal: #00E1FF;
+    --gold: #FFD700;
+    --sunset-coral: #FFB3B3;
+    --sun-orange: #FF9000;
+    --deep-sky: #1A6BFF;
+    --emerald: #22CC55;
+    --alarm-red: #FF3030;
+    --cream: #F0E0C0;
+    --bronze: #8B6F47;
+    --hot-pink: #FF00B5;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--vice-midnight);
+    color: var(--cream);
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Pixel font headings */
+  .font-pixel { font-family: 'Press Start 2P', monospace; letter-spacing: 1px; }
+  .font-mono-pixel { font-family: 'VT323', monospace; letter-spacing: 0.5px; }
+
+  /* Animated sunset gradient backdrop */
+  .vice-sunset {
+    background:
+      radial-gradient(ellipse at center bottom, var(--sun-orange) 0%, transparent 50%),
+      radial-gradient(ellipse at 30% 70%, var(--hot-pink) 0%, transparent 60%),
+      radial-gradient(ellipse at 70% 80%, var(--vice-teal) 0%, transparent 55%),
+      linear-gradient(180deg, var(--vice-midnight) 0%, var(--deep-royal) 30%, var(--velvet) 55%, var(--vice-pink) 80%, var(--sun-orange) 100%);
+    background-size: 100% 100%;
+    animation: sunsetPulse 10s ease-in-out infinite alternate;
+  }
+  @keyframes sunsetPulse {
+    0%   { filter: hue-rotate(0deg) brightness(1); }
+    100% { filter: hue-rotate(-12deg) brightness(1.12); }
+  }
+
+  /* Grid horizon */
+  .horizon-grid {
+    background:
+      linear-gradient(180deg, transparent 0%, var(--vice-midnight) 70%, var(--vice-midnight) 100%),
+      repeating-linear-gradient(90deg, var(--vice-pink) 0 1px, transparent 1px 60px),
+      repeating-linear-gradient(0deg,  var(--vice-pink) 0 1px, transparent 1px 30px);
+    transform: perspective(700px) rotateX(70deg);
+    transform-origin: bottom;
+    height: 280px;
+    width: 200%;
+    margin-left: -50%;
+    opacity: 0.55;
+  }
+
+  /* Neon glow */
+  .neon-pink { color: var(--vice-pink); text-shadow: 0 0 6px var(--vice-pink), 0 0 18px var(--vice-pink), 0 0 38px rgba(255,107,181,0.55); }
+  .neon-teal { color: var(--vice-teal); text-shadow: 0 0 6px var(--vice-teal), 0 0 18px var(--vice-teal), 0 0 38px rgba(0,225,255,0.55); }
+  .neon-gold { color: var(--gold); text-shadow: 0 0 6px var(--gold), 0 0 18px var(--gold), 0 0 38px rgba(255,215,0,0.55); }
+  .neon-orange { color: var(--sun-orange); text-shadow: 0 0 6px var(--sun-orange), 0 0 18px var(--sun-orange); }
+
+  /* Pixel-art bordered card */
+  .pixel-card {
+    background: rgba(31, 13, 63, 0.7);
+    border: 2px solid var(--vice-pink);
+    box-shadow:
+      inset 0 0 0 1px rgba(0,225,255,0.3),
+      0 0 24px rgba(255,107,181,0.35);
+    image-rendering: pixelated;
+  }
+  .pixel-card-teal {
+    background: rgba(10, 5, 24, 0.85);
+    border: 2px solid var(--vice-teal);
+    box-shadow:
+      inset 0 0 0 1px rgba(255,107,181,0.25),
+      0 0 24px rgba(0,225,255,0.3);
+  }
+  .pixel-card-gold {
+    background: rgba(31, 13, 63, 0.7);
+    border: 2px solid var(--gold);
+    box-shadow:
+      inset 0 0 0 1px rgba(255,215,0,0.3),
+      0 0 28px rgba(255,215,0,0.35);
+  }
+
+  /* Step ribbon (numbered nodes) */
+  .ribbon-node {
+    width: 56px; height: 56px;
+    border: 3px solid var(--vice-pink);
+    background: var(--vice-midnight);
+    box-shadow: 0 0 18px var(--vice-pink);
+    color: var(--vice-pink);
+  }
+
+  /* Choice button (the heart of the demo) */
+  .choice-btn {
+    transition: all 0.18s ease;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+  }
+  .choice-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 32px currentColor;
+  }
+  .choice-btn:active { transform: translateY(-1px); }
+  .choice-btn::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, transparent 0%, rgba(255,255,255,0.06) 50%, transparent 100%);
+    pointer-events: none;
+  }
+
+  /* Stiletto portrait pulse */
+  .stiletto-portrait {
+    background: linear-gradient(135deg, var(--velvet), var(--vice-pink));
+    border: 3px solid var(--gold);
+    box-shadow: 0 0 30px var(--vice-pink);
+    animation: portraitPulse 3s ease-in-out infinite;
+  }
+  @keyframes portraitPulse {
+    0%, 100% { box-shadow: 0 0 30px var(--vice-pink); }
+    50%      { box-shadow: 0 0 50px var(--gold); }
+  }
+
+  /* Animated pulse on jackpot */
+  .jackpot-pulse { animation: jackpot 1.2s ease infinite; }
+  @keyframes jackpot {
+    0%, 100% { color: var(--gold); }
+    50%      { color: var(--hot-pink); }
+  }
+
+  /* Pixel sprite (simple SVG-styled box) */
+  .pixel-sprite {
+    width: 32px; height: 32px;
+    image-rendering: pixelated;
+    display: inline-block;
+  }
+
+  /* Scanline overlay */
+  .scanlines::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+      0deg,
+      transparent 0,
+      transparent 2px,
+      rgba(0,0,0,0.12) 3px,
+      transparent 4px
+    );
+    z-index: 1;
+  }
+
+  /* Palm silhouette */
+  .palm-silhouette {
+    position: absolute;
+    bottom: 0;
+    font-size: 11rem;
+    color: var(--vice-midnight);
+    opacity: 0.85;
+    text-shadow: 0 0 22px var(--vice-pink);
+    user-select: none;
+    line-height: 1;
+  }
+
+  /* Marquee shimmer */
+  .marquee-text {
+    background: linear-gradient(90deg, var(--vice-pink), var(--vice-teal), var(--gold), var(--vice-pink));
+    background-size: 300% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    animation: marquee 6s linear infinite;
+  }
+  @keyframes marquee {
+    0%   { background-position: 0% 0%; }
+    100% { background-position: 300% 0%; }
+  }
+
+  /* Result flash */
+  .result-success { color: var(--emerald); text-shadow: 0 0 14px var(--emerald); }
+  .result-fail    { color: var(--alarm-red); text-shadow: 0 0 14px var(--alarm-red); }
+
+  /* Reduce motion respect */
+  @media (prefers-reduced-motion: reduce) {
+    .vice-sunset, .stiletto-portrait, .jackpot-pulse, .marquee-text { animation: none !important; }
+  }
+
+  /* ════════════════════════════════════════════════════════════════
+     PIXEL-ART GAME SCENE — GBA Pokémon style (16×24 chibi sprites)
+     ════════════════════════════════════════════════════════════════ */
+  .game-canvas {
+    position: relative;
+    width: 100%;
+    height: 560px;
+    overflow: hidden;
+    border: 6px solid #1F0D3F;
+    outline: 2px solid var(--vice-pink);
+    outline-offset: -8px;
+    box-shadow:
+      inset 0 0 0 2px #6B4F8F,
+      inset 0 0 80px rgba(0,0,0,0.7),
+      0 0 30px rgba(255,107,181,0.5);
+    image-rendering: pixelated;
+    image-rendering: -moz-crisp-edges;
+    -webkit-font-smoothing: none;
+    background: #0A0518;
+  }
+  .game-canvas svg { shape-rendering: crispEdges; image-rendering: pixelated; }
+
+  /* Tile-based floor — drawn as repeated patterns for the GBA top-down view */
+  .room-floor {
+    position: absolute;
+    inset: 24px 24px 0 24px;
+    height: calc(100% - 24px);
+    background-size: 48px 48px;
+    image-rendering: pixelated;
+  }
+  .floor-pier {
+    background-image:
+      linear-gradient(0deg, rgba(255,144,0,0.18) 0%, transparent 50%, rgba(255,107,181,0.12) 100%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' shape-rendering='crispEdges'><rect width='48' height='48' fill='%238B6F47'/><rect width='48' height='3' fill='%23A07F57'/><rect y='24' width='48' height='3' fill='%23A07F57'/><rect width='3' height='48' fill='%236B5535'/><rect x='24' width='3' height='48' fill='%236B5535'/></svg>");
+  }
+  .floor-marina {
+    background-image:
+      linear-gradient(0deg, rgba(0,225,255,0.16) 0%, transparent 70%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' shape-rendering='crispEdges'><rect width='48' height='48' fill='%231A6BFF'/><rect width='3' height='3' fill='%232D7FFF' x='6' y='6'/><rect width='3' height='3' fill='%232D7FFF' x='30' y='18'/><rect width='3' height='3' fill='%232D7FFF' x='18' y='36'/><rect width='3' height='3' fill='%234F9FFF' x='12' y='24'/><rect width='3' height='3' fill='%234F9FFF' x='36' y='42'/></svg>");
+  }
+  .floor-vault {
+    background-image:
+      linear-gradient(0deg, rgba(255,48,48,0.16) 0%, transparent 70%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' shape-rendering='crispEdges'><rect width='48' height='48' fill='%233D3D3D'/><rect width='48' height='3' fill='%234F4F4F'/><rect y='24' width='48' height='3' fill='%234F4F4F'/><rect width='3' height='48' fill='%232D2D2D'/><rect x='24' width='3' height='48' fill='%232D2D2D'/><rect x='9' y='9' width='6' height='6' fill='%23252525'/><rect x='33' y='33' width='6' height='6' fill='%23252525'/></svg>");
+  }
+
+  /* Wall row at top (the back wall the doors are set into) */
+  .room-wall {
+    position: absolute;
+    top: 24px; left: 24px; right: 24px;
+    height: 130px;
+    background:
+      linear-gradient(180deg, var(--velvet) 0%, var(--deep-royal) 80%, rgba(31,13,63,0) 100%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' shape-rendering='crispEdges'><rect width='32' height='32' fill='%231F0D3F'/><rect width='32' height='2' fill='%233D1E5F'/><rect width='2' height='32' fill='%233D1E5F'/></svg>");
+    background-size: auto, 32px 32px;
+    border-bottom: 4px solid var(--vice-pink);
+    box-shadow: 0 4px 0 #FF00B5, 0 8px 14px rgba(0,0,0,0.5);
+  }
+
+  /* GBA-style ambient pink horizon glow at top */
+  .room-wall::before {
+    content: '';
+    position: absolute;
+    top: -2px; left: 0; right: 0; height: 6px;
+    background: repeating-linear-gradient(90deg, var(--vice-pink) 0 12px, var(--hot-pink) 12px 24px);
+    animation: marqueeNeon 1.5s linear infinite;
+  }
+  @keyframes marqueeNeon {
+    0%   { background-position: 0 0; }
+    100% { background-position: 48px 0; }
+  }
+
+  /* DOORS — chibi GBA-style doorway sprites set in the back wall */
+  .door {
+    position: absolute;
+    top: 38px;
+    width: 96px;
+    height: 130px;
+    transform: translateX(-50%);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    image-rendering: pixelated;
+    z-index: 4;
+    background: transparent;
+    border: none;
+    padding: 0;
+  }
+  .door:hover { transform: translateX(-50%) translateY(-4px); }
+  .door.disabled { cursor: not-allowed; opacity: 0.5; }
+  .door.opening { animation: doorOpenGBA 0.6s ease forwards; }
+  @keyframes doorOpenGBA {
+    0%   { transform: translateX(-50%) translateY(0) scaleY(1); }
+    50%  { transform: translateX(-50%) translateY(-8px) scaleY(0.9); filter: brightness(1.8); }
+    100% { transform: translateX(-50%) translateY(0) scaleY(0.1); opacity: 0.2; }
+  }
+  .door-label {
+    position: absolute;
+    bottom: -38px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 130px;
+    text-align: center;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+    color: currentColor;
+    text-shadow: 0 0 8px currentColor, 1px 1px 0 #0A0518;
+    line-height: 1.5;
+  }
+  .door-label .stat {
+    font-family: 'VT323', monospace;
+    font-size: 16px;
+    color: var(--cream);
+    text-shadow: 1px 1px 0 #0A0518;
+    margin-top: 4px;
+  }
+
+  /* CHARACTER — chibi anime sprite container */
+  .character {
+    position: absolute;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 64px; height: 96px;
+    z-index: 6;
+    transition: left 1.4s cubic-bezier(0.4, 0, 0.2, 1), bottom 1.4s cubic-bezier(0.4, 0, 0.2, 1);
+    image-rendering: pixelated;
+    pointer-events: none;
+  }
+  .character svg { width: 100%; height: 100%; display: block; filter: drop-shadow(2px 2px 0 #0A0518) drop-shadow(0 0 10px rgba(255,107,181,0.7)); }
+  .character.cheering { animation: gbaCheer 0.8s ease; }
+  @keyframes gbaCheer {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    25%      { transform: translateX(-50%) translateY(-22px) rotate(-4deg); }
+    50%      { transform: translateX(-50%) translateY(-10px); }
+    75%      { transform: translateX(-50%) translateY(-22px) rotate(4deg); }
+  }
+  .character.struck { animation: gbaStruck 0.6s ease; }
+  @keyframes gbaStruck {
+    0%   { transform: translateX(-50%) translateY(0); }
+    20%  { transform: translateX(-50%) translateY(-8px) rotate(-12deg) scale(1.1); filter: hue-rotate(0deg) brightness(1.8); }
+    100% { transform: translateX(-50%) translateY(0) rotate(0deg); }
+  }
+
+  /* Stiletto sprite */
+  .stiletto {
+    position: absolute;
+    bottom: 80px;
+    left: calc(50% + 70px);
+    transform: translateX(-50%);
+    width: 56px; height: 90px;
+    z-index: 6;
+    image-rendering: pixelated;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    pointer-events: none;
+  }
+  .stiletto svg {
+    width: 100%; height: 100%; display: block;
+    filter: drop-shadow(2px 2px 0 #0A0518) drop-shadow(0 0 12px rgba(255,215,0,0.8));
+  }
+  .stiletto.visible { opacity: 1; animation: stilettoSlideIn 0.6s ease; }
+  @keyframes stilettoSlideIn {
+    0%   { opacity: 0; transform: translateX(-50%) translateY(15px) scale(0.6); }
+    100% { opacity: 1; transform: translateX(-50%) translateY(0) scale(1); }
+  }
+
+  /* Decorative scene props (drawn as inline SVG, positioned absolutely) */
+  .prop {
+    position: absolute;
+    image-rendering: pixelated;
+    pointer-events: none;
+    user-select: none;
+    filter: drop-shadow(2px 2px 0 rgba(0,0,0,0.6));
+  }
+  .prop svg { display: block; image-rendering: pixelated; }
+
+  /* GBA-style HUD overlay (top status bar) */
+  .hud-top {
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 24px;
+    background: #0A0518;
+    border-bottom: 2px solid var(--vice-pink);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 12px;
+    z-index: 9;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+    color: var(--cream);
+    box-shadow: inset 0 -2px 0 #FF00B5;
+  }
+  .hud-top .right { color: var(--gold); text-shadow: 0 0 6px var(--gold); }
+
+  /* GBA-style DIALOGUE BOX at bottom */
+  .gba-dialogue {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 80px;
+    background: linear-gradient(180deg, #F5F0E0 0%, #E5DCC0 100%);
+    border-top: 4px solid #1F0D3F;
+    padding: 12px 18px;
+    z-index: 9;
+    box-shadow:
+      inset 0 0 0 2px #0A0518,
+      inset 0 0 0 4px #F5F0E0,
+      inset 0 0 0 6px #6B4F8F;
+    font-family: 'VT323', monospace;
+    color: #0A0518;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .gba-dialogue::after {
+    content: '▼';
+    position: absolute;
+    bottom: 8px;
+    right: 16px;
+    font-size: 14px;
+    color: #0A0518;
+    animation: dialogueBlink 0.7s infinite;
+  }
+  @keyframes dialogueBlink {
+    0%, 100% { opacity: 1; }
+    50%      { opacity: 0; }
+  }
+  .gba-dialogue .text { font-size: 22px; line-height: 1.25; flex: 1; }
+  .gba-dialogue .speaker {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    color: var(--hot-pink);
+    background: #0A0518;
+    padding: 4px 8px;
+    margin-right: 8px;
+    display: inline-block;
+  }
+  .gba-dialogue .actions { display: flex; gap: 8px; flex-shrink: 0; }
+  .gba-dialogue button {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+    padding: 8px 12px;
+    background: #1F0D3F;
+    color: #F5F0E0;
+    border: 2px solid #0A0518;
+    box-shadow: 2px 2px 0 #0A0518;
+    cursor: pointer;
+    transition: transform 0.1s;
+  }
+  .gba-dialogue button:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 #0A0518; }
+  .gba-dialogue button:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 #0A0518; }
+  .gba-dialogue button.gold { background: var(--gold); color: #0A0518; }
+  .gba-dialogue button.pink { background: var(--vice-pink); color: #0A0518; }
+
+  /* Stiletto speech bubble — GBA style */
+  .speech-bubble {
+    position: absolute;
+    bottom: 175px;
+    left: calc(50% + 70px);
+    transform: translateX(-50%);
+    background: #F5F0E0;
+    color: #0A0518;
+    padding: 6px 12px;
+    border: 2px solid #0A0518;
+    box-shadow: 3px 3px 0 #0A0518;
+    font-family: 'VT323', monospace;
+    font-size: 18px;
+    white-space: nowrap;
+    z-index: 10;
+    animation: bubbleIn 0.4s ease;
+  }
+  .speech-bubble::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0; height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 10px solid #F5F0E0;
+  }
+  @keyframes bubbleIn {
+    0%   { transform: translateX(-50%) scale(0); opacity: 0; }
+    100% { transform: translateX(-50%) scale(1); opacity: 1; }
+  }
+
+  /* Outcome overlay */
+  .outcome-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    pointer-events: none;
+  }
+  .outcome-overlay.success {
+    background: radial-gradient(ellipse at center, rgba(34,204,85,0.5) 0%, transparent 70%);
+    animation: flash 0.5s ease;
+  }
+  .outcome-overlay.fail {
+    background: radial-gradient(ellipse at center, rgba(255,48,48,0.55) 0%, transparent 70%);
+    animation: flashRed 0.5s ease;
+  }
+  @keyframes flash { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+  @keyframes flashRed { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+  .outcome-stamp {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 36px;
+    padding: 16px 28px;
+    border: 4px solid currentColor;
+    background: rgba(10, 5, 24, 0.9);
+    transform: rotate(-6deg);
+    box-shadow: 4px 4px 0 #0A0518;
+    animation: stampIn 0.5s cubic-bezier(0.5, -0.5, 0.5, 1.5);
+  }
+  @keyframes stampIn {
+    0%   { transform: rotate(-6deg) scale(3); opacity: 0; }
+    100% { transform: rotate(-6deg) scale(1); opacity: 1; }
+  }
+
+  /* Treasure burst */
+  .treasure-burst {
+    position: absolute;
+    pointer-events: none;
+    font-size: 38px;
+    z-index: 11;
+    animation: treasureFly 1.2s ease-out forwards;
+    filter: drop-shadow(2px 2px 0 #0A0518);
+  }
+  @keyframes treasureFly {
+    0%   { opacity: 0; transform: translate(0, 0) scale(0.5); }
+    30%  { opacity: 1; }
+    100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(1.2) rotate(360deg); }
+  }
+
+  /* VRF Roll display — Pokemon battle attack-text style */
+  .roll-display {
+    position: absolute;
+    inset: 30px;
+    background: rgba(10, 5, 24, 0.92);
+    border: 4px solid var(--vice-teal);
+    box-shadow: inset 0 0 0 2px #0A0518, 0 0 30px var(--vice-teal);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 9;
+    animation: stampIn 0.4s ease;
+  }
+  .roll-number {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 64px;
+    color: var(--vice-teal);
+    text-shadow: 4px 4px 0 #0A0518, 0 0 24px var(--vice-teal);
+  }
+
+  /* Bank modal — styled like GBA pause menu */
+  .bank-modal {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #F5F0E0;
+    color: #0A0518;
+    border: 4px solid #0A0518;
+    box-shadow:
+      inset 0 0 0 2px #F5F0E0,
+      inset 0 0 0 4px #6B4F8F,
+      6px 6px 0 #0A0518;
+    padding: 20px 28px;
+    z-index: 12;
+    min-width: 340px;
+    text-align: center;
+    animation: stampIn 0.5s cubic-bezier(0.5, -0.5, 0.5, 1.5);
+  }
+  .bank-modal .title {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 10px;
+    color: var(--hot-pink);
+    margin-bottom: 8px;
+  }
+  .bank-modal .big {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 32px;
+    color: var(--vice-midnight);
+    margin: 8px 0;
+  }
+  .bank-modal button {
+    font-family: 'Press Start 2P', monospace;
+    font-size: 9px;
+    padding: 10px 12px;
+    background: #1F0D3F;
+    color: #F5F0E0;
+    border: 2px solid #0A0518;
+    box-shadow: 2px 2px 0 #0A0518;
+    cursor: pointer;
+  }
+  .bank-modal button:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 #0A0518; }
+  .bank-modal button.gold { background: var(--gold); color: #0A0518; }
+  .bank-modal button.pink { background: var(--vice-pink); color: #0A0518; }
+</style>
+</head>
+<body>
+
+<!-- ════════════════════════════════════════════════════════════════
+     HERO
+     ════════════════════════════════════════════════════════════════ -->
+<header class="vice-sunset relative overflow-hidden scanlines" style="min-height: 100vh;">
+  <div class="absolute inset-x-0 bottom-0 horizon-grid pointer-events-none"></div>
+  <div class="palm-silhouette" style="left: 4%;">🌴</div>
+  <div class="palm-silhouette" style="right: 4%; transform: scaleX(-1);">🌴</div>
+
+  <nav class="relative z-10 max-w-6xl mx-auto px-6 pt-6 flex justify-between items-center">
+    <div class="font-pixel text-xs neon-pink">⚡ VICE HEIST</div>
+    <div class="font-mono-pixel text-lg text-cream/80 flex gap-5">
+      <a href="#how" class="hover:text-pink-300">HOW IT WORKS</a>
+      <a href="#tiers" class="hover:text-pink-300">TIERS</a>
+      <a href="#demo" class="hover:text-pink-300">PLAY DEMO</a>
+      <a href="#rewards" class="hover:text-pink-300">REWARDS</a>
+    </div>
+  </nav>
+
+  <div class="relative z-10 max-w-5xl mx-auto px-6 pt-20 pb-24 text-center">
+    <div class="inline-block font-mono-pixel text-2xl px-4 py-1 border-2 border-pink-400/60 mb-6 neon-pink">
+      ON INITIA · RISK-TO-EARN · A NIM × KINETIC PROPOSAL
+    </div>
+    <h1 class="font-pixel text-4xl md:text-6xl leading-tight neon-pink mb-6">
+      VICE<br /><span class="neon-teal">HEIST</span>
+    </h1>
+    <p class="font-mono-pixel text-3xl marquee-text mb-2">★ PULL THE JOB · BANK THE TREASURE · WALK AWAY RICH ★</p>
+    <p class="text-cream/85 max-w-3xl mx-auto text-lg leading-relaxed mt-6">
+      A 3-to-5 minute pixel-art heist game inspired by GTA VI's Vice City.
+      Buy <span class="neon-gold font-semibold">one Vice Key NFT</span>, run a procedural heist through 5-to-8 rooms,
+      and make <span class="neon-teal font-semibold">skill-based risk decisions</span> per room.
+      Push deeper for bigger treasure, or bank early and walk away.
+      <span class="neon-pink font-semibold">92% of every key sale</span> flows back to players as a weekly USDC pool.
+    </p>
+
+    <div class="mt-10 flex flex-wrap gap-4 justify-center">
+      <a href="#demo" class="font-pixel text-sm px-7 py-4 bg-pink-500 text-white border-2 border-pink-200 hover:bg-pink-400 transition-all" style="box-shadow: 0 0 30px var(--vice-pink);">
+        ▶ PLAY DEMO HEIST
+      </a>
+      <a href="#how" class="font-pixel text-sm px-7 py-4 bg-transparent neon-teal border-2 border-cyan-400 hover:bg-cyan-400/10 transition-all">
+        HOW IT WORKS
+      </a>
+    </div>
+
+    <div class="mt-12 flex flex-wrap gap-x-8 gap-y-2 justify-center text-cream/75 text-sm font-mono-pixel text-xl">
+      <span>★ 4 HEIST TIERS</span>
+      <span>★ 1 ONCHAIN ACTION</span>
+      <span>★ 92% RTP</span>
+      <span>★ AI CREW HELPER</span>
+      <span>★ WEEK-2 PLAYABLE</span>
+    </div>
+  </div>
+</header>
+
+<!-- ════════════════════════════════════════════════════════════════
+     PROBLEM / WHY R2E
+     ════════════════════════════════════════════════════════════════ -->
+<section class="bg-[#0A0518] py-20 px-6">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-12">
+      <p class="font-mono-pixel text-2xl neon-teal mb-2">— THE NEW MODEL —</p>
+      <h2 class="font-pixel text-2xl md:text-3xl text-white">Risk-to-Earn, not Play-to-Earn</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="pixel-card-teal p-7">
+        <p class="font-mono-pixel text-2xl text-red-400 mb-2">PLAY-TO-EARN ❌</p>
+        <ul class="space-y-2 text-cream/80 text-base leading-relaxed">
+          <li>→ Game prints tokens to pay players</li>
+          <li>→ Token inflates infinitely</li>
+          <li>→ Economy collapses (Axie 2022)</li>
+          <li>→ Studio holds the bag</li>
+          <li>→ "Job" not "Game"</li>
+        </ul>
+      </div>
+      <div class="pixel-card p-7">
+        <p class="font-mono-pixel text-2xl neon-pink mb-2">RISK-TO-EARN ✓</p>
+        <ul class="space-y-2 text-cream/90 text-base leading-relaxed">
+          <li>→ Players fund the prize pool by playing</li>
+          <li>→ <span class="neon-gold font-semibold">92%</span> flows back as USDC rewards</li>
+          <li>→ Studio takes a <span class="neon-teal">3%</span> rake — that's it</li>
+          <li>→ <span class="neon-pink">Skill</span> determines who earns more</li>
+          <li>→ Validated by Cambria · Onchain Heroes · Axie DoM</li>
+        </ul>
+      </div>
+    </div>
+    <p class="text-center text-cream/60 mt-10 italic">
+      "Web3's first good idea." — <a href="https://gam3s.gg/news/risk-to-earn-might-be-web3-gaming-first-good-idea/" target="_blank" class="text-pink-300 underline">gam3s.gg</a>
+    </p>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════════
+     HOW IT WORKS — 4 STEPS
+     ════════════════════════════════════════════════════════════════ -->
+<section id="how" class="py-20 px-6 vice-sunset relative scanlines" style="background-attachment: fixed;">
+  <div class="relative z-10 max-w-6xl mx-auto">
+    <div class="text-center mb-14">
+      <p class="font-mono-pixel text-2xl neon-gold mb-2">— THE CORE LOOP —</p>
+      <h2 class="font-pixel text-2xl md:text-3xl text-white">How a Heist Works</h2>
+    </div>
+
+    <div class="grid md:grid-cols-4 gap-6 relative">
+      <!-- Step 1 -->
+      <div class="pixel-card p-6 relative">
+        <div class="ribbon-node font-pixel rounded-full flex items-center justify-center mx-auto mb-4">01</div>
+        <h3 class="font-pixel text-sm neon-pink text-center mb-3">PICK & PAY</h3>
+        <p class="text-sm text-cream/85 leading-relaxed">
+          Choose a heist tier. Buy <span class="neon-gold">one Vice Key NFT</span> on Initia.
+          That single onchain transaction is the entry fee — and it funds the prize pool.
+        </p>
+        <div class="mt-4 text-2xl font-mono-pixel text-center neon-teal">$5 — $50 iUSD</div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="pixel-card-teal p-6 relative">
+        <div class="ribbon-node font-pixel rounded-full flex items-center justify-center mx-auto mb-4" style="border-color: var(--vice-teal); color: var(--vice-teal); box-shadow: 0 0 18px var(--vice-teal);">02</div>
+        <h3 class="font-pixel text-sm neon-teal text-center mb-3">RUN THE HEIST</h3>
+        <p class="text-sm text-cream/85 leading-relaxed">
+          5 to 8 rooms. Each room shows <span class="neon-pink">3 choices</span> with visible success
+          probabilities and reward multipliers. Pick the risk profile you want.
+        </p>
+        <div class="mt-4 text-2xl font-mono-pixel text-center neon-pink">3-5 MINUTES</div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="pixel-card-gold p-6 relative">
+        <div class="ribbon-node font-pixel rounded-full flex items-center justify-center mx-auto mb-4" style="border-color: var(--gold); color: var(--gold); box-shadow: 0 0 18px var(--gold);">03</div>
+        <h3 class="font-pixel text-sm neon-gold text-center mb-3">BANK OR PUSH</h3>
+        <p class="text-sm text-cream/85 leading-relaxed">
+          After every cleared room: <span class="neon-gold">walk away with your treasure</span> or
+          <span class="neon-pink">push deeper</span> for an exponentially bigger payout.
+          Pure Kelly-Criterion tension.
+        </p>
+        <div class="mt-4 text-2xl font-mono-pixel text-center neon-teal">UP TO 20×</div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="pixel-card p-6 relative">
+        <div class="ribbon-node font-pixel rounded-full flex items-center justify-center mx-auto mb-4">04</div>
+        <h3 class="font-pixel text-sm neon-pink text-center mb-3">SUNDAY POOL</h3>
+        <p class="text-sm text-cream/85 leading-relaxed">
+          Every Sunday at 00:00 UTC, the weekly USDC pool settles by skill.
+          <span class="neon-gold">Top 10% take 80%.</span>
+          Everyone who finished a run wins something via lottery.
+        </p>
+        <div class="mt-4 text-2xl font-mono-pixel text-center neon-gold">92% RTP</div>
+      </div>
+    </div>
+
+    <p class="text-center mt-12 font-mono-pixel text-2xl text-cream/75">
+      ↓ <span class="neon-pink">Async</span> · <span class="neon-teal">Repeatable</span> · <span class="neon-gold">Skill-based</span> · No emissions ↓
+    </p>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════════
+     4 TIERS
+     ════════════════════════════════════════════════════════════════ -->
+<section id="tiers" class="bg-[#0A0518] py-20 px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14">
+      <p class="font-mono-pixel text-2xl neon-pink mb-2">— THE TARGETS —</p>
+      <h2 class="font-pixel text-2xl md:text-3xl text-white mb-3">Four Heists. Four Districts.</h2>
+      <p class="text-cream/70 max-w-2xl mx-auto">
+        Mapped to GTA VI's Vice City — Ocean Beach, Tisha-Wocka Hills, Federal Reserve, Little Cuba Casino Royale.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+      <!-- Pier -->
+      <div class="pixel-card-teal p-6 hover:scale-105 transition-transform">
+        <div class="text-5xl text-center mb-2">🌅</div>
+        <h3 class="font-pixel text-sm neon-orange text-center mb-2">PIER</h3>
+        <p class="text-xs text-center text-cream/60 mb-4">Ocean Beach Boardwalk</p>
+        <div class="space-y-2 text-sm">
+          <div class="flex justify-between"><span class="text-cream/65">Vice Key</span><span class="neon-gold">$5</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Rooms</span><span class="neon-teal">5</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Max payout</span><span class="neon-pink">4×</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Difficulty</span><span class="text-green-400">Easy</span></div>
+        </div>
+        <p class="mt-4 text-xs text-cream/60 italic">"The warm-up. Learn the loop here."</p>
+      </div>
+
+      <!-- Mansion -->
+      <div class="pixel-card p-6 hover:scale-105 transition-transform">
+        <div class="text-5xl text-center mb-2">🏛️</div>
+        <h3 class="font-pixel text-sm neon-pink text-center mb-2">MANSION</h3>
+        <p class="text-xs text-center text-cream/60 mb-4">Tisha-Wocka Hills</p>
+        <div class="space-y-2 text-sm">
+          <div class="flex justify-between"><span class="text-cream/65">Vice Key</span><span class="neon-gold">$15</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Rooms</span><span class="neon-teal">6</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Max payout</span><span class="neon-pink">7×</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Difficulty</span><span class="text-yellow-300">Medium</span></div>
+        </div>
+        <p class="mt-4 text-xs text-cream/60 italic">"Glamorous. Deceptive. Watch the guards."</p>
+      </div>
+
+      <!-- Vault -->
+      <div class="pixel-card-teal p-6 hover:scale-105 transition-transform">
+        <div class="text-5xl text-center mb-2">🏦</div>
+        <h3 class="font-pixel text-sm neon-teal text-center mb-2">VAULT</h3>
+        <p class="text-xs text-center text-cream/60 mb-4">Federal Reserve Vice</p>
+        <div class="space-y-2 text-sm">
+          <div class="flex justify-between"><span class="text-cream/65">Vice Key</span><span class="neon-gold">$30</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Rooms</span><span class="neon-teal">7</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Max payout</span><span class="neon-pink">12×</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Difficulty</span><span class="text-orange-400">Hard</span></div>
+        </div>
+        <p class="mt-4 text-xs text-cream/60 italic">"Laser grids. Patrol patterns. No second chances."</p>
+      </div>
+
+      <!-- Casino -->
+      <div class="pixel-card-gold p-6 hover:scale-105 transition-transform">
+        <div class="text-5xl text-center mb-2">🎰</div>
+        <h3 class="font-pixel text-sm neon-gold text-center mb-2 jackpot-pulse">CASINO</h3>
+        <p class="text-xs text-center text-cream/60 mb-4">Casino Royale, Little Cuba</p>
+        <div class="space-y-2 text-sm">
+          <div class="flex justify-between"><span class="text-cream/65">Vice Key</span><span class="neon-gold">$50</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Rooms</span><span class="neon-teal">8</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Max payout</span><span class="neon-pink jackpot-pulse">20×</span></div>
+          <div class="flex justify-between"><span class="text-cream/65">Difficulty</span><span class="text-red-400">Brutal</span></div>
+        </div>
+        <p class="mt-4 text-xs text-cream/60 italic">"0.1% jackpot. The whole week's pool. One run."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════════
+     INTERACTIVE DEMO
+     ════════════════════════════════════════════════════════════════ -->
+<section id="demo" class="py-20 px-6" style="background: linear-gradient(180deg, #0A0518 0%, #1F0D3F 100%);">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <p class="font-mono-pixel text-2xl neon-pink mb-2">— TRY THE LOOP —</p>
+      <h2 class="font-pixel text-2xl md:text-3xl text-white mb-3">Play a Demo Heist</h2>
+      <p class="text-cream/70">Pier tier · 3 rooms · no wallet · no real money · pure feel for the mechanic.</p>
+    </div>
+
+    <div id="demo-stage" class="pixel-card p-8 min-h-[500px] relative">
+      <!-- Filled in by JS -->
+    </div>
+
+    <p class="text-center mt-6 text-xs text-cream/55 italic">
+      In the real game, each choice commits a signed VRF roll onchain. This demo uses your browser's Math.random() for speed.
+    </p>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════════
+     STILETTO — AI CREW HELPER
+     ════════════════════════════════════════════════════════════════ -->
+<section class="py-20 px-6 bg-[#0A0518]">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-12">
+      <p class="font-mono-pixel text-2xl neon-gold mb-2">— THE WEDGE NOBODY ELSE HAS —</p>
+      <h2 class="font-pixel text-2xl md:text-3xl text-white mb-3">Meet Stiletto.</h2>
+      <p class="text-cream/70 max-w-2xl mx-auto">
+        The first AI Crew agent inside a risk-to-earn game. Hire her for $0.05 USDC per call via <span class="neon-teal">x402</span>.
+      </p>
+    </div>
+
+    <div class="pixel-card-gold p-8 grid md:grid-cols-3 gap-8 items-center">
+      <!-- Stiletto portrait -->
+      <div class="text-center">
+        <div class="stiletto-portrait inline-block w-32 h-32 rounded-lg flex items-center justify-center text-6xl">
+          💼
+        </div>
+        <p class="font-pixel text-xs mt-4 neon-pink">STILETTO</p>
+        <p class="font-mono-pixel text-xl text-cream/65">your AI Crew Helper</p>
+      </div>
+
+      <!-- Three abilities -->
+      <div class="md:col-span-2 space-y-4">
+        <div class="border-l-4 border-pink-400 pl-4">
+          <p class="font-pixel text-xs neon-pink mb-1">🔍 REVEAL ROOM</p>
+          <p class="text-sm text-cream/85">Show what's behind the door before you choose. Acts like a free Lockpick.</p>
+        </div>
+        <div class="border-l-4 border-cyan-400 pl-4">
+          <p class="font-pixel text-xs neon-teal mb-1">💡 HINT</p>
+          <p class="text-sm text-cream/85">"I'd pick Stealth here." Stiletto recommends 1 of 3 based on your run state + Anthropic Claude inference.</p>
+        </div>
+        <div class="border-l-4 border-yellow-400 pl-4">
+          <p class="font-pixel text-xs neon-gold mb-1">🛡️ SAVE RUN</p>
+          <p class="text-sm text-cream/85">Turn a failed roll into a near-miss. 1 use per run. The ultimate insurance.</p>
+        </div>
+        <div class="mt-4 px-4 py-3 bg-pink-500/10 border border-pink-400/40 rounded">
+          <p class="font-mono-pixel text-2xl neon-gold text-center">$0.05 USDC per call · settled via x402 · onchain</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-10 grid md:grid-cols-2 gap-6">
+      <div class="pixel-card p-6">
+        <p class="font-pixel text-xs neon-pink mb-2">⚙️ HOW IT WORKS</p>
+        <p class="text-sm text-cream/85 leading-relaxed">
+          Stiletto runs on <span class="neon-teal">Claude-3.5-Sonnet</span> via Pham's production
+          <a href="https://www.npmjs.com/package/n-payment" target="_blank" class="text-pink-300 underline">n-payment SDK</a>
+          and the existing agent-provider sidecar at ai.overguild.com. Every call settles in USDC.B on Base via the
+          x402 protocol — the agentic payment standard Coinbase, Anthropic, and Google A2A have all adopted.
+        </p>
+      </div>
+      <div class="pixel-card-teal p-6">
+        <p class="font-pixel text-xs neon-teal mb-2">🏰 WHY IT'S A MOAT</p>
+        <p class="text-sm text-cream/85 leading-relaxed">
+          Cambria, Onchain Heroes, and Axie DoM all need to build an agentic-payment rail from scratch to clone this —
+          <span class="neon-gold">4-6 months minimum.</span>
+          We ship it in <span class="neon-pink">14 hours</span> on top of code already in production.
+          The only R2E game with an AI agent inside the run.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════════
+     REWARD MODEL
+     ════════════════════════════════════════════════════════════════ -->
+<section id="rewards" class="py-20 px-6" style="background: linear-gradient(180deg, #1F0D3F 0%, #0A0518 100%);">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-12">
+      <p class="font-mono-pixel text-2xl neon-teal mb-2">— THE REWARD MODEL —</p>
+      <h2 class="font-pixel text-2xl md:text-3xl text-white mb-3">Where Every Dollar Goes</h2>
+      <p class="text-cream/70">92% back to players. 5% to streak bonus. 3% rake. No emissions.</p>
+    </div>
+
+    <!-- Pool split visualization -->
+    <div class="pixel-card p-8 mb-8">
+      <p class="font-pixel text-xs neon-pink mb-4 text-center">$1.00 from every Vice Key sold goes to:</p>
+      <div class="flex rounded overflow-hidden h-12 mb-4">
+        <div class="flex-[92] flex items-center justify-center font-pixel text-xs text-white" style="background: var(--vice-pink);">92% POOL</div>
+        <div class="flex-[5]  flex items-center justify-center font-pixel text-xs text-white" style="background: var(--vice-teal);">5%</div>
+        <div class="flex-[3]  flex items-center justify-center font-pixel text-xs text-white" style="background: var(--gold);">3%</div>
+      </div>
+      <div class="grid md:grid-cols-3 gap-4 text-sm">
+        <div>
+          <p class="neon-pink font-semibold">92¢ → Weekly Prize Pool</p>
+          <p class="text-cream/65 mt-1">Distributed to players every Sunday based on skill score.</p>
+        </div>
+        <div>
+          <p class="neon-teal font-semibold">5¢ → Streak Bonus</p>
+          <p class="text-cream/65 mt-1">Split among players with ≥5 runs this week.</p>
+        </div>
+        <div>
+          <p class="neon-gold font-semibold">3¢ → Nim Rake</p>
+          <p class="text-cream/65 mt-1">Studio fee. The smallest in any R2E game on market.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pool distribution -->
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="pixel-card-gold p-7">
+        <p class="font-pixel text-xs neon-gold mb-3">🏆 TOP 10% BY SKILL</p>
+        <p class="text-5xl font-pixel neon-pink mb-2">80%</p>
+        <p class="text-sm text-cream/85">
+          The top decile of weekly skill score splits 80% of the pool, proportional to score share.
+          A top player buying 10 keys/wk can earn 300%–1000% on spend.
+        </p>
+      </div>
+      <div class="pixel-card-teal p-7">
+        <p class="font-pixel text-xs neon-teal mb-3">🎲 BOTTOM 90% LOTTERY</p>
+        <p class="text-5xl font-pixel neon-teal mb-2">20%</p>
+        <p class="text-sm text-cream/85">
+          Every player who completed ≥1 run gets a lottery ticket. 20% of the pool is randomly distributed.
+          Nobody walks away empty-handed.
+        </p>
+      </div>
+    </div>
+
+    <p class="text-center font-mono-pixel text-2xl mt-10 text-cream/75">
+      <span class="neon-gold">92% RTP</span> — higher than every regulated slot machine (90-95% standard).
+    </p>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════════
+     THE 4 FIRST-AND-ONLY CLAIMS
+     ════════════════════════════════════════════════════════════════ -->
+<section class="py-20 px-6 bg-[#0A0518]">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-12">
+      <p class="font-mono-pixel text-2xl neon-pink mb-2">— WHY VICE HEIST WINS —</p>
+      <h2 class="font-pixel text-2xl md:text-3xl text-white">Four "First-and-Only" Claims</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="pixel-card p-6">
+        <p class="font-pixel text-xs neon-pink mb-2">01 · FIRST R2E ON INITIA</p>
+        <p class="text-sm text-cream/85">Zero risk-to-earn games on Initia today. We own the empty quadrant. Initia VIP scoring's "Use Apps, Get Rewarded" model is perfectly aligned.</p>
+      </div>
+      <div class="pixel-card-teal p-6">
+        <p class="font-pixel text-xs neon-teal mb-2">02 · FIRST R2E WITH AGENTIC PAYMENT</p>
+        <p class="text-sm text-cream/85">Stiletto's $0.05 x402 USDC calls are unique. Cambria, OCH, and Axie DoM all need 4-6 months to clone this. The structural moat.</p>
+      </div>
+      <div class="pixel-card-gold p-6">
+        <p class="font-pixel text-xs neon-gold mb-2">03 · FIRST PIXEL-ART GTA-VI HOMAGE</p>
+        <p class="text-sm text-cream/85">Cambria is medieval fantasy. OCH is generic chibi RPG. Axie DoM uses Axie IP. Vice Heist owns the pink-teal-Miami-sunset aesthetic.</p>
+      </div>
+      <div class="pixel-card p-6">
+        <p class="font-pixel text-xs neon-pink mb-2">04 · 85% OF STACK ALREADY DEPLOYED</p>
+        <p class="text-sm text-cream/85">7 contracts already on Initia EVM testnet. 12-cron backend running at ai.overguild.com. We add 3 contracts + 1 page. Done.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════════
+     30-DAY PLAN
+     ════════════════════════════════════════════════════════════════ -->
+<section class="py-20 px-6" style="background: linear-gradient(180deg, #0A0518 0%, #1F0D3F 100%);">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-12">
+      <p class="font-mono-pixel text-2xl neon-gold mb-2">— THE 30-DAY CLOCK —</p>
+      <h2 class="font-pixel text-2xl md:text-3xl text-white mb-3">From Brief to Launch</h2>
+      <p class="text-cream/70">Sprint window: Tue Jun 30 — Sun Jul 27, 2026. 118 Pham-hours at 4.2h/day.</p>
+    </div>
+
+    <div class="space-y-4">
+      <!-- Week 1 -->
+      <div class="pixel-card p-6 grid grid-cols-[80px_1fr] md:grid-cols-[120px_1fr] gap-4 items-center">
+        <div class="font-pixel text-sm neon-pink text-center">WEEK<br />1</div>
+        <div>
+          <p class="font-mono-pixel text-2xl text-cream">Contracts + Foundry tests</p>
+          <p class="text-xs text-cream/60 mt-1">3 new Solidity contracts (ViceKey721 + ViceRewardPool + ViceHeistRun) deployed to Initia EVM testnet.</p>
+        </div>
+      </div>
+
+      <!-- Week 2 — highlighted -->
+      <div class="pixel-card-gold p-6 grid grid-cols-[80px_1fr] md:grid-cols-[120px_1fr] gap-4 items-center" style="box-shadow: 0 0 40px var(--gold);">
+        <div class="font-pixel text-sm neon-gold text-center">WEEK<br />2</div>
+        <div>
+          <p class="font-mono-pixel text-2xl neon-gold">★ SAT JUL 11 — WEEK-2 PLAYABLE ★</p>
+          <p class="text-xs text-cream/70 mt-1">Pier tier playable end-to-end. Free demo + onchain mode. Backend tracking live. Demo URL sent to Nim. (Brief's verbatim milestone.)</p>
+        </div>
+      </div>
+
+      <!-- Week 3 -->
+      <div class="pixel-card-teal p-6 grid grid-cols-[80px_1fr] md:grid-cols-[120px_1fr] gap-4 items-center">
+        <div class="font-pixel text-sm neon-teal text-center">WEEK<br />3</div>
+        <div>
+          <p class="font-mono-pixel text-2xl text-cream">AI Crew Helper + 3 more tiers</p>
+          <p class="text-xs text-cream/60 mt-1">Stiletto ships. Mansion + Vault + Casino tiers live. Weekly pool settler tested.</p>
+        </div>
+      </div>
+
+      <!-- Week 4 -->
+      <div class="pixel-card p-6 grid grid-cols-[80px_1fr] md:grid-cols-[120px_1fr] gap-4 items-center">
+        <div class="font-pixel text-sm neon-pink text-center">WEEK<br />4</div>
+        <div>
+          <p class="font-mono-pixel text-2xl text-cream">Polish + Farcaster + Base App + LAUNCH</p>
+          <p class="text-xs text-cream/60 mt-1">Sun Jul 27 — public launch. Farcaster Mini App + Base App wrappers shipped. Initia VIP whitelist application submitted with Day-30 metrics.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-4 mt-10">
+      <div class="text-center p-5 border border-pink-400/30 rounded">
+        <p class="font-pixel text-2xl neon-pink">~3,400</p>
+        <p class="text-xs text-cream/70 mt-2">LOC new code on top of 85% reused stack</p>
+      </div>
+      <div class="text-center p-5 border border-cyan-400/30 rounded">
+        <p class="font-pixel text-2xl neon-teal">~118h</p>
+        <p class="text-xs text-cream/70 mt-2">Pham-hours · 4.2h/day · 4 rest Sundays</p>
+      </div>
+      <div class="text-center p-5 border border-yellow-400/30 rounded">
+        <p class="font-pixel text-2xl neon-gold">43/45</p>
+        <p class="text-xs text-cream/70 mt-2">Gstack score · workspace top-tier ship-ready</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════════════════════════════════════════════
+     CTA / FOOTER
+     ════════════════════════════════════════════════════════════════ -->
+<footer class="py-20 px-6 vice-sunset relative scanlines" style="background-attachment: fixed;">
+  <div class="absolute inset-x-0 bottom-0 horizon-grid pointer-events-none"></div>
+  <div class="relative z-10 max-w-3xl mx-auto text-center">
+    <h2 class="font-pixel text-2xl md:text-3xl neon-pink mb-4">Ready to pull the job?</h2>
+    <p class="text-cream/85 mb-8 text-lg">
+      Vice Heist ships its Week-2 playable on <span class="neon-gold">Sat Jul 11, 2026.</span> Public launch <span class="neon-teal">Sun Jul 27.</span>
+      Proposal sent to Nim/Initia on Sun Jun 28.
+    </p>
+    <div class="flex flex-wrap gap-4 justify-center mb-12">
+      <a href="#demo" class="font-pixel text-xs px-7 py-4 bg-pink-500 text-white border-2 border-pink-200 hover:bg-pink-400 transition-all" style="box-shadow: 0 0 30px var(--vice-pink);">
+        ▶ TRY THE DEMO
+      </a>
+      <a href="./README.md" class="font-pixel text-xs px-7 py-4 bg-transparent neon-teal border-2 border-cyan-400 hover:bg-cyan-400/10 transition-all">
+        FULL PROPOSAL →
+      </a>
+    </div>
+    <div class="space-y-1 text-xl text-cream/65 font-mono-pixel">
+      <p>Built on <span class="neon-pink">Initia EVM</span> · <span class="neon-teal">Kinetic backend</span> · <span class="neon-gold">n-payment SDK</span></p>
+      <p>A proposal to <span class="neon-pink">@Initia_Official</span> from <span class="neon-teal">Nim @ Kinetic</span></p>
+      <p class="text-cream/40 mt-4">© 2026 Vice Heist — Risk-to-Earn MVP Direction</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ════════════════════════════════════════════════════════════════
+     INTERACTIVE DEMO JAVASCRIPT
+     ════════════════════════════════════════════════════════════════ -->
+<script>
+(function() {
+  'use strict';
+
+  const stage = document.getElementById('demo-stage');
+
+  // ════════════════════════════════════════════════════════════════
+  // SPRITE LIBRARY — Inline SVG, GBA Pokémon chibi style
+  // 16-wide × 24-tall pixel grid · scaled 4x for display
+  // ════════════════════════════════════════════════════════════════
+
+  // Color palette (GBA-tuned Vice City)
+  const C = {
+    hair: '#2D1B0E',
+    hairHi: '#5A3820',
+    skin: '#F5D4A8',
+    skinSh: '#D9A878',
+    eye: '#0A0518',
+    eyeHi: '#FFFFFF',
+    sunglass: '#0A0518',
+    mouth: '#8B4F2C',
+    shirtMain: '#FF6BB5',
+    shirtAcc1: '#FFD700',
+    shirtAcc2: '#00E1FF',
+    shirtShade: '#C94A8C',
+    pants: '#3D1E5F',
+    pantsHi: '#5A3585',
+    shoeMain: '#FFFFFF',
+    shoeAcc: '#FF6BB5',
+    outline: '#0A0518',
+
+    // Stiletto
+    sHair: '#1A0A28',
+    sHairHi: '#3D1E5F',
+    sSkin: '#FFE0CC',
+    sLips: '#FF00B5',
+    sDress: '#0A0518',
+    sDressAcc: '#FFD700',
+    sShoe: '#FF00B5',
+  };
+
+  // Helper to build SVG sprite (16w × 24h pixel grid)
+  // pixels: array of [x, y, w, h, color]
+  function makeSprite(pixels, width = 16, height = 24) {
+    const rects = pixels.map(p => `<rect x="${p[0]}" y="${p[1]}" width="${p[2] || 1}" height="${p[3] || 1}" fill="${p[4]}"/>`).join('');
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" shape-rendering="crispEdges">${rects}</svg>`;
+  }
+
+  // PLAYER — "The Local" archetype (Hawaiian shirt + sunglasses)
+  // Pokémon-FRLG-style chibi: big head, small body
+  const PLAYER_IDLE = makeSprite([
+    // Hair (top of head, spiky vibe)
+    [4, 1, 8, 1, C.hair],
+    [3, 2, 10, 2, C.hair],
+    [3, 4, 1, 1, C.hair], [12, 4, 1, 1, C.hair],
+    // Hair highlight
+    [5, 2, 1, 1, C.hairHi], [9, 2, 1, 1, C.hairHi],
+    // Skin (face)
+    [4, 4, 8, 4, C.skin],
+    [3, 5, 1, 2, C.skin],
+    [12, 5, 1, 2, C.skin],
+    // Skin shading (right side of face)
+    [11, 5, 1, 3, C.skinSh],
+    // Sunglasses (the Vice City touch)
+    [4, 5, 8, 2, C.sunglass],
+    [5, 5, 2, 1, C.eyeHi],   // lens reflection L
+    [9, 5, 2, 1, C.eyeHi],   // lens reflection R
+    [8, 5, 1, 2, C.skin],    // bridge of nose
+    // Mouth
+    [7, 7, 2, 1, C.mouth],
+    // Neck
+    [6, 8, 4, 1, C.skin],
+    // Hawaiian shirt (vibrant pink)
+    [4, 9, 8, 1, C.shirtMain],
+    [3, 10, 10, 5, C.shirtMain],
+    // Shirt collar V
+    [7, 9, 1, 1, C.shirtShade], [8, 9, 1, 1, C.shirtShade],
+    // Shirt pattern (Hawaiian dots — gold + teal)
+    [5, 10, 1, 1, C.shirtAcc1],
+    [9, 11, 1, 1, C.shirtAcc2],
+    [7, 12, 1, 1, C.shirtAcc1],
+    [4, 13, 1, 1, C.shirtAcc2],
+    [10, 13, 1, 1, C.shirtAcc1],
+    [6, 14, 1, 1, C.shirtAcc2],
+    // Shirt shade on right
+    [12, 11, 1, 4, C.shirtShade],
+    // Arms (skin)
+    [2, 10, 1, 4, C.skin],
+    [13, 10, 1, 4, C.skin],
+    // Fingers
+    [2, 14, 1, 1, C.skinSh],
+    [13, 14, 1, 1, C.skinSh],
+    // Cargo shorts
+    [4, 15, 8, 3, C.pants],
+    [4, 15, 8, 1, C.pantsHi],
+    // Pocket detail
+    [5, 16, 2, 1, C.pantsHi],
+    [9, 16, 2, 1, C.pantsHi],
+    // Legs (knees down)
+    [5, 18, 2, 3, C.skin],
+    [9, 18, 2, 3, C.skin],
+    [6, 18, 1, 3, C.skinSh],   // shading
+    [10, 18, 1, 3, C.skinSh],
+    // Sneakers
+    [4, 21, 3, 2, C.shoeMain],
+    [9, 21, 3, 2, C.shoeMain],
+    [4, 22, 3, 1, C.shoeAcc],   // pink sole
+    [9, 22, 3, 1, C.shoeAcc],
+    // Shadow
+    [4, 23, 8, 1, C.outline],
+  ]);
+
+  // PLAYER walk frame 1 — left leg forward, slight body lean
+  const PLAYER_WALK1 = makeSprite([
+    // Same head (reuse idle head pixels)
+    [4, 1, 8, 1, C.hair], [3, 2, 10, 2, C.hair],
+    [3, 4, 1, 1, C.hair], [12, 4, 1, 1, C.hair],
+    [5, 2, 1, 1, C.hairHi], [9, 2, 1, 1, C.hairHi],
+    [4, 4, 8, 4, C.skin],
+    [3, 5, 1, 2, C.skin], [12, 5, 1, 2, C.skin],
+    [11, 5, 1, 3, C.skinSh],
+    [4, 5, 8, 2, C.sunglass],
+    [5, 5, 2, 1, C.eyeHi], [9, 5, 2, 1, C.eyeHi],
+    [8, 5, 1, 2, C.skin],
+    [7, 7, 2, 1, C.mouth],
+    [6, 8, 4, 1, C.skin],
+    // Body
+    [4, 9, 8, 1, C.shirtMain],
+    [3, 10, 10, 5, C.shirtMain],
+    [7, 9, 1, 1, C.shirtShade], [8, 9, 1, 1, C.shirtShade],
+    [5, 10, 1, 1, C.shirtAcc1], [9, 11, 1, 1, C.shirtAcc2],
+    [7, 12, 1, 1, C.shirtAcc1], [4, 13, 1, 1, C.shirtAcc2],
+    [10, 13, 1, 1, C.shirtAcc1], [6, 14, 1, 1, C.shirtAcc2],
+    [12, 11, 1, 4, C.shirtShade],
+    // Arms swing forward
+    [3, 10, 1, 4, C.skin],    // left arm forward
+    [12, 11, 1, 3, C.skin],   // right arm back
+    [3, 14, 1, 1, C.skinSh],
+    [12, 14, 1, 1, C.skinSh],
+    [4, 15, 8, 3, C.pants],
+    [4, 15, 8, 1, C.pantsHi],
+    [5, 16, 2, 1, C.pantsHi], [9, 16, 2, 1, C.pantsHi],
+    // Legs WALK FRAME 1 — left leg forward (shorter), right leg back (longer)
+    [5, 18, 2, 4, C.skin],     // left leg forward
+    [9, 19, 2, 3, C.skin],     // right leg back
+    [6, 18, 1, 4, C.skinSh],
+    [10, 19, 1, 3, C.skinSh],
+    [4, 22, 3, 1, C.shoeMain], // left foot
+    [9, 22, 3, 1, C.shoeMain], // right foot
+    [4, 23, 3, 1, C.shoeAcc],
+    [9, 23, 3, 1, C.shoeAcc],
+  ]);
+
+  // PLAYER walk frame 2 — mirror of frame 1 (right leg forward)
+  const PLAYER_WALK2 = makeSprite([
+    [4, 1, 8, 1, C.hair], [3, 2, 10, 2, C.hair],
+    [3, 4, 1, 1, C.hair], [12, 4, 1, 1, C.hair],
+    [5, 2, 1, 1, C.hairHi], [9, 2, 1, 1, C.hairHi],
+    [4, 4, 8, 4, C.skin],
+    [3, 5, 1, 2, C.skin], [12, 5, 1, 2, C.skin],
+    [11, 5, 1, 3, C.skinSh],
+    [4, 5, 8, 2, C.sunglass],
+    [5, 5, 2, 1, C.eyeHi], [9, 5, 2, 1, C.eyeHi],
+    [8, 5, 1, 2, C.skin],
+    [7, 7, 2, 1, C.mouth],
+    [6, 8, 4, 1, C.skin],
+    [4, 9, 8, 1, C.shirtMain],
+    [3, 10, 10, 5, C.shirtMain],
+    [7, 9, 1, 1, C.shirtShade], [8, 9, 1, 1, C.shirtShade],
+    [5, 10, 1, 1, C.shirtAcc1], [9, 11, 1, 1, C.shirtAcc2],
+    [7, 12, 1, 1, C.shirtAcc1], [4, 13, 1, 1, C.shirtAcc2],
+    [10, 13, 1, 1, C.shirtAcc1], [6, 14, 1, 1, C.shirtAcc2],
+    [12, 11, 1, 4, C.shirtShade],
+    // Arms swing back swap
+    [3, 11, 1, 3, C.skin],
+    [13, 10, 1, 4, C.skin],
+    [3, 14, 1, 1, C.skinSh],
+    [13, 14, 1, 1, C.skinSh],
+    [4, 15, 8, 3, C.pants],
+    [4, 15, 8, 1, C.pantsHi],
+    [5, 16, 2, 1, C.pantsHi], [9, 16, 2, 1, C.pantsHi],
+    // Legs FRAME 2 — left back, right forward
+    [5, 19, 2, 3, C.skin],
+    [9, 18, 2, 4, C.skin],
+    [6, 19, 1, 3, C.skinSh],
+    [10, 18, 1, 4, C.skinSh],
+    [4, 22, 3, 1, C.shoeMain],
+    [9, 22, 3, 1, C.shoeMain],
+    [4, 23, 3, 1, C.shoeAcc],
+    [9, 23, 3, 1, C.shoeAcc],
+  ]);
+
+  // STILETTO — chibi female agent sprite (black dress + gold accent + red lips)
+  const STILETTO_IDLE = makeSprite([
+    // Hair (long, framing face)
+    [4, 1, 8, 1, C.sHair],
+    [3, 2, 10, 3, C.sHair],
+    [2, 3, 1, 8, C.sHair],   // long hair on left
+    [13, 3, 1, 8, C.sHair],  // long hair on right
+    // Hair highlight
+    [4, 2, 1, 1, C.sHairHi], [11, 2, 1, 1, C.sHairHi],
+    // Face
+    [4, 5, 8, 3, C.sSkin],
+    [3, 6, 1, 1, C.sSkin],
+    [12, 6, 1, 1, C.sSkin],
+    // Big anime eyes — black ovals with white highlight
+    [5, 5, 2, 2, C.eye],
+    [9, 5, 2, 2, C.eye],
+    [5, 5, 1, 1, C.eyeHi],
+    [9, 5, 1, 1, C.eyeHi],
+    [6, 6, 1, 1, C.eyeHi],
+    [10, 6, 1, 1, C.eyeHi],
+    // Lips (red — Stiletto signature)
+    [7, 7, 2, 1, C.sLips],
+    // Neck
+    [6, 8, 4, 1, C.sSkin],
+    // Dress (black with gold trim)
+    [4, 9, 8, 1, C.sDressAcc],   // gold neckline
+    [3, 10, 10, 5, C.sDress],
+    [3, 10, 10, 1, C.sDressAcc], // gold belt-top
+    // Dress shading
+    [12, 11, 1, 4, '#1F0D3F'],
+    // Gold accent buttons
+    [7, 11, 1, 1, C.sDressAcc],
+    [7, 13, 1, 1, C.sDressAcc],
+    // Slim arms
+    [2, 10, 1, 4, C.sSkin],
+    [13, 10, 1, 4, C.sSkin],
+    [2, 14, 1, 1, C.sLips],     // matching nail polish
+    [13, 14, 1, 1, C.sLips],
+    // Skirt continues
+    [4, 15, 8, 3, C.sDress],
+    [4, 15, 8, 1, '#1F0D3F'],
+    // Legs (slim)
+    [5, 18, 2, 3, C.sSkin],
+    [9, 18, 2, 3, C.sSkin],
+    [6, 18, 1, 3, C.skinSh],
+    [10, 18, 1, 3, C.skinSh],
+    // Heels (signature stilettos — hot pink)
+    [4, 21, 3, 2, C.sShoe],
+    [9, 21, 3, 2, C.sShoe],
+    [4, 22, 3, 1, C.outline],
+    [9, 22, 3, 1, C.outline],
+  ]);
+
+  // ════════════════════════════════════════════════════════════════
+  // DOOR SPRITES — GBA-style chunky pixel doorways (96×130)
+  // ════════════════════════════════════════════════════════════════
+  function makeDoorSprite(accentColor, iconEmoji) {
+    return `
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 44" shape-rendering="crispEdges" style="width:100%;height:100%;">
+        <!-- Doorframe outer -->
+        <rect x="2" y="0" width="28" height="44" fill="${accentColor}"/>
+        <rect x="3" y="1" width="26" height="42" fill="#1F0D3F"/>
+        <rect x="4" y="2" width="24" height="40" fill="#2D1855"/>
+        <!-- Inner archway -->
+        <rect x="6" y="4" width="20" height="36" fill="#0A0518"/>
+        <!-- Top arch glow -->
+        <rect x="8" y="5" width="16" height="3" fill="${accentColor}" opacity="0.4"/>
+        <rect x="10" y="6" width="12" height="2" fill="${accentColor}" opacity="0.6"/>
+        <!-- Wood plank detail -->
+        <rect x="6" y="12" width="20" height="1" fill="${accentColor}" opacity="0.5"/>
+        <rect x="6" y="22" width="20" height="1" fill="${accentColor}" opacity="0.5"/>
+        <rect x="6" y="32" width="20" height="1" fill="${accentColor}" opacity="0.5"/>
+        <!-- Knob (gold) -->
+        <rect x="22" y="26" width="2" height="2" fill="#FFD700"/>
+        <rect x="22" y="26" width="1" height="1" fill="#FFFFFF"/>
+        <!-- Bottom step / threshold -->
+        <rect x="2" y="42" width="28" height="2" fill="${accentColor}"/>
+        <rect x="3" y="43" width="26" height="1" fill="#0A0518"/>
+      </svg>
+    `;
+  }
+
+  // ════════════════════════════════════════════════════════════════
+  // PROP SPRITES — palm tree, treasure chest, vault, etc.
+  // ════════════════════════════════════════════════════════════════
+  const SPRITES_PROP = {
+    palm: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 32" shape-rendering="crispEdges" style="width:72px;height:96px;">
+      <!-- Trunk -->
+      <rect x="10" y="14" width="3" height="18" fill="#5A3820"/>
+      <rect x="10" y="14" width="1" height="18" fill="#3D2510"/>
+      <!-- Trunk rings -->
+      <rect x="9" y="17" width="5" height="1" fill="#3D2510"/>
+      <rect x="9" y="22" width="5" height="1" fill="#3D2510"/>
+      <rect x="9" y="27" width="5" height="1" fill="#3D2510"/>
+      <!-- Fronds (palm leaves) -->
+      <rect x="11" y="2" width="1" height="3" fill="#0A6B2F"/>
+      <rect x="6" y="3" width="3" height="2" fill="#0A6B2F"/>
+      <rect x="3" y="5" width="3" height="2" fill="#0A6B2F"/>
+      <rect x="1" y="7" width="3" height="2" fill="#0A6B2F"/>
+      <rect x="14" y="3" width="3" height="2" fill="#0A6B2F"/>
+      <rect x="17" y="5" width="3" height="2" fill="#0A6B2F"/>
+      <rect x="19" y="7" width="3" height="2" fill="#0A6B2F"/>
+      <rect x="7" y="6" width="3" height="2" fill="#22CC55"/>
+      <rect x="14" y="6" width="3" height="2" fill="#22CC55"/>
+      <rect x="10" y="8" width="3" height="2" fill="#22CC55"/>
+      <!-- Coconuts -->
+      <rect x="9" y="11" width="2" height="2" fill="#5A3820"/>
+      <rect x="13" y="12" width="2" height="2" fill="#5A3820"/>
+    </svg>`,
+
+    chest: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 14" shape-rendering="crispEdges" style="width:64px;height:56px;">
+      <!-- Lid -->
+      <rect x="1" y="0" width="14" height="4" fill="#FFD700"/>
+      <rect x="0" y="1" width="16" height="2" fill="#FFD700"/>
+      <rect x="1" y="0" width="14" height="1" fill="#FFE966"/>
+      <!-- Lid bands -->
+      <rect x="2" y="3" width="12" height="1" fill="#8B6F1F"/>
+      <!-- Body -->
+      <rect x="1" y="4" width="14" height="9" fill="#5A3820"/>
+      <rect x="2" y="5" width="12" height="7" fill="#8B6F47"/>
+      <!-- Lock -->
+      <rect x="7" y="7" width="2" height="3" fill="#FFD700"/>
+      <rect x="7" y="7" width="1" height="1" fill="#FFFFFF"/>
+      <!-- Glow -->
+      <rect x="4" y="6" width="1" height="1" fill="#FFD700" opacity="0.6"/>
+      <rect x="11" y="6" width="1" height="1" fill="#FFD700" opacity="0.6"/>
+    </svg>`,
+
+    flamingo: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 14 20" shape-rendering="crispEdges" style="width:42px;height:60px;">
+      <!-- Head -->
+      <rect x="9" y="2" width="3" height="2" fill="#FF6BB5"/>
+      <rect x="11" y="3" width="1" height="1" fill="#FFD700"/>
+      <!-- Neck (S-curve) -->
+      <rect x="9" y="4" width="1" height="2" fill="#FF6BB5"/>
+      <rect x="8" y="6" width="1" height="2" fill="#FF6BB5"/>
+      <rect x="7" y="8" width="1" height="2" fill="#FF6BB5"/>
+      <rect x="6" y="10" width="1" height="1" fill="#FF6BB5"/>
+      <!-- Body -->
+      <rect x="3" y="11" width="6" height="4" fill="#FF6BB5"/>
+      <rect x="2" y="12" width="1" height="2" fill="#FF6BB5"/>
+      <!-- Tail feathers -->
+      <rect x="1" y="11" width="2" height="2" fill="#FF00B5"/>
+      <!-- Legs -->
+      <rect x="4" y="15" width="1" height="4" fill="#FF6BB5"/>
+      <rect x="7" y="15" width="1" height="4" fill="#FF6BB5"/>
+      <!-- Eye -->
+      <rect x="10" y="2" width="1" height="1" fill="#0A0518"/>
+    </svg>`,
+
+    boat: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 22 14" shape-rendering="crispEdges" style="width:80px;height:56px;">
+      <!-- Mast -->
+      <rect x="10" y="0" width="1" height="8" fill="#5A3820"/>
+      <!-- Sail -->
+      <rect x="11" y="1" width="6" height="5" fill="#F5F0E0"/>
+      <rect x="11" y="1" width="6" height="1" fill="#FF6BB5"/>
+      <rect x="11" y="6" width="6" height="1" fill="#FF6BB5"/>
+      <!-- Hull -->
+      <rect x="2" y="8" width="18" height="2" fill="#8B6F47"/>
+      <rect x="3" y="10" width="16" height="2" fill="#5A3820"/>
+      <rect x="4" y="12" width="14" height="1" fill="#3D2510"/>
+      <!-- Water ripple -->
+      <rect x="1" y="13" width="4" height="1" fill="#00E1FF" opacity="0.6"/>
+      <rect x="17" y="13" width="4" height="1" fill="#00E1FF" opacity="0.6"/>
+    </svg>`,
+
+    safe: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 18 18" shape-rendering="crispEdges" style="width:72px;height:72px;">
+      <!-- Outer frame -->
+      <rect x="0" y="0" width="18" height="18" fill="#1A1A1A"/>
+      <rect x="1" y="1" width="16" height="16" fill="#3D3D3D"/>
+      <rect x="2" y="2" width="14" height="14" fill="#5A5A5A"/>
+      <!-- Inner door -->
+      <rect x="3" y="3" width="12" height="12" fill="#3D3D3D"/>
+      <!-- Combination dial -->
+      <rect x="7" y="7" width="4" height="4" fill="#FFD700"/>
+      <rect x="8" y="8" width="2" height="2" fill="#5A3820"/>
+      <rect x="9" y="6" width="0.5" height="1" fill="#FFFFFF"/>
+      <!-- Bolts -->
+      <rect x="3" y="3" width="1" height="1" fill="#FFD700"/>
+      <rect x="14" y="3" width="1" height="1" fill="#FFD700"/>
+      <rect x="3" y="14" width="1" height="1" fill="#FFD700"/>
+      <rect x="14" y="14" width="1" height="1" fill="#FFD700"/>
+      <!-- Handle -->
+      <rect x="12" y="8" width="2" height="2" fill="#FFD700"/>
+    </svg>`,
+
+    cop: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 22" shape-rendering="crispEdges" style="width:48px;height:66px;">
+      <!-- Hat -->
+      <rect x="4" y="0" width="8" height="2" fill="#1A6BFF"/>
+      <rect x="3" y="2" width="10" height="1" fill="#1A6BFF"/>
+      <rect x="7" y="0" width="2" height="1" fill="#FFD700"/>
+      <!-- Face -->
+      <rect x="4" y="3" width="8" height="3" fill="#F5D4A8"/>
+      <rect x="11" y="3" width="1" height="3" fill="#D9A878"/>
+      <!-- Sunglasses -->
+      <rect x="4" y="4" width="8" height="1" fill="#0A0518"/>
+      <!-- Mustache -->
+      <rect x="6" y="5" width="4" height="1" fill="#3D2510"/>
+      <!-- Body (blue uniform) -->
+      <rect x="3" y="6" width="10" height="6" fill="#1A6BFF"/>
+      <rect x="4" y="7" width="1" height="3" fill="#FFD700"/>  <!-- badge -->
+      <rect x="3" y="6" width="10" height="1" fill="#FFFFFF"/> <!-- collar -->
+      <!-- Belt -->
+      <rect x="3" y="12" width="10" height="1" fill="#0A0518"/>
+      <!-- Pants -->
+      <rect x="3" y="13" width="10" height="5" fill="#1F0D3F"/>
+      <!-- Shoes -->
+      <rect x="3" y="18" width="4" height="3" fill="#0A0518"/>
+      <rect x="9" y="18" width="4" height="3" fill="#0A0518"/>
+    </svg>`,
+
+    alarm: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 14" shape-rendering="crispEdges" style="width:36px;height:42px;">
+      <rect x="3" y="1" width="6" height="4" fill="#FF3030"/>
+      <rect x="2" y="2" width="8" height="2" fill="#FF6060"/>
+      <rect x="3" y="1" width="6" height="1" fill="#FFFFFF"/>
+      <rect x="5" y="5" width="2" height="2" fill="#1F0D3F"/>
+      <rect x="0" y="6" width="2" height="1" fill="#FF3030" opacity="0.6"/>
+      <rect x="10" y="6" width="2" height="1" fill="#FF3030" opacity="0.6"/>
+      <rect x="5" y="9" width="2" height="5" fill="#1F0D3F"/>
+    </svg>`,
+  };
+
+  // ════════════════════════════════════════════════════════════════
+  // ROOM DATA — Each room has theme + props + 3 choices
+  // ════════════════════════════════════════════════════════════════
+  const ROOMS = [
+    {
+      index: 1,
+      theme: 'pier',
+      name: "Ocean Beach Boardwalk",
+      flavor: "Tourists. Neon arcades. Lazy lifeguards. Pick your way in.",
+      props: [
+        { sprite: 'palm', top: '180px', left: '5%' },
+        { sprite: 'palm', top: '180px', right: '5%' },
+        { sprite: 'flamingo', top: '380px', left: '8%' },
+        { sprite: 'flamingo', top: '380px', right: '8%' },
+      ],
+      choices: [
+        { id: 'stealth', label: 'STEALTH', emoji: '🥷', hint: 'Through the vent', successPct: 80, multiplier: 1.3, color: '#00E1FF' },
+        { id: 'decoy',   label: 'DECOY',   emoji: '🎭', hint: 'Firework distraction', successPct: 65, multiplier: 1.7, color: '#FFD700', itemDrop: true },
+        { id: 'loud',    label: 'LOUD',    emoji: '🔫', hint: 'Smash the kiosk', successPct: 50, multiplier: 2.4, color: '#FF3030' },
+      ],
+    },
+    {
+      index: 2,
+      theme: 'marina',
+      name: "The Marina Boathouse",
+      flavor: "Two guards. One dog. Treasure under the floorboards.",
+      props: [
+        { sprite: 'boat', top: '180px', left: '4%' },
+        { sprite: 'boat', top: '180px', right: '4%' },
+        { sprite: 'cop', top: '350px', left: '10%' },
+        { sprite: 'cop', top: '350px', right: '10%' },
+      ],
+      choices: [
+        { id: 'stealth', label: 'STEALTH', emoji: '🥷', hint: 'Crawl the boat bay', successPct: 70, multiplier: 1.5, color: '#00E1FF' },
+        { id: 'decoy',   label: 'DECOY',   emoji: '🎭', hint: 'Toss bait at dogs',  successPct: 60, multiplier: 1.9, color: '#FFD700', itemDrop: true },
+        { id: 'loud',    label: 'LOUD',    emoji: '🔫', hint: 'Shoot the lights',   successPct: 40, multiplier: 2.8, color: '#FF3030' },
+      ],
+    },
+    {
+      index: 3,
+      theme: 'vault',
+      name: "The Vault Room",
+      flavor: "A safe behind the bar. Cops outside. Lasers everywhere.",
+      props: [
+        { sprite: 'safe', top: '210px', left: '46%' },
+        { sprite: 'alarm', top: '180px', left: '12%' },
+        { sprite: 'alarm', top: '180px', right: '12%' },
+        { sprite: 'cop', top: '360px', left: '4%' },
+      ],
+      choices: [
+        { id: 'stealth', label: 'STEALTH', emoji: '🥷', hint: 'Pick the lock',      successPct: 65, multiplier: 1.8, color: '#00E1FF' },
+        { id: 'decoy',   label: 'DECOY',   emoji: '🎭', hint: 'Pull fire alarm',    successPct: 55, multiplier: 2.1, color: '#FFD700', itemDrop: true },
+        { id: 'loud',    label: 'LOUD',    emoji: '🔫', hint: 'Blow the safe',      successPct: 35, multiplier: 3.2, color: '#FF3030' },
+      ],
+    },
+  ];
+
+  const DOOR_POSITIONS = { stealth: 22, decoy: 50, loud: 78 };
+
+  // ════════════════════════════════════════════════════════════════
+  // STATE
+  // ════════════════════════════════════════════════════════════════
+  const state = {
+    screen: 'intro',
+    roomIndex: 0,
+    treasure: 1.0,
+    items: [],
+    history: [],
+    stilettoUsed: false,
+    stilettoHint: null,
+    playerFrame: 'idle',  // 'idle' | 'walk1' | 'walk2'
+  };
+
+  function getPlayerSprite() {
+    if (state.playerFrame === 'walk1') return PLAYER_WALK1;
+    if (state.playerFrame === 'walk2') return PLAYER_WALK2;
+    return PLAYER_IDLE;
+  }
+
+  // ════════════════════════════════════════════════════════════════
+  // RENDER ENTRY
+  // ════════════════════════════════════════════════════════════════
+  function render() {
+    stage.innerHTML = '';
+    if (state.screen === 'intro')        renderIntro();
+    else if (state.screen === 'room')    renderGameScene();
+    else if (state.screen === 'success') renderRunSuccess();
+    else if (state.screen === 'fail')    renderRunFail();
+  }
+
+  // ════════════════════════════════════════════════════════════════
+  // INTRO SCREEN
+  // ════════════════════════════════════════════════════════════════
+  function renderIntro() {
+    stage.innerHTML = `
+      <div class="text-center py-10">
+        <p class="font-mono-pixel text-2xl neon-pink mb-2">— PIER TIER · FREE DEMO —</p>
+        <h3 class="font-pixel text-lg neon-orange mb-6">OCEAN BEACH BOARDWALK</h3>
+        <p class="text-cream/85 max-w-md mx-auto mb-6 leading-relaxed">
+          You're the crew. 3 rooms. 3 doors each. Pick your approach.
+          <span class="neon-gold">Walk to a door · pick the lock · escape with treasure.</span>
+        </p>
+        <div style="width:160px; height:240px; margin: 24px auto; image-rendering:pixelated; filter: drop-shadow(2px 2px 0 #0A0518) drop-shadow(0 0 16px var(--vice-pink));">
+          ${PLAYER_IDLE}
+        </div>
+        <p class="text-xs text-cream/55 mb-6 font-mono-pixel text-xl">YOUR CREW · "THE LOCAL" · CHIBI PIXEL CLASS</p>
+        <button id="btn-start" class="font-pixel text-xs px-7 py-4 bg-pink-500 text-white border-2 border-pink-200 hover:bg-pink-400 transition-all" style="box-shadow: 4px 4px 0 #0A0518, 0 0 22px var(--vice-pink);">
+          ▶ START THE HEIST
+        </button>
+      </div>
+    `;
+    document.getElementById('btn-start').onclick = startHeist;
+  }
+
+  function startHeist() {
+    state.screen = 'room';
+    state.roomIndex = 0;
+    state.treasure = 1.0;
+    state.items = [];
+    state.history = [];
+    state.stilettoUsed = false;
+    state.stilettoHint = null;
+    state.playerFrame = 'idle';
+    render();
+  }
+
+  // ════════════════════════════════════════════════════════════════
+  // GAME SCENE — GBA-style top-down with chibi sprites
+  // ════════════════════════════════════════════════════════════════
+  function renderGameScene() {
+    const room = ROOMS[state.roomIndex];
+
+    const doorsHtml = room.choices.map(c => {
+      const left = DOOR_POSITIONS[c.id];
+      return `
+        <div class="door" data-choice="${c.id}" style="left:${left}%;">
+          ${makeDoorSprite(c.color, c.emoji)}
+          <div class="door-label" style="color:${c.color};">
+            ${c.label}
+            <div class="stat">${c.successPct}% · ${c.multiplier}×</div>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    const propsHtml = room.props.map(p => {
+      const posStyle = `top:${p.top || 'auto'};${p.left ? `left:${p.left};` : ''}${p.right ? `right:${p.right};` : ''}`;
+      return `<div class="prop" style="${posStyle}">${SPRITES_PROP[p.sprite] || ''}</div>`;
+    }).join('');
+
+    const hintBubble = state.stilettoHint
+      ? `<div class="speech-bubble">${state.stilettoHint}</div>`
+      : '';
+
+    const stilettoHtml = state.stilettoHint
+      ? `<div class="stiletto visible">${STILETTO_IDLE}</div>`
+      : '';
+
+    const itemsLine = state.items.length > 0
+      ? `<span class="speaker">BAG</span><span class="text">${state.items.join(' · ')}</span>`
+      : `<span class="speaker">${room.name.split(' ').pop().toUpperCase()}</span><span class="text">"${room.flavor}"</span>`;
+
+    const stilettoBtn = state.stilettoUsed
+      ? `<button disabled style="opacity:0.4;cursor:not-allowed;">STILETTO USED</button>`
+      : `<button id="btn-stiletto" class="gold">💼 HIRE STILETTO ($0.05)</button>`;
+
+    stage.innerHTML = `
+      <div class="game-canvas">
+        <!-- Top HUD bar (GBA-style) -->
+        <div class="hud-top">
+          <span>ROOM ${room.index}/3</span>
+          <span class="right">💰 ${state.treasure.toFixed(2)}×</span>
+        </div>
+
+        <!-- Back wall with doors -->
+        <div class="room-wall"></div>
+
+        <!-- Tile-based floor -->
+        <div class="room-floor floor-${room.theme}"></div>
+
+        <!-- Props (palm trees, cops, safe, etc.) -->
+        ${propsHtml}
+
+        <!-- Doors -->
+        ${doorsHtml}
+
+        <!-- Speech bubble + Stiletto -->
+        ${hintBubble}
+        ${stilettoHtml}
+
+        <!-- Player character -->
+        <div class="character" id="player-character">
+          ${getPlayerSprite()}
+        </div>
+
+        <!-- Dialogue box bottom (GBA Pokémon-style) -->
+        <div class="gba-dialogue">
+          ${itemsLine}
+          <div class="actions">
+            ${stilettoBtn}
+          </div>
+        </div>
+      </div>
+
+      <!-- Choice legend below stage -->
+      <div class="mt-4 grid grid-cols-3 gap-2 text-xs">
+        ${room.choices.map(c => `
+          <div class="p-2 text-center" style="background: rgba(255,255,255,0.04); border: 2px solid ${c.color}; box-shadow: 3px 3px 0 #0A0518;">
+            <div class="font-pixel text-[9px]" style="color:${c.color};">${c.label}</div>
+            <div class="text-cream/65 mt-1 font-mono-pixel text-lg">${c.successPct}% → ${c.multiplier}×</div>
+            <div class="text-cream/55 text-[10px] italic">${c.hint}</div>
+          </div>
+        `).join('')}
+      </div>
+      <p class="text-center text-xs text-cream/55 mt-3 italic font-mono-pixel text-lg">
+        ▶ Click a door — the crew walks · the lock turns · the heist unfolds
+      </p>
+    `;
+
+    stage.querySelectorAll('.door').forEach(door => {
+      door.onclick = () => onDoorClick(door.dataset.choice);
+    });
+
+    const stilettoBtnEl = document.getElementById('btn-stiletto');
+    if (stilettoBtnEl) stilettoBtnEl.onclick = onCallStiletto;
+  }
+
+  function onCallStiletto() {
+    if (state.stilettoUsed) return;
+    state.stilettoUsed = true;
+    const room = ROOMS[state.roomIndex];
+    const bestChoice = room.choices.reduce((best, c) => {
+      const ev = (c.successPct / 100) * c.multiplier;
+      const bestEv = (best.successPct / 100) * best.multiplier;
+      return ev > bestEv ? c : best;
+    });
+    const hints = [
+      `Take ${bestChoice.label.toLowerCase()}, kid.`,
+      `${bestChoice.label}. Trust the numbers.`,
+      `If I were you? ${bestChoice.label}.`,
+    ];
+    state.stilettoHint = hints[Math.floor(Math.random() * hints.length)];
+    render();
+  }
+
+  // ════════════════════════════════════════════════════════════════
+  // DOOR CLICK → WALK CYCLE → OUTCOME
+  // ════════════════════════════════════════════════════════════════
+  function onDoorClick(choiceId) {
+    const room = ROOMS[state.roomIndex];
+    const choice = room.choices.find(c => c.id === choiceId);
+    const character = document.getElementById('player-character');
+    const targetX = DOOR_POSITIONS[choiceId];
+
+    // Disable all doors
+    stage.querySelectorAll('.door').forEach(d => d.classList.add('disabled'));
+
+    // Start walk animation — cycle frames every 200ms
+    let frame = 1;
+    const walkCycle = setInterval(() => {
+      character.innerHTML = frame === 1 ? PLAYER_WALK1 : PLAYER_WALK2;
+      frame = frame === 1 ? 2 : 1;
+    }, 200);
+
+    // Walk the character toward the door
+    character.style.left = `${targetX}%`;
+    character.style.bottom = '170px';
+
+    // After walk (1.5s), stop animation and resolve roll
+    setTimeout(() => {
+      clearInterval(walkCycle);
+      character.innerHTML = PLAYER_IDLE;
+
+      const roll = Math.random() * 100;
+      const success = roll < choice.successPct;
+      showRollOverlay(roll, choice, success);
+
+      setTimeout(() => {
+        if (success) handleSuccess(choice, roll);
+        else handleFail(choice, roll);
+      }, 1700);
+    }, 1500);
+  }
+
+  function showRollOverlay(roll, choice, success) {
+    const overlay = document.createElement('div');
+    overlay.className = 'roll-display';
+    overlay.innerHTML = `
+      <div class="font-pixel text-xs neon-teal mb-3">★ VRF ROLL · ONCHAIN ★</div>
+      <div class="roll-number">${roll.toFixed(1)}</div>
+      <div class="font-mono-pixel text-2xl text-cream/80 mt-3">threshold: ${choice.successPct}</div>
+      <div class="font-pixel text-sm mt-6 px-5 py-3" style="
+        color:${success ? '#22CC55' : '#FF3030'};
+        background:#0A0518;
+        border:3px solid ${success ? '#22CC55' : '#FF3030'};
+        box-shadow: 3px 3px 0 #0A0518;
+      ">
+        ${success ? '✓ CLEARED' : '✗ BUSTED'}
+      </div>
+    `;
+    document.querySelector('.game-canvas').appendChild(overlay);
+  }
+
+  // ════════════════════════════════════════════════════════════════
+  // SUCCESS: door opens, treasure flies, bank-or-push
+  // ════════════════════════════════════════════════════════════════
+  function handleSuccess(choice, roll) {
+    const character = document.getElementById('player-character');
+    const canvas = document.querySelector('.game-canvas');
+
+    canvas.querySelector('.roll-display')?.remove();
+
+    const chosenDoor = canvas.querySelector(`[data-choice="${choice.id}"]`);
+    if (chosenDoor) chosenDoor.classList.add('opening');
+
+    state.treasure *= choice.multiplier;
+
+    let droppedItem = null;
+    if (choice.itemDrop && Math.random() < 0.22) {
+      const possibleItems = ['🔓 Lockpick', '🛡️ Shield', '🎲 Reroll', '✨ Multiplier'];
+      droppedItem = possibleItems[Math.floor(Math.random() * possibleItems.length)];
+      state.items.push(droppedItem);
+    }
+
+    state.history.push({
+      room: ROOMS[state.roomIndex].index,
+      choice: choice.label,
+      success: true,
+      roll,
+      multiplier: choice.multiplier,
+      item: droppedItem,
+    });
+
+    const flash = document.createElement('div');
+    flash.className = 'outcome-overlay success';
+    canvas.appendChild(flash);
+
+    const treasures = ['💎', '💰', '💵', '🪙'];
+    for (let i = 0; i < 6; i++) {
+      const burst = document.createElement('div');
+      burst.className = 'treasure-burst';
+      burst.textContent = treasures[Math.floor(Math.random() * treasures.length)];
+      burst.style.left = `${DOOR_POSITIONS[choice.id]}%`;
+      burst.style.bottom = '170px';
+      burst.style.setProperty('--dx', `${(Math.random() - 0.5) * 280}px`);
+      burst.style.setProperty('--dy', `${-Math.random() * 200 - 80}px`);
+      canvas.appendChild(burst);
+    }
+
+    character.classList.add('cheering');
+
+    setTimeout(() => {
+      flash.remove();
+      character.classList.remove('cheering');
+      showBankOrPush();
+    }, 1300);
+  }
+
+  function showBankOrPush() {
+    const isLastRoom = state.roomIndex >= ROOMS.length - 1;
+    const canvas = document.querySelector('.game-canvas');
+    const nextRoom = isLastRoom ? null : ROOMS[state.roomIndex + 1];
+    const nextEv = nextRoom
+      ? nextRoom.choices.reduce((acc, c) => acc + (c.successPct / 100) * c.multiplier, 0) / nextRoom.choices.length
+      : null;
+
+    const modal = document.createElement('div');
+    modal.className = 'bank-modal';
+    if (isLastRoom) {
+      modal.innerHTML = `
+        <div class="title">★ FINAL ROOM CLEARED ★</div>
+        <div class="big">${state.treasure.toFixed(2)}×</div>
+        <p style="font-family:'VT323',monospace; font-size:18px; margin: 8px 0 14px;">You made it out clean. Bank the score.</p>
+        <button id="btn-final-bank" class="gold">💰 WALK AWAY ${state.treasure.toFixed(2)}×</button>
+      `;
+    } else {
+      modal.innerHTML = `
+        <div class="title">ROOM ${ROOMS[state.roomIndex].index} CLEARED</div>
+        <p style="font-family:'VT323',monospace; font-size:18px; margin: 4px 0;">Treasure</p>
+        <div class="big">${state.treasure.toFixed(2)}×</div>
+        <div style="display:flex; gap:8px; margin-top: 12px;">
+          <button id="btn-bank" class="gold" style="flex:1;">
+            💰 BANK<br/><span style="font-size:14px;">${state.treasure.toFixed(2)}×</span>
+          </button>
+          <button id="btn-push" class="pink" style="flex:1;">
+            🎯 PUSH<br/><span style="font-size:14px;">~${(state.treasure * nextEv).toFixed(2)}×</span>
+          </button>
+        </div>
+        <p style="font-family:'VT323',monospace; font-size:14px; margin-top: 8px; opacity:0.7;">visible EV math — the tension lever</p>
+      `;
+    }
+    canvas.appendChild(modal);
+
+    if (isLastRoom) {
+      document.getElementById('btn-final-bank').onclick = () => { state.screen = 'success'; render(); };
+    } else {
+      document.getElementById('btn-bank').onclick = () => { state.screen = 'success'; render(); };
+      document.getElementById('btn-push').onclick = () => {
+        state.roomIndex++;
+        state.stilettoUsed = false;
+        state.stilettoHint = null;
+        state.screen = 'room';
+        render();
+      };
+    }
+  }
+
+  // ════════════════════════════════════════════════════════════════
+  // FAIL: alarm + knockback
+  // ════════════════════════════════════════════════════════════════
+  function handleFail(choice, roll) {
+    const character = document.getElementById('player-character');
+    const canvas = document.querySelector('.game-canvas');
+
+    canvas.querySelector('.roll-display')?.remove();
+
+    state.history.push({
+      room: ROOMS[state.roomIndex].index,
+      choice: choice.label,
+      success: false,
+      roll,
+      multiplier: choice.multiplier,
+    });
+
+    const flash = document.createElement('div');
+    flash.className = 'outcome-overlay fail';
+    flash.innerHTML = `<div class="outcome-stamp" style="color: #FF3030;">BUSTED</div>`;
+    canvas.appendChild(flash);
+
+    character.classList.add('struck');
+    character.style.bottom = '80px';
+
+    for (let i = 0; i < 3; i++) {
+      const alarm = document.createElement('div');
+      alarm.className = 'treasure-burst';
+      alarm.innerHTML = SPRITES_PROP.alarm;
+      alarm.style.transform = 'scale(0.6)';
+      alarm.style.left = `${22 + i * 28}%`;
+      alarm.style.bottom = '320px';
+      alarm.style.setProperty('--dx', `${(Math.random() - 0.5) * 80}px`);
+      alarm.style.setProperty('--dy', `${-100}px`);
+      canvas.appendChild(alarm);
+    }
+
+    setTimeout(() => {
+      state.screen = 'fail';
+      render();
+    }, 2200);
+  }
+
+  // ════════════════════════════════════════════════════════════════
+  // SUCCESS RECAP
+  // ════════════════════════════════════════════════════════════════
+  function renderRunSuccess() {
+    const usdc = state.treasure * 5;
+    stage.innerHTML = `
+      <div class="text-center py-8">
+        <div style="width:140px; height:210px; margin: 0 auto 16px; image-rendering:pixelated; filter: drop-shadow(2px 2px 0 #0A0518) drop-shadow(0 0 18px var(--gold)); animation: gbaCheer 1.5s ease infinite;">
+          ${PLAYER_IDLE}
+        </div>
+        <p class="font-pixel text-xl" style="color: #22CC55; text-shadow: 2px 2px 0 #0A0518, 0 0 14px #22CC55;">★ HEIST BANKED ★</p>
+        <p class="font-mono-pixel text-2xl text-cream/80 mt-3">You walked away with</p>
+        <p class="font-pixel text-5xl neon-gold my-4">${state.treasure.toFixed(2)}×</p>
+        <p class="text-cream/75 mb-6 max-w-md mx-auto">
+          On a real $5 Pier-tier Vice Key, that's <span class="neon-gold">${usdc.toFixed(2)} USDC</span> banked.
+          Credited to your weekly skill score on Initia.
+        </p>
+
+        ${state.items.length > 0
+          ? `<p class="text-sm text-cream/70 mb-4 font-mono-pixel text-xl">Items collected: <span class="neon-pink">${state.items.join(' · ')}</span></p>`
+          : ''
+        }
+
+        <div class="pixel-card-teal p-4 mb-6 max-w-md mx-auto text-left text-xs">
+          <p class="font-pixel text-[10px] neon-teal mb-2">📊 RUN LOG · ONCHAIN PROVABLE</p>
+          ${state.history.map(h => `
+            <div class="flex justify-between py-1 border-b border-pink-400/10">
+              <span class="text-cream/75">Room ${h.room} · ${h.choice}</span>
+              <span style="color:${h.success ? '#22CC55' : '#FF3030'};">
+                ${h.success ? `✓ ${h.multiplier}× ${h.item ? '· +' + h.item.split(' ')[0] : ''}` : `✗ rolled ${h.roll.toFixed(1)}`}
+              </span>
+            </div>
+          `).join('')}
+        </div>
+
+        <button id="btn-restart" class="font-pixel text-xs px-6 py-3 bg-pink-500 text-white border-2 border-pink-200 hover:bg-pink-400 transition-all" style="box-shadow: 4px 4px 0 #0A0518, 0 0 18px var(--vice-pink);">
+          ▶ PLAY AGAIN
+        </button>
+      </div>
+    `;
+    document.getElementById('btn-restart').onclick = () => { state.screen = 'intro'; render(); };
+  }
+
+  // ════════════════════════════════════════════════════════════════
+  // FAIL RECAP
+  // ════════════════════════════════════════════════════════════════
+  function renderRunFail() {
+    const last = state.history[state.history.length - 1];
+    const room = ROOMS[state.roomIndex];
+    const chosen = room.choices.find(c => c.label === last.choice);
+    const altSuccess = room.choices.find(c => c.id !== chosen.id && last.roll < c.successPct);
+
+    stage.innerHTML = `
+      <div class="text-center py-8">
+        <div style="width:140px; height:210px; margin: 0 auto 16px; image-rendering:pixelated; filter: drop-shadow(2px 2px 0 #0A0518) drop-shadow(0 0 18px #FF3030); animation: gbaStruck 1.5s ease infinite;">
+          ${PLAYER_IDLE}
+        </div>
+        <p class="font-pixel text-xl" style="color: #FF3030; text-shadow: 2px 2px 0 #0A0518, 0 0 14px #FF3030;">★ BUSTED ★</p>
+        <p class="font-mono-pixel text-2xl text-cream/80 mt-3">Run failed on Room ${last.room}</p>
+        <p class="font-pixel text-4xl text-red-400 my-4">0.00×</p>
+        <p class="text-cream/75 mb-6 max-w-md mx-auto">
+          Your roll: <span class="neon-pink">${last.roll.toFixed(1)}</span> ·
+          Threshold: <span class="neon-teal">${chosen.successPct}</span> ·
+          The VRF was honest.
+        </p>
+
+        ${altSuccess ? `
+          <div class="pixel-card-gold p-4 mb-6 max-w-md mx-auto text-left text-sm">
+            <p class="font-pixel text-[10px] neon-gold mb-2">💡 BEST ALT PATH</p>
+            <p class="text-cream/85 font-mono-pixel text-xl">
+              <span class="neon-teal">${altSuccess.emoji} ${altSuccess.label}</span> (${altSuccess.successPct}%) would have cleared with that same roll.
+              Skill-coupling — players who learn the math win more often.
+            </p>
+          </div>
+        ` : `
+          <div class="pixel-card-teal p-4 mb-6 max-w-md mx-auto text-left text-sm">
+            <p class="font-pixel text-[10px] neon-teal mb-2">💡 NO ESCAPE</p>
+            <p class="text-cream/85 font-mono-pixel text-xl">All 3 choices would have failed on that roll. Variance is real — that's the game.</p>
+          </div>
+        `}
+
+        <button id="btn-restart" class="font-pixel text-xs px-6 py-3 bg-pink-500 text-white border-2 border-pink-200 hover:bg-pink-400 transition-all" style="box-shadow: 4px 4px 0 #0A0518, 0 0 18px var(--vice-pink);">
+          ▶ TRY AGAIN
+        </button>
+      </div>
+    `;
+    document.getElementById('btn-restart').onclick = () => { state.screen = 'intro'; render(); };
+  }
+
+  // Boot
+  render();
+})();
+</script>
+
+</body>
+</html>
