@@ -157,11 +157,26 @@ This is the single filter that keeps the workspace coherent across 20 topics + 9
 ## See also
 
 - `.claude/rules/` — research hygiene, git workflow, communications write-approval, effort-sizing
-- `.claude/skills/daily-research/SKILL.md` — the flagship BD/research state machine (`/daily-research <topic>`)
+- `.claude/skills/research-skill/SKILL.md` — **canonical entry point** for all research tasks (`/research <task-type> <topic>`: daily / deep-dive / upgrade prompt / build-with-products / new-topic / sync-dashboard). Routes `daily` to `daily-research` below.
+- `.claude/skills/daily-research/SKILL.md` — the flagship daily-briefing implementation (`/daily-research <topic>`); invoked directly as a shortcut or via `research-skill`'s `daily` task type
 - `.claude/skills/gstack-review/SKILL.md` — single source of truth for Gstack 15-frame scoring + pre-mortem 5 Tigers
 - `.claude/skills/cash-gate/SKILL.md` — Fri afternoon retro state machine (`/cash-gate`)
 - `.claude/settings.json` — safety deny-list + PreToolUse hooks
+- `.kiro/agents/default.json` — Kiro CLI's native `preToolUse` hook wiring nim-skill's
+  `nim-workspace` identity/existence/staleness gate into every `write` tool call. **This is the
+  hook that actually enforces the Jul 17 fix-plan's location gate** — see the verification note
+  below before assuming `.claude/settings.json`'s hooks are what protects this workspace.
+- `nim.json` — nim-skill config: `workspace.stack: ["typescript", "web3"]`, off-stack signal terms
+  grounded in the real Jul 17 incident's Java/Spring/PostgreSQL content, `mode: "warn"` (advisory
+  only for now)
 - `_brain/README.md` — persistent operator context (cadence + sales pipeline; read every Monday)
 - `_templates/README.md` — session + topic scaffolding templates
 - `README.md` (root, 682KB) — the full workspace log; every topic table + Recent sessions table
 - `research/cross-product/2026-07-08-core-vision-lock/` — the vision-lock session that locked this Core framing
+- `research/cross-product/2026-07-18-nim-skill-massive-upgrade-workspace-correctness/` — the
+  design source (files 00-07) for `nim-workspace`/`nim-lessons`/dual-hook-adapters and this
+  workspace's own D-1→D-6 wiring
+- `_nim-memory/2026-07-18-hook-format-verification.md` — controlled experiment proving
+  `.claude/settings.json` hooks were never honored by this workspace's actual runtime (Kiro CLI);
+  read this before trusting any `.claude/`-shaped hook claim in this workspace
+- `_nim-memory/2026-07-17-root-cause-analysis-and-fix-plan.md` — root-cause report on a Jul 17 session that produced cross-project-contaminated + duplicated output; **read before any multi-hour research/analysis session** — mandates re-grounding in `_brain/product-state.md` and an existence-check before creating new top-level files or skills. **Update (Jul 18): this location gate is no longer a reminder-only discipline — Kiro CLI hooks now enforce this** (`.kiro/agents/default.json`'s `preToolUse` → `nim-skill workspace hook`, `mode: "warn"` advisory-only for now). Phrased precisely as "Kiro CLI hooks," not a generic "hooks now enforce this," because `_nim-memory/2026-07-18-hook-format-verification.md` proved the pre-existing `.claude/settings.json` hooks were never live under this workspace's actual CLI runtime — only the new `.kiro/`-native wiring is confirmed to fire.

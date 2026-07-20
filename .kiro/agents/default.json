@@ -1,0 +1,15 @@
+{
+  "name": "default",
+  "description": "Default bd-team agent — adds nim-skill's workspace-correctness PreToolUse gate on top of the standard toolset.",
+  "tools": [
+    "*"
+  ],
+  "hooks": {
+    "preToolUse": [
+      {
+        "matcher": "write",
+        "command": "npx nim-skill workspace hook --format kiro-cli --stdin"
+      }
+    ]
+  }
+}

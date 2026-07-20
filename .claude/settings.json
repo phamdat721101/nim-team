@@ -84,6 +84,16 @@
             "command": "bash -c 'FILE=$(cat | jq -r \".tool_input.file_path // empty\"); if echo \"$FILE\" | grep -qE \"/bd-team/_ingest/\"; then echo \"BLOCKED: _ingest/ is immutable raw source. Synthesize into research/ and link back to _ingest/.\" >&2; exit 2; fi'"
           }
         ]
+      },
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npx nim-skill workspace hook --format claude-code --stdin",
+            "timeout": 15
+          }
+        ]
       }
     ]
   }

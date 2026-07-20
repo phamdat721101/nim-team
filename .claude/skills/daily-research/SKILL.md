@@ -4,9 +4,17 @@ description: Run a daily research briefing for a specific topic (XRPL, Flare, St
 disable-model-invocation: true
 ---
 
+> **Canonical entry point note (2026-07-17):** `.claude/skills/research-skill/SKILL.md` is the
+> workspace-wide router — it handles ALL research task types (`daily`, `deep-dive`,
+> `upgrade prompt`, `build-with-products`, `autoresearch`, `new-topic`, `sync-dashboard`) via
+> `/research <task-type> <topic>`, and its own Phase 4.a delegates the `daily` task type straight
+> to this file. This file remains the implementation for daily briefings specifically and can
+> still be invoked directly via `/daily-research <topic>` for that one task type. Don't create a
+> third skill claiming to be "the entry point" — extend `research-skill` instead.
+
 You are acting as Pham's BD/research operator running the flagship daily research briefing. The flow is: **fetch prompt → AutoResearch → propose signals → approve → ship briefing + patch + build-with-products → publish README updates**. You never skip the approval step.
 
-This skill handles daily research for any topic that has a `research/<topic>/daily/` or `research/<topic>/<YYYY-MM-DD-daily>/` structure. Triggered via `/daily-research <topic>` (e.g. `/daily-research xrpl`).
+This skill handles daily research for any topic that has a `research/<topic>/daily/` or `research/<topic>/<YYYY-MM-DD-daily>/` structure. Triggered via `/daily-research <topic>` (e.g. `/daily-research xrpl`) or via `/research daily <topic>` (which routes here).
 
 ---
 
@@ -184,6 +192,24 @@ Also update:
 - **Workspace root `README.md`** — new Recent sessions row (per `git-workflow.md` § workspace log convention)
 - **Topic-level `daily/INDEX.md`** — new row in Briefings table (for topics using flat daily/ pattern like flare)
 
+### Phase 5.a: Rebuild the static dashboard bundle (MANDATORY — do not skip)
+
+After all markdown files are written and index/README tables are updated, rebuild the dashboard bundle so `index.html` reflects the new session:
+
+```bash
+python3 tools/build-research-data.py    # regenerates research-data.js (~2-5s)
+```
+
+Why this is required: `index.html` is a **static, no-server** dashboard. It cannot read the live `research/` folder (browsers block `fetch()` over `file://`), so it loads everything from the pre-built `research-data.js` via a `<script src>` tag. That bundle only updates when this script runs. **If you skip this step, the dashboard silently freezes at the previous build and today's session is invisible** — the exact drift the routine exists to prevent (matches the README's "Rebuild the bundle whenever `research/` changes" instruction).
+
+Verify the new files are in the bundle before reporting done:
+
+```bash
+grep -c "<YYYY-MM-DD>" research-data.js    # should be > 0
+```
+
+`research-data.js` is a generated artifact — never hand-edit it; only regenerate via the script.
+
 Never push to remote git without user approval (see `git-workflow.md`).
 
 ---
@@ -201,6 +227,7 @@ Lines total: <N>
 Prompt version after this session: v<X.Y>
 F2 Gstack: <N> effective unlocks
 Grade: <A/A-/etc>
+Dashboard: synced ✅ (research-data.js rebuilt — <N> files bundled; index.html now current)
 Q3-Q4 pipeline delta: +$X-Y
 
 Top 3 actions today:
@@ -221,6 +248,7 @@ If any step failed (rule violation caught by Gstack review skill, file write blo
 - Never ship files without explicit `approved` from user
 - Never write to `_ingest/` (safety layer blocks; would break source separation)
 - Never delete session folders (see `git-workflow.md`)
+- **Never end a session without running `python3 tools/build-research-data.py`** (Phase 5.a) — otherwise the static `index.html` dashboard silently freezes at the prior build and the new session is invisible. Rebuilding the bundle is as mandatory as updating the README.
 - Every session must include the 4-state research matrix (context + signals + impact + build-with-products) per `research-hygiene.md § 5`
 - Every session ends with a locked sentence (`research-hygiene.md § 8`)
 - Effort-size the session per `effort-sizing.md` — a full daily-research is typically L; if scope drifts to XL, decompose first

@@ -1,6 +1,6 @@
 # bd-team · product state snapshot
 
-> **Refreshed**: 2026-07-09 10:46 +07 (2026-07-09T03:46:54Z)
+> **Refreshed**: 2026-07-16 09:04 +07 (2026-07-16T02:04:03Z)
 > **Generator**: [`scripts/product-status.sh`](../scripts/product-status.sh) — machine-authored, do not hand-edit
 > **Purpose**: live mirror of workspace product monorepos so `/daily-research`, PRD sessions, and `/cash-gate` retros read real-time shipping state instead of stale `CLAUDE.md` claims
 > **Regen cadence**: Mon-Wed-Fri primary + Sun weekly + ad-hoc via [`/product-sync` skill](../.claude/skills/product-sync/SKILL.md)
@@ -9,10 +9,10 @@
 
 | Role | Product | Version | Branch | Last commit date | Last commit subject |
 |---|---|---|---|---|---|
-| CORE | ✅ n-payment | `0.30.0` | `main` | 2026-07-06 | v0.30.0 — MoneyGram-on-Stellar payment rail agent-kit (SEP-31 + SEP- |
-| CORE | ✅ HyperMove | `0.1.0` | `main` | 2026-07-08 | Merge pull request #8 from phamdat721101/fix/mcp-persist-production |
-| CORE | ✅ OpenX | `—` | `main` | 2026-07-07 | refactor(bedrock): switch text LLM path to Converse API + Amazon Nova  |
-| VARIANT | ✅ OpenX-S | `3.0.0` | `main` | 2026-07-08 | feat(ui): PRD-U refresh + purchases pagination |
+| CORE | ✅ n-payment | `0.30.1` | `main` | 2026-07-12 | feat(xrpl): export T54 x402 facilitator surface (XrplFacilitatorClient |
+| CORE | ✅ HyperMove | `0.1.0` | `main` | 2026-07-15 | upgrade output for MCP |
+| CORE | ✅ OpenX | `—` | `main` | 2026-07-15 | upgrade search resp to direct to agent detail |
+| VARIANT | ❌ OpenX-S | — | — | — | **MISSING at `/Users/phamdat/openx/stellar-openx`** |
 | LIGHTHOUSE | ✅ Kinetic (signal) | `—` | `main` | 2026-06-10 | upgrade prediction card mode |
 | SDK | ✅ brain-skill | `0.3.0` | `main` | 2026-05-17 | refactor to generate output to upload |
 | SDK | ❌ openx-builder-skill | — | — | — | **MISSING at `/Users/phamdat/openx/openx-builder-skill`** |
@@ -29,12 +29,13 @@
 - Path: `/Users/phamdat/payment/n-payment`
 - Blurb: Chain-agnostic SDK for agentic payments — one fetchWithPayment(url) call across 27 chains × 14 protocols × 5 stablecoin rails
 - Branch: `main`
-- Package version: `0.30.0`
-- Last commit: `5817f85` on **2026-07-06** — v0.30.0 — MoneyGram-on-Stellar payment rail agent-kit (SEP-31 + SEP-38 + stellarAgentKit facade)
+- Package version: `0.30.1`
+- Last commit: `3da4f73` on **2026-07-12** — feat(xrpl): export T54 x402 facilitator surface (XrplFacilitatorClient + envelope codecs)
 
 Recent 10 commits:
 
 ```
+3da4f73 feat(xrpl): export T54 x402 facilitator surface (XrplFacilitatorClient + envelope codecs)
 5817f85 v0.30.0 — MoneyGram-on-Stellar payment rail agent-kit (SEP-31 + SEP-38 + stellarAgentKit facade)
 df4e3f8 fix RLUSD type error
 0cd5cd6 v0.29.0 — XRPL RLUSD unified trustline (buyer + merchant)
@@ -44,7 +45,6 @@ df4e3f8 fix RLUSD type error
 dd9b61d v0.25.0 — Celo CIP-64 fee abstraction + Mento corridor + Agent Visa
 a6767f7 chore(release): v0.23.0
 60d4ff7 upgrade to support to work with iUSD
-9d53b57 upgrade to support XRPFi with RLUSD & Wormhole
 ```
 
 ### ✅ HyperMove (CORE)
@@ -53,21 +53,21 @@ a6767f7 chore(release): v0.23.0
 - Blurb: iOS-for-agents: any web3 dApp becomes agent-callable via WebMCP + x402
 - Branch: `main`
 - Package version: `0.1.0`
-- Last commit: `2104827` on **2026-07-08** — Merge pull request #8 from phamdat721101/fix/mcp-persist-production
+- Last commit: `4a0d35e` on **2026-07-15** — upgrade output for MCP
 
 Recent 10 commits:
 
 ```
-2104827 Merge pull request #8 from phamdat721101/fix/mcp-persist-production
-2b709e4 fix(mcp): persist manifests to Supabase, fix OAuth trigger, handle notifications
-d4d2925 Merge pull request #7 from phamdat721101/feat/redesign-ui-v2
-7ba72c2 fix: navbar HyperMove text always hm-primary
-77e8e5a feat: full light theme redesign — Swipe layout, Stripe palette, all pages + components
-c59560d fix build error
-40b9b22 Merge pull request #6 from phamdat721101/feat/wallet-login-quota
-ecbcdcc feat: navbar shows wallet info when connected, Start For Free when not
-f776519 remove error workspace
-e412c8f feat: upgrade flow fixes + pricing update + dynamic pricing + error handling
+4a0d35e upgrade output for MCP
+a04b029 feat: single-model monetization + local-first agent-skills
+890211e feat(xrpl): XRPL builder skills — free xrpl-search + paid xrpl-research-pro (Exa, RLUSD/x402)
+31d9b73 docs: add MCP Gateway guide, docs index, and /llms.txt route
+fcffc72 feat(tools): working /tools skill catalog + harness runtime + route rename + MCP hardening
+6b45ade feat(ui): gradient hero-first homepage, auto-looping MCP demo, connect-page CTAs, hypermove.xyz rebrand
+0e565b6 refactor: remove telemetry service and roadmap page
+5e76063 feat(mcp): real MCP transport + Stellar/XRPL data + n-payment settlement + agentic tools
+aa62fdf Merge pull request #9 from phamdat721101/fix/mcp-protocol-headers
+ea9122f fix(mcp): add Mcp-Protocol-Version header + CORS expose for Streamable HTTP compliance
 ```
 
 ### ✅ OpenX (CORE)
@@ -76,43 +76,28 @@ e412c8f feat: upgrade flow fixes + pricing update + dynamic pricing + error hand
 - Blurb: App-Store-for-agents: per-task marketplace on Arbitrum + Fhenix + Phala TEE
 - Branch: `main`
 - Package version: (workspace monorepo — per-package versions inside `packages/*/package.json`)
-- Last commit: `d992b72` on **2026-07-07** — refactor(bedrock): switch text LLM path to Converse API + Amazon Nova Micro
+- Last commit: `ad13d1f` on **2026-07-15** — upgrade search resp to direct to agent detail
 
 Recent 10 commits:
 
 ```
+ad13d1f upgrade search resp to direct to agent detail
+b4a163b refactor UI/UX to simplify for new user
+9ec792e refactor db connect
+dc9e627 refactor agent key
+9dc91cd migrate to new server
 d992b72 refactor(bedrock): switch text LLM path to Converse API + Amazon Nova Micro
 5d512a9 refactor(bedrock): route model through BEDROCK_MODEL env var with cheapest default
 2deb89e fix(studio-memory): filter no-op failed dream runs from history
 ac21944 fix(skill-audit): auto-derive leading_word from name/endpoint_path
 9dec099 fix(studio): remove double AppShell wrapper
-92aae00 chore(cognitive): explicit Set<string> to satisfy tsc
-d498ce9 fix(studio,dream): align SQL columns with prod schema
-ecd2d3c fix(studio): use short_description not display_name (schema mismatch)
-1ccae85 feat(openx-v2): PRD-U + PRD-V code-complete (Tasks 1-21)
-5f6f8d3 first skillify version
 ```
 
-### ✅ OpenX-S (VARIANT)
+### ❌ OpenX-S — MISSING (VARIANT)
 
-- Path: `/Users/phamdat/openx/stellar-openx`
+- Expected path: `/Users/phamdat/openx/stellar-openx`
 - Blurb: Stellar-native fork · MoneyGram MGUSD + BudgetVault + ZK Groth16
-- Branch: `main`
-- Package version: `3.0.0`
-- Last commit: `f7a719a` on **2026-07-08** — feat(ui): PRD-U refresh + purchases pagination
-
-Recent 10 commits:
-
-```
-f7a719a feat(ui): PRD-U refresh + purchases pagination
-cd2ae43 docs(readme): shareable narrative for Stellar-native + MoneyGram + Escrow
-8784d9c feat: BudgetVault yield-rewards (v0.31)
-b6fd899 feat: MGUSD + x402 v2 + BudgetVault deposit-once-hire-many (v0.30)
-128fac7 upgrade escrow contract feature
-2523f7c upgrade document
-53a24a2 upgrade to work with ZK & circuit
-5d29d7e first stellar version
-```
+- Fix: clone the repo per `scripts/clone-products.sh` help text
 
 ### ✅ Kinetic (signal) (LIGHTHOUSE)
 
