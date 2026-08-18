@@ -18,7 +18,7 @@
   (If served over HTTP and the bundle is absent, the reader falls back to fetch automatically.)
 
   Data: WS object (at-a-glance state) + MANIFEST (full file index) below.
-  Grounded in the real filesystem + README + daily cadence as of 2026-07-14.
+  Grounded in the real filesystem + README + daily cadence as of 2026-08-18.
 -->
   <style>
     :root {
@@ -958,8 +958,8 @@
     const WS = {
       meta: {
         owner: "The Valley", methodology: "Nim-skill + AutoResearch",
-        generated: "2026-07-18", source: "research/* filesystem + README + daily cadence",
-        sessionFolders: 176, ingests: 65, promptPatches: 38, topics: 17
+        generated: "2026-08-18", source: "research/* filesystem + README + daily cadence",
+        sessionFolders: 226, ingests: 67, promptPatches: 50, topics: 18
       },
       vision: {
         filter: "Two primitives. One outcome: the agentic internet where any AI agent can pay for + hire any service. The single filter — does this strengthen OpenX (the App Store) or HyperMove (the iOS)?",
@@ -970,35 +970,50 @@
       },
       pipeline: { floor: "~$1.26M", withPilots: "~$2.86M", floorPct: 44 },
       cadence: [
-        { name: "XRPL", color: "#00e5ff", version: "v4.17", rules: 34, surfaces: 102, f2: 54, f2score: 5, grade: "A− (Jul 17)", last: "Sat Jul 18 (off-cadence weekend hold)", next: "Mon Jul 20 — fixCleanup Day 5 countdown check; RLUSD airdrop weekend volume data", note: "fixCleanup3_2_0 Day 3 hold at 85.71% (30/35). Jul 29 activation intact. Binance RLUSD airdrop LIVE Day 1. XRP $1.087-1.09 consolidation. Flare STP.13 still absent." },
-        { name: "Flare", color: "#a78bfa", version: "v3.19", rules: 23, surfaces: 61, f2: 33, f2score: 5, grade: "B sustained-honest (Jul 17)", last: "Sat Jul 18 (off-cadence weekend hold)", next: "Mon Jul 20 — STP.13 overdue escalation; still absent ~5-6 days", note: "STP.13 absent past 3 anticipated dates (~5-6 days past close). Rejection-based near-certain pass but aging past patience. FAssets T-13. FXRP 150M+ at 100% cap util." },
+        { name: "XRPL", color: "#00e5ff", version: "v4.38", rules: 50, surfaces: 50, f2: 69, f2score: 5, grade: "A (Aug 17)", last: "Mon Aug 17 (in-cadence primary)", next: "Wed Aug 20 — fixCleanup3_3_0 vote check; Wyoming Symposium day 4", note: "Network Usage Surge: XRPL daily active addresses 2-month high (49,929) + daily payments 4-month high (2.6M). Ripple CEO keynote at Wyoming Blockchain Symposium (Aug 17–20). fixCleanup3_3_0 (8/35 UNL, Ripple YES). XRP $0.9981 ($64B floor, #6). Rule #50 (usage-vs-price divergence tracker) added." },
+        { name: "Flare", color: "#a78bfa", version: "v4.15", rules: 28, surfaces: 67, f2: 38, f2score: 5, grade: "SIGNAL-RICH (Aug 8)", last: "Sat Aug 8 (off-cadence)", next: "Next in-cadence — FXRP→RLUSD vault + K1 FSA v1.3 execution", note: "FXRP now collateral in Sentora's RLUSD vault on Morpho (Aug 3, missed same-day — corrected Aug 8). FSA v1.3 LIVE (11 days, 144M FXRP, 5 wallets, 24K accounts). FCC STP.13 ACCEPTED Songbird. FLR ~$0.006. Build posture: build now." },
         { name: "Stellar", color: "#3ddc84", version: "v4.8", rules: 16, surfaces: 48, f2: 23, f2score: 5, grade: "B+ sustained-honest", last: "Tue Jul 14 (off-cadence)", next: "Next in-cadence — track UNDP + XLM follow-through", note: "Protocol 27 Zipper LIVE; UNDP standing capability (Aleppo 10%→2%). XLM stabilizing post-rally. No new action since Jul 14." },
         { name: "GOAT", color: "#ffb454", version: "v3.8", rules: 16, surfaces: 43, f2: 26, f2score: 5, grade: "A− (Jul 13)", last: "Mon Jul 13 (in-cadence)", next: "Next in-cadence — GOAT Stack + Bitcoin-secured settlement", note: "GOAT Stack: value settles on Bitcoin → single-HTTP agent payment. No new action since Jul 13." }
       ],
       products: [
         { name: "OpenX", role: "core", path: "../openx/fhe-ai-context", desc: "The App Store — agent marketplace (Arbitrum + Fhenix CoFHE + Phala TEE + x402 USDC + Privy)." },
-        { name: "HyperMove", role: "core", path: "hypermove/hypermove-app", desc: "The iOS — WebMCP agent-connectivity + paid-MCP platform; hypermove.dev." },
+        { name: "HyperMove", role: "core", path: "hypermove/hypermove-app", desc: "The iOS — WebMCP agent-connectivity + paid-MCP platform; Dream Cycle live (Aug 16). hypermove.dev." },
         { name: "n-payment SDK", role: "rail", path: "payment/n-payment", desc: "The payment rail — 27 chains × 14 protocols × 5 stablecoins; fetchWithPayment(url)." },
         { name: "brain-skill", role: "sdk", path: "openx/brain-skill", desc: "Ingest layer — URL/file/PDF/YouTube → markdown KB; 8-host installer." },
         { name: "openx-builder-skill", role: "sdk", path: "phamdat721701/openx-builder-skill", desc: "AutoAgent loop + one-tool publish to OpenX; MIT." },
         { name: "payment-skill", role: "sdk", path: "payment/payment-skill", desc: "Agent-side npx skill — handle 402, policy, sign, retry." },
         { name: "Kinetic", role: "light", path: "initia/signal", desc: "Lighthouse dApp on HyperMove — swipeable prediction cards (Somnia-native)." },
+        { name: "openx-deep-research-analyst", role: "light", path: "phamdat721101/openx-deep-research-analyst", desc: "Google ADK agent + Node gateway sidecar — Phase 1 scaffold live (Aug 17)." },
         { name: "OpenX-S", role: "variant", path: "openx/stellar-openx", desc: "Stellar-native fork — MGUSD + x402 + trustless budget escrow." },
         { name: "xrpl-builder", role: "sdk", path: "phamdat721701/xrpl-builder", desc: "27-tool XRPL MCP server — the try-surface for XRPL primitives." },
         { name: "nim-skill", role: "meta", path: "phamdat721701/nim-skill", desc: "Agent-harness runtime — runHarnessed() guard→recover→verify→monitor; MIT." }
       ],
       topics: [
-        { name: "xrpl", sessions: 43, last: "2026-07-18" }, { name: "cross-product", sessions: 41, last: "2026-07-18" },
+        { name: "xrpl", sessions: 63, last: "2026-08-17" }, { name: "cross-product", sessions: 56, last: "2026-08-18" },
         { name: "openx", sessions: 33, last: "2026-07-09" }, { name: "n-payment", sessions: 13, last: "2026-07-13" },
         { name: "kinetic", sessions: 10, last: "2026-06-27" }, { name: "stellar", sessions: 8, last: "2026-07-14" },
-        { name: "hypermove", sessions: 8, last: "2026-07-13" }, { name: "goat", sessions: 4, last: "2026-07-13" },
-        { name: "flare", sessions: 7, last: "2026-07-18" }, { name: "initia", sessions: 3, last: "2026-06-23" },
+        { name: "hypermove", sessions: 21, last: "2026-08-18" }, { name: "goat", sessions: 4, last: "2026-07-13" },
+        { name: "flare", sessions: 19, last: "2026-08-08" }, { name: "initia", sessions: 3, last: "2026-06-23" },
         { name: "virtuals", sessions: 2, last: "2026-07-09" }, { name: "creditcoin", sessions: 1, last: "2026-06-03" },
         { name: "fhenix", sessions: 1, last: "2026-05-30" }, { name: "minebean", sessions: 1, last: "2026-06-03" },
         { name: "morph", sessions: 1, last: "2026-05-29" }, { name: "near", sessions: 1, last: "2026-06-05" },
-        { name: "sakana-ai", sessions: 1, last: "2026-07-02" }
+        { name: "sakana-ai", sessions: 1, last: "2026-07-02" }, { name: "tech-pulse", sessions: 4, last: "2026-08-18" }
       ],
       sessions: [
+        { date: "2026-08-18", topic: "tech-pulse", title: "Tech Pulse full beats (Beat A/B module sweep)", one: "Full Beat A/B sweep. Live stablecoin distribution and token-attention signals retained. MCP 2026-07-28 stateless-core spec raised as compatibility-audit item. All unsupported high-risk and model-release claims excluded." },
+        { date: "2026-08-18", topic: "cross-product", title: "Dream Cycle product retro — 8-day, 6-session debugging arc resolved", one: "Paid Dream Cycle path working end-to-end for the first time after 8-day arc. nim-skill (memory + enforcer + compact + workrule) enforced retrospective on what genuinely took a week to ship and what process/product changes prevent the next feature from costing the same." },
+        { date: "2026-08-17", topic: "XRPL", title: "Daily XRPL v4.38 — XRPL daily addresses 2-month high (49,929) + Garlinghouse Wyoming keynote", one: "XRPL daily active addresses 2-month high (49,929) + daily payments 4-month high (2.6M). Usage-vs-price divergence at $0.9981 floor. Ripple CEO keynote at Wyoming Blockchain Symposium (Aug 17–20). Rule #50 (usage-vs-price divergence tracker) added. F2 = 69 (+2). Grade A." },
+        { date: "2026-08-17", topic: "tech-pulse", title: "Tech Pulse Daily #3 — full 5-mode Beat A pass + whale divergence + Neutrl NUSD freeze", one: "First session using all 5 Beat A sub-modes. Whale-accumulation divergence (BTC + XRP) cross-verified 3+ sources. Neutrl NUSD stablecoin redemption-freeze event. $4B+ points-farming. 2 narrative-velocity meme-coin instances. 2 sub-categories honestly reported empty." },
+        { date: "2026-08-17", topic: "tech-pulse", title: "Tech Pulse Daily #1 + #2 — first session + open-source-model fix", one: "Beat A (web3 payments/DeFi) + Beat B (AI harness/open-source). Daily #2: per-family queries found DeepSeek Harness v0.1 (MIT, cross-beat convergence with nim-skill). x402-volume-vs-tx-count tension confirmed: 2M XRPL AI-agent txs moved only ~$7,400 combined. F2=2/5. Cadence locked: weekly." },
+        { date: "2026-08-16", topic: "hypermove", title: "HyperMove Dream Cycle demo — MCP learning loop (43s asciinema + MP4)", one: "Safe, shareable HyperMove MCP learning loop: inspect payment readiness → submit learning episode → run Dream Cycle → inspect result. nim-skill wraps with enforced verification + local memory + compact output. x402 as pay-per-call settlement rail." },
+        { date: "2026-08-14", topic: "XRPL", title: "Daily XRPL v4.37 — Coreum bridge exploit exactly quantified (198,715 XRP → Tornado Cash, FBI alerted)", one: "Coreum bridge exploit precisely quantified: 198,715.88 XRP stolen via relayer self-payment flaw, routed to Tornado Cash, FBI alerted, bridge halted. Sharpens n-payment K7 deposit-verification with laundering-path test vector. fixCleanup3_3_0 (8/35 UNL, no movement). F2 = 67 (+1). Grade A-." },
+        { date: "2026-08-13", topic: "XRPL", title: "Daily XRPL v4.36 — fixCleanup3_3_0 voting enters dUNL on xrpld v3.3.0 + NYUAD UBRI + Coreum bridge relayer flaw", one: "fixCleanup3_3_0 amendment voting begins on xrpld v3.3.0 with Ripple YES vote (8/35 dUNL, 22.86%). Ripple extends NYUAD UBRI through 2027. Coreum bridge exploit confirms relayer logic flaw. XRP $1.01 ($64.04B). F2 = 66 (+2). Grade A." },
+        { date: "2026-08-11", topic: "cross-product", title: "Telegram partner pipeline reopen (nim-skill enforced Gstack review)", one: "Telegram data export (3 chats: Saved messages, Khoa 1:1, Dev x group) reviewed under nim-skill enforce + Gstack 15-frame. PRD and outreach drafting for partner pipeline reopen." },
+        { date: "2026-08-10", topic: "hypermove", title: "Dream Cycle FCC+RLUSD status review + settlement gap feedback", one: "Dream Cycle FCC live session feedback + XRPL RLUSD settlement gap analysis. Identifies concrete acceptance gates for FCC integration and RLUSD settlement path." },
+        { date: "2026-08-08", topic: "Flare", title: "Flare v4.15 — FXRP collateral in Sentora's RLUSD vault on Morpho (missed Aug 3, corrected)", one: "FXRP now collateral in Sentora's RLUSD vault on Morpho (Aug 3, missed same-day). XRP holders collateralize FXRP to earn RLUSD-denominated yield. FSA v1.3 (11 days live). v4.15 patch adds Rule #18 (FXRP-as-collateral RLUSD surface). FLR ~$0.006. F2 = 38 (0)." },
+        { date: "2026-07-31", topic: "XRPL", title: "Daily XRPL v4.29 (sustained-execution day, no new signals)", one: "Sustained-execution day. Three pillars confirmed (Ripple Mint + AI Starter Kit + Lending Protocol). fixCleanup3_2_0 still not enabled. XRP $1.07 ($67.25B). K6 (FSA v1.3 composition) transitions from research to implementation. B+." },
+        { date: "2026-07-31", topic: "Flare", title: "Daily Flare v4.11 (sustained-execution day, metrics refresh)", one: "Sustained-execution day. FSA v1.3 (3 days live, 144M FXRP, 5 wallets, 3+ vaults) + FCC ACCEPTED (trial phase). FAssets 24h vol -78% ($14.6K). K1 transitions from research to execution. B+." },
+        { date: "2026-07-31", topic: "cross-product", title: "XRPL + Flare combined daily synthesis — sustained execution", one: "Sustained-execution day for both ecosystems. No new signals across any monitored source. K1 (FSA v1.3 one-signature) transitioning to execution phase — read FSA v1.3 dev docs, map Clearstar vault tool signatures, begin implementation. 6 K compositions prioritized. B+." },
         { date: "2026-07-18", topic: "XRPL", title: "Daily XRPL v4.17 (Sat off-cadence weekend hold)", one: "fixCleanup Day 3 hold 85.71% (30/35). Jul 29 activation intact. RLUSD airdrop Day 1 landed. XRP $1.087-1.09. F2 54 (0)." },
         { date: "2026-07-18", topic: "Flare", title: "Daily Flare v3.19 (Sat off-cadence weekend hold)", one: "STP.13 still absent ~5-6 days past close (3 anticipation dates missed). FAssets T-13. FXRP 150M+ at 100% cap. F2 33 (0)." },
         { date: "2026-07-18", topic: "cross-product", title: "AutoResearch synthesis — XRPL + Flare → 9-product build brainstorm", one: "8 K compositions totaling +$15-26K. n-payment Sep sprint = #1 priority. HyperMove registry copy. 6 deliberate non-actions." },
@@ -1014,6 +1029,16 @@
         { date: "2026-07-13", topic: "cross-product", title: "nim-skill v0.2 upgrade proposal", one: "Make the reliability harness net-token-negative: add 'see' verb + isolate retries + cache + measure re-do loops prevented." },
         { date: "2026-07-13", topic: "cross-product", title: "EOD retro — how nim-skill supports agents", one: "~28 artifacts produced by running nim-skill's 5 disciplines by hand; F1 cash = 0; dogfood nim-skill on the workspace." },
         { date: "2026-07-13", topic: "n-payment", title: "Doppler + SOIL XRPL treasury-earning PRDs", one: "Pluggable multi-source yield engine over the shipped XLS-65 vault; CONDITIONAL GO behind a T0 gate." },
+        { date: "2026-07-22", topic: "XRPL", title: "Daily v4.21 — fixCleanup Day 7 MID-COUNTDOWN + XRP $1.14 breakout + v3.2.0 rollout", one: "fixCleanup Day 7/14 MID-COUNTDOWN milestone (85.71%, Jul 29 intact). XRP broke $1.12 to $1.14 (+2.65%). Mcap $71.4B, vol $1.55B. v3.2.0 rollout at 57.33% nodes/66% validators. RLUSD full week data TOMORROW Jul 24." },
+        { date: "2026-07-22", topic: "Flare", title: "Daily v3.23 — STP.13 CRITICAL maintained Day 9-10 + FLR recovery $0.006768 (+4.59%) vol $7.63M", one: "STP.13 CRITICAL (~9-10 days, 7 dates missed). Jul 27 boundary 5 days away. FLR $0.006768 (+4.59%) vol $7.63M (+190.65%) — strongest market signal in 24 days. FAssets T-9." },
+
+        { date: "2026-07-29", topic: "XRPL", title: "Daily v4.27 — Lending Protocol credit-infrastructure framing + three-pillar convergence", one: "XRPL Lending Protocol article (Jun 29) frames XLS-65/66 as protocol-layer credit. K1 capability gate adds credential_gated awareness. Three pillars: Ripple Mint + AI Starter Kit + Lending Protocol. fixCleanup3_2_0 still not enabled." },
+        { date: "2026-07-29", topic: "Flare", title: "Daily v4.00 MAJOR — FSA v1.3 ONE-SIGNATURE XRPFi LIVE + FCC ACCEPTED on Songbird", one: "THESIS-DEFINING: TWO critical corrections. (1) FCC STP.13 WAS ACCEPTED Jul 12 (PMW + FDC-V2 approved). (2) FSA v1.3 launched Jul 28 — one-signature XRPFi with 144M FXRP, 5 wallets, 24K accounts. Build posture changed from 'wait' to 'build now.' n-payment 84K LOC Flare integration captures both waves." },
+        { date: "2026-07-29", topic: "cross-product", title: "XRPL+Flare combined — thesis-defining synthesis after FCC acceptance + FSA v1.3 launch", one: "Cross-ecosystem thesis rewrite: XRPL three pillars confirmed. Flare FCC accepted + FSA live. Combined stack buildable: XRPL settles → FSA v1.3 yields with one signature → FCC PMW enables cross-chain execution → agents orchestrate via HyperMove/OpenX/n-payment." },
+        { date: "2026-07-30", topic: "XRPL", title: "Daily v4.28 — three-pillar convergence confirmed + FSA v1.3 cross-ecosystem composition (K6)", one: "Three pillars confirmed: Ripple Mint (LIVE Jul 23), AI Starter Kit (agentic commerce Jun 9), Lending Protocol (credit infra Jun 29). FSA v1.3 cross-ecosystem composition (K6) added. XRP $1.07 ($67.3B). fixCleanup3_2_0 still not enabled." },
+        { date: "2026-07-30", topic: "Flare", title: "Daily v4.10 — FSA v1.3 default confirmed + live metrics from flaremetrics.io", one: "FSA v1.3 one-signature default confirmed. FCC acceptance verified on proposals.flare.network. Live metrics: FLR $0.006759, 18.32B staked, 177 validators, 144M FXRP, FAssets 24h vol $65K. Clearstar vault (33M+ FXRP). Build posture: build now." },
+        { date: "2026-07-30", topic: "cross-product", title: "XRPL+Flare combined — composition stack is BUILDABLE TODAY", one: "Live state: XRPL $1.07 (92 amendments) + Flare $0.006759 (FSA v1.3 LIVE, FCC ACCEPTED). Combined stack buildable: XRPL settles → FSA v1.3 yields → FCC PMW executes → agents orchestrate. 6 K compositions prioritized. K1 (FSA v1.3 one-signature) highest ROI." },
+
         { date: "2026-07-13", topic: "GOAT", title: "Daily GOAT (v3.8) — GOAT Stack canonicalized", one: "Bitcoin settlement → single-HTTP agent payment; HyperMove = flagship GOAT-Stack implementation." },
         { date: "2026-07-11", topic: "HyperMove", title: "Tools page + agent-skill harness PRDs (Gstack 44/45)", one: "/tools = the only skill registry where every skill runs inside a safety+observability+output-enforcement harness." },
         { date: "2026-07-11", topic: "n-payment", title: "Agent Payout & Earning Rail (Gstack 42/45)", one: "Earn in any asset on 27 chains → cash out at 500K MoneyGram locations; rake on every earning." },
@@ -1029,12 +1054,28 @@
           { no: "④", name: "enforcer.verifyOrHeal", verb: "verify-before-ship (unbypassable)", desc: "Every number source-labeled; every claim traces to a URL; every build syntax-checked. Nothing ships unverified." },
           { no: "⑤", name: "monitor.capture", verb: "remember / trace", desc: "The ledger + README + prompt patches are the trace store — the next run starts from a correct position." }
         ],
-        today: "Jul 18: 3 GUARD refusals (honest flat across XRPL/Flare — no fabricated signals on weekend hold) + 2 VERIFY patches shipped (v4.17 XRPL + v3.19 Flare) + cross-product synthesis ingested. Dashboard WS updated through Jul 18.",
+        today: "Aug 18: Dream Cycle paid path live (8-day arc resolved). XRPL v4.38 shipped — network usage surge (49,929 daily addresses 2-month high, 2.6M payments 4-month high) with Garlinghouse Wyoming keynote. Flare v4.15 corrected FXRP→RLUSD vault miss. Tech Pulse launched (4 sessions, weekly cadence locked). 11 products tracked. Dashboard WS synced through Aug 18.",
         ledger: [
+        { when: "guard / see", what: "Aug 18: Dream Cycle product retro — paid path working end-to-end after 8-day, 6-session arc. nim-skill enforced retrospective: enforcer + memory + compact + workrule all fired. Honest accounting of what a week of debugging cost and what process change prevents recurrence." },
+        { when: "verify", what: "Tech Pulse full Beat A/B sweep. Live stablecoin distribution retained; MCP 2026-07-28 spec raised as compatibility-audit item. All unsupported high-risk claims explicitly excluded. Dashboard WS synced through Aug 18." },
+        { when: "guard / see", what: "Mon Aug 17: XRPL network usage surge — 49,929 daily active addresses (2-month high) + 2.6M daily payments (4-month high). Clear usage-vs-price divergence at XRP $0.9981 floor. Ripple CEO Garlinghouse delivers Wyoming Blockchain Symposium keynote before 500 institutional leaders." },
+        { when: "verify", what: "Shipped XRPL v4.38 + Rule #50 (usage-vs-price divergence tracker) + refined Rule #48 (Wyoming/SALT watch). Tech Pulse Daily #1/#2/#3 shipped. Santiment active-address data + Binance Wyoming coverage + CoinGecko API sourced. All source-labeled." },
+        { when: "recover", what: "Tech Pulse Daily #2 fixed Daily #1 open-source-model gap via per-family queries — found DeepSeek Harness v0.1 (MIT) cross-beat convergence with nim-skill category. x402 transaction-count-vs-dollar-volume tension documented: 2M XRPL AI-agent txs = ~$7,400 combined." },
+        { when: "policy", what: "Aug 14: v4.37 shipped — Coreum bridge exploit exactly quantified (198,715.88 XRP → Tornado Cash, FBI alerted). Sharpens n-payment K7 deposit-verification audit with laundering-path test vector. fixCleanup3_3_0 (8/35 UNL, no movement). F2=67. Grade A-." },
+        { when: "guard / see", what: "Aug 8: FXRP→RLUSD vault signal corrected — Flare published 'FXRP Collateral Expands Sentora's RLUSD Vault on Morpho' (Aug 3). Prior Aug 1/2/3 sessions all reported 'no new Flare news since Jul 28.' AutoResearch sweep catches the miss. KILLER cross-ecosystem signal." },
+        { when: "verify", what: "Flare v4.15 shipped — adds Rule #18 (FXRP-as-collateral RLUSD surface). FLR ~$0.006 (CoinGecko API id returned empty — labeled with precision note). FSA v1.3 (11 days live, 144M FXRP). All source-labeled." },
+          { when: "guard / see", what: "Wed Jul 22: fixCleanup Day 7 MID-COUNTDOWN confirmed — honest positive. XRP $1.14 breakout from $1.08-1.12 range verified against live CoinMarketCap data. FLR volume $7.63M (+190.65%) noted as one-day anomaly risk. STP.13 CRITICAL maintained at ~9-10 days — no fabricated reversal." },
+          { when: "verify", what: "Shipped v4.21 XRPL + v3.23 Flare prompt patches. Live price data from CoinMarketCap (XRP $1.14, $71.4B mcap, $1.55B vol; FLR $0.006768 +4.59%, $588.08M mcap). v3.2.0 rollout % sourced from crypto.news Jul 21. All numbers source-labeled." },
+          { when: "recover", what: "FLR volume $7.63M is strongest signal in 24 days — guard caveat: one-day anomaly risk. STP.13 CRITICAL maintained honest — mechanism holds, no organized opposition." },
+          { when: "policy", what: "Held RLUSD narrative publish until full week data Jul 24. Held FCC integration until STP.13 confirms. Held lending-protocol code until fixCleanup activation (~Jul 29). 8 deliberate non-actions documented." },
           { when: "guard / see", what: "Refused to invent a 'KILLER signal' — XRPL/Flare both in honest flat state. fixCleanup Day 3 hold reported correctly at 85.71%." },
           { when: "verify", what: "Shipped v4.17 XRPL + v3.19 Flare prompt patches. Cross-product synthesis verified against 5 sources. RLUSD airdrop correctly noted as 'insufficient data for trend.'" },
           { when: "recover", what: "Weekend hold: no fabricated headline. STP.13 aging escalation via '3 anticipation dates missed' — honest without manufactured crisis." },
-          { when: "policy", what: "Held Stellar + GOAT prompts unchanged. 6 deliberate non-actions documented. Dashboard WS updated through Jul 18." }
+          { when: "policy", what: "Held Stellar + GOAT prompts unchanged. 6 deliberate non-actions documented. Dashboard WS updated through Jul 18." },
+          { when: "guard / see", what: "Jul 29-30: THESIS-DEFINING — TWO critical corrections to prior Flare research: (1) FCC STP.13 WAS ACCEPTED Jul 12 (proposals.flare.network confirmed), (2) FSA v1.3 launched Jul 28 with one-signature XRPFi. XRPL three pillars confirmed. Honest correction of prior 'STP.13 unverified' framing." },
+          { when: "verify", what: "Shipped XRPL v4.28 + Flare v4.00->v4.10 prompt upgrades. Live data from flaremetrics.io (FLR $0.006759, 144M FXRP, 177 validators), CoinMarketCap (XRP $1.07, $67.3B), proposals.flare.network (STP.13 Accepted), flare.network/news (FSA v1.3). All source-labeled." },
+          { when: "recover", what: "Two critical prior errors corrected — STP.13 was always Accepted (rejection-based voting mechanism misunderstood), FCC status changed from 'unverified' to 'approved.' FSA v1.3 had launched during research gap (Jul 28). Build posture corrected from 'wait' to 'build now.'" },
+          { when: "policy", what: "6 K compositions prioritized for both ecosystems. K1 (FSA v1.3 one-signature) highest ROI. Explicit non-actions: no production lending until fixCleanup3_2_0, no PMW promises until Songbird bootstrap. Dashboard WS synced through Jul 30." }
         ]
       }
     };
