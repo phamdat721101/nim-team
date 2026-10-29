@@ -1,0 +1,10 @@
+import { execFile } from 'node:child_process';
+import { writeFileSync } from 'node:fs';
+const [script, outDir, head, span, step] = process.argv.slice(2);
+const rpcs = ['https://mainnet.base.org', 'https://base-rpc.publicnode.com', 'https://base.drpc.org'];
+const blocks = []; for (let b = BigInt(head) - BigInt(span); b <= BigInt(head); b += BigInt(step)) blocks.push(b);
+let i = 0, done = 0, failed = 0;
+const run = () => new Promise(res => { const k = i++; if (k >= blocks.length) return res(); const b = String(blocks[k]);
+  execFile('node', [script, rpcs[k % 3], b], { timeout: 60000 }, (e, out) => { if (e) failed++; else { writeFileSync(`${outDir}/${b}.json`, out); done++; } res(run()); }); });
+const t0 = Date.now(); await Promise.all(Array.from({ length: 6 }, run));
+console.log(JSON.stringify({ samples: blocks.length, done, failed, ms: Date.now() - t0 }));
