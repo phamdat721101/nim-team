@@ -1,5 +1,8 @@
 # OpenX Outreach + Channel Playbook — Sat Jul 4 evening (5th OpenX session)
 
+> **⚠ Superseded by [2026-11-24-web3-community-baseline-refresh](../../cross-product/2026-11-24-web3-community-baseline-refresh/README.md) — community status, sizes, programs and channels re-verified on 2026-11-24 (XRPL SEA dormant, XRPL Grants invite-only, new Team1 VN / XRP Asia). Keeping this session for history.**
+
+
 **In one line**: The comprehensive channel-map + outreach playbook synthesized from prior workspace research (Jul 3 GTM funnel + Jun 13 APAC 13-surface + Jun 22 Toku intel + Jul 4 morning PRD-U 8-DM targets + XRPL/Flare/Stellar cadence sub-rules) into a **5-tier channel taxonomy × 7 target personas × 90-day cadence Aug 4 → Nov 1** covering PRD-U ship (Wed Sep 3) + PRD-V ship (Wed Sep 24) with 6 public post templates + 10 DM message templates + English + Vietnamese variants.
 
 **Aggregate Gstack**: 42/45 (12 frames at 3/3 + F4 leader-pre-cohort at 2/3 + F14 rebalancing at 2/3 + F1 cash-flow-adjacent at 2/3 · F13 low-float N/A). Workspace 3rd-tier ship-ready. **1 point below** the finalization pass (43/45) because outreach is dependent on ship execution — Gstack values ship-adjacent moves higher.
