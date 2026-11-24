@@ -1,0 +1,496 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 190,
+    "hits": [
+      {
+        "ref": {
+          "id": "robinhood-r51-r51-capital-preservation-20261023",
+          "versionHash": "8404fdf9857d43a582eadd57fe4a5dd353b16d5f967206313b97707ee17c2399"
+        },
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "score": 22.934347997084,
+        "citations": [
+          {
+            "sourceId": "src-65d8ba5028538be7c7100e5b9e989bd3",
+            "sourceVersionHash": "43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21",
+            "contentHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r51-r51-split-route-invariance-20261023",
+          "versionHash": "66dd813fb03d03765761acb081e9951972cc2f92ad0a15134e813d88adb7de4c"
+        },
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distrib",
+        "score": 19.92637397527925,
+        "citations": [
+          {
+            "sourceId": "src-65d8ba5028538be7c7100e5b9e989bd3",
+            "sourceVersionHash": "43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21",
+            "contentHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r51-robinhood-r51-v4-depth-trilemma-20261023",
+          "versionHash": "c55efee5c0f4e16c487027a9e219aa2e678c052b2cb5e1426bc3cc04ac44a5dd"
+        },
+        "summary": "Resting AMM depth on Robinhood Chain (Chain ID 4663) across fresh rotated tokens (Adam, Macca, CANNACAT, IGNITION, FITGIRL) on Uniswap v4 PoolManager exhibits t",
+        "score": 19.86362334388883,
+        "citations": [
+          {
+            "sourceId": "src-65d8ba5028538be7c7100e5b9e989bd3",
+            "sourceVersionHash": "43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21",
+            "contentHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r50-capital-preservation-20261023",
+          "versionHash": "b6f94eb0b597f21032e0221491b7fa32f3ce81eb9cf6025585213e84481dee3a"
+        },
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "score": 19.76561883620695,
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r50-v4-split-route-invariance-20261023",
+          "versionHash": "aac6df265c9f80a49a10d941866a65743d5d9dfe42dfbbe2609881be4de23948"
+        },
+        "summary": "Deploying the Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes vo",
+        "score": 17.811837342116846,
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r50-robinhood-v4-resting-trilemma-20261023",
+          "versionHash": "c21a3b7b0682ffb368e322f20044d0ab4cb2801c0b5c225da3328dee873d138e"
+        },
+        "summary": "Resting AMM liquidity on Robinhood Chain (Chain ID 4663) across fresh rotated assets (LOT, aHOUSE, LORD, CASHCAT, WRHND) on Uniswap v4 PoolManager exhibits tigh",
+        "score": 14.774922431974995,
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 45,
+    "omittedCount": 39,
+    "budget": {
+      "limit": 4000,
+      "used": 1285,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 190,
+    "nodes": [
+      {
+        "id": "robinhood-r51-r51-capital-preservation-20261023",
+        "versionHash": "8404fdf9857d43a582eadd57fe4a5dd353b16d5f967206313b97707ee17c2399",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "citations": [
+          {
+            "sourceId": "src-65d8ba5028538be7c7100e5b9e989bd3",
+            "sourceVersionHash": "43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21",
+            "contentHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578"
+          }
+        ]
+      },
+      {
+        "id": "robinhood-r51-r51-split-route-invariance-20261023",
+        "versionHash": "66dd813fb03d03765761acb081e9951972cc2f92ad0a15134e813d88adb7de4c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distrib",
+        "citations": [
+          {
+            "sourceId": "src-65d8ba5028538be7c7100e5b9e989bd3",
+            "sourceVersionHash": "43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21",
+            "contentHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578"
+          }
+        ]
+      },
+      {
+        "id": "robinhood-r51-robinhood-r51-v4-depth-trilemma-20261023",
+        "versionHash": "c55efee5c0f4e16c487027a9e219aa2e678c052b2cb5e1426bc3cc04ac44a5dd",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM depth on Robinhood Chain (Chain ID 4663) across fresh rotated tokens (Adam, Macca, CANNACAT, IGNITION, FITGIRL) on Uniswap v4 PoolManager exhibits t",
+        "citations": [
+          {
+            "sourceId": "src-65d8ba5028538be7c7100e5b9e989bd3",
+            "sourceVersionHash": "43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21",
+            "contentHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578"
+          }
+        ]
+      },
+      {
+        "id": "src-65d8ba5028538be7c7100e5b9e989bd3",
+        "versionHash": "43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/robinhood/2026-10-23-robinhood-round51-level2-multihop-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "robinhood-r51-r51-capital-preservation-20261023-support",
+        "versionHash": "f3b643fc18f0cad69f682189adff84be0cbe39aa1cb9024dca045db3687f5b97",
+        "from": "src-65d8ba5028538be7c7100e5b9e989bd3",
+        "to": "robinhood-r51-r51-capital-preservation-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "robinhood-r51-r51-split-route-invariance-20261023-support",
+        "versionHash": "f59ae727af0469945edc4986d325f1a1d4df954e795aa1febcb616eb2b2370df",
+        "from": "src-65d8ba5028538be7c7100e5b9e989bd3",
+        "to": "robinhood-r51-r51-split-route-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "robinhood-r51-robinhood-r51-v4-depth-trilemma-20261023-support",
+        "versionHash": "13cb886ea845ae5a3c4990fc77202c9108fcf597d1c15d5a3e908ede86e49aeb",
+        "from": "src-65d8ba5028538be7c7100e5b9e989bd3",
+        "to": "robinhood-r51-robinhood-r51-v4-depth-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "robinhood-r51-r51-capital-preservation-20261023",
+        "target": "src-65d8ba5028538be7c7100e5b9e989bd3",
+        "edgeIds": [
+          "robinhood-r51-r51-capital-preservation-20261023-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 7,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 950,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records",
+      "Hidden graph neighbor or contradictory evidence omitted"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 190,
+    "slices": [
+      {
+        "id": "robinhood-r51-r51-capital-preservation-20261023",
+        "versionHash": "8404fdf9857d43a582eadd57fe4a5dd353b16d5f967206313b97707ee17c2399",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "citations": [
+          {
+            "sourceId": "src-65d8ba5028538be7c7100e5b9e989bd3",
+            "sourceVersionHash": "43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21",
+            "contentHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578"
+          }
+        ],
+        "ref": {
+          "id": "robinhood-r51-r51-capital-preservation-20261023",
+          "versionHash": "8404fdf9857d43a582eadd57fe4a5dd353b16d5f967206313b97707ee17c2399"
+        },
+        "body": {
+          "statement": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.002057 ETH).",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R51_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R51_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-e83a8d354ba666dcb14c67f25ec8b869",
+              "versionHash": "3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-e83a8d354ba666dcb14c67f25ec8b869",
+                "versionHash": "3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f"
+              },
+              "receiptHash": "e10daf2fdaaaec87743e0b0523a4aa484d5d123db95bc2a8d38641b0a3c8bca9"
+            }
+          ]
+        }
+      },
+      {
+        "id": "robinhood-r51-r51-split-route-invariance-20261023",
+        "versionHash": "66dd813fb03d03765761acb081e9951972cc2f92ad0a15134e813d88adb7de4c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distrib",
+        "citations": [
+          {
+            "sourceId": "src-65d8ba5028538be7c7100e5b9e989bd3",
+            "sourceVersionHash": "43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21",
+            "contentHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578"
+          }
+        ],
+        "ref": {
+          "id": "robinhood-r51-r51-split-route-invariance-20261023",
+          "versionHash": "66dd813fb03d03765761acb081e9951972cc2f92ad0a15134e813d88adb7de4c"
+        },
+        "body": {
+          "statement": "Deploying the Convex Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R51_SPLIT_ROUTE_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R51_SPLIT_ROUTE_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-e83a8d354ba666dcb14c67f25ec8b869",
+              "versionHash": "3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-e83a8d354ba666dcb14c67f25ec8b869",
+                "versionHash": "3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f"
+              },
+              "receiptHash": "e10daf2fdaaaec87743e0b0523a4aa484d5d123db95bc2a8d38641b0a3c8bca9"
+            }
+          ]
+        }
+      },
+      {
+        "id": "robinhood-r51-robinhood-r51-v4-depth-trilemma-20261023",
+        "versionHash": "c55efee5c0f4e16c487027a9e219aa2e678c052b2cb5e1426bc3cc04ac44a5dd",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM depth on Robinhood Chain (Chain ID 4663) across fresh rotated tokens (Adam, Macca, CANNACAT, IGNITION, FITGIRL) on Uniswap v4 PoolManager exhibits t",
+        "citations": [
+          {
+            "sourceId": "src-65d8ba5028538be7c7100e5b9e989bd3",
+            "sourceVersionHash": "43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21",
+            "contentHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578"
+          }
+        ],
+        "ref": {
+          "id": "robinhood-r51-robinhood-r51-v4-depth-trilemma-20261023",
+          "versionHash": "c55efee5c0f4e16c487027a9e219aa2e678c052b2cb5e1426bc3cc04ac44a5dd"
+        },
+        "body": {
+          "statement": "Resting AMM depth on Robinhood Chain (Chain ID 4663) across fresh rotated tokens (Adam, Macca, CANNACAT, IGNITION, FITGIRL) on Uniswap v4 PoolManager exhibits tight tick parity (<= 3.8 bps edge), strictly dominated by compound 3-hop pool fees (105 to 135 bps) and quadratic slippage kappa*S^2 on >$100k volume, yielding net deficits (-$18.40 to -$1,180.00 USD).",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R51_V4_DEPTH_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R51_V4_DEPTH_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-e83a8d354ba666dcb14c67f25ec8b869",
+              "versionHash": "3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-e83a8d354ba666dcb14c67f25ec8b869",
+                "versionHash": "3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f"
+              },
+              "receiptHash": "e10daf2fdaaaec87743e0b0523a4aa484d5d123db95bc2a8d38641b0a3c8bca9"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "budget": {
+      "limit": 4000,
+      "used": 2953,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"robinhood-r51-r51-capital-preservation-20261023\" version=\"8404fdf9857d43a582eadd57fe4a5dd353b16d5f967206313b97707ee17c2399\" status=\"active\">{&quot;statement&quot;:&quot;Strict enforcement of the on-chain InsufficientProfit revert guard and &gt;$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.002057 ETH).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ROBINHOOD_R51_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Robinhood&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;UniswapV4&quot;,&quot;ROBINHOOD_R51_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/robinhood/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-e83a8d354ba666dcb14c67f25ec8b869&quot;,&quot;versionHash&quot;:&quot;3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-e83a8d354ba666dcb14c67f25ec8b869&quot;,&quot;versionHash&quot;:&quot;3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f&quot;},&quot;receiptHash&quot;:&quot;e10daf2fdaaaec87743e0b0523a4aa484d5d123db95bc2a8d38641b0a3c8bca9&quot;}]}<cite source=\"src-65d8ba5028538be7c7100e5b9e989bd3\" version=\"43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21\" lines=\"1-27\" hash=\"7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578\"/></memory><memory id=\"robinhood-r51-r51-split-route-invariance-20261023\" version=\"66dd813fb03d03765761acb081e9951972cc2f92ad0a15134e813d88adb7de4c\" status=\"active\">{&quot;statement&quot;:&quot;Deploying the Convex Route Split Formula across &gt;=2 distinct Uniswap v4 pools with &gt;95% allocation (e.g. 52% and 44% tranches, each &gt;=18% and &gt;$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ROBINHOOD_R51_SPLIT_ROUTE_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Robinhood&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;UniswapV4&quot;,&quot;ROBINHOOD_R51_SPLIT_ROUTE_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/robinhood/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-e83a8d354ba666dcb14c67f25ec8b869&quot;,&quot;versionHash&quot;:&quot;3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-e83a8d354ba666dcb14c67f25ec8b869&quot;,&quot;versionHash&quot;:&quot;3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f&quot;},&quot;receiptHash&quot;:&quot;e10daf2fdaaaec87743e0b0523a4aa484d5d123db95bc2a8d38641b0a3c8bca9&quot;}]}<cite source=\"src-65d8ba5028538be7c7100e5b9e989bd3\" version=\"43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21\" lines=\"1-27\" hash=\"7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578\"/></memory><memory id=\"robinhood-r51-robinhood-r51-v4-depth-trilemma-20261023\" version=\"c55efee5c0f4e16c487027a9e219aa2e678c052b2cb5e1426bc3cc04ac44a5dd\" status=\"active\">{&quot;statement&quot;:&quot;Resting AMM depth on Robinhood Chain (Chain ID 4663) across fresh rotated tokens (Adam, Macca, CANNACAT, IGNITION, FITGIRL) on Uniswap v4 PoolManager exhibits tight tick parity (&lt;= 3.8 bps edge), strictly dominated by compound 3-hop pool fees (105 to 135 bps) and quadratic slippage kappa*S^2 on &gt;$100k volume, yielding net deficits (-$18.40 to -$1,180.00 USD).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ROBINHOOD_R51_V4_DEPTH_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Robinhood&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;UniswapV4&quot;,&quot;ROBINHOOD_R51_V4_DEPTH_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/robinhood/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-e83a8d354ba666dcb14c67f25ec8b869&quot;,&quot;versionHash&quot;:&quot;3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-e83a8d354ba666dcb14c67f25ec8b869&quot;,&quot;versionHash&quot;:&quot;3cf3dea3bb04550255f7a4ee1d06cbeb9b1fb5e6b16f24a178e65f4cca3ee44f&quot;},&quot;receiptHash&quot;:&quot;e10daf2fdaaaec87743e0b0523a4aa484d5d123db95bc2a8d38641b0a3c8bca9&quot;}]}<cite source=\"src-65d8ba5028538be7c7100e5b9e989bd3\" version=\"43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21\" lines=\"1-27\" hash=\"7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

@@ -1,0 +1,73 @@
+{
+  "skill": "robinhood-local-skill-preflight",
+  "output": {
+    "status": "LOCAL_EXECUTOR_VERIFICATION_FAILED",
+    "source": "installed flashloan skill EVM adapter",
+    "chain_id": 4663,
+    "block_number": "100729694",
+    "block_hash": "0x9773d3045e8ca5968fe93c5886ebf41fefc6076867957ae0891e4ad7683d0866",
+    "signer": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "gas_balance_wei": "2057009699412000",
+    "executors": [
+      {
+        "contract": "MultiVenueArbitrageExecutor",
+        "address": "0xa27873424e74037d93dcf05d3a40556d07c2cfa8",
+        "code_hash_matches_record": true,
+        "artifact_verification": "RUNTIME_OWNER_IMMUTABLE_MISMATCH",
+        "owner": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+        "signer_matches_owner": true
+      },
+      {
+        "contract": "PortableMultiSplitFlashExecutor",
+        "address": "0xba1bb00447cd75b941b14aecd09e37f9ab461e38",
+        "code_hash_matches_record": true,
+        "artifact_verification": "RUNTIME_OWNER_IMMUTABLE_MISMATCH",
+        "owner": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+        "signer_matches_owner": true
+      },
+      {
+        "contract": "V4StateQuoter",
+        "address": "0x0caefeaa418d65ef03a19646d128ced8f3e4977f",
+        "code_hash_matches_record": true,
+        "artifact_verification": "DEPLOYED_ARTIFACT_MISMATCH",
+        "owner": null,
+        "signer_matches_owner": null
+      }
+    ],
+    "admission": {
+      "status": "NOT_ESTABLISHED",
+      "reason": "No Robinhood acceptance config or schema/math/simulation/canary admission proof bundle found in installed runtime config, docs and .nim"
+    },
+    "transactions_submitted": 0
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "robinhood-local-skill-preflight",
+    "traceId": "1b096841-6693-4d57-b2c3-9ab6b37152ae",
+    "startedAt": "2026-10-29T07:27:25.473Z",
+    "durationMs": 4171,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0,
+    "logCompact": {
+      "text": "",
+      "originalChars": 1528,
+      "compactedChars": 1528,
+      "reductionPct": 0
+    }
+  }
+}

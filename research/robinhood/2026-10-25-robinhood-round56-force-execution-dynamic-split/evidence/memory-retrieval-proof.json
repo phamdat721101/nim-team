@@ -1,0 +1,496 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 280,
+    "hits": [
+      {
+        "ref": {
+          "id": "robinhood-r56-r56-route-split-invariance-under-force-20261025",
+          "versionHash": "81d6e2df80f1379bdcf590af1dffff283a165b4d48482bd27afcf87a56d1dd84"
+        },
+        "summary": "Convex Route Split Formula allocating 96.00% of $105,000 USDG borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total conca",
+        "score": 27.605554980026685,
+        "citations": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025",
+          "versionHash": "a841f5a5ee773321639470f45f9be7b1eb33059b3ff7a474d28ede8e496f2144"
+        },
+        "summary": "In uncollateralized atomic flash loans on Morpho Blue (0x9D53d5E3bd5E8d4Cbfa6DB1ca238AEA02E651010), removing the software profit hurdle (setting minProfit = 0 u",
+        "score": 27.325273722892906,
+        "citations": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+          "versionHash": "ba7f2312491163ba69870b109a69d427685970acca9f35c12843c00519cb5ff5"
+        },
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "score": 19.03705520911533,
+        "citations": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r51-r51-split-route-invariance-20261023",
+          "versionHash": "66dd813fb03d03765761acb081e9951972cc2f92ad0a15134e813d88adb7de4c"
+        },
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distrib",
+        "score": 9.289128662025872,
+        "citations": [
+          {
+            "sourceId": "src-65d8ba5028538be7c7100e5b9e989bd3",
+            "sourceVersionHash": "43d9bb12c0f912970b137377b54c202996008fcfbefab288884970ce0ad97f21",
+            "contentHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "7072d0a906ab05bed30fda36d37963b87be2fb73967bd8554a590b170a937578"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r52-r52-split-route-invariance-20261024",
+          "versionHash": "15c8ed2588df0fa98373f402befd18060a3ff9a1068f11b3c9552e83e8729f9c"
+        },
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distrib",
+        "score": 9.289128662025872,
+        "citations": [
+          {
+            "sourceId": "src-839c546eea40a0ed123a71508209af5b",
+            "sourceVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+            "contentHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r55-r55-split-route-invariance-20261025",
+          "versionHash": "fcbd32c31178da67a76327c4d23f3a45657f81a62069e0e282034c5a9b0dc0b7"
+        },
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distrib",
+        "score": 9.289128662025872,
+        "citations": [
+          {
+            "sourceId": "src-254331167778fc53d1c727c4475ceb41",
+            "sourceVersionHash": "c90fa899afe478c5c7008870ded964aa8c3718af79d7b332a9c89141d9cbed3d",
+            "contentHash": "fe7d89b11b5277fb5b2e27471a68027a76d3e0f30fbc99a2473f97562739bb97",
+            "startLine": 1,
+            "endLine": 36,
+            "quoteHash": "fe7d89b11b5277fb5b2e27471a68027a76d3e0f30fbc99a2473f97562739bb97"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 114,
+    "omittedCount": 108,
+    "budget": {
+      "limit": 4000,
+      "used": 1297,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 280,
+    "nodes": [
+      {
+        "id": "robinhood-r56-r56-route-split-invariance-under-force-20261025",
+        "versionHash": "81d6e2df80f1379bdcf590af1dffff283a165b4d48482bd27afcf87a56d1dd84",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Convex Route Split Formula allocating 96.00% of $105,000 USDG borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total conca",
+        "citations": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ]
+      },
+      {
+        "id": "robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025",
+        "versionHash": "a841f5a5ee773321639470f45f9be7b1eb33059b3ff7a474d28ede8e496f2144",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "In uncollateralized atomic flash loans on Morpho Blue (0x9D53d5E3bd5E8d4Cbfa6DB1ca238AEA02E651010), removing the software profit hurdle (setting minProfit = 0 u",
+        "citations": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ]
+      },
+      {
+        "id": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+        "versionHash": "ba7f2312491163ba69870b109a69d427685970acca9f35c12843c00519cb5ff5",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "citations": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ]
+      },
+      {
+        "id": "src-bf2d640277d402f6d7fc669332cce62a",
+        "versionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/robinhood/2026-10-25-robinhood-round56-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "robinhood-r56-r56-route-split-invariance-under-force-20261025-support",
+        "versionHash": "932ef79a10dc6b1b8a85a3eb8fc925a972c67960ad94004e8a00738201ffa801",
+        "from": "src-bf2d640277d402f6d7fc669332cce62a",
+        "to": "robinhood-r56-r56-route-split-invariance-under-force-20261025",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025-support",
+        "versionHash": "a08a6c153f3e4624a7aeadebb168eb4e2dbb83eaeb512dd5854c8b5400a5bf17",
+        "from": "src-bf2d640277d402f6d7fc669332cce62a",
+        "to": "robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025-support",
+        "versionHash": "03776a48b7863e1c0911b15e736e9eb96323e5cd2283dabd6c27bc78cadefb44",
+        "from": "src-bf2d640277d402f6d7fc669332cce62a",
+        "to": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "robinhood-r56-r56-route-split-invariance-under-force-20261025",
+        "target": "src-bf2d640277d402f6d7fc669332cce62a",
+        "edgeIds": [
+          "robinhood-r56-r56-route-split-invariance-under-force-20261025-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 7,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 987,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records",
+      "Hidden graph neighbor or contradictory evidence omitted"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 280,
+    "slices": [
+      {
+        "id": "robinhood-r56-r56-route-split-invariance-under-force-20261025",
+        "versionHash": "81d6e2df80f1379bdcf590af1dffff283a165b4d48482bd27afcf87a56d1dd84",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Convex Route Split Formula allocating 96.00% of $105,000 USDG borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total conca",
+        "citations": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "ref": {
+          "id": "robinhood-r56-r56-route-split-invariance-under-force-20261025",
+          "versionHash": "81d6e2df80f1379bdcf590af1dffff283a165b4d48482bd27afcf87a56d1dd84"
+        },
+        "body": {
+          "statement": "Convex Route Split Formula allocating 96.00% of $105,000 USDG borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total concave swap fee tolls (>= 90 bps) remain invariant to splitting, confirming that multi-pool routing cannot force profitability without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R56_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R56_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+              "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+                "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+              },
+              "receiptHash": "fbaa4695411edb16d530c416cae221803e0d4973c74d701ca030901bbb53b8b3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025",
+        "versionHash": "a841f5a5ee773321639470f45f9be7b1eb33059b3ff7a474d28ede8e496f2144",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "In uncollateralized atomic flash loans on Morpho Blue (0x9D53d5E3bd5E8d4Cbfa6DB1ca238AEA02E651010), removing the software profit hurdle (setting minProfit = 0 u",
+        "citations": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "ref": {
+          "id": "robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025",
+          "versionHash": "a841f5a5ee773321639470f45f9be7b1eb33059b3ff7a474d28ede8e496f2144"
+        },
+        "body": {
+          "statement": "In uncollateralized atomic flash loans on Morpho Blue (0x9D53d5E3bd5E8d4Cbfa6DB1ca238AEA02E651010), removing the software profit hurdle (setting minProfit = 0 under force-trade directives) does not allow negative-profit execution: the protocol-level solvency law requires full principal repayment (assetsReturned >= assetsBorrowed), causing circular resting AMM swaps with fee deficits to revert with INSUFFICIENT_FUNDS_TO_REPAY unless subsidized by caller collateral.",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R56_FLASHLOAN_SOLVENCY_INVARIANT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R56_FLASHLOAN_SOLVENCY_INVARIANT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+              "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+                "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+              },
+              "receiptHash": "fbaa4695411edb16d530c416cae221803e0d4973c74d701ca030901bbb53b8b3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+        "versionHash": "ba7f2312491163ba69870b109a69d427685970acca9f35c12843c00519cb5ff5",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "citations": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "ref": {
+          "id": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+          "versionHash": "ba7f2312491163ba69870b109a69d427685970acca9f35c12843c00519cb5ff5"
+        },
+        "body": {
+          "statement": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh assets (HIMS, SEASON, UNFOLD, HEXROBO, Neura) incur -87.2 to -128.4 bps net deficit and preventing operator gas burn (preserving 0.002057 ETH).",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R56_PREFLIGHT_SIMULATION_SHIELD",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R56_PREFLIGHT_SIMULATION_SHIELD"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+              "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+                "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+              },
+              "receiptHash": "fbaa4695411edb16d530c416cae221803e0d4973c74d701ca030901bbb53b8b3"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "budget": {
+      "limit": 4000,
+      "used": 3078,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"robinhood-r56-r56-route-split-invariance-under-force-20261025\" version=\"81d6e2df80f1379bdcf590af1dffff283a165b4d48482bd27afcf87a56d1dd84\" status=\"active\">{&quot;statement&quot;:&quot;Convex Route Split Formula allocating 96.00% of $105,000 USDG borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total concave swap fee tolls (&gt;= 90 bps) remain invariant to splitting, confirming that multi-pool routing cannot force profitability without exogenous mispricing.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ROBINHOOD_R56_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Robinhood&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;UniswapV4&quot;,&quot;ROBINHOOD_R56_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/robinhood/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-e39ecc73bf381f71bb6ce57765cb971b&quot;,&quot;versionHash&quot;:&quot;c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-e39ecc73bf381f71bb6ce57765cb971b&quot;,&quot;versionHash&quot;:&quot;c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500&quot;},&quot;receiptHash&quot;:&quot;fbaa4695411edb16d530c416cae221803e0d4973c74d701ca030901bbb53b8b3&quot;}]}<cite source=\"src-bf2d640277d402f6d7fc669332cce62a\" version=\"cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6\" lines=\"1-46\" hash=\"9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3\"/></memory><memory id=\"robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025\" version=\"a841f5a5ee773321639470f45f9be7b1eb33059b3ff7a474d28ede8e496f2144\" status=\"active\">{&quot;statement&quot;:&quot;In uncollateralized atomic flash loans on Morpho Blue (0x9D53d5E3bd5E8d4Cbfa6DB1ca238AEA02E651010), removing the software profit hurdle (setting minProfit = 0 under force-trade directives) does not allow negative-profit execution: the protocol-level solvency law requires full principal repayment (assetsReturned &gt;= assetsBorrowed), causing circular resting AMM swaps with fee deficits to revert with INSUFFICIENT_FUNDS_TO_REPAY unless subsidized by caller collateral.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ROBINHOOD_R56_FLASHLOAN_SOLVENCY_INVARIANT&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Robinhood&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;UniswapV4&quot;,&quot;ROBINHOOD_R56_FLASHLOAN_SOLVENCY_INVARIANT&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/robinhood/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-e39ecc73bf381f71bb6ce57765cb971b&quot;,&quot;versionHash&quot;:&quot;c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-e39ecc73bf381f71bb6ce57765cb971b&quot;,&quot;versionHash&quot;:&quot;c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500&quot;},&quot;receiptHash&quot;:&quot;fbaa4695411edb16d530c416cae221803e0d4973c74d701ca030901bbb53b8b3&quot;}]}<cite source=\"src-bf2d640277d402f6d7fc669332cce62a\" version=\"cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6\" lines=\"1-46\" hash=\"9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3\"/></memory><memory id=\"robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025\" version=\"ba7f2312491163ba69870b109a69d427685970acca9f35c12843c00519cb5ff5\" status=\"active\">{&quot;statement&quot;:&quot;Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh assets (HIMS, SEASON, UNFOLD, HEXROBO, Neura) incur -87.2 to -128.4 bps net deficit and preventing operator gas burn (preserving 0.002057 ETH).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ROBINHOOD_R56_PREFLIGHT_SIMULATION_SHIELD&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Robinhood&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;UniswapV4&quot;,&quot;ROBINHOOD_R56_PREFLIGHT_SIMULATION_SHIELD&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/robinhood/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-e39ecc73bf381f71bb6ce57765cb971b&quot;,&quot;versionHash&quot;:&quot;c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-e39ecc73bf381f71bb6ce57765cb971b&quot;,&quot;versionHash&quot;:&quot;c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500&quot;},&quot;receiptHash&quot;:&quot;fbaa4695411edb16d530c416cae221803e0d4973c74d701ca030901bbb53b8b3&quot;}]}<cite source=\"src-bf2d640277d402f6d7fc669332cce62a\" version=\"cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6\" lines=\"1-46\" hash=\"9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

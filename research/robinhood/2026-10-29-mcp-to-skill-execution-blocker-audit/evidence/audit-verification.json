@@ -1,0 +1,58 @@
+{
+  "skill": "robinhood-blocker-audit",
+  "output": {
+    "status": "VERIFIED_AUDIT",
+    "market_state_refreshed": false,
+    "source_excerpts": 17,
+    "dependencies_verified": 9,
+    "dependency_compiler_valid": true,
+    "probes": {
+      "native_quote_rejected": true,
+      "native_preparation_rejected": true,
+      "native_mover_excluded_by_connected_settlement_filter": true,
+      "opaque_ids_rejected": 23,
+      "pool_chain_probes": 0
+    },
+    "historical_runtime_checks": 3,
+    "focused_tests": {
+      "tests": 36,
+      "passed": 36,
+      "source": "Host-observed approved node --test run against four compiled test files; localhost fixtures only"
+    },
+    "log_compact": {
+      "originalChars": 2063,
+      "compactedChars": 2063
+    },
+    "transactions_submitted": 0
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "robinhood-blocker-audit",
+    "traceId": "717e39c6-e98f-4a20-958e-b4b2aed07a2d",
+    "startedAt": "2026-10-29T07:55:12.140Z",
+    "durationMs": 3189,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0,
+    "logCompact": {
+      "text": "",
+      "originalChars": 2063,
+      "compactedChars": 2063,
+      "reductionPct": 0
+    }
+  }
+}

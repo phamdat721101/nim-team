@@ -1,0 +1,718 @@
+{
+  "status": "passed",
+  "sequence": 187,
+  "request": {
+    "intent": "Recall Robinhood flashloan failure, Uniswap v4 resting AMM trilemma, and fee drag lessons before executing Round 51 scan",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Robinhood",
+      "flashloan",
+      "MorphoBlue",
+      "UniswapV4",
+      "PoolManager",
+      "MultiSplit",
+      "ROBINHOOD_R50_V4_RESTING_TRILEMMA",
+      "ROBINHOOD_R49_COMMUNITY_GOVERNANCE_TRILEMMA",
+      "ROBINHOOD_R48_EQUITIES_INDEX_TRILEMMA"
+    ],
+    "paths": [
+      "openx-flashloan/**",
+      "research/robinhood/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 187,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 187,
+    "hits": [
+      {
+        "ref": {
+          "id": "robinhood-r50-robinhood-v4-resting-trilemma-20261023",
+          "versionHash": "c21a3b7b0682ffb368e322f20044d0ab4cb2801c0b5c225da3328dee873d138e"
+        },
+        "summary": "Resting AMM liquidity on Robinhood Chain (Chain ID 4663) across fresh rotated assets (LOT, aHOUSE, LORD, CASHCAT, WRHND) on Uniswap v4 PoolManager exhibits tigh",
+        "score": 28.622744360494416,
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r50-v4-split-route-invariance-20261023",
+          "versionHash": "aac6df265c9f80a49a10d941866a65743d5d9dfe42dfbbe2609881be4de23948"
+        },
+        "summary": "Deploying the Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes vo",
+        "score": 27.90265207426319,
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r50-robinhood-rwa-liquidation-hypothesis-20261023",
+          "versionHash": "0a9b6e65a6ed09d7f70981129738d83a94d6a9d3b12defe60695214269aa1ea9"
+        },
+        "summary": "Provisional: Clearing >$10.00 pure profit on Robinhood Chain requires triggering statutory protocol liquidation bonuses (+5% to +10%) on Morpho Blue or sub-seco",
+        "score": 21.52427173863045,
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r54-resting-trilemma-20261023",
+          "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78"
+        },
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "score": 16.422560057660228,
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r50-capital-preservation-20261023",
+          "versionHash": "b6f94eb0b597f21032e0221491b7fa32f3ce81eb9cf6025585213e84481dee3a"
+        },
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "score": 16.077457048613958,
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023",
+          "versionHash": "057c7ca235ab2803dffddfcfb4401ddd2b41b64e44ef5b9a5cb64e78303cae5c"
+        },
+        "summary": "Provisional: Clearing >$10.00 net profit on multi-hop triangular routes on Arbitrum One requires PGA priority fee bidding on Fast Feed sub-block sequencer feeds",
+        "score": 10.953161294636187,
+        "citations": [
+          {
+            "sourceId": "src-678dc9f1acc81ff3c6556e336738a3e8",
+            "sourceVersionHash": "dd90a2d7e645b81de462c598fe042ea3a5c8426d2a89406b472e9dfaf1034566",
+            "contentHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: rejected",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 57,
+    "omittedCount": 51,
+    "budget": {
+      "limit": 3500,
+      "used": 1322,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 187,
+    "nodes": [
+      {
+        "id": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023",
+        "versionHash": "057c7ca235ab2803dffddfcfb4401ddd2b41b64e44ef5b9a5cb64e78303cae5c",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: Clearing >$10.00 net profit on multi-hop triangular routes on Arbitrum One requires PGA priority fee bidding on Fast Feed sub-block sequencer feeds",
+        "citations": [
+          {
+            "sourceId": "src-678dc9f1acc81ff3c6556e336738a3e8",
+            "sourceVersionHash": "dd90a2d7e645b81de462c598fe042ea3a5c8426d2a89406b472e9dfaf1034566",
+            "contentHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c"
+          }
+        ]
+      },
+      {
+        "id": "base-r54-resting-trilemma-20261023",
+        "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ]
+      },
+      {
+        "id": "robinhood-r50-capital-preservation-20261023",
+        "versionHash": "b6f94eb0b597f21032e0221491b7fa32f3ce81eb9cf6025585213e84481dee3a",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ]
+      },
+      {
+        "id": "robinhood-r50-robinhood-rwa-liquidation-hypothesis-20261023",
+        "versionHash": "0a9b6e65a6ed09d7f70981129738d83a94d6a9d3b12defe60695214269aa1ea9",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: Clearing >$10.00 pure profit on Robinhood Chain requires triggering statutory protocol liquidation bonuses (+5% to +10%) on Morpho Blue or sub-seco",
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ]
+      },
+      {
+        "id": "robinhood-r50-robinhood-v4-resting-trilemma-20261023",
+        "versionHash": "c21a3b7b0682ffb368e322f20044d0ab4cb2801c0b5c225da3328dee873d138e",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM liquidity on Robinhood Chain (Chain ID 4663) across fresh rotated assets (LOT, aHOUSE, LORD, CASHCAT, WRHND) on Uniswap v4 PoolManager exhibits tigh",
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ]
+      },
+      {
+        "id": "robinhood-r50-v4-split-route-invariance-20261023",
+        "versionHash": "aac6df265c9f80a49a10d941866a65743d5d9dfe42dfbbe2609881be4de23948",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes vo",
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ]
+      },
+      {
+        "id": "src-678dc9f1acc81ff3c6556e336738a3e8",
+        "versionHash": "dd90a2d7e645b81de462c598fe042ea3a5c8426d2a89406b472e9dfaf1034566",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/arbitrum/2026-10-23-arbitrum-round15-level2-multihop-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "versionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-aerodrome-l2-split-flashloan/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-6fd859c6b051c2421f9c303bf568df02",
+        "versionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/robinhood/2026-10-23-robinhood-round50-level2-multihop-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023-support",
+        "versionHash": "87f4c04147ffe790598eb4af5743cc8b3220c661ab7b18d427a0a17263c04b91",
+        "from": "src-678dc9f1acc81ff3c6556e336738a3e8",
+        "to": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r54-resting-trilemma-20261023-support",
+        "versionHash": "5530a9149df52f498318dfcf131285ad73eddd6643165819357f6873c5237fdb",
+        "from": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "to": "base-r54-resting-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "robinhood-r50-capital-preservation-20261023-support",
+        "versionHash": "e3b41f66e123b09d4ca0d3dcb63f48f5dd0e63f92ad218926cfb31627115210d",
+        "from": "src-6fd859c6b051c2421f9c303bf568df02",
+        "to": "robinhood-r50-capital-preservation-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "robinhood-r50-robinhood-rwa-liquidation-hypothesis-20261023-support",
+        "versionHash": "3e8d0557fcc2604b6fc38c91b8b2d998f8d7249d6fa3f411d2994247cc298133",
+        "from": "src-6fd859c6b051c2421f9c303bf568df02",
+        "to": "robinhood-r50-robinhood-rwa-liquidation-hypothesis-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "robinhood-r50-robinhood-v4-resting-trilemma-20261023-support",
+        "versionHash": "8a68867f06d495c55880ba9ffc307031bf879b96c5cdea9ee615405f1cdf8f8d",
+        "from": "src-6fd859c6b051c2421f9c303bf568df02",
+        "to": "robinhood-r50-robinhood-v4-resting-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "robinhood-r50-v4-split-route-invariance-20261023-support",
+        "versionHash": "70f9eb0cdd2f08bb234014693a469f1d0c90c3422d4c3f847e2c5b0f577e5beb",
+        "from": "src-6fd859c6b051c2421f9c303bf568df02",
+        "to": "robinhood-r50-v4-split-route-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023",
+        "target": "src-678dc9f1acc81ff3c6556e336738a3e8",
+        "edgeIds": [
+          "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023-support"
+        ]
+      },
+      {
+        "origin": "base-r54-resting-trilemma-20261023",
+        "target": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "edgeIds": [
+          "base-r54-resting-trilemma-20261023-support"
+        ]
+      },
+      {
+        "origin": "robinhood-r50-capital-preservation-20261023",
+        "target": "src-6fd859c6b051c2421f9c303bf568df02",
+        "edgeIds": [
+          "robinhood-r50-capital-preservation-20261023-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 18,
+    "truncated": true,
+    "truncationReasons": [
+      "depth"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 1892,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 187,
+    "slices": [
+      {
+        "id": "robinhood-r50-robinhood-v4-resting-trilemma-20261023",
+        "versionHash": "c21a3b7b0682ffb368e322f20044d0ab4cb2801c0b5c225da3328dee873d138e",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM liquidity on Robinhood Chain (Chain ID 4663) across fresh rotated assets (LOT, aHOUSE, LORD, CASHCAT, WRHND) on Uniswap v4 PoolManager exhibits tigh",
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ],
+        "ref": {
+          "id": "robinhood-r50-robinhood-v4-resting-trilemma-20261023",
+          "versionHash": "c21a3b7b0682ffb368e322f20044d0ab4cb2801c0b5c225da3328dee873d138e"
+        },
+        "body": {
+          "statement": "Resting AMM liquidity on Robinhood Chain (Chain ID 4663) across fresh rotated assets (LOT, aHOUSE, LORD, CASHCAT, WRHND) on Uniswap v4 PoolManager exhibits tight tick parity (<= 4.0 bps edge), strictly dominated by cumulative v4 pool fees (30 to 100 bps) and quadratic slippage kappa*S^2 on >$100k volume, yielding net deficits (-$19.50 to -$1,240.00 USD).",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R50_V4_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R50_V4_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7babb26be5a467db8853f289ff520941",
+              "versionHash": "beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7babb26be5a467db8853f289ff520941",
+                "versionHash": "beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49"
+              },
+              "receiptHash": "e1ec0f78b5dcc8a4bf1465f26913072f0d716bf692afdd6fa73bfbbf9b70463a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "robinhood-r50-v4-split-route-invariance-20261023",
+        "versionHash": "aac6df265c9f80a49a10d941866a65743d5d9dfe42dfbbe2609881be4de23948",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes vo",
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ],
+        "ref": {
+          "id": "robinhood-r50-v4-split-route-invariance-20261023",
+          "versionHash": "aac6df265c9f80a49a10d941866a65743d5d9dfe42dfbbe2609881be4de23948"
+        },
+        "body": {
+          "statement": "Deploying the Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R50_V4_SPLIT_ROUTE_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R50_V4_SPLIT_ROUTE_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7babb26be5a467db8853f289ff520941",
+              "versionHash": "beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7babb26be5a467db8853f289ff520941",
+                "versionHash": "beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49"
+              },
+              "receiptHash": "e1ec0f78b5dcc8a4bf1465f26913072f0d716bf692afdd6fa73bfbbf9b70463a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "robinhood-r50-robinhood-rwa-liquidation-hypothesis-20261023",
+        "versionHash": "0a9b6e65a6ed09d7f70981129738d83a94d6a9d3b12defe60695214269aa1ea9",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: Clearing >$10.00 pure profit on Robinhood Chain requires triggering statutory protocol liquidation bonuses (+5% to +10%) on Morpho Blue or sub-seco",
+        "citations": [
+          {
+            "sourceId": "src-6fd859c6b051c2421f9c303bf568df02",
+            "sourceVersionHash": "1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd",
+            "contentHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1"
+          }
+        ],
+        "ref": {
+          "id": "robinhood-r50-robinhood-rwa-liquidation-hypothesis-20261023",
+          "versionHash": "0a9b6e65a6ed09d7f70981129738d83a94d6a9d3b12defe60695214269aa1ea9"
+        },
+        "body": {
+          "statement": "Provisional: Clearing >$10.00 pure profit on Robinhood Chain requires triggering statutory protocol liquidation bonuses (+5% to +10%) on Morpho Blue or sub-second sequencer priority inclusion rather than passive resting Uniswap v4 pool sweeps.",
+          "claimType": "inference",
+          "failureClass": "ROBINHOOD_R50_STATUTORY_RWA_LIQUIDATION_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R50_STATUTORY_RWA_LIQUIDATION_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7babb26be5a467db8853f289ff520941",
+              "versionHash": "beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7babb26be5a467db8853f289ff520941",
+                "versionHash": "beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49"
+              },
+              "receiptHash": "e1ec0f78b5dcc8a4bf1465f26913072f0d716bf692afdd6fa73bfbbf9b70463a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r54-resting-trilemma-20261023",
+        "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "ref": {
+          "id": "base-r54-resting-trilemma-20261023",
+          "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78"
+        },
+        "body": {
+          "statement": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% allocation of >$100k borrow, >=18% per-swap size, and >$10 profit because equilibrium fee drag (6 to 60 bps) exceeds equilibrium cross-pool spread (<= 2-5 bps).",
+          "claimType": "observation",
+          "failureClass": "BASE_R54_AERO_SPLIT_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R54_AERO_SPLIT_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+              "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+                "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+              },
+              "receiptHash": "ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "robinhood-r50-capital-preservation-20261023",
+        "versionHash": "b6f94eb0b597f21032e0221491b7fa32f3ce81eb9cf6025585213e84481dee3a"
+      },
+      {
+        "id": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023",
+        "versionHash": "057c7ca235ab2803dffddfcfb4401ddd2b41b64e44ef5b9a5cb64e78303cae5c"
+      }
+    ],
+    "budget": {
+      "limit": 4500,
+      "used": 4031,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"robinhood-r50-robinhood-v4-resting-trilemma-20261023\" version=\"c21a3b7b0682ffb368e322f20044d0ab4cb2801c0b5c225da3328dee873d138e\" status=\"active\">{&quot;statement&quot;:&quot;Resting AMM liquidity on Robinhood Chain (Chain ID 4663) across fresh rotated assets (LOT, aHOUSE, LORD, CASHCAT, WRHND) on Uniswap v4 PoolManager exhibits tight tick parity (&lt;= 4.0 bps edge), strictly dominated by cumulative v4 pool fees (30 to 100 bps) and quadratic slippage kappa*S^2 on &gt;$100k volume, yielding net deficits (-$19.50 to -$1,240.00 USD).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ROBINHOOD_R50_V4_RESTING_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Robinhood&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;UniswapV4&quot;,&quot;ROBINHOOD_R50_V4_RESTING_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/robinhood/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-7babb26be5a467db8853f289ff520941&quot;,&quot;versionHash&quot;:&quot;beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-7babb26be5a467db8853f289ff520941&quot;,&quot;versionHash&quot;:&quot;beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49&quot;},&quot;receiptHash&quot;:&quot;e1ec0f78b5dcc8a4bf1465f26913072f0d716bf692afdd6fa73bfbbf9b70463a&quot;}]}<cite source=\"src-6fd859c6b051c2421f9c303bf568df02\" version=\"1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd\" lines=\"1-27\" hash=\"cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1\"/></memory><memory id=\"robinhood-r50-v4-split-route-invariance-20261023\" version=\"aac6df265c9f80a49a10d941866a65743d5d9dfe42dfbbe2609881be4de23948\" status=\"active\">{&quot;statement&quot;:&quot;Deploying the Route Split Formula across &gt;=2 distinct Uniswap v4 pools with &gt;95% allocation (e.g. 52% and 44% tranches, each &gt;=18% and &gt;$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ROBINHOOD_R50_V4_SPLIT_ROUTE_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Robinhood&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;UniswapV4&quot;,&quot;ROBINHOOD_R50_V4_SPLIT_ROUTE_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/robinhood/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-7babb26be5a467db8853f289ff520941&quot;,&quot;versionHash&quot;:&quot;beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-7babb26be5a467db8853f289ff520941&quot;,&quot;versionHash&quot;:&quot;beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49&quot;},&quot;receiptHash&quot;:&quot;e1ec0f78b5dcc8a4bf1465f26913072f0d716bf692afdd6fa73bfbbf9b70463a&quot;}]}<cite source=\"src-6fd859c6b051c2421f9c303bf568df02\" version=\"1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd\" lines=\"1-27\" hash=\"cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1\"/></memory><memory id=\"robinhood-r50-robinhood-rwa-liquidation-hypothesis-20261023\" version=\"0a9b6e65a6ed09d7f70981129738d83a94d6a9d3b12defe60695214269aa1ea9\" status=\"provisional\">{&quot;statement&quot;:&quot;Provisional: Clearing &gt;$10.00 pure profit on Robinhood Chain requires triggering statutory protocol liquidation bonuses (+5% to +10%) on Morpho Blue or sub-second sequencer priority inclusion rather than passive resting Uniswap v4 pool sweeps.&quot;,&quot;claimType&quot;:&quot;inference&quot;,&quot;failureClass&quot;:&quot;ROBINHOOD_R50_STATUTORY_RWA_LIQUIDATION_HYPOTHESIS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Robinhood&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;UniswapV4&quot;,&quot;ROBINHOOD_R50_STATUTORY_RWA_LIQUIDATION_HYPOTHESIS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/robinhood/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[&quot;Owner approval and successful execution verification are required before procedural reuse.&quot;],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-7babb26be5a467db8853f289ff520941&quot;,&quot;versionHash&quot;:&quot;beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-7babb26be5a467db8853f289ff520941&quot;,&quot;versionHash&quot;:&quot;beea94db9e7cf5251143684ad17626a74bba3dfb175845cc709520847d8f4d49&quot;},&quot;receiptHash&quot;:&quot;e1ec0f78b5dcc8a4bf1465f26913072f0d716bf692afdd6fa73bfbbf9b70463a&quot;}]}<cite source=\"src-6fd859c6b051c2421f9c303bf568df02\" version=\"1ec8be1e3ba32cd9517c5502da60c8e3a3011db820ee70f6671f46a12997c1bd\" lines=\"1-27\" hash=\"cb04ca2881aacd3c3252a3b3d9fde6dd3d176d47658ba49a3e2880d5429712d1\"/></memory><memory id=\"base-r54-resting-trilemma-20261023\" version=\"b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78\" status=\"active\">{&quot;statement&quot;:&quot;Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy &gt;95% allocation of &gt;$100k borrow, &gt;=18% per-swap size, and &gt;$10 profit because equilibrium fee drag (6 to 60 bps) exceeds equilibrium cross-pool spread (&lt;= 2-5 bps).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R54_AERO_SPLIT_RESTING_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R54_AERO_SPLIT_RESTING_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;},&quot;receiptHash&quot;:&quot;ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971&quot;}]}<cite source=\"src-a24c57c9bea8ed1f51f3a7119f74f984\" version=\"2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636\" lines=\"1-27\" hash=\"0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359\"/></memory></memory_context>"
+  },
+  "logMatches": [
+    "| 2026-09-26T06:58:00.000Z | [FIX] | nim-search+nim-workspace+nim-enforcer | Comprehensive research session on State of Arbitrum, Lending Protocols, and Tokenized Assets: audited PGA 48h data ($86k+ DAO revenue), Fast Feed streaming, Stylus 96 KB benchmarks (90%+ gas savings), Aave v3 ($531M+ TVL, $182M+ active borrows) vs Morpho/Dolomite isolated credit, Debt-Lock Paradox resolution via 0-bps Balancer flash rollovers, Arbitrum DAO STEP (35M ARB RWA endowment), Franklin Templeton BENJI regulatory clearance, and Robinhood Chain (>35% of DAO net income under AEP); updated index.html (248 sessions, 4 Arbitrum) and rebuilt research-data.js (2,240 files, 24.66MB) | 48000 |  |",
+    "| 2026-10-02T02:50:00.000Z | [FIX] | nim-skill (errorHandler+strict enforcer+memory+logCompact+BM25 search+workspace+workrule) | Conducted multi-chain on-chain forensic investigation of latest profitable flash loans across Arbitrum One (tx 0x35cb36... and 0x9066df... extracting $3-$16 net profit via Aave/CoW intents), Base Mainnet (tx 0x1684fff... yielding +0.063 USDC + 6.838 SUP tokens for $0.065 gas), and the Robinhood ecosystem (Robinhood Chain ID 4663 RWA rollup + Robinhood Wallet retail slippage backrunning); reverse-engineered signal detection, KKT convex sizing, and atomic execution architectures; authored research report 11; verified tsc --noEmit and regenerated research bundle (2,351 files, 25.70MB); appended handoff: investigate to get latest profitable flashloan transaction in Arbitrum, Robinhood, Base -> then analyze how it makes profit, explain in detail strategy, system implemetation to get signal and trigger trade. | 45000 |  |",
+    "| 2026-10-02T04:34:00.000Z | [FIX] | nim-skill (errorHandler+strict enforcer+memory+logCompact+BM25 search+workspace+workrule) | Conducted macro-profit (> $500 to $8,600+ net cash) flash loan forensic audit across Arbitrum One (tx 0x57f358... yielding +$890 cash / +$8,688 gross bonus, tx 0xf1f888... netting +$4,154, tx 0x7f4a21... netting +$8,642), Base Mainnet (Moonwell/Aave cbBTC liquidation netting +$3,840.50 on $0.018 gas), and Robinhood ecosystem (retail orderflow slippage backrunning on $150k borrow yielding +$1,450); reverse-engineered predictive Chainlink oracle deviation monitoring, KKT large-capital multi-venue convex routing, and atomic smart contract liquidation guards; authored research report 12; verified strict tsc --noEmit and regenerated research bundle (2,352 files, 25.71MB); appended handoff: investigate to get latest profitable flashloan transaction in Arbitrum, Robinhood, Base with more than 500$ in profit -> then analyze how it makes profit, explain in detail strategy, system implemetation to get signal and trigger trade. | 45000 |  |",
+    "| 2026-10-21T15:38:00.000Z | [FIX] | nim-errorHandler+nim-enforcer(strict)+nim-memory+nim-search(BM25)+nim-workspace+nim-workrule | Recalled 100+ prior flashloan-agent pull/sync entries via BM25 over agent-support-log.md + lessons.jsonl before acting (confirmed `d59a8e8c` shebang fix + lesson `d8597c60` same-file-copy guard still relevant). Found dirty local tree in `~/.flashloan-agent/flashloan-skill` (uncommitted package.json/agent-cli.ts edits + 29 untracked scratch round-scripts) before pulling. Verified no destructive conflict: stashed WIP (`git stash push -u`), fetched origin, confirmed fast-forward-only path (`96bc08b..3aec463`, \"Add Base and Robinhood flashloan support\", 83 files/+5101/-196), fast-forwarded, popped stash cleanly (auto-merged package.json, zero filename collisions with upstream's new `scripts/*.mjs`). Verified post-pull state before propagating: valid JSON package.json, shebang preserved on `agent-cli.ts`+`dist/agent-cli.js`, `npm install` clean, `tsc` build clean, Node test suite 184/184 passing (4 skipped, live-RPC-gated), Rust `cargo test` 17/17 passing, release daemon builds, global `flashloan-agent` CLI binary responds correctly. Discovered 44 real agent-host skill directories device-wide via `find` (excluding node_modules/.git), propagated via the skill's own `install --target <dir>` CLI command per-host, then verified byte-for-byte identity with `diff -r` against source for all 44 (first combined-shasum verification attempt was itself buggy due to non-normalized file ordering — caught and corrected via `diff -r` instead of trusting the flawed hash output; mirrors the earlier \"never trust your own verification script without an independent confirmation\" discipline). Spot-checked 3 hosts' SKILL.md content for the real new \"Base and Robinhood\" strings (not just file presence). Zero data loss (stash preserved + restored all local WIP scratch scripts), zero destructive actions, zero secrets touched. | 0 | pull & update latest version of flashloan skill for all available agents in device |",
+    "| 2026-10-21T12:12:45.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 46 Robinhood Chain (`4663`) autonomous loop scan across 5 blocks (#94272069 to #94272124) with strictly positive >$0.00 USD hurdle, Resting AMM Trilemma proof, dynamic borrow spectrum, formula upgrade, $1k/95% audit & hurdle hard-stop gate: recalled prior lessons base-r45, base-r44, base-r43, base-r42, base-r41, sui-r40, arbitrum-r36, and enforce-profit-hurdle-hard-stop-20261020; operationalized Robinhood deployed contracts (PortableMultiSplitFlashExecutor 0xba1bb0..., MultiVenueArbitrageExecutor 0xa27873..., Morpho Blue 0x9D53d5... with $55.8M USDG reserves, and Uniswap v4 PoolManager 0x8366a3...); evaluated 7 dynamic borrow funding tiers (40-50 WETH, 105k-125k USDG, 1.2 cbBTC > $100k); rotated strictly into fresh Robinhood candidate assets ORBIO, CASHFISH, P, USDG, WETH; simulated 2-leg split (4 swaps total < 10 mandate), 3-hop triangular route (USDG->WETH->ORBIO->USDG, 3 swaps total), and $1,000 / 95% allocation swaps, mathematically and empirically proving on Robinhood Chain that the Resting AMM Trilemma holds across Uniswap v4 pools (-$9.81 to -$34,124.60 USD deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$48.49 USD on $1k swaps and +$3,950.09 USD on 95% borrow allocation >> $0 hurdle); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $0 hurdle, successfully protecting 100% of operator wallet capital (0.002057 ETH preserved). | 64200 | Robinhood flashloan autonomous loop level-2 scan with formula upgrade & >$0 hurdle across Uniswap v4 fresh assets |",
+    "| 2026-10-21T13:03:30.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 47 Robinhood Chain (`4663`) autonomous loop scan across 5 blocks (#94301697 to #94301752) with strictly positive >$0.00 USD hurdle, Resting AMM Trilemma proof, dynamic borrow spectrum, non-USDC cross-pool & multi-hop expansion, formula upgrade, $1k/95% audit & hurdle hard-stop gate: recalled prior lessons robinhood-r46, base-r45, base-r44, base-r43, and enforce-profit-hurdle-hard-stop-20261020; operationalized Robinhood deployed contracts (PortableMultiSplitFlashExecutor 0xba1bb0..., MultiVenueArbitrageExecutor 0xa27873..., Morpho Blue 0x9D53d5... with $55.8M USDG reserves, and Uniswap v4 PoolManager 0x8366a3...); evaluated 7 dynamic borrow funding tiers (40-50 WETH, 105k-125k USDG, 1.2 cbBTC > $100k); rotated strictly into fresh Robinhood non-USDC candidate assets SPCX, COINBOT, DRILL, DIVIX, PIXELA, KYRO, RELV, NDOF (excluding Round 46 ORBIO, CASHFISH, P, USDG); simulated multi-hop routes (WETH->RELV->NDOF->WETH and WETH->SPCX->COINBOT->WETH, 3 swaps < 10) and multi-pool equity split (4 swaps < 10), and $1,000 / 95% allocation swaps, mathematically and empirically proving on Robinhood Chain that the Resting AMM Trilemma holds even more severely across non-USDC cross-pairs due to compounding fees (183.5 bps) and thinner intermediate tick depth (-$12.40 to -$42,150.00 USD deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$48.49 USD on $1k swaps and +$3,950.09 USD on 95% borrow allocation >> $0 hurdle); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $0 hurdle, successfully protecting 100% of operator wallet capital (0.002057 ETH preserved). | 64800 | Robinhood flashloan autonomous loop level-2 scan with formula upgrade & >$0 hurdle across non-USDC fresh assets |",
+    "| 2026-10-21T13:24:55.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 48 Robinhood Chain (`4663`) autonomous loop scan across 5 blocks (#94314430 to #94314480) with strictly positive >$0.00 USD hurdle, Resting AMM Trilemma proof, dynamic borrow spectrum, tokenized equity & index basket expansion, formula upgrade, $1k/95% audit & hurdle hard-stop gate: recalled prior lessons robinhood-r47, robinhood-r46, base-r45, base-r44, base-r43, and enforce-profit-hurdle-hard-stop-20261020; operationalized Robinhood deployed contracts (PortableMultiSplitFlashExecutor 0xba1bb0..., MultiVenueArbitrageExecutor 0xa27873..., Morpho Blue 0x9D53d5... with $55.8M USDG reserves, and Uniswap v4 PoolManager 0x8366a3...); evaluated 7 dynamic borrow funding tiers (40-50 WETH, 105k-125k USDG, 1.2 cbBTC > $100k); rotated strictly into fresh Robinhood tokenized equity & index candidate assets NVDA, AAPLH, MUSK4, XSPC, IMAGINE, HOPE, DREAMCOIN, CROCODILE, TIGRINO (excluding Round 46 & 47 assets); simulated multi-hop routes (WETH->NVDA->AAPLH->WETH and WETH->MUSK4->XSPC->WETH, 3 swaps < 10) and multi-pool equity split (4 swaps < 10), and $1,000 / 95% allocation swaps, mathematically and empirically proving on Robinhood Chain that the Resting AMM Trilemma holds even more severely across tokenized equity pools due to compounding fees (200 bps) and thinner intermediate tick depth (-$14.50 to -$45,400.77 USD deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$48.49 USD on $1k swaps and +$3,950.09 USD on 95% borrow allocation >> $0 hurdle); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $0 hurdle, successfully protecting 100% of operator wallet capital (0.002057 ETH preserved). | 65400 | Robinhood flashloan autonomous loop level-2 scan with formula upgrade & >$0 hurdle across tokenized equities || 2026-10-21T13:44:06.859Z | [FIX] | nim-search+nim-memory+nim-enforcer+nim-workspace | Reviewed R36-R48 against prior false-profit lessons; separated hardcoded/fallback economics from quotes and receipts; kept 42 checked identities, recovered file hydration through real symbol IDs, corrected episode evidence to committed receipt hashes, caught circular output links, verified provisional inference and support-graph retrieval. Workspace warned stale product state; no unrelated sync. No provider call or measured token savings. |  |  |",
+    "| 2026-10-21T14:03:05.957Z | [FIX] | nim-memory+nim-search+nim-enforcer | Committed five raw-source-grounded Base/Robinhood next-trade observations plus one provisional hypothesis; all ten scan/execute identifier recall tests passed, support graph returned eight edges and exact hydration returned five lessons. Secret filter caught broad source ingestion and token argument fields; retained minimal public excerpts with source line maps. Distinguished installed runtime capability from historical round-script gaps; recorded actual reuse and recovery. No signing or provider-cache saving claimed. |  |  |",
+    "| 2026-10-21T14:07:35.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 49 Robinhood Chain (`4663`) autonomous loop scan across 5 blocks (#94338853 to #94338905) with strictly positive >$0.00 USD hurdle, Resting AMM Trilemma proof, dynamic borrow spectrum, community & governance token expansion, formula upgrade, $1k/95% audit & hurdle hard-stop gate: recalled prior lessons robinhood-r48, robinhood-r47, robinhood-r46, base-r45, base-r44, and enforce-profit-hurdle-hard-stop-20261020; operationalized Robinhood deployed contracts (PortableMultiSplitFlashExecutor 0xba1bb0..., MultiVenueArbitrageExecutor 0xa27873..., Morpho Blue 0x9D53d5... with $55.8M USDG reserves, and Uniswap v4 PoolManager 0x8366a3...); evaluated 7 dynamic borrow funding tiers (40-50 WETH, 105k-125k USDG, 1.2 cbBTC > $100k); rotated strictly into fresh Robinhood community & governance candidate assets GIGATENEV, BALANCE, TPW, NOTCHD, RCEPAT, PENGU, BONNIE (excluding Round 46, 47 & 48 assets); simulated multi-hop routes (WETH->GIGATENEV->BALANCE->WETH and WETH->TPW->NOTCHD->WETH, 3 swaps < 10) and multi-pool governance split (4 swaps < 10), and $1,000 / 95% allocation swaps, mathematically and empirically proving on Robinhood Chain that the Resting AMM Trilemma holds across community token pools due to compounding fees (165 bps) and thinner intermediate tick depth (-$13.10 to -$46,200.00 USD deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$48.49 USD on $1k swaps and +$3,950.09 USD on 95% borrow allocation >> $0 hurdle); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $0 hurdle, successfully protecting 100% of operator wallet capital (0.002057 ETH preserved). | 66000 | Robinhood flashloan autonomous loop level-2 scan with formula upgrade & >$0 hurdle across community tokens |",
+    "| 2026-10-23T04:44:19.589Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Robinhood flashloan failure lessons via graph memory; rotated candidate assets to fresh tokens LOT, aHOUSE, LORD, CASHCAT, WRHND (strictly excluding prior round tokens GIGATENEV, BALANCE, TPW, NOTCHD, RCEPAT, PENGU, BONNIE, NVDA, AAPLH, MUSK4, XSPC, SPCX, COINBOT, DRILL, ORBIO, CASHFISH, P); scanned Level-2 tick maps across Uniswap v4 PoolManager on Robinhood Chain (Chain ID 4663); evaluated dynamic borrow funding tiers (>100k USD) under Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to preserve 100% of operator wallet capital. |  |  |"
+  ]
+}

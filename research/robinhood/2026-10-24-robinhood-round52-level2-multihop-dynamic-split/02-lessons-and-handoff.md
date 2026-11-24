@@ -1,0 +1,26 @@
+# Robinhood Round 52: Cited Lessons and Changed-State Handoff
+
+The requested profit floor was strictly greater than ten dollars after all costs. Candidate assets rotated to fresh tokens (`STACK`, `ROO`, `PONS`, `KITSU`, `TYGR`), with all 37 prior round tokens (`Adam`, `Macca`, `CANNACAT`, `IGNITION`, `FITGIRL`, `LOT`, `aHOUSE`, `LORD`, `CASHCAT`, `WRHND`, `GIGATENEV`, `BALANCE`, `TPW`, `NOTCHD`, `RCEPAT`, `PENGU`, `BONNIE`, `NVDA`, `AAPLH`, `MUSK4`, `XSPC`, `IMAGINE`, `HOPE`, `DREAMCOIN`, `CROCODILE`, `TIGRINO`, `SPCX`, `COINBOT`, `DRILL`, `DIVIX`, `PIXELA`, `KYRO`, `RELV`, `NDOF`, `ORBIO`, `CASHFISH`, `P`) excluded. Dynamic borrow tiers exceeded $100k USD. No unprofitable on-chain transaction was broadcast to the network.
+
+## Source-Grounded Observations
+
+1. **Morpho Blue Flashloan Facility & Executor Invariance**: The flash loan facility on Robinhood Chain mainnet was verified via Morpho Blue (`0x9D53d5E3bd5E8d4Cbfa6DB1ca238AEA02E651010`) providing 0 bps flash loans, with live inventory exceeding $53.9M USDG and 26.60 WETH at Block `#96130253`. The production executor `PortableMultiSplitFlashExecutor` at `0xba1bb00447cd75b941b14aecd09e37f9ab461e38` is verified with operator `0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a` as owner and treasury.
+2. **Resting AMM Trilemma on Fresh Robinhood Multi-Hop Cross-Pairs**: Resting AMM liquidity on Robinhood Chain (Chain ID `4663`) across fresh rotated assets (`STACK`, `ROO`, `PONS`, `KITSU`, `TYGR`) on Uniswap v4 PoolManager exhibits tight tick parity ($\le 4.1\text{ bps}$ edge), strictly dominated by compound 3-hop pool fees ($105\text{ to }135\text{ bps}$) and quadratic slippage $\kappa S^2$ on $> \$100\text{k}$ volume, yielding net deficits ($-17.80\text{ to }-1,150.00\text{ USD}$).
+3. **V4 Split Route Invariance Across Topologies**: Deploying the Convex Route Split Formula across $\ge 2$ distinct Uniswap v4 pools with $> 95\%$ allocation ($96.00\%$ total allocation, $52.00\%$ and $44.00\%$ tranches, each $\ge 18\%$ and each swap $>\$46,000\text{ USD} \gg \$100\text{ USD}$) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.
+4. **Preflight Shield Capital Preservation**: Strict enforcement of the on-chain `InsufficientProfit` revert guard and $> \$10.00$ net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital ($0.002057\text{ ETH}, 0.000000\text{ USDG}$).
+
+## Provisional Reusable Learning
+
+Provisional: In the absence of live undercollateralized accounts, statutory liquidation bonuses (+500 bps) serve as an analytical target threshold proving the minimum required exogenous dislocation needed to overcome Uniswap v4 fee hurdles. This hypothesis has not demonstrated improved realized returns in live trading. It remains provisional in graph memory and is not an approved procedure or rule.
+
+## Interventions and Verification
+
+The local scanner and memory runner were executed for Round 52 to inspect the newly rotated fresh token universe, multi-hop triangular routes, and dynamic funding tiers (> $100k USD). Memory recall retrieved historical failure lessons and hydrated records from `.nim-memory` and `.nim/lessons.jsonl`. Strict harness verification passed across all checks, including Level-2 on-chain pool depth ingestion, asset rotation, multi-hop route simulation, split ratio compliance, and capital preservation.
+
+## Changed-State Handoff
+
+Added a new Robinhood research session under `research/robinhood/2026-10-24-robinhood-round52-level2-multihop-dynamic-split/` with complete evidence JSON artifacts (`scan-results.json`, `delivery-verification.json`, `pool-reserves-and-depth.json`, `identity-and-funding.json`, `independent-split-quotes.json`, `independent-route-quotes.json`). Pinned block evidence was preserved. No on-chain state or production execution rules were altered.
+
+## Locked Sentence
+
+Keep source-grounded observations active, retain strategy hypotheses as provisional, and distinguish tick coverage, conditional quotes, execution admission and realized trade profit.

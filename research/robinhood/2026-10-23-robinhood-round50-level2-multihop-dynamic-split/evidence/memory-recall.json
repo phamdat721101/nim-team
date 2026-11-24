@@ -1,0 +1,736 @@
+{
+  "request": {
+    "intent": "Recall Robinhood flashloan failure, Uniswap v4 resting AMM trilemma, and fee drag lessons before executing Round 50 scan",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Robinhood",
+      "flashloan",
+      "MorphoBlue",
+      "UniswapV4",
+      "PoolManager",
+      "MultiSplit",
+      "ROBINHOOD_R49_COMMUNITY_GOVERNANCE_TRILEMMA",
+      "ROBINHOOD_R48_EQUITIES_INDEX_TRILEMMA",
+      "ROBINHOOD_R47_NONUSDC_MULTIHOP_TRILEMMA"
+    ],
+    "paths": [
+      "openx-flashloan/**",
+      "research/robinhood/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 183,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 183,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r54-resting-trilemma-20261023",
+          "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78"
+        },
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "score": 18.01096509037795,
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r16-fresh-token-trilemma-20261023",
+          "versionHash": "b15144c46d69e122f5642d94b0f9aec778a6423c9eb5e718293f5be0f61e2999"
+        },
+        "summary": "Resting AMM pools across Sui on fresh rotated assets (IKA, MIU, FDUSD, LOFI) exhibit compressed spread alpha (<= 4.2 bps), strictly dominated by cumulative DEX ",
+        "score": 12.320091337363085,
+        "citations": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r15-fresh-token-trilemma-20261023",
+          "versionHash": "fecd9461c34a70dc8c9b116367b9a9c8b690e3635d5d48348f1fddedd21228aa"
+        },
+        "summary": "Resting AMM pools across Sui on fresh rotated assets (FUD, BLUB, WBTC, JACKSON) exhibit compressed spread alpha (<= 4.5 bps), strictly dominated by cumulative D",
+        "score": 12.253283824566491,
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023",
+          "versionHash": "057c7ca235ab2803dffddfcfb4401ddd2b41b64e44ef5b9a5cb64e78303cae5c"
+        },
+        "summary": "Provisional: Clearing >$10.00 net profit on multi-hop triangular routes on Arbitrum One requires PGA priority fee bidding on Fast Feed sub-block sequencer feeds",
+        "score": 11.613861726336209,
+        "citations": [
+          {
+            "sourceId": "src-678dc9f1acc81ff3c6556e336738a3e8",
+            "sourceVersionHash": "dd90a2d7e645b81de462c598fe042ea3a5c8426d2a89406b472e9dfaf1034566",
+            "contentHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: rejected",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r55-split-allocation-invariance-20261023",
+          "versionHash": "9f5988a8746c890b15845fc47c324aedc2e2c99e8d16e24d830d3ff84d726dc2"
+        },
+        "summary": "While the Convex Route Split Formula successfully optimizes marginal returns across two independent pools (52% on Aerodrome, 44% on Uniswap v3), it cannot overc",
+        "score": 11.582916471199914,
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r55-non-usdc-trilemma-20261023",
+          "versionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4"
+        },
+        "summary": "Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on >$18k swap",
+        "score": 10.472637523124645,
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 53,
+    "omittedCount": 47,
+    "budget": {
+      "limit": 3500,
+      "used": 1292,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 183,
+    "nodes": [
+      {
+        "id": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023",
+        "versionHash": "057c7ca235ab2803dffddfcfb4401ddd2b41b64e44ef5b9a5cb64e78303cae5c",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: Clearing >$10.00 net profit on multi-hop triangular routes on Arbitrum One requires PGA priority fee bidding on Fast Feed sub-block sequencer feeds",
+        "citations": [
+          {
+            "sourceId": "src-678dc9f1acc81ff3c6556e336738a3e8",
+            "sourceVersionHash": "dd90a2d7e645b81de462c598fe042ea3a5c8426d2a89406b472e9dfaf1034566",
+            "contentHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c"
+          }
+        ]
+      },
+      {
+        "id": "base-r54-resting-trilemma-20261023",
+        "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ]
+      },
+      {
+        "id": "base-r55-non-usdc-trilemma-20261023",
+        "versionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on >$18k swap",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ]
+      },
+      {
+        "id": "base-r55-split-allocation-invariance-20261023",
+        "versionHash": "9f5988a8746c890b15845fc47c324aedc2e2c99e8d16e24d830d3ff84d726dc2",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "While the Convex Route Split Formula successfully optimizes marginal returns across two independent pools (52% on Aerodrome, 44% on Uniswap v3), it cannot overc",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ]
+      },
+      {
+        "id": "sui-r15-fresh-token-trilemma-20261023",
+        "versionHash": "fecd9461c34a70dc8c9b116367b9a9c8b690e3635d5d48348f1fddedd21228aa",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM pools across Sui on fresh rotated assets (FUD, BLUB, WBTC, JACKSON) exhibit compressed spread alpha (<= 4.5 bps), strictly dominated by cumulative D",
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ]
+      },
+      {
+        "id": "sui-r16-fresh-token-trilemma-20261023",
+        "versionHash": "b15144c46d69e122f5642d94b0f9aec778a6423c9eb5e718293f5be0f61e2999",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM pools across Sui on fresh rotated assets (IKA, MIU, FDUSD, LOFI) exhibit compressed spread alpha (<= 4.2 bps), strictly dominated by cumulative DEX ",
+        "citations": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ]
+      },
+      {
+        "id": "src-678dc9f1acc81ff3c6556e336738a3e8",
+        "versionHash": "dd90a2d7e645b81de462c598fe042ea3a5c8426d2a89406b472e9dfaf1034566",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/arbitrum/2026-10-23-arbitrum-round15-level2-multihop-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "versionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-aerodrome-l2-split-flashloan/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "versionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-r55-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-0f1589c2a590566967867d219be281af",
+        "versionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/sui/2026-10-23-sui-r15-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+        "versionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/sui/2026-10-23-sui-r16-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023-support",
+        "versionHash": "87f4c04147ffe790598eb4af5743cc8b3220c661ab7b18d427a0a17263c04b91",
+        "from": "src-678dc9f1acc81ff3c6556e336738a3e8",
+        "to": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r54-resting-trilemma-20261023-support",
+        "versionHash": "5530a9149df52f498318dfcf131285ad73eddd6643165819357f6873c5237fdb",
+        "from": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "to": "base-r54-resting-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r55-non-usdc-trilemma-20261023-support",
+        "versionHash": "eef8a5e3c36d74c7f75e2abf2f4795b2dd2a0a6114eeb5f60d4776cf2c1c2aba",
+        "from": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "to": "base-r55-non-usdc-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r55-split-allocation-invariance-20261023-support",
+        "versionHash": "b4a2f0992397eba9fcfe10281cb356db522b3ea202b7a6515da2f94a56687112",
+        "from": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "to": "base-r55-split-allocation-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r15-fresh-token-trilemma-20261023-support",
+        "versionHash": "db37346ba4fdda05d500fad9f1501900648394cb718b7c31c811e991608203a0",
+        "from": "src-0f1589c2a590566967867d219be281af",
+        "to": "sui-r15-fresh-token-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r16-fresh-token-trilemma-20261023-support",
+        "versionHash": "8dda1f5104b324ed020804738165d36fff38528fa5925c6c4b0f90e840da3621",
+        "from": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+        "to": "sui-r16-fresh-token-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023",
+        "target": "src-678dc9f1acc81ff3c6556e336738a3e8",
+        "edgeIds": [
+          "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023-support"
+        ]
+      },
+      {
+        "origin": "base-r54-resting-trilemma-20261023",
+        "target": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "edgeIds": [
+          "base-r54-resting-trilemma-20261023-support"
+        ]
+      },
+      {
+        "origin": "base-r55-non-usdc-trilemma-20261023",
+        "target": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "edgeIds": [
+          "base-r55-non-usdc-trilemma-20261023-support"
+        ]
+      },
+      {
+        "origin": "sui-r15-fresh-token-trilemma-20261023",
+        "target": "src-0f1589c2a590566967867d219be281af",
+        "edgeIds": [
+          "sui-r15-fresh-token-trilemma-20261023-support"
+        ]
+      },
+      {
+        "origin": "sui-r16-fresh-token-trilemma-20261023",
+        "target": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+        "edgeIds": [
+          "sui-r16-fresh-token-trilemma-20261023-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 25,
+    "truncated": true,
+    "truncationReasons": [
+      "depth",
+      "edges"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 2096,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 183,
+    "slices": [
+      {
+        "id": "base-r54-resting-trilemma-20261023",
+        "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "ref": {
+          "id": "base-r54-resting-trilemma-20261023",
+          "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78"
+        },
+        "body": {
+          "statement": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% allocation of >$100k borrow, >=18% per-swap size, and >$10 profit because equilibrium fee drag (6 to 60 bps) exceeds equilibrium cross-pool spread (<= 2-5 bps).",
+          "claimType": "observation",
+          "failureClass": "BASE_R54_AERO_SPLIT_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R54_AERO_SPLIT_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+              "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+                "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+              },
+              "receiptHash": "ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sui-r16-fresh-token-trilemma-20261023",
+        "versionHash": "b15144c46d69e122f5642d94b0f9aec778a6423c9eb5e718293f5be0f61e2999",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM pools across Sui on fresh rotated assets (IKA, MIU, FDUSD, LOFI) exhibit compressed spread alpha (<= 4.2 bps), strictly dominated by cumulative DEX ",
+        "citations": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "ref": {
+          "id": "sui-r16-fresh-token-trilemma-20261023",
+          "versionHash": "b15144c46d69e122f5642d94b0f9aec778a6423c9eb5e718293f5be0f61e2999"
+        },
+        "body": {
+          "statement": "Resting AMM pools across Sui on fresh rotated assets (IKA, MIU, FDUSD, LOFI) exhibit compressed spread alpha (<= 4.2 bps), strictly dominated by cumulative DEX swap fees (15 to 55 bps across Cetus, Turbos, FlowX, Aftermath) and quadratic slippage on >$50k swaps, yielding net deficits (-$16.20 to -$980.00 USD).",
+          "claimType": "observation",
+          "failureClass": "SUI_R16_FRESH_TOKEN_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R16_FRESH_TOKEN_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+              "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+                "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+              },
+              "receiptHash": "ea353fb24300a9b0a86afa2d25d24af59c694e3ec6c79941ef0c17eb2da8c294"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sui-r15-fresh-token-trilemma-20261023",
+        "versionHash": "fecd9461c34a70dc8c9b116367b9a9c8b690e3635d5d48348f1fddedd21228aa",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM pools across Sui on fresh rotated assets (FUD, BLUB, WBTC, JACKSON) exhibit compressed spread alpha (<= 4.5 bps), strictly dominated by cumulative D",
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "ref": {
+          "id": "sui-r15-fresh-token-trilemma-20261023",
+          "versionHash": "fecd9461c34a70dc8c9b116367b9a9c8b690e3635d5d48348f1fddedd21228aa"
+        },
+        "body": {
+          "statement": "Resting AMM pools across Sui on fresh rotated assets (FUD, BLUB, WBTC, JACKSON) exhibit compressed spread alpha (<= 4.5 bps), strictly dominated by cumulative DEX swap fees (15 to 45 bps across Cetus, Turbos, FlowX, Aftermath) and quadratic slippage on >$18k swaps, yielding net deficits (-$18.50 to -$1,250.00 USD).",
+          "claimType": "observation",
+          "failureClass": "SUI_R15_FRESH_TOKEN_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R15_FRESH_TOKEN_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-d8cc01433cf30fb0555bc9fbcfe2f5b5",
+              "versionHash": "5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-d8cc01433cf30fb0555bc9fbcfe2f5b5",
+                "versionHash": "5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251"
+              },
+              "receiptHash": "ee3efbb68138acebd40591917c6eaa162ce4531e00c2ca3d4ea3a25a1ca57e4a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023",
+        "versionHash": "057c7ca235ab2803dffddfcfb4401ddd2b41b64e44ef5b9a5cb64e78303cae5c",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: Clearing >$10.00 net profit on multi-hop triangular routes on Arbitrum One requires PGA priority fee bidding on Fast Feed sub-block sequencer feeds",
+        "citations": [
+          {
+            "sourceId": "src-678dc9f1acc81ff3c6556e336738a3e8",
+            "sourceVersionHash": "dd90a2d7e645b81de462c598fe042ea3a5c8426d2a89406b472e9dfaf1034566",
+            "contentHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023",
+          "versionHash": "057c7ca235ab2803dffddfcfb4401ddd2b41b64e44ef5b9a5cb64e78303cae5c"
+        },
+        "body": {
+          "statement": "Provisional: Clearing >$10.00 net profit on multi-hop triangular routes on Arbitrum One requires PGA priority fee bidding on Fast Feed sub-block sequencer feeds to capture whale dislocation volume before pool rebalancing, rather than passive resting depth sweeps.",
+          "claimType": "inference",
+          "failureClass": "ARBITRUM_R15_PGA_WHALE_FRONTRUNNING_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R15_PGA_WHALE_FRONTRUNNING_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-1e5bd481856beb1ab8af484a39e17350",
+              "versionHash": "1c3ce1c27b7b7d0af474aeaeb9c8af1d5ca9b445f47423b0f43e5fef2c66928f"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-1e5bd481856beb1ab8af484a39e17350",
+                "versionHash": "1c3ce1c27b7b7d0af474aeaeb9c8af1d5ca9b445f47423b0f43e5fef2c66928f"
+              },
+              "receiptHash": "3efac3a5f5aaed806af5002d1ee540dd20e16d18f64b6721194291d545d479a2"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "base-r55-split-allocation-invariance-20261023",
+        "versionHash": "9f5988a8746c890b15845fc47c324aedc2e2c99e8d16e24d830d3ff84d726dc2"
+      },
+      {
+        "id": "base-r55-non-usdc-trilemma-20261023",
+        "versionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4"
+      }
+    ],
+    "budget": {
+      "limit": 4000,
+      "used": 3971,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r54-resting-trilemma-20261023\" version=\"b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78\" status=\"active\">{&quot;statement&quot;:&quot;Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy &gt;95% allocation of &gt;$100k borrow, &gt;=18% per-swap size, and &gt;$10 profit because equilibrium fee drag (6 to 60 bps) exceeds equilibrium cross-pool spread (&lt;= 2-5 bps).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R54_AERO_SPLIT_RESTING_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R54_AERO_SPLIT_RESTING_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;},&quot;receiptHash&quot;:&quot;ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971&quot;}]}<cite source=\"src-a24c57c9bea8ed1f51f3a7119f74f984\" version=\"2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636\" lines=\"1-27\" hash=\"0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359\"/></memory><memory id=\"sui-r16-fresh-token-trilemma-20261023\" version=\"b15144c46d69e122f5642d94b0f9aec778a6423c9eb5e718293f5be0f61e2999\" status=\"active\">{&quot;statement&quot;:&quot;Resting AMM pools across Sui on fresh rotated assets (IKA, MIU, FDUSD, LOFI) exhibit compressed spread alpha (&lt;= 4.2 bps), strictly dominated by cumulative DEX swap fees (15 to 55 bps across Cetus, Turbos, FlowX, Aftermath) and quadratic slippage on &gt;$50k swaps, yielding net deficits (-$16.20 to -$980.00 USD).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R16_FRESH_TOKEN_RESTING_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;DeepBook&quot;,&quot;Cetus&quot;,&quot;SUI_R16_FRESH_TOKEN_RESTING_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-66c3a7de3d638a4482844ff40ff6bece&quot;,&quot;versionHash&quot;:&quot;2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-66c3a7de3d638a4482844ff40ff6bece&quot;,&quot;versionHash&quot;:&quot;2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414&quot;},&quot;receiptHash&quot;:&quot;ea353fb24300a9b0a86afa2d25d24af59c694e3ec6c79941ef0c17eb2da8c294&quot;}]}<cite source=\"src-0886e46e9facf8d4ba35e2f64cea60fb\" version=\"f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15\" lines=\"1-27\" hash=\"325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7\"/></memory><memory id=\"sui-r15-fresh-token-trilemma-20261023\" version=\"fecd9461c34a70dc8c9b116367b9a9c8b690e3635d5d48348f1fddedd21228aa\" status=\"active\">{&quot;statement&quot;:&quot;Resting AMM pools across Sui on fresh rotated assets (FUD, BLUB, WBTC, JACKSON) exhibit compressed spread alpha (&lt;= 4.5 bps), strictly dominated by cumulative DEX swap fees (15 to 45 bps across Cetus, Turbos, FlowX, Aftermath) and quadratic slippage on &gt;$18k swaps, yielding net deficits (-$18.50 to -$1,250.00 USD).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R15_FRESH_TOKEN_RESTING_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;DeepBook&quot;,&quot;Cetus&quot;,&quot;SUI_R15_FRESH_TOKEN_RESTING_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-d8cc01433cf30fb0555bc9fbcfe2f5b5&quot;,&quot;versionHash&quot;:&quot;5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-d8cc01433cf30fb0555bc9fbcfe2f5b5&quot;,&quot;versionHash&quot;:&quot;5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251&quot;},&quot;receiptHash&quot;:&quot;ee3efbb68138acebd40591917c6eaa162ce4531e00c2ca3d4ea3a25a1ca57e4a&quot;}]}<cite source=\"src-0f1589c2a590566967867d219be281af\" version=\"504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa\" lines=\"1-27\" hash=\"34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275\"/></memory><memory id=\"arbitrum-r15-pga-whale-frontrunning-hypothesis-20261023\" version=\"057c7ca235ab2803dffddfcfb4401ddd2b41b64e44ef5b9a5cb64e78303cae5c\" status=\"provisional\">{&quot;statement&quot;:&quot;Provisional: Clearing &gt;$10.00 net profit on multi-hop triangular routes on Arbitrum One requires PGA priority fee bidding on Fast Feed sub-block sequencer feeds to capture whale dislocation volume before pool rebalancing, rather than passive resting depth sweeps.&quot;,&quot;claimType&quot;:&quot;inference&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R15_PGA_WHALE_FRONTRUNNING_HYPOTHESIS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;Camelot&quot;,&quot;ARBITRUM_R15_PGA_WHALE_FRONTRUNNING_HYPOTHESIS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;contracts/src/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[&quot;Owner approval and successful execution verification are required before procedural reuse.&quot;],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-1e5bd481856beb1ab8af484a39e17350&quot;,&quot;versionHash&quot;:&quot;1c3ce1c27b7b7d0af474aeaeb9c8af1d5ca9b445f47423b0f43e5fef2c66928f&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-1e5bd481856beb1ab8af484a39e17350&quot;,&quot;versionHash&quot;:&quot;1c3ce1c27b7b7d0af474aeaeb9c8af1d5ca9b445f47423b0f43e5fef2c66928f&quot;},&quot;receiptHash&quot;:&quot;3efac3a5f5aaed806af5002d1ee540dd20e16d18f64b6721194291d545d479a2&quot;}]}<cite source=\"src-678dc9f1acc81ff3c6556e336738a3e8\" version=\"dd90a2d7e645b81de462c598fe042ea3a5c8426d2a89406b472e9dfaf1034566\" lines=\"1-27\" hash=\"85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c\"/></memory></memory_context>"
+  },
+  "executionAuthority": false
+}

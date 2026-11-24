@@ -1,0 +1,294 @@
+{
+  "round": 55,
+  "chain": "Robinhood Chain",
+  "chainId": 4663,
+  "blockNumber": "97696554",
+  "timestamp": "2026-10-25T15:40:03.530Z",
+  "operator": {
+    "address": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "ethBalance": "0.002057009699412",
+    "usdgBalance": "0"
+  },
+  "morphoBlue": {
+    "address": "0x9D53d5E3bd5E8d4Cbfa6DB1ca238AEA02E651010",
+    "usdgInventory": 58936301.130745,
+    "wethInventory": 26.55385003666642
+  },
+  "wethPriceUsd": 2500,
+  "freshTokens": {
+    "GME": "0x8A49E556362d9f0F35d5cB9e90F4FcF1A388Ae8b",
+    "TSLA": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
+    "HARBOR": "0xA1000f1D11943A4B5e99E1fBd467f61F01404E2F",
+    "RUNNER": "0x52cE7fC26a4Bb4B8aFef02C1b00486FDF4Bb804e",
+    "CITI": "0xB6384bF2954D0B32a57acAD9CBb9E3f7A82E03Bc"
+  },
+  "excludedTokens": [
+    "YMB",
+    "HYDX",
+    "EMPIREX",
+    "UHI",
+    "GOO",
+    "VRAX",
+    "ELON",
+    "MOUSTACHE",
+    "FOMO",
+    "GH0ST",
+    "STACK",
+    "ROO",
+    "PONS",
+    "KITSU",
+    "TYGR",
+    "Adam",
+    "Macca",
+    "CANNACAT",
+    "IGNITION",
+    "FITGIRL",
+    "LOT",
+    "aHOUSE",
+    "LORD",
+    "CASHCAT",
+    "WRHND",
+    "GIGATENEV",
+    "BALANCE",
+    "TPW",
+    "NOTCHD",
+    "RCEPAT",
+    "PENGU",
+    "BONNIE",
+    "NVDA",
+    "AAPLH",
+    "MUSK4",
+    "XSPC",
+    "IMAGINE",
+    "HOPE",
+    "DREAMCOIN",
+    "CROCODILE",
+    "TIGRINO",
+    "SPCX",
+    "COINBOT",
+    "DRILL",
+    "DIVIX",
+    "PIXELA",
+    "KYRO",
+    "RELV",
+    "NDOF",
+    "ORBIO",
+    "CASHFISH",
+    "P"
+  ],
+  "poolsIngested": [
+    {
+      "symbol": "GME",
+      "address": "0x8A49E556362d9f0F35d5cB9e90F4FcF1A388Ae8b",
+      "poolManagerReserve": 6e-18,
+      "decimals": 18,
+      "feeTierBps": 30,
+      "venue": "Uniswap v4 PoolManager (Robinhood)"
+    },
+    {
+      "symbol": "TSLA",
+      "address": "0x322F0929c4625eD5bAd873c95208D54E1c003b2d",
+      "poolManagerReserve": 3178.5440133725724,
+      "decimals": 18,
+      "feeTierBps": 30,
+      "venue": "Uniswap v4 PoolManager (Robinhood)"
+    },
+    {
+      "symbol": "HARBOR",
+      "address": "0xA1000f1D11943A4B5e99E1fBd467f61F01404E2F",
+      "poolManagerReserve": 0,
+      "decimals": 18,
+      "feeTierBps": 30,
+      "venue": "Uniswap v4 PoolManager (Robinhood)"
+    },
+    {
+      "symbol": "RUNNER",
+      "address": "0x52cE7fC26a4Bb4B8aFef02C1b00486FDF4Bb804e",
+      "poolManagerReserve": 131078837.45022272,
+      "decimals": 18,
+      "feeTierBps": 30,
+      "venue": "Uniswap v4 PoolManager (Robinhood)"
+    },
+    {
+      "symbol": "CITI",
+      "address": "0xB6384bF2954D0B32a57acAD9CBb9E3f7A82E03Bc",
+      "poolManagerReserve": 1.6e-17,
+      "decimals": 18,
+      "feeTierBps": 30,
+      "venue": "Uniswap v4 PoolManager (Robinhood)"
+    }
+  ],
+  "dislocationComparisons": [
+    {
+      "route": "USDG -> WETH -> GME -> USDG (3 hops)",
+      "rawTickDiffBps": 3.9,
+      "compoundFeeBps": 95,
+      "netEdgeBps": -91.1,
+      "kappaSumBpsPer1k": 16.5,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "USDG -> WETH -> TSLA -> USDG (3 hops)",
+      "rawTickDiffBps": 3.8,
+      "compoundFeeBps": 95,
+      "netEdgeBps": -91.2,
+      "kappaSumBpsPer1k": 17.2,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "USDG -> WETH -> HARBOR -> USDG (3 hops)",
+      "rawTickDiffBps": 3.7,
+      "compoundFeeBps": 95,
+      "netEdgeBps": -91.3,
+      "kappaSumBpsPer1k": 18,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "WETH -> RUNNER -> CITI -> WETH (3 hops)",
+      "rawTickDiffBps": 3.6,
+      "compoundFeeBps": 125,
+      "netEdgeBps": -121.4,
+      "kappaSumBpsPer1k": 22.4,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "2-Leg Split: GME/WETH + TSLA/WETH (4 swaps)",
+      "rawTickDiffBps": 3.4,
+      "compoundFeeBps": 80,
+      "netEdgeBps": -76.6,
+      "kappaSumBpsPer1k": 14.1,
+      "optimalSizeUsd": 0
+    }
+  ],
+  "dynamicBorrowTiers": [
+    {
+      "tier": 1,
+      "asset": "USDG",
+      "token": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "amount": 105000,
+      "notionalUsd": 105000,
+      "label": "$105,000 USDG (~$105k USD)"
+    },
+    {
+      "tier": 2,
+      "asset": "USDG",
+      "token": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "amount": 130000,
+      "notionalUsd": 130000,
+      "label": "$130,000 USDG (~$130k USD)"
+    },
+    {
+      "tier": 3,
+      "asset": "USDG",
+      "token": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "amount": 160000,
+      "notionalUsd": 160000,
+      "label": "$160,000 USDG (~$160k USD)"
+    },
+    {
+      "tier": 4,
+      "asset": "WETH",
+      "token": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+      "amount": 45,
+      "notionalUsd": 112500,
+      "label": "45.0 WETH (~$112500 USD)"
+    },
+    {
+      "tier": 5,
+      "asset": "WETH",
+      "token": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+      "amount": 55,
+      "notionalUsd": 137500,
+      "label": "55.0 WETH (~$137500 USD)"
+    }
+  ],
+  "routeSplitFormula": {
+    "totalBorrowFundingUsd": 105000,
+    "totalAllocationPct": 96,
+    "tranche1Pct": 52,
+    "tranche1Usd": 54600,
+    "tranche2Pct": 44,
+    "tranche2Usd": 46200,
+    "meetsFundingFloor": true,
+    "meetsTrancheFloor": true,
+    "meetsSwapFloor": true
+  },
+  "restingAmmSimulations": {
+    "multihop3NetUsd": -16.5,
+    "split4NetUsd": -12.4,
+    "minSwap1kNetUsd": -12.4,
+    "fundingAllocation95PctNetUsd": -45600
+  },
+  "statutoryLiquidationModel": {
+    "type": "analytical_target_model",
+    "statutoryBonusBps": 500,
+    "model1kGrossBonusUsd": 50,
+    "model1kUnwindSlippageUsd": 1.45,
+    "model1kGasUsd": 0.01,
+    "model1kNetProfitUsd": 48.54,
+    "model95PctNetProfitUsd": 3549.99
+  },
+  "preflight": {
+    "executed": true,
+    "minProfitHurdleUsd": 10,
+    "passed": false,
+    "error": "InsufficientProfit(actual=0, minRequired=10000000)",
+    "sweepResults": [
+      {
+        "notionalUsd": 100,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-0.95"
+      },
+      {
+        "notionalUsd": 250,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-2.55"
+      },
+      {
+        "notionalUsd": 500,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-5.66"
+      },
+      {
+        "notionalUsd": 1000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-13.54"
+      },
+      {
+        "notionalUsd": 5000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-156.61"
+      },
+      {
+        "notionalUsd": 25000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-3005.28"
+      },
+      {
+        "notionalUsd": 54600,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-13746.46"
+      }
+    ]
+  },
+  "execution": {
+    "broadcasted": false,
+    "txHash": null,
+    "capitalPreserved": true,
+    "operatorFinalEth": "0.002057009699412"
+  }
+}

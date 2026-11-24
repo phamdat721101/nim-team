@@ -1,0 +1,207 @@
+{
+  "scope": "SPEC_CONTRACT_FIXTURES",
+  "intent": {
+    "schema": "flash-intent/1",
+    "roundId": "spec-fixture",
+    "chainId": "eip155:4663",
+    "mode": "execute",
+    "selection": {
+      "movers": true,
+      "explicitAssets": [],
+      "minReportedLiquidityUsd": "10000",
+      "maxCandidates": 10
+    },
+    "requestedConstraints": null,
+    "profileRef": null,
+    "authorizationRef": null,
+    "previousRoundRef": null,
+    "limits": {
+      "maxRpcCalls": 100,
+      "maxEvaluations": 500,
+      "maxPools": 4,
+      "maxRoutes": 3,
+      "deadlineMs": 30000,
+      "watchDurationMs": 0
+    }
+  },
+  "mcpRequest": {
+    "schema": "flash-candidate-request/2",
+    "roundId": "spec-fixture",
+    "chainId": "eip155:4663",
+    "mode": "research",
+    "selection": {
+      "movers": true,
+      "explicitAssets": [],
+      "minReportedLiquidityUsd": "10000",
+      "maxCandidates": 10
+    },
+    "fundingAnchor": "eip155:4663/erc20:0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+    "profileResearchPolicy": null,
+    "costEvidence": null,
+    "snapshot": null,
+    "managerMappingRef": null,
+    "limits": {
+      "maxRpcCalls": 100,
+      "maxEvaluations": 500,
+      "maxPools": 4,
+      "maxRoutes": 3,
+      "deadlineMs": 30000,
+      "watchDurationMs": 0
+    }
+  },
+  "mcpResponse": {
+    "schema": "flash-candidate-research/2",
+    "roundId": "spec-fixture",
+    "chainId": "eip155:4663",
+    "status": "COVERAGE_BLOCKED",
+    "execution": false,
+    "ledger": {
+      "schema": "candidate-ledger/2",
+      "roundId": "spec-fixture",
+      "chainId": "eip155:4663",
+      "items": [
+        {
+          "assetId": "eip155:4663/erc20:0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "sources": [
+            "explicit"
+          ],
+          "outcome": "INCOMPLETE_DATA",
+          "stage": "identity",
+          "reasonCode": "UNRESOLVED_POOL_KEY",
+          "nextDependency": "verified canonical PoolKey",
+          "poolIds": [],
+          "routeIds": [],
+          "support": {
+            "read": false,
+            "quote": false,
+            "prepare": false,
+            "simulate": false,
+            "execute": false,
+            "reasonCodes": [
+              "UNRESOLVED_POOL_KEY"
+            ]
+          },
+          "evidenceRefs": [
+            {
+              "kind": "source",
+              "contentHash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+              "issuedAt": "2026-10-29T00:00:00Z",
+              "expiresAt": null,
+              "traceId": "SPEC_FIXTURE_ONLY",
+              "locator": "fixture:synthetic-not-market-state"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "requested": 1,
+        "discovered": 0,
+        "resolved": 0,
+        "evaluated": 0,
+        "rejected": 0,
+        "deferred": 0,
+        "incomplete": 1,
+        "unsupported": 0
+      },
+      "exhaustive": false,
+      "sourceRefs": [
+        {
+          "kind": "source",
+          "contentHash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+          "issuedAt": "2026-10-29T00:00:00Z",
+          "expiresAt": null,
+          "traceId": "SPEC_FIXTURE_ONLY",
+          "locator": "fixture:synthetic-not-market-state"
+        }
+      ]
+    },
+    "resolution": {
+      "schema": "pool-resolution-report/1",
+      "roundId": "spec-fixture",
+      "chainId": "eip155:4663",
+      "resolved": [],
+      "unresolved": [
+        {
+          "provider": "fixture",
+          "providerPoolId": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "reasonCode": "UNRESOLVED_POOL_KEY",
+          "nextDependency": "canonical initialization evidence"
+        }
+      ],
+      "complete": true,
+      "rpcCallsUsed": 0,
+      "sourceRefs": [
+        {
+          "kind": "source",
+          "contentHash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+          "issuedAt": "2026-10-29T00:00:00Z",
+          "expiresAt": null,
+          "traceId": "SPEC_FIXTURE_ONLY",
+          "locator": "fixture:synthetic-not-market-state"
+        }
+      ]
+    },
+    "snapshot": null,
+    "researchPlan": null,
+    "researchPlans": [],
+    "ranking": [],
+    "search": {
+      "attempted": 0,
+      "complete": false,
+      "termination": "UNRESOLVED_POOL_KEY",
+      "domainHash": null
+    },
+    "reasonCodes": [
+      "UNRESOLVED_POOL_KEY"
+    ],
+    "nextDependencies": [
+      "canonical initialization evidence"
+    ]
+  },
+  "fixtureSimulation": {
+    "schema": "execution-evidence/2",
+    "roundId": "spec-fixture",
+    "chainId": "eip155:4663",
+    "kind": "NATIVE_SIM",
+    "fixture": true,
+    "candidateHash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+    "policyHash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+    "executorManifestHash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+    "payloadHash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+    "state": {
+      "chainId": "eip155:4663",
+      "blockNumber": "1",
+      "blockHash": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "parentHash": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "observedAt": "2026-10-29T00:00:00Z",
+      "finality": "finalized",
+      "stateDigest": "sha256:1111111111111111111111111111111111111111111111111111111111111111"
+    },
+    "transactionHash": null,
+    "receiptRef": null,
+    "repaymentProven": true,
+    "custodyProven": true,
+    "realizedNetRaw": null,
+    "producerRef": {
+      "kind": "source",
+      "contentHash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+      "issuedAt": "2026-10-29T00:00:00Z",
+      "expiresAt": null,
+      "traceId": "SPEC_FIXTURE_ONLY",
+      "locator": "fixture:synthetic-not-market-state"
+    },
+    "ownerReviewRef": null,
+    "success": true,
+    "fidelity": "fixture",
+    "overrideRefs": [],
+    "nativeProofRef": {
+      "kind": "native-simulation",
+      "contentHash": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+      "issuedAt": "2026-10-29T00:00:00Z",
+      "expiresAt": null,
+      "traceId": "SPEC_FIXTURE_ONLY",
+      "locator": "fixture:synthetic-not-market-state"
+    },
+    "receiptState": null
+  }
+}

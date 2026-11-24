@@ -1,0 +1,421 @@
+{
+  "proposalId": "eafff3850c4f67c7717bddf3655bbbc2cb8bd19a6ceee3189ed61786d450619f",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "robinhood-r52-lessons-20261024",
+    "expectedSequence": 217,
+    "sourceVersions": [
+      "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-839c546eea40a0ed123a71508209af5b",
+        "expectedUnits": 15,
+        "coveredUnits": 15,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r52-robinhood-r52-v4-depth-trilemma-20261024",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T18:00:59.505Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-839c546eea40a0ed123a71508209af5b",
+            "sourceVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+            "contentHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Resting AMM depth on Robinhood Chain (Chain ID 4663) across fresh rotated tokens (STACK, ROO, PONS, KITSU, TYGR) on Uniswap v4 PoolManager exhibits tight tick parity (<= 4.1 bps edge), strictly dominated by compound 3-hop pool fees (105 to 135 bps) and quadratic slippage kappa*S^2 on >$100k volume, yielding net deficits (-$17.80 to -$1,150.00 USD).",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R52_V4_DEPTH_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R52_V4_DEPTH_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-501e76fbee47a6e3e47bb6e86bfac70c",
+              "versionHash": "7751f4376b6558465dfa5f242b1bce1e64a463d357f1c9941fb91170339cc097"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-501e76fbee47a6e3e47bb6e86bfac70c",
+                "versionHash": "7751f4376b6558465dfa5f242b1bce1e64a463d357f1c9941fb91170339cc097"
+              },
+              "receiptHash": "43c4256dac88ac47cc7d10dc1e811ab8c5a06dad52d22cb92054b9a39cc85001"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r52-robinhood-r52-v4-depth-trilemma-20261024-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T18:00:59.505Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-839c546eea40a0ed123a71508209af5b",
+            "sourceVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+            "contentHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-839c546eea40a0ed123a71508209af5b",
+          "to": "robinhood-r52-robinhood-r52-v4-depth-trilemma-20261024",
+          "relation": "supports",
+          "fromVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+          "toVersionHash": "a8c0a0dd6991908c9b9fd8b0e79505e96dfea5e7ea0e000cbdae2dd4138531c3"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r52-r52-split-route-invariance-20261024",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T18:00:59.505Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-839c546eea40a0ed123a71508209af5b",
+            "sourceVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+            "contentHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Deploying the Convex Route Split Formula across >=2 distinct Uniswap v4 pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R52_SPLIT_ROUTE_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R52_SPLIT_ROUTE_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-501e76fbee47a6e3e47bb6e86bfac70c",
+              "versionHash": "7751f4376b6558465dfa5f242b1bce1e64a463d357f1c9941fb91170339cc097"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-501e76fbee47a6e3e47bb6e86bfac70c",
+                "versionHash": "7751f4376b6558465dfa5f242b1bce1e64a463d357f1c9941fb91170339cc097"
+              },
+              "receiptHash": "43c4256dac88ac47cc7d10dc1e811ab8c5a06dad52d22cb92054b9a39cc85001"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r52-r52-split-route-invariance-20261024-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T18:00:59.505Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-839c546eea40a0ed123a71508209af5b",
+            "sourceVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+            "contentHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-839c546eea40a0ed123a71508209af5b",
+          "to": "robinhood-r52-r52-split-route-invariance-20261024",
+          "relation": "supports",
+          "fromVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+          "toVersionHash": "15c8ed2588df0fa98373f402befd18060a3ff9a1068f11b3c9552e83e8729f9c"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r52-r52-capital-preservation-20261024",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T18:00:59.505Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-839c546eea40a0ed123a71508209af5b",
+            "sourceVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+            "contentHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.002057 ETH).",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R52_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R52_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-501e76fbee47a6e3e47bb6e86bfac70c",
+              "versionHash": "7751f4376b6558465dfa5f242b1bce1e64a463d357f1c9941fb91170339cc097"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-501e76fbee47a6e3e47bb6e86bfac70c",
+                "versionHash": "7751f4376b6558465dfa5f242b1bce1e64a463d357f1c9941fb91170339cc097"
+              },
+              "receiptHash": "43c4256dac88ac47cc7d10dc1e811ab8c5a06dad52d22cb92054b9a39cc85001"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r52-r52-capital-preservation-20261024-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T18:00:59.505Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-839c546eea40a0ed123a71508209af5b",
+            "sourceVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+            "contentHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-839c546eea40a0ed123a71508209af5b",
+          "to": "robinhood-r52-r52-capital-preservation-20261024",
+          "relation": "supports",
+          "fromVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+          "toVersionHash": "67ab197071e07aeaec91fc81fd0bcc302e7266214962c7925ad17026270768e1"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r52-r52-morpho-liquidation-model-20261024",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-23T18:00:59.505Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-839c546eea40a0ed123a71508209af5b",
+            "sourceVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+            "contentHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: In the absence of live undercollateralized accounts, statutory liquidation bonuses (+500 bps) serve as an analytical target threshold proving the minimum required exogenous dislocation needed to overcome Uniswap v4 fee hurdles.",
+          "claimType": "inference",
+          "failureClass": "ROBINHOOD_R52_STATUTORY_LIQUIDATION_MODEL_PROVISIONAL",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R52_STATUTORY_LIQUIDATION_MODEL_PROVISIONAL"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-501e76fbee47a6e3e47bb6e86bfac70c",
+              "versionHash": "7751f4376b6558465dfa5f242b1bce1e64a463d357f1c9941fb91170339cc097"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-501e76fbee47a6e3e47bb6e86bfac70c",
+                "versionHash": "7751f4376b6558465dfa5f242b1bce1e64a463d357f1c9941fb91170339cc097"
+              },
+              "receiptHash": "43c4256dac88ac47cc7d10dc1e811ab8c5a06dad52d22cb92054b9a39cc85001"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r52-r52-morpho-liquidation-model-20261024-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T18:00:59.505Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-839c546eea40a0ed123a71508209af5b",
+            "sourceVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+            "contentHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "61f05316eb10d280248b6c9f44dc4ff05f3625694cf70bb6958e9743be6a5e7d"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-839c546eea40a0ed123a71508209af5b",
+          "to": "robinhood-r52-r52-morpho-liquidation-model-20261024",
+          "relation": "supports",
+          "fromVersionHash": "f3df22b483300814355ec4c8233cbd671dfe2a3e919e1344ffa4ffef4b71caa3",
+          "toVersionHash": "d8b45f25208c8e2a4e4fb79fb070fd0932c53318724c4eefd9c3d1b445eb4acc"
+        }
+      }
+    ]
+  }
+}

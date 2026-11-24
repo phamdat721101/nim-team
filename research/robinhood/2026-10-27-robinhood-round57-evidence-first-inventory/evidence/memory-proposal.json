@@ -1,0 +1,83 @@
+{
+  "proposalId": "9e22a4ef7bb29c43c1b87c22c49d7b8cc00a0d7392ce16edf5018055fd920024",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "robinhood-r57-research-v1",
+    "expectedSequence": 411,
+    "sourceVersions": [
+      "63dd6d945f376d02c969c227667615223992a5acc4c198240a8b560dab71f073"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-09f05d3b345b5f57ea97870dde79ca45",
+        "expectedUnits": 13,
+        "coveredUnits": 13,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "robinhood-r57-inventory-coverage-gate-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T15:45:36.522Z",
+        "origin": {
+          "actor": "antigravity",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-09f05d3b345b5f57ea97870dde79ca45",
+            "sourceVersionHash": "63dd6d945f376d02c969c227667615223992a5acc4c198240a8b560dab71f073",
+            "contentHash": "1608b6661736246df7ecc7138883ee2869272f55ca086693742e3339519e46ce",
+            "startLine": 1,
+            "endLine": 21,
+            "quoteHash": "1608b6661736246df7ecc7138883ee2869272f55ca086693742e3339519e46ce"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Robinhood R57 evaluated operator directive 'force trade no matter how much profit' under prompt v4 against live flashloan MCP capabilities and discovered 60 pool identities. The live registry marks Robinhood discovery enabled, research verification required, with zero reviewed deployments. Calling native snapshot returned CAPABILITY_UNAVAILABLE. Actionable sizing remains INPUT_BLOCKED and native research remains COVERAGE_BLOCKED. Directive 'force trade' changes neither authority boundary nor repayment/profit invariants; legacy $10 hurdle preserved. No transaction submitted ($0.00 loss).",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "robinhood-r57-unreviewed-registry-learning-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T15:45:36.524Z",
+        "origin": {
+          "actor": "antigravity",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-09f05d3b345b5f57ea97870dde79ca45",
+            "sourceVersionHash": "63dd6d945f376d02c969c227667615223992a5acc4c198240a8b560dab71f073",
+            "contentHash": "1608b6661736246df7ecc7138883ee2869272f55ca086693742e3339519e46ce",
+            "startLine": 1,
+            "endLine": 21,
+            "quoteHash": "1608b6661736246df7ecc7138883ee2869272f55ca086693742e3339519e46ce"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning: live provider discovery may return extensive pool identities even when the connected registry lacks verified deployments and blocks native research (CAPABILITY_UNAVAILABLE). Discovery evidence must not be converted into executable candidates or unverified assumptions; missing reviewed deployments and missing approved economic policy require explicit COVERAGE_BLOCKED and INPUT_BLOCKED handoffs. Procedural adoption requires owner approval and verified native adapters.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

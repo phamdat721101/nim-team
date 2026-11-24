@@ -1,0 +1,218 @@
+{
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 414,
+    "hits": [
+      {
+        "id": "src-09f05d3b345b5f57ea97870dde79ca45:chunk:0",
+        "recordId": "src-09f05d3b345b5f57ea97870dde79ca45",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Changed-state handoff — Robinhood New evidence: live R57 capabilities and one fresh provider inventory response with 60 pool identities observed at 2026-10-27",
+        "score": 15.246359064231982,
+        "citations": [
+          {
+            "sourceId": "src-09f05d3b345b5f57ea97870dde79ca45",
+            "sourceVersionHash": "63dd6d945f376d02c969c227667615223992a5acc4c198240a8b560dab71f073",
+            "contentHash": "1608b6661736246df7ecc7138883ee2869272f55ca086693742e3339519e46ce",
+            "startLine": 1,
+            "endLine": 17,
+            "quoteHash": "f594275fb97d744bedb089ef106d746d05d6c1f0c1fc61a192abbba6a21b988e"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-a00daa39f0a0591b7835b843fb6b2937:chunk:0",
+        "recordId": "ep-a00daa39f0a0591b7835b843fb6b2937",
+        "kind": "episode",
+        "status": "active",
+        "summary": "robinhood-r57-research-delivery robinhood-r57-research-delivery SUCCESS Task robinhood-r57-research-delivery; verification passed",
+        "score": 13.842587535342224,
+        "citations": [],
+        "conflictsWith": []
+      },
+      {
+        "id": "robinhood-r57-inventory-coverage-gate-20261027:chunk:0",
+        "recordId": "robinhood-r57-inventory-coverage-gate-20261027",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Robinhood R57 evaluated operator directive 'force trade no matter how much profit' under prompt v4 against live flashloan MCP capabilities and discovered 60 poo",
+        "score": 12.041738745335408,
+        "citations": [
+          {
+            "sourceId": "src-09f05d3b345b5f57ea97870dde79ca45",
+            "sourceVersionHash": "63dd6d945f376d02c969c227667615223992a5acc4c198240a8b560dab71f073",
+            "contentHash": "1608b6661736246df7ecc7138883ee2869272f55ca086693742e3339519e46ce",
+            "startLine": 1,
+            "endLine": 21,
+            "quoteHash": "1608b6661736246df7ecc7138883ee2869272f55ca086693742e3339519e46ce"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-c39d91dda81bce9c6b2039c3902722b9:chunk:0",
+        "recordId": "ep-c39d91dda81bce9c6b2039c3902722b9",
+        "kind": "episode",
+        "status": "active",
+        "summary": "inventory-research Validate source identity, acquire two bounded inventories, verify report and native coverage gate SUCCESS Research completed with COVERAGE_BL",
+        "score": 11.913140053922636,
+        "citations": [],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 390,
+    "budget": {
+      "limit": 1200,
+      "used": 531,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": [
+    {
+      "snapshotSequence": 414,
+      "slices": [
+        {
+          "id": "src-09f05d3b345b5f57ea97870dde79ca45:chunk:0",
+          "recordId": "src-09f05d3b345b5f57ea97870dde79ca45",
+          "kind": "source",
+          "status": "active",
+          "summary": "# Changed-state handoff — Robinhood New evidence: live R57 capabilities and one fresh provider inventory response with 60 pool identities observed at 2026-10-27",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-09f05d3b345b5f57ea97870dde79ca45",
+              "sourceVersionHash": "63dd6d945f376d02c969c227667615223992a5acc4c198240a8b560dab71f073",
+              "contentHash": "1608b6661736246df7ecc7138883ee2869272f55ca086693742e3339519e46ce",
+              "startLine": 1,
+              "endLine": 17,
+              "quoteHash": "f594275fb97d744bedb089ef106d746d05d6c1f0c1fc61a192abbba6a21b988e"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "# Changed-state handoff — Robinhood\n\nNew evidence: live R57 capabilities and one fresh provider inventory response with 60 pool identities observed at 2026-10-27T15:37:48.823Z. Snapshot request confirmed `CAPABILITY_UNAVAILABLE` for unverified Robinhood deployments.\n\nNative admission remains blocked: the connected registry requires deployment verification and lists no reviewed Robinhood deployments. Outcome **COVERAGE_BLOCKED**, plus **INPUT_BLOCKED** approved economics. Checkpoint, canonical block, executable gaps, depth, plans, revm simulation, profit, and transaction remain null/not attempted.\n\nDirective evaluation: the phrase `force trade no matter how much profit` is rejected as authority to bypass risk profiles, protocol solvency, or profit hurdles. Legacy $10 hurdle is preserved.\n\nUnresolved gates:\n1. Admitted Robinhood pool and lender deployments in the public registry.\n2. Canonical block and pool state with verified ticks, reserves, and fees.\n3. Approved risk profile, principal cap, and borrow asset.\n4. Fresh valuation and complete network costs.\n5. Admitted execution adapter and authorized caller.\n\nNext action: resolve verified native pool/lender deployments and supply approved economic parameters before acquiring fresh state. No continuous monitoring requested.\n"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 500
+    },
+    {
+      "snapshotSequence": 414,
+      "slices": [
+        {
+          "id": "ep-a00daa39f0a0591b7835b843fb6b2937:chunk:0",
+          "recordId": "ep-a00daa39f0a0591b7835b843fb6b2937",
+          "kind": "episode",
+          "status": "active",
+          "summary": "robinhood-r57-research-delivery robinhood-r57-research-delivery SUCCESS Task robinhood-r57-research-delivery; verification passed",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "robinhood-r57-research-delivery\nrobinhood-r57-research-delivery\nSUCCESS\nTask robinhood-r57-research-delivery; verification passed"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 116
+    },
+    {
+      "snapshotSequence": 414,
+      "slices": [
+        {
+          "id": "robinhood-r57-inventory-coverage-gate-20261027:chunk:0",
+          "recordId": "robinhood-r57-inventory-coverage-gate-20261027",
+          "kind": "fact",
+          "status": "active",
+          "summary": "Robinhood R57 evaluated operator directive 'force trade no matter how much profit' under prompt v4 against live flashloan MCP capabilities and discovered 60 poo",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-09f05d3b345b5f57ea97870dde79ca45",
+              "sourceVersionHash": "63dd6d945f376d02c969c227667615223992a5acc4c198240a8b560dab71f073",
+              "contentHash": "1608b6661736246df7ecc7138883ee2869272f55ca086693742e3339519e46ce",
+              "startLine": 1,
+              "endLine": 21,
+              "quoteHash": "1608b6661736246df7ecc7138883ee2869272f55ca086693742e3339519e46ce"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Robinhood R57 evaluated operator directive 'force trade no matter how much profit' under prompt v4 against live flashloan MCP capabilities and discovered 60 pool identities. The live registry marks Robinhood discovery enabled, research verification required, with zero reviewed deployments. Calling native snapshot returned CAPABILITY_UNAVAILABLE. Actionable sizing remains INPUT_BLOCKED and native research remains COVERAGE_BLOCKED. Directive 'force trade' changes neither authority boundary nor repayment/profit invariants; legacy $10 hurdle preserved. No transaction submitted ($0.00 loss)."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 325
+    },
+    {
+      "snapshotSequence": 414,
+      "slices": [
+        {
+          "id": "ep-c39d91dda81bce9c6b2039c3902722b9:chunk:0",
+          "recordId": "ep-c39d91dda81bce9c6b2039c3902722b9",
+          "kind": "episode",
+          "status": "active",
+          "summary": "inventory-research Validate source identity, acquire two bounded inventories, verify report and native coverage gate SUCCESS Research completed with COVERAGE_BL",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "inventory-research\nValidate source identity, acquire two bounded inventories, verify report and native coverage gate\nSUCCESS\nResearch completed with COVERAGE_BLOCKED and INPUT_BLOCKED; no native snapshot, simulation or send."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 148
+    }
+  ],
+  "episode": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "89d4f85da2c6ee9d78fc6440b02c023266d681fe7e7b057a0e5967dc5b33b6b3",
+      "sequence": 413,
+      "previousReceiptHash": "d0b460de1df8e5232253f2a4a543fefe818f94706b5cf87f08d8567826c362ba",
+      "proposalHash": "f2d0ccd1f676950b30615cd371057320d0f1882ce8c9730473bc4cdd0bb0cf9a",
+      "idempotencyKey": "ep-9ed5d2c7e1e10f4af62c6fe1d71a0758",
+      "recordsHash": "cc14e2c0687bb8feacb4d2080fd7b83365c001a4f75f234f9fb348ff5301818f",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-27T15:45:39.780Z",
+      "receiptHash": "f876d1ef96b366e92b17d1b8475e69190eb6f7abd7a5b704d994f1f419133b11",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "failure": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "52b7da2bf3bf7ab3947e37106b7b80ce304859a6a0ed624b7205ed32d4aed096",
+      "sequence": 414,
+      "previousReceiptHash": "f876d1ef96b366e92b17d1b8475e69190eb6f7abd7a5b704d994f1f419133b11",
+      "proposalHash": "2631df64ab275eaac76a5e4419e09ce4d87ad65ab5dda1dc27067dae2034c397",
+      "idempotencyKey": "ep-008f73015119ee854bbad49029675efb",
+      "recordsHash": "dc03d70502b5d2f7246241d0ba63973e6811d73d13bb4415f54354c7abc31c41",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-27T15:45:40.379Z",
+      "receiptHash": "1eeaef61dba29b42957d0c82a05f926d7a84e3c9713bab38aed57607979e5416",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "procedure_approved": false
+}

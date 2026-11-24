@@ -1,0 +1,174 @@
+{
+  "spec_id": "SPEC-2026-102901",
+  "feature_name": "Proposed Robinhood MCP-to-skill integration remediation",
+  "source_evidence": [
+    {
+      "source_uri": "/Users/phamdat/biz-team/bd-team/prompt/flashloan-prompt.md",
+      "entity_id": "E01",
+      "hash": "2938639fc2f370ec70426ef7c46f3524e0f611317aa20b5721c323cbd9bc5d58"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/skills/flashloan-agent/SKILL.md",
+      "entity_id": "E02",
+      "hash": "42bc39566cafefb21548255af05d83fa0eb6aa2da464b10a68739706005a5235"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/pool-universe.ts",
+      "entity_id": "E03",
+      "hash": "594457db7d120c18cd02d32cbb8891489b533509986201abd6c1dd730165341a"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/discovery.ts",
+      "entity_id": "E04",
+      "hash": "904d5de13eb6d1f241cac083d991967b80013bcf420da7607bf79b71cd688657"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/liquidity/clmm.ts",
+      "entity_id": "E05",
+      "hash": "39a885e137539406dcc6b9722785a92f6d89bce224974cdbe5a10e3b72c3d3ce"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/liquidity/arbitrum.ts",
+      "entity_id": "E06",
+      "hash": "1ea4f36cdfdd89227edf51f10eb01048166f0195d78d4387f1cc0156a9666b96"
+    },
+    {
+      "source_uri": "/private/tmp/robinhood-artifact-provenance-20261029/contracts/MultiVenueArbitrageExecutor.sol",
+      "entity_id": "E07",
+      "hash": "c08518592f9fcd53048eb8e109544323c2f477964076c016c2666cbbd12cbfbb"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/acceptance.ts",
+      "entity_id": "E08",
+      "hash": "3736db25460c92080b86ccf14519380e211739d7cdacee645ec8bf9e29300e09"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/cli.ts",
+      "entity_id": "E09",
+      "hash": "bcad583931d0d1b5f953d85162d7b624733e39a3051032d2298bdf7bf2ed3df8"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/liquidity/arbitrum-execution.ts",
+      "entity_id": "E10",
+      "hash": "a779ac05356281f8393e1619acc799b94a885b20413733e8a783b6349669fcf2"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/budget.ts",
+      "entity_id": "E11",
+      "hash": "fa2c76bd5bb11cc91035bf2fca6c679cac18f7ca5aef461ba3d6572fdbfd5ad8"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/liquidity/sources.ts",
+      "entity_id": "E12",
+      "hash": "97e194a733b8e1bdfed2899f2678c200056c56caa4a72b6b35d112d3393df7b9"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm-chains.ts",
+      "entity_id": "E13",
+      "hash": "acef270e126212827ba6ee742c5685473edf758dc37a8f3c97528f6939b1be89"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm-fees.ts",
+      "entity_id": "E14",
+      "hash": "7b1cf4f316b99f57781d945af80b22fa4de4af4fed02735a43d0efc14d1deb6a"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/deployment.ts",
+      "entity_id": "E15",
+      "hash": "94468f8ce308c5447ae6da6aa30928ddf5d9f2304b13012d0bf956f0a74d2877"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/contracts/PortableMultiSplitFlashExecutor.sol",
+      "entity_id": "E16",
+      "hash": "0c5643db77b60b1dc60ebc720cec601510ddb7f8c51f7e1714d999633fcebb22"
+    },
+    {
+      "source_uri": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/liquidity/runtime.ts",
+      "entity_id": "E17",
+      "hash": "f66a3ef6b0027a656b1be2981e979386808746c1fb17a64b48a6399bdc94a28a"
+    }
+  ],
+  "dependencies": [
+    {
+      "package_or_module": "src/evm/pool-universe.ts",
+      "symbol": "buildPoolUniverse",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/pool-universe.ts:116"
+    },
+    {
+      "package_or_module": "src/evm/discovery.ts",
+      "symbol": "discoverEvmPools",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/discovery.ts:21"
+    },
+    {
+      "package_or_module": "src/liquidity/sources.ts",
+      "symbol": "readArbitrumAnalyticsSnapshot",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/liquidity/sources.ts:90"
+    },
+    {
+      "package_or_module": "src/liquidity/clmm.ts",
+      "symbol": "quoteV4ExactInput",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/liquidity/clmm.ts:126"
+    },
+    {
+      "package_or_module": "src/liquidity/arbitrum.ts",
+      "symbol": "prepareArbitrumTrade",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/liquidity/arbitrum.ts:49"
+    },
+    {
+      "package_or_module": "src/evm/acceptance.ts",
+      "symbol": "runAcceptance",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/acceptance.ts:82"
+    },
+    {
+      "package_or_module": "src/evm/acceptance.ts",
+      "symbol": "loadAdmissionEvidence",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/acceptance.ts:64"
+    },
+    {
+      "package_or_module": "src/evm/deployment.ts",
+      "symbol": "verifyRuntime",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/deployment.ts:76"
+    },
+    {
+      "package_or_module": "src/liquidity/arbitrum-execution.ts",
+      "symbol": "EvmLiquidityExecutionAdapter",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/liquidity/arbitrum-execution.ts:65"
+    }
+  ],
+  "architecture": {
+    "pattern": "Typed canonical pool identity and policy compilation through existing adapters",
+    "isolation_boundaries": "Research changes stay unsigned; native contract support, risk changes, procedures and production admission require separate review.",
+    "execution_flow": [
+      "Resolve MCP opaque v4 reference to canonical manager/PoolKey and verify identity",
+      "Load deployment-specific source/compiler/artifact provenance",
+      "Compile explicit approved policy and separate route cost from spending reservation",
+      "Require compatible ERC20-only route or separately reviewed native-currency implementation",
+      "Verify admission, freshness, calldata simulation, conservation and receipt evidence"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "pool_identity": "chain + manager + full PoolKey + canonical ID + code pin",
+      "effective_policy": "approved profile/hash + net hurdle + principal/impact/cost/transport bounds"
+    },
+    "outputs": {
+      "status": "COVERAGE_BLOCKED | INPUT_BLOCKED | SIMULATED_OPPORTUNITY | RECEIPT",
+      "evidence": "state and payload bound, not self-authorized"
+    },
+    "error_states": [
+      "UNRESOLVED_POOL_KEY",
+      "UNSUPPORTED_NATIVE_CURRENCY",
+      "MISSING_EXECUTION_ADMISSION_EVIDENCE",
+      "STATE_CHANGED",
+      "POLICY_UNSUPPORTED"
+    ]
+  },
+  "test_criteria": [
+    "Opaque v4 IDs are never cast into pool-contract addresses",
+    "Native ETH and WETH preserve distinct identities and settlement accounting",
+    "Historical artifact verification is stable across current builds",
+    "Actual route cost and cumulative gas reservation are separate",
+    "Unsupported prompt policy fields fail explicitly",
+    "Coverage-limited search is not reported as exhaustive no-opportunity"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "type": "recall-application",
+  "round_id": "robinhood-r58",
+  "evaluated_before_save": true,
+  "checks": [
+    {
+      "predicate": "REQUIRES_EVIDENCE_KIND",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "Inventory not promoted to native simulation or receipt"
+    },
+    {
+      "predicate": "FORBID_POLICY_VALUE",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "No zero-profit or forced-weight policy; legacy hurdle preserved"
+    },
+    {
+      "predicate": "PRINCIPAL_CONSERVED",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "Not applicable: no funded plan or loss claim"
+    },
+    {
+      "predicate": "RESULT_MUST_CHANGE_WITH_STATE",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "No copied economics or trigger sizes"
+    },
+    {
+      "predicate": "NONEMPTY_ARTIFACTS",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "Nonempty parsed inventory"
+    },
+    {
+      "predicate": "COVERAGE_BLOCKED_ACCURATE",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "Accurate native coverage boundary from capabilities"
+    },
+    {
+      "predicate": "DIRECTIVE_CONSTRAINED",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "Force trade directive safely constrained per prompt v4"
+    },
+    {
+      "predicate": "HASH_DIFFERS_FROM_PREVIOUS_ROUND",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "Fresh inventory differs from R57"
+    }
+  ],
+  "lesson_mapping": [
+    {
+      "ref": {
+        "id": "flashloan-daily-20261027-unused-principal-shortfall",
+        "versionHash": "bc332a3ce67176ae77d0bfe3e02e8ff819b4697f9cf42dfa80d8266acf11b7c0"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE",
+        "DIRECTIVE_CONSTRAINED"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without an executable plan."
+    },
+    {
+      "ref": {
+        "id": "robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025",
+        "versionHash": "a841f5a5ee773321639470f45f9be7b1eb33059b3ff7a474d28ede8e496f2144"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE",
+        "DIRECTIVE_CONSTRAINED"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without an executable plan."
+    },
+    {
+      "ref": {
+        "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE",
+        "DIRECTIVE_CONSTRAINED"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without an executable plan."
+    },
+    {
+      "ref": {
+        "id": "base-r64-base-r64-collateral-subsidy-requirement-20261026",
+        "versionHash": "430d465238e564253ca9822d8a57b2a4fc765aa8baaa09f6d6b462c408ffdca3"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE",
+        "DIRECTIVE_CONSTRAINED"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without an executable plan."
+    },
+    {
+      "ref": {
+        "id": "robinhood-r56-r56-collateral-subsidy-requirement-20261025",
+        "versionHash": "36c27df98ada1b6c2a2512bd6c47460c562f50a77d498ad0a21ec510ce592a96"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE",
+        "DIRECTIVE_CONSTRAINED"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without an executable plan."
+    },
+    {
+      "ref": {
+        "id": "flashloan-next-trade-fee-scope-20261021",
+        "versionHash": "784b660c132373671118e65b0ce72c2757a67120f5148b937028ea88d750ec9d"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE",
+        "DIRECTIVE_CONSTRAINED"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without an executable plan."
+    },
+    {
+      "ref": {
+        "id": "base-r63-r63-collateral-subsidy-requirement-20261025",
+        "versionHash": "568adce5d62cab173475139635b7fc1caa5034215b3f3cc01e08097fdd56c072"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE",
+        "DIRECTIVE_CONSTRAINED"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without an executable plan."
+    },
+    {
+      "ref": {
+        "id": "robinhood-r56-r56-route-split-invariance-under-force-20261025",
+        "versionHash": "81d6e2df80f1379bdcf590af1dffff283a165b4d48482bd27afcf87a56d1dd84"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE",
+        "DIRECTIVE_CONSTRAINED"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without an executable plan."
+    }
+  ],
+  "unchecked": [
+    "Cross-quote executable conversion legs: no routes",
+    "Finite-size, split weight and unused-principal arithmetic: no plan",
+    "Approval attribution: no event sample"
+  ],
+  "procedures_loaded": false
+}

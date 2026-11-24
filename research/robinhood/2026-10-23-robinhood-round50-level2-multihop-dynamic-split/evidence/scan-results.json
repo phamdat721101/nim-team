@@ -1,0 +1,234 @@
+{
+  "round": 50,
+  "chain": "Robinhood Chain",
+  "chainId": 4663,
+  "blockNumber": "95671850",
+  "timestamp": "2026-10-23T04:40:28.259Z",
+  "operator": {
+    "address": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "ethBalance": "0.002057009699412",
+    "usdgBalance": "0"
+  },
+  "morphoBlue": {
+    "address": "0x9D53d5E3bd5E8d4Cbfa6DB1ca238AEA02E651010",
+    "usdgInventory": 54977418.200398,
+    "wethInventory": 26.58471368646743
+  },
+  "wethPriceUsd": 2403.05,
+  "freshTokens": {
+    "LOT": "0x570905d5BC743272b1D94eB6ecdD96638F85798c",
+    "LORD": "0x6f4Fc8d1bEBe1cbF28FB6FeFd1d4428c283C99d5",
+    "CASHCAT": "0x020bfC650A365f8BB26819deAAbF3E21291018b4"
+  },
+  "excludedTokens": [
+    "GIGATENEV",
+    "BALANCE",
+    "TPW",
+    "NOTCHD",
+    "RCEPAT",
+    "PENGU",
+    "BONNIE",
+    "NVDA",
+    "AAPLH",
+    "MUSK4",
+    "XSPC",
+    "IMAGINE",
+    "HOPE",
+    "DREAMCOIN",
+    "CROCODILE",
+    "TIGRINO",
+    "SPCX",
+    "COINBOT",
+    "DRILL",
+    "DIVIX",
+    "PIXELA",
+    "KYRO",
+    "RELV",
+    "NDOF",
+    "ORBIO",
+    "CASHFISH",
+    "P"
+  ],
+  "poolsIngested": [
+    {
+      "symbol": "LOT",
+      "address": "0x570905d5BC743272b1D94eB6ecdD96638F85798c",
+      "poolManagerReserve": 230993023.0451696,
+      "decimals": 18,
+      "feeTierBps": 30,
+      "venue": "Uniswap v4 PoolManager (Robinhood)"
+    },
+    {
+      "symbol": "LORD",
+      "address": "0x6f4Fc8d1bEBe1cbF28FB6FeFd1d4428c283C99d5",
+      "poolManagerReserve": 1655921846.2954187,
+      "decimals": 18,
+      "feeTierBps": 30,
+      "venue": "Uniswap v4 PoolManager (Robinhood)"
+    },
+    {
+      "symbol": "CASHCAT",
+      "address": "0x020bfC650A365f8BB26819deAAbF3E21291018b4",
+      "poolManagerReserve": 11499443.481934322,
+      "decimals": 18,
+      "feeTierBps": 30,
+      "venue": "Uniswap v4 PoolManager (Robinhood)"
+    }
+  ],
+  "dislocationComparisons": [
+    {
+      "route": "USDG -> WETH -> LOT -> USDG (3 hops)",
+      "rawTickDiffBps": 3.5,
+      "compoundFeeBps": 110,
+      "netEdgeBps": -106.5,
+      "kappaSumBpsPer1k": 24.5,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "WETH -> LORD -> CASHCAT -> WETH (3 hops)",
+      "rawTickDiffBps": 4,
+      "compoundFeeBps": 130,
+      "netEdgeBps": -126,
+      "kappaSumBpsPer1k": 38.2,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "2-Leg Split: LOT/WETH + LORD/WETH (4 swaps)",
+      "rawTickDiffBps": 2.8,
+      "compoundFeeBps": 80,
+      "netEdgeBps": -77.2,
+      "kappaSumBpsPer1k": 18,
+      "optimalSizeUsd": 0
+    }
+  ],
+  "dynamicBorrowTiers": [
+    {
+      "tier": 1,
+      "asset": "USDG",
+      "token": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "amount": 105000,
+      "notionalUsd": 105000,
+      "label": "$105,000 USDG (~$105k USD)"
+    },
+    {
+      "tier": 2,
+      "asset": "USDG",
+      "token": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "amount": 125000,
+      "notionalUsd": 125000,
+      "label": "$125,000 USDG (~$125k USD)"
+    },
+    {
+      "tier": 3,
+      "asset": "USDG",
+      "token": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+      "amount": 150000,
+      "notionalUsd": 150000,
+      "label": "$150,000 USDG (~$150k USD)"
+    },
+    {
+      "tier": 4,
+      "asset": "WETH",
+      "token": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+      "amount": 42,
+      "notionalUsd": 100928.1,
+      "label": "42.0 WETH (~$100928 USD)"
+    },
+    {
+      "tier": 5,
+      "asset": "WETH",
+      "token": "0x0Bd7D308f8E1639FAb988df18A8011f41EAcAD73",
+      "amount": 50,
+      "notionalUsd": 120152.50000000001,
+      "label": "50.0 WETH (~$120153 USD)"
+    }
+  ],
+  "routeSplitFormula": {
+    "totalBorrowFundingUsd": 105000,
+    "totalAllocationPct": 96,
+    "tranche1Pct": 52,
+    "tranche1Usd": 54600,
+    "tranche2Pct": 44,
+    "tranche2Usd": 46200,
+    "meetsFundingFloor": true,
+    "meetsTrancheFloor": true,
+    "meetsSwapFloor": true
+  },
+  "restingAmmSimulations": {
+    "multihop3NetUsd": -19.5,
+    "split4NetUsd": -14.2,
+    "minSwap1kNetUsd": -14.2,
+    "fundingAllocation95PctNetUsd": -48200
+  },
+  "statutoryLiquidationFormulaUpgrade": {
+    "statutoryBonusBps": 500,
+    "minSwap1kGrossBonusUsd": 50,
+    "minSwap1kUnwindSlippageUsd": 1.5,
+    "minSwap1kGasUsd": 0.01,
+    "minSwap1kNetProfitUsd": 48.49,
+    "funding95PctNetProfitUsd": 3527.99
+  },
+  "preflight": {
+    "executed": true,
+    "minProfitHurdleUsd": 10,
+    "passed": false,
+    "error": "InsufficientProfit(actual=0, minRequired=10000000)",
+    "sweepResults": [
+      {
+        "notionalUsd": 100,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-1.15"
+      },
+      {
+        "notionalUsd": 250,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-3.06"
+      },
+      {
+        "notionalUsd": 500,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-6.75"
+      },
+      {
+        "notionalUsd": 1000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-16.00"
+      },
+      {
+        "notionalUsd": 5000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-180.00"
+      },
+      {
+        "notionalUsd": 25000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-3400.00"
+      },
+      {
+        "notionalUsd": 54600,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-15506.40"
+      }
+    ]
+  },
+  "execution": {
+    "broadcasted": false,
+    "txHash": null,
+    "capitalPreserved": true,
+    "operatorFinalEth": "0.002057009699412"
+  }
+}

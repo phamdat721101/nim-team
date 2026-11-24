@@ -1,0 +1,51 @@
+{
+  "spec_id": "SPEC-2026-466357",
+  "feature_name": "Robinhood R57 inventory and admission report contract",
+  "dependencies": [
+    {
+      "package_or_module": "nim-skill/knowledge/index.js",
+      "symbol": "createKnowledgeHelper",
+      "file_location": "/Users/phamdat/.nvm/versions/node/v23.6.0/lib/node_modules/nim-skill/dist/knowledge/index.js"
+    },
+    {
+      "package_or_module": "nim-skill/harness/runtime.js",
+      "symbol": "runHarnessed",
+      "file_location": "/Users/phamdat/.nvm/versions/node/v23.6.0/lib/node_modules/nim-skill/dist/harness/runtime.js"
+    }
+  ],
+  "architecture": {
+    "pattern": "Explicit MCP discovery, registry admission verification and local evidence workflow",
+    "isolation_boundaries": "No signing, broadcast, execution admission or economic policy changes; no native trading implementation claimed",
+    "execution_flow": [
+      "Read readiness and capabilities",
+      "Acquire bounded inventory and test snapshot admission",
+      "Validate registry status and unreviewed deployments",
+      "Recall and hydrate evidence",
+      "Check typed artifact claims and constraint gates",
+      "Commit cited observations"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "capabilities": "capabilities.json",
+      "inventory": "pool-discovery.json",
+      "snapshot_request": "snapshot-request.json"
+    },
+    "outputs": {
+      "report": "round-records.json"
+    },
+    "error_states": [
+      "COVERAGE_BLOCKED",
+      "INPUT_BLOCKED",
+      "CAPABILITY_UNAVAILABLE",
+      "TOOL_ERROR"
+    ]
+  },
+  "test_criteria": [
+    "Native research remains blocked by live registry pending verification",
+    "No provider price promoted to executable gap",
+    "Force-trade directive rejected as authority to bypass solvency or profit hurdles",
+    "No plan, revm simulation or receipt fabricated",
+    "Operator capital 100% preserved ($0.00 loss)"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "skill": "robinhood-mcp-to-installed-skill",
+  "output": {
+    "status": "LOCAL_ADAPTER_COVERAGE_BLOCKED",
+    "chain": "robinhood",
+    "block_number": "100736122",
+    "block_hash": "0xf30fc7ebfd188db420ff5b429a5e145c855d189b36b5c3bdf0d0a55b6f7cf6ef",
+    "candidates": [
+      {
+        "symbol": "FOBO",
+        "address": "0x000de658153f47f23e92973c8eb1e89762703676"
+      },
+      {
+        "symbol": "POTATCHI",
+        "address": "0xfad17d7cc41d9c9ca4a459da798a4446dd217974"
+      },
+      {
+        "symbol": "Hood",
+        "address": "0x2932b2f5761cadca5cb3e09d940092ca723d9ee2"
+      }
+    ],
+    "inventory_count": 23,
+    "artifacts": [
+      {
+        "contract": "MultiVenueArbitrageExecutor",
+        "address": "0xa27873424e74037d93dcf05d3a40556d07c2cfa8",
+        "live_code_hash_matches": true,
+        "checks": {
+          "installed": "RUNTIME_OWNER_IMMUTABLE_MISMATCH",
+          "historical_3aec463": "PASS"
+        }
+      },
+      {
+        "contract": "PortableMultiSplitFlashExecutor",
+        "address": "0xba1bb00447cd75b941b14aecd09e37f9ab461e38",
+        "live_code_hash_matches": true,
+        "checks": {
+          "installed": "RUNTIME_OWNER_IMMUTABLE_MISMATCH",
+          "historical_3aec463": "PASS"
+        }
+      },
+      {
+        "contract": "V4StateQuoter",
+        "address": "0x0caefeaa418d65ef03a19646d128ced8f3e4977f",
+        "live_code_hash_matches": true,
+        "checks": {
+          "installed": "DEPLOYED_ARTIFACT_MISMATCH",
+          "historical_3aec463": "PASS"
+        }
+      }
+    ],
+    "universe": {
+      "pools": 0,
+      "pairs": 0,
+      "rejected": {
+        "NOT_EVM_CONTRACT": 23
+      }
+    },
+    "admission": "not-admitted",
+    "candidate_research": {
+      "status": "NOT_CALLED",
+      "reason": "MCP candidate research requires a verified snapshot unavailable on Robinhood; mover discovery used as directed by prompt"
+    },
+    "transactions_submitted": 0
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "robinhood-mcp-to-installed-skill",
+    "traceId": "40f85c4d-d00b-47d7-b1d4-4b1358d8b135",
+    "startedAt": "2026-10-29T07:38:42.304Z",
+    "durationMs": 9707,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0,
+    "logCompact": {
+      "text": "",
+      "originalChars": 1755,
+      "compactedChars": 1755,
+      "reductionPct": 0
+    }
+  }
+}

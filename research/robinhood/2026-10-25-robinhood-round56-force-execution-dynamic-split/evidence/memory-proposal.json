@@ -1,0 +1,421 @@
+{
+  "proposalId": "e84e2fa05c0de6aa592b637a8098895af740e2762edce213e86eec376cf6e9d6",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "robinhood-r56-lessons-20261025",
+    "expectedSequence": 279,
+    "sourceVersions": [
+      "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+        "expectedUnits": 35,
+        "coveredUnits": 35,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:58:02.323Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r56-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "In uncollateralized atomic flash loans on Morpho Blue (0x9D53d5E3bd5E8d4Cbfa6DB1ca238AEA02E651010), removing the software profit hurdle (setting minProfit = 0 under force-trade directives) does not allow negative-profit execution: the protocol-level solvency law requires full principal repayment (assetsReturned >= assetsBorrowed), causing circular resting AMM swaps with fee deficits to revert with INSUFFICIENT_FUNDS_TO_REPAY unless subsidized by caller collateral.",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R56_FLASHLOAN_SOLVENCY_INVARIANT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R56_FLASHLOAN_SOLVENCY_INVARIANT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+              "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+                "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+              },
+              "receiptHash": "fbaa4695411edb16d530c416cae221803e0d4973c74d701ca030901bbb53b8b3"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:58:02.323Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r56-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-bf2d640277d402f6d7fc669332cce62a",
+          "to": "robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025",
+          "relation": "supports",
+          "fromVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+          "toVersionHash": "a841f5a5ee773321639470f45f9be7b1eb33059b3ff7a474d28ede8e496f2144"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:58:02.323Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r56-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh assets (HIMS, SEASON, UNFOLD, HEXROBO, Neura) incur -87.2 to -128.4 bps net deficit and preventing operator gas burn (preserving 0.002057 ETH).",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R56_PREFLIGHT_SIMULATION_SHIELD",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R56_PREFLIGHT_SIMULATION_SHIELD"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+              "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+                "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+              },
+              "receiptHash": "fbaa4695411edb16d530c416cae221803e0d4973c74d701ca030901bbb53b8b3"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:58:02.323Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r56-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-bf2d640277d402f6d7fc669332cce62a",
+          "to": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+          "relation": "supports",
+          "fromVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+          "toVersionHash": "ba7f2312491163ba69870b109a69d427685970acca9f35c12843c00519cb5ff5"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r56-r56-route-split-invariance-under-force-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:58:02.323Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r56-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Convex Route Split Formula allocating 96.00% of $105,000 USDG borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total concave swap fee tolls (>= 90 bps) remain invariant to splitting, confirming that multi-pool routing cannot force profitability without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "ROBINHOOD_R56_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R56_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+              "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+                "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+              },
+              "receiptHash": "fbaa4695411edb16d530c416cae221803e0d4973c74d701ca030901bbb53b8b3"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r56-r56-route-split-invariance-under-force-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:58:02.323Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r56-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-bf2d640277d402f6d7fc669332cce62a",
+          "to": "robinhood-r56-r56-route-split-invariance-under-force-20261025",
+          "relation": "supports",
+          "fromVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+          "toVersionHash": "81d6e2df80f1379bdcf590af1dffff283a165b4d48482bd27afcf87a56d1dd84"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r56-r56-collateral-subsidy-requirement-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-25T15:58:02.323Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r56-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: Executing a non-profitable circular flash loan on-chain under an explicit force-trade directive requires the caller wallet to pre-fund an escrow subsidy equal to max(0, Fee_Toll + Slippage) to satisfy Morpho Blue's atomic callback repayment check.",
+          "claimType": "inference",
+          "failureClass": "ROBINHOOD_R56_COLLATERAL_SUBSIDY_REQUIREMENT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Robinhood",
+              "flashloan",
+              "MorphoBlue",
+              "UniswapV4",
+              "ROBINHOOD_R56_COLLATERAL_SUBSIDY_REQUIREMENT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/robinhood/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+              "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-e39ecc73bf381f71bb6ce57765cb971b",
+                "versionHash": "c1caaadd9054bf69029ca20e4e3dceb599d4997eac6b28f4c6a31be7cd798500"
+              },
+              "receiptHash": "fbaa4695411edb16d530c416cae221803e0d4973c74d701ca030901bbb53b8b3"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "robinhood-r56-r56-collateral-subsidy-requirement-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:58:02.323Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "robinhood-r56-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-bf2d640277d402f6d7fc669332cce62a",
+          "to": "robinhood-r56-r56-collateral-subsidy-requirement-20261025",
+          "relation": "supports",
+          "fromVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+          "toVersionHash": "36c27df98ada1b6c2a2512bd6c47460c562f50a77d498ad0a21ec510ce592a96"
+        }
+      }
+    ]
+  }
+}

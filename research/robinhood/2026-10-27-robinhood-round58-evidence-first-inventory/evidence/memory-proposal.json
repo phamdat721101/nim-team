@@ -1,0 +1,83 @@
+{
+  "proposalId": "4931203e63fe2b605e849ab666bd5256c3ec0176f98a705744a37a307ce238ae",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "robinhood-r58-research-v1",
+    "expectedSequence": 416,
+    "sourceVersions": [
+      "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+        "expectedUnits": 13,
+        "coveredUnits": 13,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "robinhood-r58-inventory-coverage-gate-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T16:20:38.885Z",
+        "origin": {
+          "actor": "antigravity",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+            "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+            "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+            "startLine": 1,
+            "endLine": 21,
+            "quoteHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Robinhood R58 refreshed inventory (60 pools) and native admission check at 2026-10-27T16:15:23.216Z under operator directive 'force trade no matter how much profit'. The live registry continues to require deployment verification with zero reviewed Robinhood deployments. Calling native snapshot returned CAPABILITY_UNAVAILABLE. Actionable sizing remains INPUT_BLOCKED and native research remains COVERAGE_BLOCKED. Directive 'force trade' changes neither authority boundary nor repayment/profit invariants; legacy $10 hurdle is preserved. No transaction submitted ($0.00 loss).",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "robinhood-r58-unreviewed-registry-learning-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T16:20:38.885Z",
+        "origin": {
+          "actor": "antigravity",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+            "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+            "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+            "startLine": 1,
+            "endLine": 21,
+            "quoteHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning: repeated discovery sweeps across consecutive rounds on an unreviewed chain confirm provider inventory freshness without altering native deployment admission gates. A repeated 'force trade' instruction cannot override protocol-level solvency laws or eliminate fee deficits. Procedural adoption requires owner approval and verified native adapters.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

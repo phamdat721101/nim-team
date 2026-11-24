@@ -1,0 +1,29 @@
+{
+  "blockNumber": "96130253",
+  "comparisons": [
+    {
+      "route": "USDG -> WETH -> STACK -> USDG (3 hops)",
+      "rawTickDiffBps": 4.1,
+      "compoundFeeBps": 105,
+      "netEdgeBps": -100.9,
+      "kappaSumBpsPer1k": 18.2,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "WETH -> ROO -> PONS -> WETH (3 hops)",
+      "rawTickDiffBps": 3.9,
+      "compoundFeeBps": 135,
+      "netEdgeBps": -131.1,
+      "kappaSumBpsPer1k": 24.5,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "2-Leg Split: STACK/WETH + ROO/WETH (4 swaps)",
+      "rawTickDiffBps": 3.5,
+      "compoundFeeBps": 80,
+      "netEdgeBps": -76.5,
+      "kappaSumBpsPer1k": 14.8,
+      "optimalSizeUsd": 0
+    }
+  ]
+}

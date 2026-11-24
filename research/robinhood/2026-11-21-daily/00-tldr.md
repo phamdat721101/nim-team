@@ -1,0 +1,7 @@
+# Robinhood Chain stack and build signals
+
+Chain 4663 is an ETH-gas Ethereum-settling Arbitrum L2. Chain 46630 is the separate testnet. The protocol directory returned 326 tagged projects, adding Gmoon as a Launchpad entry. Morpho Blue targets variable-rate USDG credit. The inspected BABA/USDG market showed 19.289944 USDG. Midnight returned zero active listed and 25 active unlisted entries, each with absent or zero positive depth. [Chain configuration](https://docs.robinhood.com/chain/connecting/) · [Morpho Earn](https://morpho.org/blog/robinhood-chooses-morpho-to-power-new-earn-product/) · [Midnight discovery](https://api.morpho.org/v0/midnight/markets?chain_ids=4663&active_only=true&limit=1000)
+
+Build an OpenX statement and payment-skill fixtures around an issuer-confirmed contract, raw bid/ask, ERC-8056 multiplier, adjusted Data Streams value and market session. Robinhood Earn’s USDG distribution and Uniswap trading activity support user discovery, while the sampled stock-specific credit market remains thin. [Stock Token API](https://docs.robinhood.com/chain/stock-token-apis/) · [Data Streams](https://docs.robinhood.com/chain/data-streams/)
+
+[Shared network evidence](../../all-defi-protocol/2026-11-21-daily/01-network-evidence.md) · [Reported market metrics](../../all-defi-protocol/2026-11-21-daily/00-tldr.md) · [Exact market inventory](../../all-defi-protocol/2026-11-21-daily/02-protocol-inventory.md).

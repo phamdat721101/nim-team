@@ -1,0 +1,254 @@
+{
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 419,
+    "hits": [
+      {
+        "id": "robinhood-r58-inventory-coverage-gate-20261027:chunk:0",
+        "recordId": "robinhood-r58-inventory-coverage-gate-20261027",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Robinhood R58 refreshed inventory (60 pools) and native admission check at 2026-10-27T16:15:23.216Z under operator directive 'force trade no matter how much pro",
+        "score": 18.13760006733489,
+        "citations": [
+          {
+            "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+            "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+            "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+            "startLine": 1,
+            "endLine": 21,
+            "quoteHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "robinhood-r58-unreviewed-registry-learning-20261027:chunk:0",
+        "recordId": "robinhood-r58-unreviewed-registry-learning-20261027",
+        "kind": "fact",
+        "status": "provisional",
+        "summary": "Proposed reusable learning: repeated discovery sweeps across consecutive rounds on an unreviewed chain confirm provider inventory freshness without altering nat",
+        "score": 14.972165813155371,
+        "citations": [
+          {
+            "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+            "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+            "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+            "startLine": 1,
+            "endLine": 21,
+            "quoteHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-6ab5eb12de0b9d251e681162ae554217:chunk:0",
+        "recordId": "src-6ab5eb12de0b9d251e681162ae554217",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Changed-state handoff — Robinhood New evidence: live R58 capabilities and one fresh provider inventory response with 60 pool identities observed at 2026-10-27",
+        "score": 14.746561206771046,
+        "citations": [
+          {
+            "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+            "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+            "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+            "startLine": 1,
+            "endLine": 17,
+            "quoteHash": "ecc0fdbc2756b5d1cec6c5c8ab94f185c294d3ca9b0ae605f35470d055fd2cec"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-6ab5eb12de0b9d251e681162ae554217:chunk:1",
+        "recordId": "src-6ab5eb12de0b9d251e681162ae554217",
+        "kind": "source",
+        "status": "active",
+        "summary": "Provisional reusable learning: repeated discovery sweeps across consecutive rounds on an unreviewed chain confirm provider inventory freshness without altering ",
+        "score": 13.467600317997539,
+        "citations": [
+          {
+            "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+            "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+            "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+            "startLine": 18,
+            "endLine": 21,
+            "quoteHash": "fce1a0a35722b4583d8e74a6e0d1dafd8a8bc6b63459476ecc8c228ae715ac43"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 396,
+    "budget": {
+      "limit": 1200,
+      "used": 711,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": [
+    {
+      "snapshotSequence": 419,
+      "slices": [
+        {
+          "id": "robinhood-r58-inventory-coverage-gate-20261027:chunk:0",
+          "recordId": "robinhood-r58-inventory-coverage-gate-20261027",
+          "kind": "fact",
+          "status": "active",
+          "summary": "Robinhood R58 refreshed inventory (60 pools) and native admission check at 2026-10-27T16:15:23.216Z under operator directive 'force trade no matter how much pro",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+              "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+              "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+              "startLine": 1,
+              "endLine": 21,
+              "quoteHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Robinhood R58 refreshed inventory (60 pools) and native admission check at 2026-10-27T16:15:23.216Z under operator directive 'force trade no matter how much profit'. The live registry continues to require deployment verification with zero reviewed Robinhood deployments. Calling native snapshot returned CAPABILITY_UNAVAILABLE. Actionable sizing remains INPUT_BLOCKED and native research remains COVERAGE_BLOCKED. Directive 'force trade' changes neither authority boundary nor repayment/profit invariants; legacy $10 hurdle is preserved. No transaction submitted ($0.00 loss)."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 321
+    },
+    {
+      "snapshotSequence": 419,
+      "slices": [
+        {
+          "id": "robinhood-r58-unreviewed-registry-learning-20261027:chunk:0",
+          "recordId": "robinhood-r58-unreviewed-registry-learning-20261027",
+          "kind": "fact",
+          "status": "provisional",
+          "summary": "Proposed reusable learning: repeated discovery sweeps across consecutive rounds on an unreviewed chain confirm provider inventory freshness without altering nat",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+              "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+              "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+              "startLine": 1,
+              "endLine": 21,
+              "quoteHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Proposed reusable learning: repeated discovery sweeps across consecutive rounds on an unreviewed chain confirm provider inventory freshness without altering native deployment admission gates. A repeated 'force trade' instruction cannot override protocol-level solvency laws or eliminate fee deficits. Procedural adoption requires owner approval and verified native adapters."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 274
+    },
+    {
+      "snapshotSequence": 419,
+      "slices": [
+        {
+          "id": "src-6ab5eb12de0b9d251e681162ae554217:chunk:0",
+          "recordId": "src-6ab5eb12de0b9d251e681162ae554217",
+          "kind": "source",
+          "status": "active",
+          "summary": "# Changed-state handoff — Robinhood New evidence: live R58 capabilities and one fresh provider inventory response with 60 pool identities observed at 2026-10-27",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+              "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+              "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+              "startLine": 1,
+              "endLine": 17,
+              "quoteHash": "ecc0fdbc2756b5d1cec6c5c8ab94f185c294d3ca9b0ae605f35470d055fd2cec"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "# Changed-state handoff — Robinhood\n\nNew evidence: live R58 capabilities and one fresh provider inventory response with 60 pool identities observed at 2026-10-27T16:15:23.216Z. Snapshot request confirmed `CAPABILITY_UNAVAILABLE` for unverified Robinhood deployments.\n\nNative admission remains blocked: the connected registry requires deployment verification and lists no reviewed Robinhood deployments. Outcome **COVERAGE_BLOCKED**, plus **INPUT_BLOCKED** approved economics. Checkpoint, canonical block, executable gaps, depth, plans, revm simulation, profit, and transaction remain null/not attempted.\n\nDirective evaluation: the phrase `force trade no matter how much profit` is rejected as authority to bypass risk profiles, protocol solvency, or profit hurdles. Legacy $10 hurdle is preserved.\n\nUnresolved gates:\n1. Admitted Robinhood pool and lender deployments in the public registry.\n2. Canonical block and pool state with verified ticks, reserves, and fees.\n3. Approved risk profile, principal cap, and borrow asset.\n4. Fresh valuation and complete network costs.\n5. Admitted execution adapter and authorized caller.\n\nNext action: resolve verified native pool/lender deployments and supply approved economic parameters before acquiring fresh state. No continuous monitoring requested.\n"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 500
+    },
+    {
+      "snapshotSequence": 419,
+      "slices": [
+        {
+          "id": "src-6ab5eb12de0b9d251e681162ae554217:chunk:1",
+          "recordId": "src-6ab5eb12de0b9d251e681162ae554217",
+          "kind": "source",
+          "status": "active",
+          "summary": "Provisional reusable learning: repeated discovery sweeps across consecutive rounds on an unreviewed chain confirm provider inventory freshness without altering ",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+              "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+              "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+              "startLine": 18,
+              "endLine": 21,
+              "quoteHash": "fce1a0a35722b4583d8e74a6e0d1dafd8a8bc6b63459476ecc8c228ae715ac43"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Provisional reusable learning: repeated discovery sweeps across consecutive rounds on an unreviewed chain confirm provider inventory freshness without altering native deployment admission gates. A repeated 'force trade' instruction cannot override protocol-level solvency laws or eliminate fee deficits. Procedural adoption requires owner approval and verified native adapters.\n\nDurable query, per-ID hydration and identifier-aware BM25 ran before acquisition. AS-SCP graph/hydrate outcome and verified local-file fallback are retained in memory-recall.json.\n"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 313
+    }
+  ],
+  "episode": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "5fe95ce04ec2a7fa7fc0df1f9c420ea096ca58bb92576d8ba59d06e4e5675015",
+      "sequence": 418,
+      "previousReceiptHash": "d8ccbafb444d9d79c56d86b0f3cdb9984a2b275866a7cf55ba409a6e5cd989f3",
+      "proposalHash": "d5fe2a6b5f4312dcdf17cb7af6821cd65be737a3b1e4896e83752d44061d827a",
+      "idempotencyKey": "ep-661a0fd6140176ed8a77a4ce85636341",
+      "recordsHash": "afc8227745eb52b59741acb7812974f214a13441d4a24090b0f3003482164ea0",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-27T16:20:41.922Z",
+      "receiptHash": "fed59d376735be02e05bda0368850627937928fcc14e30ba0fca1b50d5fcba6b",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "failure": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "125a8b892c33e24364194cfe709e7bddc5e3ef61148d28d226a3fa8e97ba3860",
+      "sequence": 419,
+      "previousReceiptHash": "fed59d376735be02e05bda0368850627937928fcc14e30ba0fca1b50d5fcba6b",
+      "proposalHash": "9bcb23ab7663868cd1e03683a80fa99912b017eeb63bf88e9952d6fb3cd20362",
+      "idempotencyKey": "ep-3088aac9d510d01854cd1d7e9664d565",
+      "recordsHash": "a889bec0ae25217de93bd1e81295a9e6981c40c20f58e0a22e3146406bdc2b5b",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-27T16:20:42.419Z",
+      "receiptHash": "18551cd810ce433b359b9f28e361ceb0332a459d84d82d603274eb538399304d",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "procedure_approved": false
+}

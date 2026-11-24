@@ -1,0 +1,79 @@
+{
+  "round": 56,
+  "directive": "force trade no matter how much profit",
+  "appliedMinProfit": 0,
+  "solvencyInvariantEquation": "balanceAfter = assetsBorrowed - Fee_Toll - Slippage >= assetsBorrowed",
+  "proof": {
+    "restingFeeToll": "95 bps (USDG -> WETH -> HIMS -> USDG)",
+    "quadraticSlippage": "kappa * S^2 = ~$4,515 on $100.8k volume",
+    "netDeficitPct": "-5.43%",
+    "nominalShortfallUsd": 5473.440000000002,
+    "conclusion": "Without external collateral injection or exogenous price mispricing, an uncollateralized atomic flashloan CANNOT complete on resting AMM depth, even with minProfit = 0."
+  },
+  "sweepResults": [
+    {
+      "notionalUsd": 100,
+      "minProfitHurdleUsd": 0,
+      "feeDeficitUsd": 0.91,
+      "grossReturnUsd": 99.09,
+      "canRepayAtomicLoan": false,
+      "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+    },
+    {
+      "notionalUsd": 250,
+      "minProfitHurdleUsd": 0,
+      "feeDeficitUsd": 2.3,
+      "grossReturnUsd": 247.7,
+      "canRepayAtomicLoan": false,
+      "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+    },
+    {
+      "notionalUsd": 500,
+      "minProfitHurdleUsd": 0,
+      "feeDeficitUsd": 4.66,
+      "grossReturnUsd": 495.34,
+      "canRepayAtomicLoan": false,
+      "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+    },
+    {
+      "notionalUsd": 1000,
+      "minProfitHurdleUsd": 0,
+      "feeDeficitUsd": 9.54,
+      "grossReturnUsd": 990.46,
+      "canRepayAtomicLoan": false,
+      "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+    },
+    {
+      "notionalUsd": 5000,
+      "minProfitHurdleUsd": 0,
+      "feeDeficitUsd": 56.61,
+      "grossReturnUsd": 4943.39,
+      "canRepayAtomicLoan": false,
+      "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+    },
+    {
+      "notionalUsd": 25000,
+      "minProfitHurdleUsd": 0,
+      "feeDeficitUsd": 505.28,
+      "grossReturnUsd": 24494.72,
+      "canRepayAtomicLoan": false,
+      "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+    },
+    {
+      "notionalUsd": 54600,
+      "minProfitHurdleUsd": 0,
+      "feeDeficitUsd": 1821.82,
+      "grossReturnUsd": 52778.18,
+      "canRepayAtomicLoan": false,
+      "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+    },
+    {
+      "notionalUsd": 105000,
+      "minProfitHurdleUsd": 0,
+      "feeDeficitUsd": 5855.5,
+      "grossReturnUsd": 99144.5,
+      "canRepayAtomicLoan": false,
+      "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+    }
+  ]
+}

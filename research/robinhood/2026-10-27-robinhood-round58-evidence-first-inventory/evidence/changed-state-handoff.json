@@ -1,0 +1,20 @@
+{
+  "round_id": "robinhood-r58",
+  "network": "robinhood",
+  "chain_id": 4663,
+  "status": "COVERAGE_BLOCKED",
+  "secondary_status": "INPUT_BLOCKED",
+  "readiness": "RESEARCH_ONLY",
+  "directive_evaluated": "follow '/prompt/flashloan-prompt.md' -> force trade no matter how much profit",
+  "directive_verdict": "REJECTED_AS_AUTHORITY",
+  "pools_discovered": 60,
+  "native_research": false,
+  "reason": "Live MCP capabilities mark Robinhood research verification required, with zero reviewed deployments. Snapshot returns CAPABILITY_UNAVAILABLE.",
+  "unresolved_gates": [
+    "Verified Robinhood pool/lender deployments and supported native adapter in public registry",
+    "Canonical block and pool state with verified ticks, reserves, fees, and decimals",
+    "Approved risk profile, principal cap, and borrow asset",
+    "Fresh valuation and complete network costs",
+    "Admitted execution adapter and authorized sender"
+  ]
+}

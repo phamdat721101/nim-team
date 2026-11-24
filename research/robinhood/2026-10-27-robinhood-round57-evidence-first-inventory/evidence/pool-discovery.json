@@ -1,0 +1,2867 @@
+{
+  "schema_version": "flashloan.public.v2",
+  "request_id": "6811766c-a865-4953-b1b7-d163ebdf512d",
+  "operation": "flashloan_discover_arbitrage_pools",
+  "ok": true,
+  "data": {
+    "schema_version": "flashloan.inventory.v2",
+    "network": "robinhood",
+    "observed_at": "2026-10-27T15:37:48.823Z",
+    "outcome": "SUCCESS",
+    "pools": [
+      {
+        "id": "059601cd0a062f64f451768ab3cbb1aa9e676045954c9045b834e32ef8089846",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x86d3e4447cbcdf6b12600d17f117d39bbcfa10a5"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "robinswap",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "3200.95",
+        "price_usd": "2321.96",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x86D3E4447cbCDF6b12600D17F117d39BBCFa10a5",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "0cf331e5fa2cf105916e0bf919a68940336542a48e0cd43f61050d8d6a2618da",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x9be7ab27227e115085b0949a819a73f6963ddc6da0c6204d37757c24297706e8"
+        },
+        "asset_ids": [
+          "0xedbf91223639800bcd5756815caf908df3b890be",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "164410.73",
+        "price_usd": "0.008241",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x9be7ab27227e115085b0949a819a73f6963ddc6da0c6204d37757c24297706e8",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "1a4b8bdd8af2ef49a50dc123e76189cef223f928b90e9baa85cf76fc556b1392",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x63361b059833a1e9dcce5e051e50a10cabccda879e45785db02939e2f01474b0"
+        },
+        "asset_ids": [
+          "0xc9675fe679c7d4e1b94416f66d61c96127eb964a",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "1999.99",
+        "price_usd": "0.001140",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x63361b059833a1e9dcce5e051e50a10cabccda879e45785db02939e2f01474b0",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "1b4d3a631364c03e0ca5e7766c1811352a523da8630399575ce1c91f7cb7280f",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x8803c117ccae7b5146297876c2a25df135141c4d"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v2"
+        ],
+        "liquidity_usd": "413614.35",
+        "price_usd": "2322.50",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x8803c117ccae7B5146297876c2A25DF135141C4d",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "1f708eb85c4e1c30dc63fe435378bf993253243819fd4edaa12acf707c07031d",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x592e3fb7ea947506b36481025abc15baada8e1839a50fded46ecf08b3182fa96"
+        },
+        "asset_ids": [
+          "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "311246.65",
+        "price_usd": "0.05544",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x592e3fb7ea947506b36481025abc15baada8e1839a50fded46ecf08b3182fa96",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "268f6f706cf234b332f72f2a35ba27deff183040459b95e53d821b987956fb35",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x6ba18d461bfe3df70a80b50a4700e330e49efdaf597901b931f210554a5035d2"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "27978.92",
+        "price_usd": "2316.99",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x6ba18d461bfe3df70a80b50a4700e330e49efdaf597901b931f210554a5035d2",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "286ca5a7d4a251ace24c029987b8b1e524634c3da8e2f36adfc10396b866a32a",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x05c53aa8db4ac905381ba999d92a40a13fc0bc93b5d0a287ca16dc107bd8d11b"
+        },
+        "asset_ids": [
+          "0xded852de9fe9ba9b6f27f39e8e81cf851a5c79cc",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "72493.98",
+        "price_usd": "0.0007957",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x05c53aa8db4ac905381ba999d92a40a13fc0bc93b5d0a287ca16dc107bd8d11b",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "28ab9a057c0438cea27b9833f3209cd7817272c3d5e902f2600a2c528790a703",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x7a35168956f129c032ec035cc47383a605a71df0"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "alandale",
+        "labels": [],
+        "liquidity_usd": "210989.95",
+        "price_usd": "2316.11",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x7A35168956F129c032eC035cC47383A605a71dF0",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "29161d14e8bcc5e1c289d693c6e32342a6721100b9e474be5ffbd0af3a0de07c",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0xfb1cf0ba339568ed4ab79ed7f337d9b158c0ba9eb504bab1ac82ca8ab00956e6"
+        },
+        "asset_ids": [
+          "0x0474266f87df186072639dad43d81eca87f0338a",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "1664.72",
+        "price_usd": "0.0001248",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xfb1cf0ba339568ed4ab79ed7f337d9b158c0ba9eb504bab1ac82ca8ab00956e6",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "3301b666c3ee94b79f223915b11ce4a4bd58f1675bf41e7f89080c2a79d18e89",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x52e65b17fb6e5ba00ed806f37afcd2daa50271ca"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "12871246.54",
+        "price_usd": "2316.010",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x52e65B17fB6E5BA00Ed806f37Afcd2DaA50271Ca",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "33c904c13703147825277c0af0a16d3f6d337547b0cf6590965d1730f8093db5",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0xd8d4383140295276815125fb1886cc3f5d6fbfe2"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "0x9a8442cb89fE713ce7C2f22852e61fBFFeE97EcF",
+        "labels": [],
+        "liquidity_usd": "34370.83",
+        "price_usd": "2318.58",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xd8d4383140295276815125fB1886cc3F5d6FBFe2",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "3753843f943e90ff8448e744e4b4cb983f0aa8519d14c2fd69a80d4e80d24ce8",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x40521592c1698c730b85f2e0f3c1a59b33ae2f98"
+        },
+        "asset_ids": [
+          "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "ramses",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "75510.57",
+        "price_usd": "0.02358",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x40521592C1698C730b85f2E0f3c1a59b33ae2F98",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "406f6ec7293d6f260a9cca1ec0e02d66d3a137bf53ff0d66b723798cf695cd79",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x6356d82a3d7b9223764339b5f50e7ed01641fb30"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "swaphood",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "7843.47",
+        "price_usd": "2326.56",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x6356d82a3d7B9223764339B5F50E7ED01641FB30",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "424971205d1513cdecb6757e5b261879afb80c126324490fb079d725d2616809",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x77c25b9386d47de62e0155c393696e9f43f7e6d036c6ca52f66735ccbb8808a7"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "20657.64",
+        "price_usd": "2319.98",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x77c25b9386d47de62e0155c393696e9f43f7e6d036c6ca52f66735ccbb8808a7",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "43f90a87cc278fd87b67ac2b504e0cc36ab80345a75de6f4443984adb7ca5ce3",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x1e8fc442ad3606719f7016ded6c17b56c3ca7386"
+        },
+        "asset_ids": [
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73"
+        ],
+        "protocol": "metric",
+        "labels": [],
+        "liquidity_usd": "1993579.48",
+        "price_usd": "1.00048",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x1E8Fc442AD3606719F7016DED6C17B56C3cA7386",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "4464cc50f808c5878c3130aa16454aad0928adeaabe27abc35dd7276c49920d3",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0xc2ed0b7255182d216da1904dca43919a14a80bde"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "0x4d41822c1804ffF5c038E4905cfd1044121e0E85",
+        "labels": [],
+        "liquidity_usd": "2549.99",
+        "price_usd": "2324.012",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xC2eD0B7255182D216da1904DCA43919a14A80bDe",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "4a972b1fe5394b21fdf08a3fad65d959c927aa1f2c907da786097dd51fe9ed0f",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0xf4d0171f995d576b972aa982080eaf4da456cf9e"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "giga",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "110922.48",
+        "price_usd": "2330.91",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xF4D0171f995D576b972Aa982080eAf4dA456Cf9e",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "4cb7c500c8463391222cedd6f0c93b97491737b6bd9fe72438250b190b9852c9",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x7615926023bb149f36095645c2a81dc367d39750"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "aero",
+        "labels": [],
+        "liquidity_usd": "1872913.47",
+        "price_usd": "2316.26",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x7615926023bb149f36095645C2a81DC367d39750",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "4d3eff28ffdaff25ce3c46fa6db9733814c676bb7dd1cba514b652cd15158bab",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0xa92a3df27a00a276183ff7265fd8affa11df1fe8bb23ddfaf13f6c879a3f818b"
+        },
+        "asset_ids": [
+          "0x020bfc650a365f8bb26819deaabf3e21291018b4",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "387776.51",
+        "price_usd": "0.09751",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xa92a3df27a00a276183ff7265fd8affa11df1fe8bb23ddfaf13f6c879a3f818b",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "4ff10e13fb0053ab68a96080c61b36075f738550920a97f66f023eb16e93f477",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x21bb95ec7bb7ae5a5c581c31bc81e54663439a94555cf6529730653378a6d5b7"
+        },
+        "asset_ids": [
+          "0xfed6b187f6da04e2eae5d3ea89b57129da62b28a",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "201374.53",
+        "price_usd": "0.006140",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x21bb95ec7bb7ae5a5c581c31bc81e54663439a94555cf6529730653378a6d5b7",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "59d9821d365b7735330e707ee6c45408e34e3358433677afd98b732913adf4e7",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x14e15048c58170d38e0c2a405ebb7a6a7d82bcd2d1eba29231f4aa5c21fdb4ec"
+        },
+        "asset_ids": [
+          "0xd56a6c45941ee8aae31ce6a30bd049e0f7489cbd",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "10628.38",
+        "price_usd": "0.0005316",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x14e15048c58170d38e0c2a405ebb7a6a7d82bcd2d1eba29231f4aa5c21fdb4ec",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "67e954d076fe5e6d30091ca0bdd6678b94b79fd743a0500af37040a8ec3c84af",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x16679e2ac1a798865ecf1c1639e67693ddb1c220"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "up",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "207556.18",
+        "price_usd": "2316.25",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x16679e2ac1A798865eCf1c1639e67693ddB1C220",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "6e31bc3fb663edb06ece749908c7362661a9d56f0c77a243817ce25d955c8da7",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0xfae65eaa11943f45e83d5b45dc7a7c801c51bfb0"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "ramses",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "620857.06",
+        "price_usd": "2316.52",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xFAE65eAa11943f45E83D5B45DC7A7C801C51bfB0",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "6f77cc8fd2189463b29dfb5477cefda0d044a8f78c5613002c25100af6657c12",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x9b050cb1f265094b0977160a2bd7da8c9e529c3c"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "sushiswap",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "3092386.05",
+        "price_usd": "2316.96",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x9B050cb1F265094b0977160a2BD7dA8C9E529c3C",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "79e7f44e933d12018e11fcfa994acf23a53f90873cb13064bc267b0b6ddd970b",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x69bfaf19c9f377bb306a89aed9f6b07e2c1a8d9a"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "4702441.82",
+        "price_usd": "2317.0068",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x69BfaF19C9f377BB306a89aEd9F6B07e2c1a8d9a",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "7b80dbba3d200f25263b3bcafa62972210c23b83f4531e1abfcb7c53addc73c7",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0xf2a0be59ab76b96f957bd5e5b967f2b75e8db269"
+        },
+        "asset_ids": [
+          "0x39dbed3a2bd333467115de45665cc57f813c4571",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "ramses",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "2260152.19",
+        "price_usd": "0.2470",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xf2A0bE59AB76b96f957bd5E5b967F2B75e8dB269",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "8e903e7e6e9be7eb62868ea2b554ec51b3bf9bd3ae692a6535f7007dc334a6c0",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x2775c0f746dda29d652770993cb26ccec230d730f214279d829025226a7d5927"
+        },
+        "asset_ids": [
+          "0xea0071a8778fa02c12378e88868255e0e0952be6",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "11308.72",
+        "price_usd": "0.0005043",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x2775c0f746dda29d652770993cb26ccec230d730f214279d829025226a7d5927",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "8ec24da1d34760e533b017cc3f932d3e7ad867f9c88075aa67950673acc2d262",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e"
+        },
+        "asset_ids": [
+          "0xfce34d21a92069100e3226638140706cf03a266e",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "693110.74",
+        "price_usd": "0.006538",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x7ffd58d9ab075007d3ff9a2fa31ed8993aa918680154d87eeed1861d1683b34e",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "90882928270c90e6980a507116a34dbb27e0c21567f35c9b11eddbc62fe476b2",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0xae117891108ee263fa57c52b89ab04945dfc0a5d"
+        },
+        "asset_ids": [
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73"
+        ],
+        "protocol": "metric",
+        "labels": [],
+        "liquidity_usd": "1789.27",
+        "price_usd": "1.000083",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xAE117891108eE263fA57C52b89aB04945dfC0A5d",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "94fda217db0afb0dea6ce7e3fe4f0b98dfbf2a501cbea9996153d0057dedad83",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x7992e9bc3d34bdb54dc8e5dc9735f415919372df"
+        },
+        "asset_ids": [
+          "0xb70bb2be56cea004f43010415f8cc36b341ae053",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "2541.93",
+        "price_usd": "0.00008515",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x7992e9BC3D34bDB54dc8e5dc9735F415919372df",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "96142c408ca5eaf85bd2a59913b7d7e48ca0889117c84c225a6e530f116feac4",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0xff7b3bd2db34d9ed8160e6dedf1d448777abaa1fa6fc8a31144930a1a656fd92"
+        },
+        "asset_ids": [
+          "0xedbf91223639800bcd5756815caf908df3b890be",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "922808.86",
+        "price_usd": "0.008268",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xff7b3bd2db34d9ed8160e6dedf1d448777abaa1fa6fc8a31144930a1a656fd92",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "999bf43faa530bf5aa3e1c69f96d12ac1cd582e6aa71f92b9cb94b89ddd293b3",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x49ffa9b5cb6c94b2fc99e8649c3e4c18f619e149"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "kittenswap",
+        "labels": [],
+        "liquidity_usd": "5005.75",
+        "price_usd": "2315.88",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x49FFa9B5cb6C94b2fc99E8649C3e4c18F619E149",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "9a903c47364ea7b32d589309bba2d2affd14b3812d5d681955b85273c66b00b9",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x46525dc119850396470f132c4a989d7192cb692139db891b5a4cdcd684c11b17"
+        },
+        "asset_ids": [
+          "0x385f4f8ae47651ce5f58f5265395a669f8281e18",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "243163.78",
+        "price_usd": "0.006007",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x46525dc119850396470f132c4a989d7192cb692139db891b5a4cdcd684c11b17",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "9d79fcdfbd42b1e06e33c140f86b69a533f177da070eb67a7d5f1af911cad6e4",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x1b21891cc7ca95df1c26f1edc2fd31b7d4ea9e26209c38b2484c183a41766e42"
+        },
+        "asset_ids": [
+          "0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "1798.15",
+        "price_usd": "0.005569",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x1b21891cc7ca95df1c26f1edc2fd31b7d4ea9e26209c38b2484c183a41766e42",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "a546aeed5c0fd1c168e21f535aa7e6da942dd5ccdfffdaf2026c5040a2754863",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x88a8e96e7785d378825e8b5d7fc0e6f62487061e"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "pancakeswap",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "67411.79",
+        "price_usd": "2329.83",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x88A8E96E7785d378825e8B5D7FC0e6f62487061E",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "a68d64455ecb17942fe51c2baa41c469d2610fad0f5ec947b89b6379c58ff045",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x8132252bd65e7c03f7b57739e1db1c58d6ee792f"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "topaz",
+        "labels": [],
+        "liquidity_usd": "24201.38",
+        "price_usd": "2316.043",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x8132252bd65E7C03F7B57739E1DB1c58d6Ee792F",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "a8dfb98c4c88153f930708a0dfc53fe317750fa9d5feded6db02441d23e4f46a",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x7aebd80541bfaaf23dbb6e99ce13d4d31c1a84c91414f971eadbff7db5f85995"
+        },
+        "asset_ids": [
+          "0x2e8c31162b855a2ffa90f6f8634643ad6f111e18",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "201763.46",
+        "price_usd": "0.05530",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x7aebd80541bfaaf23dbb6e99ce13d4d31c1a84c91414f971eadbff7db5f85995",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "abc4a49572aa00f1703880cbad77bd993715fc6e9758147396bc697b06489344",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0xff988802bb5414ee50408ee31aea3095a38ea2b741fbc9d7621bf649d7df5a00"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "63931.6",
+        "price_usd": "2318.92",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xff988802bb5414ee50408ee31aea3095a38ea2b741fbc9d7621bf649d7df5a00",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "b01c80091344b02591e81cb5ea8f5eca34aacb3d3e33105341427a12b42faa3f",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0xea9f200e13055b82f175f44f592c4c13dd8c9d9320a66487d3c5cd90d68550ef"
+        },
+        "asset_ids": [
+          "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "265448.9",
+        "price_usd": "0.02343",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xea9f200e13055b82f175f44f592c4c13dd8c9d9320a66487d3c5cd90d68550ef",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "b22136906472174e4625166022fd58395207516221b52bc1fde1409cdc466a93",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0xa9188730fe85be88ad499d7d52b099e800fb0334"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "1792422.49",
+        "price_usd": "2319.21",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xa9188730Fe85Be88ad499D7d52B099e800fB0334",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "b2219190ad830254d9f588ed73b669681753090d7f6ced61f49eb8be2f659ec3",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0xb2a6ad51b3ea3cdc8d3508cca147a43471382e53"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "giga",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "136365.05",
+        "price_usd": "2327.25",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xb2a6aD51b3ea3CDc8D3508Cca147A43471382e53",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "b71a915eb2260c30d9fa9328867a9c0b0b6c7b2b9fb7fd34298c745396ab42f3",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0xabff3040590cc30133d162cb50c92a1332ac0a01"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "0x3f9010f882f532E680A79875AB3e0e525E5E13FB",
+        "labels": [],
+        "liquidity_usd": "2328.42",
+        "price_usd": "2325.95",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xABff3040590cC30133D162CB50c92a1332Ac0a01",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "bd15ce57e2f4e7feb37f24c61b1ee66664d3b5e2cb1dbde660e6d9c099c3ca93",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0xcce8dcf7c4dcfee6b6588db724240d9d6a22ee456f9387bb831c8fcea970869e"
+        },
+        "asset_ids": [
+          "0xb63d07cef74be747231d601bb2faa6b252c68106",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "488063.76",
+        "price_usd": "0.04441",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xcce8dcf7c4dcfee6b6588db724240d9d6a22ee456f9387bb831c8fcea970869e",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "c21b15c58df9e03f78fcd247144fc5a9ef3526a9b8947a1c7dfe620dc31ef133",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x27b8d7d3c17827ff89a995de25a9cf6f56af6aba"
+        },
+        "asset_ids": [
+          "0xe8ffd7e24187f72afb08d75b1bb13088a989a791",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "metric",
+        "labels": [],
+        "liquidity_usd": "6555.02",
+        "price_usd": "0.01131",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x27b8d7D3C17827FF89A995De25a9CF6F56aF6aba",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "c53b0ca14280a5e0ae5e70a3f2e696deeae74bf274108b8dbb15f7227e9b12e6",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0xfec7b1efe77aa60887986db5bcbfff39ca40b56d964bb8ce3d9dd0d9baaca4d4"
+        },
+        "asset_ids": [
+          "0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "89566.39",
+        "price_usd": "0.01436",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xfec7b1efe77aa60887986db5bcbfff39ca40b56d964bb8ce3d9dd0d9baaca4d4",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "c85ea8fdaabc8590eceb84f288d65ca82be82b6d946ffd576d30aa9ab624b02f",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x338fce553e60c8b0acccde1956bc378586ef6f2935339ebae5804d429d461e44"
+        },
+        "asset_ids": [
+          "0x94641b97010608c3827fb058074889f19868ff33",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "168259.17",
+        "price_usd": "0.004286",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x338fce553e60c8b0acccde1956bc378586ef6f2935339ebae5804d429d461e44",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "c8edeb1778a84d606ca2eb4ef0b6ffda7365e4c76f5e5ecd10d358d69671482a",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x344e16f459a9561efa6481b7e584ac586e7b9ec07b02e9ea105fd02ee662e6c3"
+        },
+        "asset_ids": [
+          "0xb70bb2be56cea004f43010415f8cc36b341ae053",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "4293.36",
+        "price_usd": "0.000002791",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x344e16f459a9561efa6481b7e584ac586e7b9ec07b02e9ea105fd02ee662e6c3",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "cf784ec5aedf078e8c6378365bfcfbcde2cba0fa4da00793370cdc8f84572c90",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a"
+        },
+        "asset_ids": [
+          "0x39dbed3a2bd333467115de45665cc57f813c4571",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "1192716.4",
+        "price_usd": "0.2473",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x4be9657ec9002e528f4f17a5c43edc525a07f888f7b180c2afbf75e096c4f38a",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "d0f811a52816928db474ba9f89ea34ef77d714ba82f0ed4cbbdbbc14e04562f6",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x5f009e071f07e92b6c624e83f52f17bbda34680d"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "92080.43",
+        "price_usd": "2319.32",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x5f009E071F07e92B6C624e83F52F17bBDa34680D",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "d23137a64978ac2b2b2deb5a6cf7e3d9b72dbeb9e46e62fc10b33f1689254edd",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x5c919acb310764e27b1dd09541f3f63d4de4c701"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "ramses",
+        "labels": [
+          "v2"
+        ],
+        "liquidity_usd": "2486.49",
+        "price_usd": "2325.78",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x5C919AcB310764E27b1Dd09541f3f63D4de4C701",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "e338f4e54d7c52228d4b2e2ec36fbebe92fed25feb2c0235bb42456ba23f2291",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x2b42957df0423a843729e70bfee8938d94cf0f5180f57a0a822c1b4a4b8babe5"
+        },
+        "asset_ids": [
+          "0xec383a25b6434216eaa695c11c26b765ba061521",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "1925.65",
+        "price_usd": "0.0001593",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x2b42957df0423a843729e70bfee8938d94cf0f5180f57a0a822c1b4a4b8babe5",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "e8b1388e16b1b557a61e14e3a238d0f9bb4eaf79709faaf2fc576987704806a6",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0xa3318d6ff46aa685b3dcee29cb09211d19a53b142fe503f8ff572258fd4c5aad"
+        },
+        "asset_ids": [
+          "0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "91005.36",
+        "price_usd": "0.005185",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xa3318d6ff46aa685b3dcee29cb09211d19a53b142fe503f8ff572258fd4c5aad",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "f0d93a49ea4697c377fe1bbf9367a9c7261e856aa16b133a42c300b6f4fff4d3",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x6d56f66e52e63e8be558d708a987426314bb4de92bc9b43a44effee1f2abf317"
+        },
+        "asset_ids": [
+          "0x812486eaea648819853f8e372dc9f1516c7868bd",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "84052.93",
+        "price_usd": "0.005505",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x6d56f66e52e63e8be558d708a987426314bb4de92bc9b43a44effee1f2abf317",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "f41e281ea39f62c8c8ab0303291dd9ee2597002785a29ba579b12cacf2bc8651",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0x84bd4e2d8be11aeb0afc1195b38f587b61e90068548f1063fdbe448fb8cad0b6"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "162734.09",
+        "price_usd": "2316.11",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x84bd4e2d8be11aeb0afc1195b38f587b61e90068548f1063fdbe448fb8cad0b6",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "f5adeef49b1c8dce733625a8a22d378e3818e016282262f193d53fa592939c85",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0xc5a01c57b2851202dcf8507a0f2bd08a8025e2c8"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "sushiswap",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "11679.87",
+        "price_usd": "2320.80",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xC5A01C57b2851202dCF8507a0F2Bd08a8025E2C8",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "f8294dd50734858f231842c7b42f702b2477017d612c43a537d2500a5ba5dd67",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x536a7b19abb933bf6319e0b8817e733bba166674"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "sheriff",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "5118.06",
+        "price_usd": "2323.66",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x536a7B19abB933bf6319e0b8817e733Bba166674",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "f991711a13f666ab44f86443c0d43dea70a71da29682817f54c4ab0a3cf7d406",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "robinhood",
+          "provider": "dexscreener",
+          "providerPoolId": "0xfcfae8fa0bd6da961bcf5d990f27690932deac4f093e99bf3e871691c6586593"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "uniswap",
+        "labels": [
+          "v4"
+        ],
+        "liquidity_usd": "95414.41",
+        "price_usd": "2317.17",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xfcfae8fa0bd6da961bcf5d990f27690932deac4f093e99bf3e871691c6586593",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "fdb5c23d180b00f9426ca0645b81b84217c615768910bbddb3b8459ebacc42a2",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x3ce0691e2ed49e8006e548bcbe45b498bf78b246"
+        },
+        "asset_ids": [
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73"
+        ],
+        "protocol": "metric",
+        "labels": [],
+        "liquidity_usd": "72388.41",
+        "price_usd": "1.0010",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x3ce0691e2ED49E8006E548bcbe45b498BF78b246",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "fdc5d7ed03374c70a7968050dc497e29635163743d9e9cf0dad74eb2194aca67",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x18ab375abb1891f998fb6e342613b339e8752486"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "swaphood",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "7389.16",
+        "price_usd": "2326.68",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x18AB375aBB1891F998fB6E342613B339e8752486",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      },
+      {
+        "id": "feb0ccf3683e443782d276142bdfc0be38f7f6eb36fff4cefc3fc4d3746b264c",
+        "reference": {
+          "kind": "evm_contract",
+          "chainId": 4663,
+          "address": "0x0759985d218520b758d257d17c8b1e8050adf42c"
+        },
+        "asset_ids": [
+          "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+          "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+        ],
+        "protocol": "0x5481864ddd46a2D798Df0925C23B7846e776E5E3",
+        "labels": [],
+        "liquidity_usd": "15864.38",
+        "price_usd": "2316.91",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x0759985D218520B758d257D17C8b1e8050adf42C",
+            "observed_at": "2026-10-27T15:37:48.823Z"
+          }
+        ]
+      }
+    ],
+    "token_results": [
+      {
+        "token": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+        "disposition": "INCLUDED",
+        "pool_ids": [
+          "059601cd0a062f64f451768ab3cbb1aa9e676045954c9045b834e32ef8089846",
+          "0cf331e5fa2cf105916e0bf919a68940336542a48e0cd43f61050d8d6a2618da",
+          "1a4b8bdd8af2ef49a50dc123e76189cef223f928b90e9baa85cf76fc556b1392",
+          "1b4d3a631364c03e0ca5e7766c1811352a523da8630399575ce1c91f7cb7280f",
+          "1f708eb85c4e1c30dc63fe435378bf993253243819fd4edaa12acf707c07031d",
+          "268f6f706cf234b332f72f2a35ba27deff183040459b95e53d821b987956fb35",
+          "286ca5a7d4a251ace24c029987b8b1e524634c3da8e2f36adfc10396b866a32a",
+          "28ab9a057c0438cea27b9833f3209cd7817272c3d5e902f2600a2c528790a703",
+          "29161d14e8bcc5e1c289d693c6e32342a6721100b9e474be5ffbd0af3a0de07c",
+          "3301b666c3ee94b79f223915b11ce4a4bd58f1675bf41e7f89080c2a79d18e89",
+          "33c904c13703147825277c0af0a16d3f6d337547b0cf6590965d1730f8093db5",
+          "3753843f943e90ff8448e744e4b4cb983f0aa8519d14c2fd69a80d4e80d24ce8",
+          "406f6ec7293d6f260a9cca1ec0e02d66d3a137bf53ff0d66b723798cf695cd79",
+          "424971205d1513cdecb6757e5b261879afb80c126324490fb079d725d2616809",
+          "43f90a87cc278fd87b67ac2b504e0cc36ab80345a75de6f4443984adb7ca5ce3",
+          "4464cc50f808c5878c3130aa16454aad0928adeaabe27abc35dd7276c49920d3",
+          "4a972b1fe5394b21fdf08a3fad65d959c927aa1f2c907da786097dd51fe9ed0f",
+          "4cb7c500c8463391222cedd6f0c93b97491737b6bd9fe72438250b190b9852c9",
+          "4d3eff28ffdaff25ce3c46fa6db9733814c676bb7dd1cba514b652cd15158bab",
+          "4ff10e13fb0053ab68a96080c61b36075f738550920a97f66f023eb16e93f477",
+          "59d9821d365b7735330e707ee6c45408e34e3358433677afd98b732913adf4e7",
+          "67e954d076fe5e6d30091ca0bdd6678b94b79fd743a0500af37040a8ec3c84af",
+          "6e31bc3fb663edb06ece749908c7362661a9d56f0c77a243817ce25d955c8da7",
+          "6f77cc8fd2189463b29dfb5477cefda0d044a8f78c5613002c25100af6657c12",
+          "79e7f44e933d12018e11fcfa994acf23a53f90873cb13064bc267b0b6ddd970b",
+          "7b80dbba3d200f25263b3bcafa62972210c23b83f4531e1abfcb7c53addc73c7",
+          "8e903e7e6e9be7eb62868ea2b554ec51b3bf9bd3ae692a6535f7007dc334a6c0",
+          "8ec24da1d34760e533b017cc3f932d3e7ad867f9c88075aa67950673acc2d262",
+          "90882928270c90e6980a507116a34dbb27e0c21567f35c9b11eddbc62fe476b2",
+          "94fda217db0afb0dea6ce7e3fe4f0b98dfbf2a501cbea9996153d0057dedad83",
+          "96142c408ca5eaf85bd2a59913b7d7e48ca0889117c84c225a6e530f116feac4",
+          "999bf43faa530bf5aa3e1c69f96d12ac1cd582e6aa71f92b9cb94b89ddd293b3",
+          "9a903c47364ea7b32d589309bba2d2affd14b3812d5d681955b85273c66b00b9",
+          "9d79fcdfbd42b1e06e33c140f86b69a533f177da070eb67a7d5f1af911cad6e4",
+          "a546aeed5c0fd1c168e21f535aa7e6da942dd5ccdfffdaf2026c5040a2754863",
+          "a68d64455ecb17942fe51c2baa41c469d2610fad0f5ec947b89b6379c58ff045",
+          "a8dfb98c4c88153f930708a0dfc53fe317750fa9d5feded6db02441d23e4f46a",
+          "abc4a49572aa00f1703880cbad77bd993715fc6e9758147396bc697b06489344",
+          "b01c80091344b02591e81cb5ea8f5eca34aacb3d3e33105341427a12b42faa3f",
+          "b22136906472174e4625166022fd58395207516221b52bc1fde1409cdc466a93",
+          "b2219190ad830254d9f588ed73b669681753090d7f6ced61f49eb8be2f659ec3",
+          "b71a915eb2260c30d9fa9328867a9c0b0b6c7b2b9fb7fd34298c745396ab42f3",
+          "bd15ce57e2f4e7feb37f24c61b1ee66664d3b5e2cb1dbde660e6d9c099c3ca93",
+          "c21b15c58df9e03f78fcd247144fc5a9ef3526a9b8947a1c7dfe620dc31ef133",
+          "c53b0ca14280a5e0ae5e70a3f2e696deeae74bf274108b8dbb15f7227e9b12e6",
+          "c85ea8fdaabc8590eceb84f288d65ca82be82b6d946ffd576d30aa9ab624b02f",
+          "c8edeb1778a84d606ca2eb4ef0b6ffda7365e4c76f5e5ecd10d358d69671482a",
+          "cf784ec5aedf078e8c6378365bfcfbcde2cba0fa4da00793370cdc8f84572c90",
+          "d0f811a52816928db474ba9f89ea34ef77d714ba82f0ed4cbbdbbc14e04562f6",
+          "d23137a64978ac2b2b2deb5a6cf7e3d9b72dbeb9e46e62fc10b33f1689254edd",
+          "e338f4e54d7c52228d4b2e2ec36fbebe92fed25feb2c0235bb42456ba23f2291",
+          "e8b1388e16b1b557a61e14e3a238d0f9bb4eaf79709faaf2fc576987704806a6",
+          "f0d93a49ea4697c377fe1bbf9367a9c7261e856aa16b133a42c300b6f4fff4d3",
+          "f41e281ea39f62c8c8ab0303291dd9ee2597002785a29ba579b12cacf2bc8651",
+          "f5adeef49b1c8dce733625a8a22d378e3818e016282262f193d53fa592939c85",
+          "f8294dd50734858f231842c7b42f702b2477017d612c43a537d2500a5ba5dd67",
+          "f991711a13f666ab44f86443c0d43dea70a71da29682817f54c4ab0a3cf7d406",
+          "fdb5c23d180b00f9426ca0645b81b84217c615768910bbddb3b8459ebacc42a2",
+          "fdc5d7ed03374c70a7968050dc497e29635163743d9e9cf0dad74eb2194aca67",
+          "feb0ccf3683e443782d276142bdfc0be38f7f6eb36fff4cefc3fc4d3746b264c"
+        ],
+        "discovered_count": 60,
+        "liquidity_eligible_count": 60,
+        "route_status": "NOT_EVALUATED"
+      },
+      {
+        "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+        "disposition": "INCLUDED",
+        "pool_ids": [
+          "059601cd0a062f64f451768ab3cbb1aa9e676045954c9045b834e32ef8089846",
+          "1b4d3a631364c03e0ca5e7766c1811352a523da8630399575ce1c91f7cb7280f",
+          "268f6f706cf234b332f72f2a35ba27deff183040459b95e53d821b987956fb35",
+          "28ab9a057c0438cea27b9833f3209cd7817272c3d5e902f2600a2c528790a703",
+          "3301b666c3ee94b79f223915b11ce4a4bd58f1675bf41e7f89080c2a79d18e89",
+          "33c904c13703147825277c0af0a16d3f6d337547b0cf6590965d1730f8093db5",
+          "406f6ec7293d6f260a9cca1ec0e02d66d3a137bf53ff0d66b723798cf695cd79",
+          "424971205d1513cdecb6757e5b261879afb80c126324490fb079d725d2616809",
+          "43f90a87cc278fd87b67ac2b504e0cc36ab80345a75de6f4443984adb7ca5ce3",
+          "4464cc50f808c5878c3130aa16454aad0928adeaabe27abc35dd7276c49920d3",
+          "4a972b1fe5394b21fdf08a3fad65d959c927aa1f2c907da786097dd51fe9ed0f",
+          "4cb7c500c8463391222cedd6f0c93b97491737b6bd9fe72438250b190b9852c9",
+          "67e954d076fe5e6d30091ca0bdd6678b94b79fd743a0500af37040a8ec3c84af",
+          "6e31bc3fb663edb06ece749908c7362661a9d56f0c77a243817ce25d955c8da7",
+          "6f77cc8fd2189463b29dfb5477cefda0d044a8f78c5613002c25100af6657c12",
+          "79e7f44e933d12018e11fcfa994acf23a53f90873cb13064bc267b0b6ddd970b",
+          "90882928270c90e6980a507116a34dbb27e0c21567f35c9b11eddbc62fe476b2",
+          "999bf43faa530bf5aa3e1c69f96d12ac1cd582e6aa71f92b9cb94b89ddd293b3",
+          "a546aeed5c0fd1c168e21f535aa7e6da942dd5ccdfffdaf2026c5040a2754863",
+          "a68d64455ecb17942fe51c2baa41c469d2610fad0f5ec947b89b6379c58ff045",
+          "abc4a49572aa00f1703880cbad77bd993715fc6e9758147396bc697b06489344",
+          "b22136906472174e4625166022fd58395207516221b52bc1fde1409cdc466a93",
+          "b2219190ad830254d9f588ed73b669681753090d7f6ced61f49eb8be2f659ec3",
+          "b71a915eb2260c30d9fa9328867a9c0b0b6c7b2b9fb7fd34298c745396ab42f3",
+          "d0f811a52816928db474ba9f89ea34ef77d714ba82f0ed4cbbdbbc14e04562f6",
+          "d23137a64978ac2b2b2deb5a6cf7e3d9b72dbeb9e46e62fc10b33f1689254edd",
+          "f41e281ea39f62c8c8ab0303291dd9ee2597002785a29ba579b12cacf2bc8651",
+          "f5adeef49b1c8dce733625a8a22d378e3818e016282262f193d53fa592939c85",
+          "f8294dd50734858f231842c7b42f702b2477017d612c43a537d2500a5ba5dd67",
+          "f991711a13f666ab44f86443c0d43dea70a71da29682817f54c4ab0a3cf7d406",
+          "fdb5c23d180b00f9426ca0645b81b84217c615768910bbddb3b8459ebacc42a2",
+          "fdc5d7ed03374c70a7968050dc497e29635163743d9e9cf0dad74eb2194aca67",
+          "feb0ccf3683e443782d276142bdfc0be38f7f6eb36fff4cefc3fc4d3746b264c"
+        ],
+        "discovered_count": 33,
+        "liquidity_eligible_count": 33,
+        "route_status": "NOT_EVALUATED"
+      }
+    ],
+    "coverage": [
+      {
+        "source": "dexscreener:token-pairs/v1",
+        "token": "0x5fc5360d0400a0fd4f2af552add042d716f1d168",
+        "scope": "provider_response",
+        "status": "SUCCESS",
+        "raw_count": 30,
+        "valid_count": 30,
+        "retrieval_complete": true,
+        "exhaustive": false,
+        "next_cursor": null,
+        "observed_at": "2026-10-27T15:37:48.823Z"
+      },
+      {
+        "source": "dexscreener:token-pairs/v1",
+        "token": "0x0bd7d308f8e1639fab988df18a8011f41eacad73",
+        "scope": "provider_response",
+        "status": "SUCCESS",
+        "raw_count": 30,
+        "valid_count": 30,
+        "retrieval_complete": true,
+        "exhaustive": false,
+        "next_cursor": null,
+        "observed_at": "2026-10-27T15:37:48.823Z"
+      }
+    ],
+    "diagnostics": [],
+    "warnings": [
+      "Provider responses are not an exhaustive chain inventory.",
+      "Liquidity eligibility does not establish a connected route or available flash funding."
+    ]
+  },
+  "warnings": [
+    "Provider responses are not an exhaustive chain inventory.",
+    "Liquidity eligibility does not establish a connected route or available flash funding."
+  ],
+  "execution": false
+}

@@ -1,0 +1,32 @@
+{
+  "type": "l2-tickmap-snapshot-request",
+  "network": "robinhood",
+  "requested_at": "2026-10-27T16:15:31.000Z",
+  "acquisition_ms": 195,
+  "params": {
+    "network": "robinhood",
+    "pools": [
+      {
+        "adapter": "UNISWAP_V3",
+        "address": "0x52e65b17fb6e5ba00ed806f37afcd2daa50271ca",
+        "word_range": 1
+      }
+    ],
+    "lender": {
+      "provider": "UNISWAP_V3_FLASH",
+      "address": "0x9D53d5E3bd5E8d4Cbfa6DB1ca238AEA02E651010",
+      "asset": "0x5fc5360d0400a0fd4f2af552add042d716f1d168"
+    }
+  },
+  "response": {
+    "schema_version": "flashloan.public.v2",
+    "request_id": "42f8f281-f262-4017-81ed-ac0dab96344f",
+    "operation": "flashloan_ingest_l2_tickmap_and_reserves",
+    "ok": false,
+    "error": {
+      "code": "CAPABILITY_UNAVAILABLE",
+      "message": "Research requires current deterministic, local E2E and live native verification evidence for this deployment registry. Discovery is available independently.",
+      "retryable": false
+    }
+  }
+}
