@@ -1,0 +1,80 @@
+{
+  "observed_at_utc": "2026-11-23T13:47:35+00:00",
+  "amendment_ids": {
+    "SingleAssetVault": "81BD2619B6B3C8625AC5D0BC01DE17F06C3F0AB95C7C87C93715B87A4FD240D8",
+    "LendingProtocol": "565B90CA1AB2B9D42208ED10884188C64F9E19083DECB9634AAF06EB03299509",
+    "LendingProtocolV1_1": "A360E2BFD775A5B0DCE1C36C16DF31B72735A57584FD163655D2F9564F8E7AC8"
+  },
+  "networks": {
+    "mainnet": {
+      "source": "https://xrplcluster.com/",
+      "network_id": 0,
+      "server_version": "3.4.1",
+      "ledger_index": 108519859,
+      "ledger_hash": "D2C365F2B28BB84072D19AD342C685DA4EC6D2322568C025EEF152BA63B114A7",
+      "ledger_entry_request": {
+        "index": "7DB0788C020F02780A673DC74757F23823FA3014C1866E72CC4CD8B226CD6EF4",
+        "ledger_hash": "D2C365F2B28BB84072D19AD342C685DA4EC6D2322568C025EEF152BA63B114A7"
+      },
+      "validated": true,
+      "enabled": {
+        "SingleAssetVault": false,
+        "LendingProtocol": false,
+        "LendingProtocolV1_1": false
+      },
+      "majority_since_ripple_epoch": {
+        "SingleAssetVault": null,
+        "LendingProtocol": null,
+        "LendingProtocolV1_1": null
+      }
+    },
+    "devnet": {
+      "source": "https://s.devnet.rippletest.net:51234",
+      "network_id": 2,
+      "server_version": "3.5.0-rc5",
+      "ledger_index": 7185415,
+      "ledger_hash": "BDD1774EDDEFBF5E00B7A0EA2C7B6118AA9A1F2E17A66C04E842AC1D8AD0D9C7",
+      "ledger_entry_request": {
+        "index": "7DB0788C020F02780A673DC74757F23823FA3014C1866E72CC4CD8B226CD6EF4",
+        "ledger_hash": "BDD1774EDDEFBF5E00B7A0EA2C7B6118AA9A1F2E17A66C04E842AC1D8AD0D9C7"
+      },
+      "validated": true,
+      "enabled": {
+        "SingleAssetVault": true,
+        "LendingProtocol": true,
+        "LendingProtocolV1_1": true
+      },
+      "majority_since_ripple_epoch": {
+        "SingleAssetVault": null,
+        "LendingProtocol": null,
+        "LendingProtocolV1_1": null
+      }
+    }
+  },
+  "vote_feed": {
+    "SingleAssetVault": {
+      "source": "https://api.xrpscan.com/api/v1/amendment/81BD2619B6B3C8625AC5D0BC01DE17F06C3F0AB95C7C87C93715B87A4FD240D8",
+      "count": 25,
+      "threshold": 27,
+      "validations": 34,
+      "enabled": false,
+      "majority": null
+    },
+    "LendingProtocol": {
+      "source": "https://api.xrpscan.com/api/v1/amendment/565B90CA1AB2B9D42208ED10884188C64F9E19083DECB9634AAF06EB03299509",
+      "count": 24,
+      "threshold": 27,
+      "validations": 34,
+      "enabled": false,
+      "majority": null
+    },
+    "LendingProtocolV1_1": {
+      "source": "https://api.xrpscan.com/api/v1/amendment/A360E2BFD775A5B0DCE1C36C16DF31B72735A57584FD163655D2F9564F8E7AC8",
+      "count": 24,
+      "threshold": 27,
+      "validations": 34,
+      "enabled": false,
+      "majority": null
+    }
+  }
+}

@@ -1,0 +1,642 @@
+{
+  "schema": "xrpl-lending-evidence/1",
+  "captures": {
+    "mainnet-features": {
+      "sha256": "b84be2ba1424ddaadeb524acf3cdee8b15c6a09d38b015173aacfaa9b23e2766",
+      "bytes": 13518
+    },
+    "devnet-features": {
+      "sha256": "ed0700d03ba10442b0b5e757a51bbf80ca945bcb8e91272abb223c48ee35baf1",
+      "bytes": 13655
+    },
+    "mainnet-info": {
+      "sha256": "b540d2c2af30fb7f1975fd8932aeb153a4ef1363e81df23fb2fe7365a1ae3b98",
+      "bytes": 1127
+    },
+    "devnet-info": {
+      "sha256": "925c9bc8ecc2d648cdad9dfe05b85dd5157c439c402bfab1a658ff457aeabdf8",
+      "bytes": 1131
+    },
+    "mainnet-vault": {
+      "sha256": "53c2e44843ba1e262dbf3c0ec86323537bf78914abb3e907225c5dabf1400438",
+      "bytes": 367
+    },
+    "devnet-vault": {
+      "sha256": "6fcb5708ecfd49c7570e2b5774ce1df4192ae03ed83e5a9a0ed93b13cf5a6f82",
+      "bytes": 1336
+    },
+    "devnet-vault-ledger": {
+      "sha256": "c0fbc60c3469724358cf09d22ca6fc8480d44af5a16ea2509838ecf59fab02a5",
+      "bytes": 761
+    },
+    "devnet-owner": {
+      "sha256": "6af82d8c996b6ca4bde713d9a0351feb37d1dcba295064c74312a122861182d6",
+      "bytes": 2256
+    },
+    "devnet-broker-objects": {
+      "sha256": "2807f1d9f97b02b4b5d14dcc00dceadc8eb317a82a68b81f82fb2fdcc75022d2",
+      "bytes": 1367
+    },
+    "devnet-loan-sim": {
+      "sha256": "94b8ec8c0dc3bd42c1b99cf6281bb258254bbe0aba7e884879fa0519eef14796",
+      "bytes": 5514
+    },
+    "devnet-loan-regular-sim": {
+      "sha256": "582888c0272e709d672aa3e4bd1f06d40e53f2f7992513726f1fcd39366f9e7b",
+      "bytes": 1092
+    },
+    "devnet-loan-after": {
+      "sha256": "400482cdb001aa7cce4e3480c2a9e54851e7e8ece758c367bd3882e39b71da43",
+      "bytes": 861
+    },
+    "devnet-loan-page": {
+      "sha256": "21f966479291215553074ae7e2bdaae8ee86a43cea8d7dddd649d2af1efb7149",
+      "bytes": 848
+    },
+    "gstack-amendments": {
+      "sha256": "a30f17cda1c8ffc33e69805bdca572d26f6290e1f31af4ee45ca0e77e7567fd4",
+      "bytes": 109080
+    },
+    "gstack-protocol": {
+      "sha256": "dbfc384fb6af0497d8e2764fb19e56f0146c56b2721feb85ab8fbe096f3ff576",
+      "bytes": 13481
+    },
+    "gstack-loanpay": {
+      "sha256": "e8b07104fc0faa24ead773625aebcb9bc85365d3123cd7d827fe4e8447e85f67",
+      "bytes": 10253
+    },
+    "hosted-mcp": {
+      "sha256": "34cc0efba9dc964fc87a95f48582f7dbc7b5c86c8a4cb8ba8c4892664137f984",
+      "bytes": 7990
+    }
+  },
+  "adapters": {
+    "mcp": "Codex connected Flashloan MCP",
+    "mainnet_rpc": "https://xrplcluster.com",
+    "devnet_rpc": "https://s.devnet.rippletest.net:51234",
+    "docs": {
+      "amendments": "https://xrpl.org/resources/known-amendments",
+      "protocol": "https://xrpl.org/docs/concepts/tokens/lending-protocol",
+      "loanpay": "https://xrpl.org/docs/references/protocol/transactions/types/loanpay"
+    }
+  },
+  "mcp": {
+    "schema_version": "flashloan.public.v3",
+    "request_id": "8ce45c29-daf7-47e3-a695-7c96d2b1d122",
+    "operation": "flashloan_capabilities",
+    "ok": true,
+    "data": {
+      "schema_version": "flashloan.public.v3",
+      "chain_capabilities": [
+        {
+          "network": "ethereum",
+          "family": "evm",
+          "chain_id": 1,
+          "provider_id": "ethereum",
+          "discovery": true,
+          "research": true,
+          "verification_required": false,
+          "identity_resolution": true,
+          "snapshot": true,
+          "quote": true,
+          "native_simulation": false,
+          "execution": false
+        },
+        {
+          "network": "arbitrum",
+          "family": "evm",
+          "chain_id": 42161,
+          "provider_id": "arbitrum",
+          "discovery": true,
+          "research": true,
+          "verification_required": false,
+          "identity_resolution": true,
+          "snapshot": true,
+          "quote": true,
+          "native_simulation": false,
+          "execution": false
+        },
+        {
+          "network": "base",
+          "family": "evm",
+          "chain_id": 8453,
+          "provider_id": "base",
+          "discovery": true,
+          "research": true,
+          "verification_required": false,
+          "identity_resolution": true,
+          "snapshot": true,
+          "quote": true,
+          "native_simulation": false,
+          "execution": false
+        },
+        {
+          "network": "robinhood",
+          "family": "evm",
+          "chain_id": 4663,
+          "provider_id": "robinhood",
+          "discovery": true,
+          "research": false,
+          "verification_required": true,
+          "identity_resolution": true,
+          "snapshot": false,
+          "quote": false,
+          "native_simulation": false,
+          "execution": false
+        },
+        {
+          "network": "sui",
+          "family": "move",
+          "environment": "mainnet",
+          "provider_id": "sui",
+          "discovery": true,
+          "research": false,
+          "verification_required": true,
+          "identity_resolution": false,
+          "snapshot": false,
+          "quote": false,
+          "native_simulation": false,
+          "execution": false
+        }
+      ],
+      "auth": "none",
+      "state": "stateless",
+      "networks": [
+        "ethereum",
+        "arbitrum",
+        "base",
+        "robinhood",
+        "xrpl"
+      ],
+      "operations": [
+        "flashloan_get_watchlist_v1",
+        "flashloan_get_registry_v1",
+        "flashloan_resolve_pool_inventory_v1",
+        "flashloan_research_candidates_v1",
+        "flashloan_get_token_movers",
+        "sui_ingest_pool_state",
+        "sui_solve_arbitrage_routes",
+        "sui_simulate_ptb",
+        "flashloan_capabilities",
+        "flashloan_rlusd_devtools_v1",
+        "flashloan_discover_arbitrage_pools",
+        "flashloan_ingest_l2_tickmap_and_reserves",
+        "flashloan_solve_dynamic_route_split",
+        "flashloan_simulate_atomic_revm",
+        "xrpl_discover_arbitrage_routes",
+        "xrpl_simulate_arbitrage_route",
+        "xrpl_get_holder_report_v1"
+      ],
+      "limits": {
+        "body_bytes": 2097152,
+        "envelope_bytes": 1048576,
+        "tokens": 30,
+        "pools": 4,
+        "word_range": 1,
+        "ticks": 2000,
+        "xrpl_assets": 4,
+        "routes": 3,
+        "evaluations": 500,
+        "cpu_ms": 5000,
+        "operation_ms": 30000,
+        "simulation_ms": 60000,
+        "public_concurrency": 1,
+        "total_concurrency": 2,
+        "computations_per_minute": 6,
+        "transport_per_minute": 60,
+        "proof_ttl_ms": 600000
+      },
+      "registry_version": "584d9139d195d77e6ccec80ff68c2d5feb9b7fa25631f5e677b622d9387871e9",
+      "reviewed_deployments": [
+        {
+          "network": "ethereum",
+          "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+          "adapter": "UNISWAP_V3",
+          "version": "uniswap-v3"
+        },
+        {
+          "network": "ethereum",
+          "address": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+          "adapter": "UNISWAP_V3",
+          "version": "uniswap-v3"
+        },
+        {
+          "network": "ethereum",
+          "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+          "adapter": "AAVE_V3",
+          "version": "aave-v3"
+        },
+        {
+          "network": "arbitrum",
+          "address": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+          "adapter": "UNISWAP_V3",
+          "version": "uniswap-v3"
+        },
+        {
+          "network": "arbitrum",
+          "address": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+          "adapter": "UNISWAP_V3",
+          "version": "uniswap-v3"
+        },
+        {
+          "network": "arbitrum",
+          "address": "0x794a61358d6845594f94dc1db02a252b5b4814ad",
+          "adapter": "AAVE_V3",
+          "version": "aave-v3"
+        },
+        {
+          "network": "base",
+          "address": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+          "adapter": "UNISWAP_V3",
+          "version": "uniswap-v3"
+        },
+        {
+          "network": "base",
+          "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+          "adapter": "UNISWAP_V3",
+          "version": "uniswap-v3"
+        },
+        {
+          "network": "base",
+          "address": "0xa238dd80c259a72e81d7e4664a9801593f98d1c5",
+          "adapter": "AAVE_V3",
+          "version": "aave-v3"
+        },
+        {
+          "network": "ethereum",
+          "address": "0x000000000004444c5dc75cb358380d2e3de08a90",
+          "adapter": "UNISWAP_V4",
+          "version": "153cb5383efbb6db9842fbf62bb2c4ad87c7330b8c2c4176c8926daf72a47b39"
+        },
+        {
+          "network": "base",
+          "address": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+          "adapter": "UNISWAP_V4",
+          "version": "153cb5383efbb6db9842fbf62bb2c4ad87c7330b8c2c4176c8926daf72a47b39"
+        },
+        {
+          "network": "arbitrum",
+          "address": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+          "adapter": "UNISWAP_V4",
+          "version": "153cb5383efbb6db9842fbf62bb2c4ad87c7330b8c2c4176c8926daf72a47b39"
+        },
+        {
+          "network": "robinhood",
+          "address": "0x8366a39cc670b4001a1121b8f6a443a643e40951",
+          "adapter": "UNISWAP_V4",
+          "version": "153cb5383efbb6db9842fbf62bb2c4ad87c7330b8c2c4176c8926daf72a47b39"
+        }
+      ],
+      "execution": false,
+      "chain_native_verified": false,
+      "can_execute": false,
+      "discovery_v8": {
+        "inventory_v3": true,
+        "movers_v2": true,
+        "watchlist_v1": true,
+        "registry_v1": true,
+        "registry_version": "153cb5383efbb6db9842fbf62bb2c4ad87c7330b8c2c4176c8926daf72a47b39",
+        "limits": {
+          "max_tokens": 30,
+          "max_pools": 400,
+          "deadline_ms": 25000,
+          "ttl_seconds": 120
+        }
+      },
+      "integration": {
+        "schema": "flashloan-integration/1",
+        "rpc_calls": 100,
+        "manager_mappings": [
+          {
+            "kind": "configuration",
+            "contentHash": "sha256:1ad253a85b31f19103baf9de3dc6d73f234f67e717702364d94cbf65c789e7e6",
+            "issuedAt": "2026-11-21T13:12:52.186Z",
+            "expiresAt": null,
+            "traceId": "capabilities",
+            "locator": "registry:v4-managers/eip155:1"
+          },
+          {
+            "kind": "configuration",
+            "contentHash": "sha256:cfcf113cf8d0390f195da13fa0a4ab96b541d341d58e2dfe84fb63550eb2e8e8",
+            "issuedAt": "2026-11-21T13:12:52.186Z",
+            "expiresAt": null,
+            "traceId": "capabilities",
+            "locator": "registry:v4-managers/eip155:42161"
+          },
+          {
+            "kind": "configuration",
+            "contentHash": "sha256:d226886405e2e6e89cecb4038c1c528c73bbb0e6366ee6da6982672f3e85bb3b",
+            "issuedAt": "2026-11-21T13:12:52.186Z",
+            "expiresAt": null,
+            "traceId": "capabilities",
+            "locator": "registry:v4-managers/eip155:8453"
+          },
+          {
+            "kind": "configuration",
+            "contentHash": "sha256:f2e44dc45671bff83961ede11f1f871388c3323924501dfb184f0b38fcca338e",
+            "issuedAt": "2026-11-21T13:12:52.186Z",
+            "expiresAt": null,
+            "traceId": "capabilities",
+            "locator": "registry:v4-managers/eip155:4663"
+          }
+        ]
+      }
+    },
+    "warnings": [],
+    "execution": false
+  },
+  "networks": {
+    "mainnet": {
+      "network_id": 0,
+      "build_version": "3.4.1",
+      "time": "2026-Nov-21 13:13:42.142000 UTC",
+      "validated_ledger": {
+        "seq": 108475934,
+        "hash": "E12F24B71D1E45D1DB9E73F5B21A9477C3390A41AAB22DBAECB8537E5DCB8D44",
+        "age": 0,
+        "base_fee_xrp": 1e-05,
+        "reserve_base_xrp": 1,
+        "reserve_inc_xrp": 0.2
+      },
+      "features": {
+        "PermissionDelegationV1_1": {
+          "id": "0F48FF561C709540328F31F1C97FD512ACC8B4E42138A161CB0E21ECA292540B",
+          "enabled": true,
+          "supported": true
+        },
+        "LendingProtocol": {
+          "id": "565B90CA1AB2B9D42208ED10884188C64F9E19083DECB9634AAF06EB03299509",
+          "enabled": false,
+          "supported": true
+        },
+        "SingleAssetVault": {
+          "id": "81BD2619B6B3C8625AC5D0BC01DE17F06C3F0AB95C7C87C93715B87A4FD240D8",
+          "enabled": false,
+          "supported": true
+        },
+        "BatchV1_1": {
+          "id": "9F287AED3CDB50A7BD1ACEC24296A30C9B5230CCD136219317AC790E3B884377",
+          "enabled": true,
+          "supported": true
+        },
+        "LendingProtocolV1_1": {
+          "id": "A360E2BFD775A5B0DCE1C36C16DF31B72735A57584FD163655D2F9564F8E7AC8",
+          "enabled": false,
+          "supported": true
+        }
+      }
+    },
+    "devnet": {
+      "network_id": 2,
+      "build_version": "3.5.0-rc5",
+      "time": "2026-Nov-21 13:13:42.216382 UTC",
+      "validated_ledger": {
+        "age": 2,
+        "base_fee_xrp": 1e-06,
+        "hash": "64C93A4EFEACBB84B03BB20836020B1C7B4CE51280D99D159928B0AC114E2E3D",
+        "reserve_base_xrp": 1,
+        "reserve_inc_xrp": 0.2,
+        "seq": 7130002
+      },
+      "features": {
+        "PermissionDelegationV1_1": {
+          "id": "0F48FF561C709540328F31F1C97FD512ACC8B4E42138A161CB0E21ECA292540B",
+          "enabled": true,
+          "supported": true
+        },
+        "LendingProtocol": {
+          "id": "565B90CA1AB2B9D42208ED10884188C64F9E19083DECB9634AAF06EB03299509",
+          "enabled": true,
+          "supported": true
+        },
+        "SingleAssetVault": {
+          "id": "81BD2619B6B3C8625AC5D0BC01DE17F06C3F0AB95C7C87C93715B87A4FD240D8",
+          "enabled": true,
+          "supported": true
+        },
+        "BatchV1_1": {
+          "id": "9F287AED3CDB50A7BD1ACEC24296A30C9B5230CCD136219317AC790E3B884377",
+          "enabled": true,
+          "supported": true
+        },
+        "LendingProtocolV1_1": {
+          "id": "A360E2BFD775A5B0DCE1C36C16DF31B72735A57584FD163655D2F9564F8E7AC8",
+          "enabled": true,
+          "supported": true
+        }
+      }
+    }
+  },
+  "pinned": {
+    "vault": {
+      "ledger_hash": "CC14FE013601866FE0B8869E40DE36779BD0B72CE7D8EAB456897236F985D0DA",
+      "ledger_index": 7130008,
+      "status": "success",
+      "validated": true,
+      "vault": {
+        "Account": "rULZa1azQhhGLaf4mSSf7jJLMgCT1MuQJV",
+        "Asset": {
+          "currency": "USD",
+          "issuer": "rMK8rhNLPQNCK9YqLM5TCFnfhz7ULSSwXe"
+        },
+        "AssetsTotal": "10000",
+        "Data": "4D65746144617461",
+        "Flags": 0,
+        "LEVersion": 1,
+        "LedgerEntryType": "Vault",
+        "Owner": "r25WqUQDuqSSgajbWZHcrDeu2apiP7zr2",
+        "OwnerNode": "0",
+        "PreviousTxnID": "86967A8DFF843D3C1391CD25C38368BE42A90C9B95CA495B02DFCC6BC6D2E8FA",
+        "PreviousTxnLgrSeq": 5323283,
+        "RedemptionDate": 842770501,
+        "Scale": 6,
+        "Sequence": 5323247,
+        "ShareMPTID": "000000017C5C156335B88435BC816277CD30E15D8E56B4DE",
+        "SubscriptionDate": 842762501,
+        "VaultKind": 1,
+        "WithdrawalPolicy": 1,
+        "index": "000043C336CCCBBB883FB59510C6F71760BA01F6B8D23E1B833E33A3C5A63A91",
+        "shares": {
+          "AssetScale": 6,
+          "Flags": 56,
+          "Issuer": "rULZa1azQhhGLaf4mSSf7jJLMgCT1MuQJV",
+          "LedgerEntryType": "MPTokenIssuance",
+          "OutstandingAmount": "10000000000",
+          "OwnerNode": "0",
+          "PreviousTxnID": "87107C0F8F01E2901F16170A53A9FC7027F76AD4A6D3112497F322D582DDC34D",
+          "PreviousTxnLgrSeq": 5323265,
+          "ReferenceHolding": "FB0885EFFCEC5947BE746714F8485A72B86BA5BA1EFE16F2C03F0A9C17670B92",
+          "Sequence": 1,
+          "index": "2DFD9902417A2802459E3B79E940398A858F44FFE3966B6379BB6813C842D7BA",
+          "mpt_issuance_id": "000000017C5C156335B88435BC816277CD30E15D8E56B4DE"
+        }
+      }
+    },
+    "ledger": {
+      "validated": true,
+      "ledger_hash": "CC14FE013601866FE0B8869E40DE36779BD0B72CE7D8EAB456897236F985D0DA",
+      "ledger_index": 7130008,
+      "ledger": {
+        "close_time": 848582040,
+        "close_time_human": "2026-Nov-21 13:14:00.000000000 UTC"
+      }
+    },
+    "broker": {
+      "validated": true,
+      "ledger_hash": "CC14FE013601866FE0B8869E40DE36779BD0B72CE7D8EAB456897236F985D0DA",
+      "ledger_index": 7130008,
+      "object": {
+        "Account": "rPjLuLvyx3jH7eWi8AWzvzELJQ4iwv8maR",
+        "DebtTotal": "10000",
+        "Flags": 0,
+        "LedgerEntryType": "LoanBroker",
+        "LoanSequence": 2,
+        "Owner": "r25WqUQDuqSSgajbWZHcrDeu2apiP7zr2",
+        "OwnerCount": 1,
+        "OwnerNode": "0",
+        "PreviousTxnID": "86967A8DFF843D3C1391CD25C38368BE42A90C9B95CA495B02DFCC6BC6D2E8FA",
+        "PreviousTxnLgrSeq": 5323283,
+        "Sequence": 5323248,
+        "VaultID": "000043C336CCCBBB883FB59510C6F71760BA01F6B8D23E1B833E33A3C5A63A91",
+        "VaultNode": "0",
+        "index": "05B47026F919655C88FCD490AC455DB8C8F41C1E2D53743876FB3FACFA8F3220"
+      }
+    },
+    "loan": {
+      "validated": true,
+      "ledger_hash": "CC14FE013601866FE0B8869E40DE36779BD0B72CE7D8EAB456897236F985D0DA",
+      "ledger_index": 7130008,
+      "object": {
+        "Borrower": "r1GVEGNKaA32M2QP2LMcjztjhSRZVQJXT",
+        "Flags": 0,
+        "GracePeriod": 60,
+        "LedgerEntryType": "Loan",
+        "LoanBrokerID": "05B47026F919655C88FCD490AC455DB8C8F41C1E2D53743876FB3FACFA8F3220",
+        "LoanBrokerNode": "0",
+        "LoanScale": -11,
+        "LoanSequence": 1,
+        "NextPaymentDueDate": 842762922,
+        "OwnerNode": "0",
+        "PaymentInterval": 400,
+        "PaymentRemaining": 1,
+        "PeriodicPayment": "10000",
+        "PreviousTxnID": "86967A8DFF843D3C1391CD25C38368BE42A90C9B95CA495B02DFCC6BC6D2E8FA",
+        "PreviousTxnLgrSeq": 5323283,
+        "PrincipalOutstanding": "10000",
+        "StartDate": 842762522,
+        "TotalValueOutstanding": "10000",
+        "index": "52FEC9BB9E9CCDC2DCB11AF6664D917B3248D115A00D9152CAEC3D44B8460F3E"
+      }
+    }
+  },
+  "simulation": {
+    "late": {
+      "engine_result": "tesSUCCESS",
+      "engine_result_code": 0,
+      "ledger_index": 7130072,
+      "applied": false,
+      "status": "success",
+      "affected": {
+        "Vault": {
+          "PreviousFields": {},
+          "FinalFields": {
+            "Account": "rULZa1azQhhGLaf4mSSf7jJLMgCT1MuQJV",
+            "Asset": {
+              "currency": "USD",
+              "issuer": "rMK8rhNLPQNCK9YqLM5TCFnfhz7ULSSwXe"
+            },
+            "AssetsAvailable": "10000",
+            "AssetsTotal": "10000",
+            "Data": "4D65746144617461",
+            "Flags": 0,
+            "LEVersion": 1,
+            "Owner": "r25WqUQDuqSSgajbWZHcrDeu2apiP7zr2",
+            "OwnerNode": "0",
+            "RedemptionDate": 842770501,
+            "Scale": 6,
+            "Sequence": 5323247,
+            "ShareMPTID": "000000017C5C156335B88435BC816277CD30E15D8E56B4DE",
+            "SubscriptionDate": 842762501,
+            "VaultKind": 1,
+            "WithdrawalPolicy": 1
+          }
+        },
+        "LoanBroker": {
+          "PreviousFields": {
+            "DebtTotal": "10000"
+          },
+          "FinalFields": {
+            "Account": "rPjLuLvyx3jH7eWi8AWzvzELJQ4iwv8maR",
+            "Flags": 0,
+            "LoanSequence": 2,
+            "Owner": "r25WqUQDuqSSgajbWZHcrDeu2apiP7zr2",
+            "OwnerCount": 1,
+            "OwnerNode": "0",
+            "Sequence": 5323248,
+            "VaultID": "000043C336CCCBBB883FB59510C6F71760BA01F6B8D23E1B833E33A3C5A63A91",
+            "VaultNode": "0"
+          }
+        },
+        "Loan": {
+          "PreviousFields": {
+            "NextPaymentDueDate": 842762922,
+            "PaymentRemaining": 1,
+            "PrincipalOutstanding": "10000",
+            "TotalValueOutstanding": "10000"
+          },
+          "FinalFields": {
+            "Borrower": "r1GVEGNKaA32M2QP2LMcjztjhSRZVQJXT",
+            "Flags": 0,
+            "GracePeriod": 60,
+            "LoanBrokerID": "05B47026F919655C88FCD490AC455DB8C8F41C1E2D53743876FB3FACFA8F3220",
+            "LoanBrokerNode": "0",
+            "LoanScale": -11,
+            "LoanSequence": 1,
+            "OwnerNode": "0",
+            "PaymentInterval": 400,
+            "PeriodicPayment": "10000",
+            "PreviousPaymentDueDate": 842762922,
+            "StartDate": 842762522
+          }
+        }
+      }
+    },
+    "regular": {
+      "engine_result": "tecEXPIRED",
+      "engine_result_code": 148,
+      "ledger_index": 7130082,
+      "applied": false,
+      "status": "success"
+    },
+    "after": {
+      "validated": true,
+      "ledger_index": 7130081,
+      "ledger_hash": "5731A09A7639A31EBAAAB71203D0367E74BD2E08241986AF739AFF55E0B5645C",
+      "node": {
+        "Borrower": "r1GVEGNKaA32M2QP2LMcjztjhSRZVQJXT",
+        "Flags": 0,
+        "GracePeriod": 60,
+        "LedgerEntryType": "Loan",
+        "LoanBrokerID": "05B47026F919655C88FCD490AC455DB8C8F41C1E2D53743876FB3FACFA8F3220",
+        "LoanBrokerNode": "0",
+        "LoanScale": -11,
+        "LoanSequence": 1,
+        "NextPaymentDueDate": 842762922,
+        "OwnerNode": "0",
+        "PaymentInterval": 400,
+        "PaymentRemaining": 1,
+        "PeriodicPayment": "10000",
+        "PreviousTxnID": "86967A8DFF843D3C1391CD25C38368BE42A90C9B95CA495B02DFCC6BC6D2E8FA",
+        "PreviousTxnLgrSeq": 5323283,
+        "PrincipalOutstanding": "10000",
+        "StartDate": 842762522,
+        "TotalValueOutstanding": "10000",
+        "index": "52FEC9BB9E9CCDC2DCB11AF6664D917B3248D115A00D9152CAEC3D44B8460F3E"
+      }
+    }
+  },
+  "mainnet_vault_lookup": {
+    "status": "error",
+    "error": "entryNotFound"
+  }
+}

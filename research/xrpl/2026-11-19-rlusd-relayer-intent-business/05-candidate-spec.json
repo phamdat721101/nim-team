@@ -1,0 +1,71 @@
+{
+  "spec_id": "SPEC-2026-111919",
+  "feature_name": "XRPL RLUSD invoice settlement to Base USDC with independent receipts",
+  "source_evidence": [
+    {
+      "source_uri": "scripts/lib/jit-router.ts",
+      "entity_id": "symbol::jit-router.ts::JitRouteQuote",
+      "hash": "12c8f645f63131b339ccebf98a3fc5de28c7514b827c7da954d1255a2bc75339"
+    },
+    {
+      "source_uri": "scripts/lib/robinhood-intent-solver-engine.ts",
+      "entity_id": "symbol::robinhood-intent-solver-engine.ts::CrossChainBridgeIntent",
+      "hash": "7c784e8abb9cdec3be083c34b66bdfa73bf444ab2e517f9f056aa65c36a43053"
+    }
+  ],
+  "dependencies": [
+    {
+      "package_or_module": "jit-router",
+      "symbol": "JitRouteQuote",
+      "file_location": "jit-router.ts"
+    },
+    {
+      "package_or_module": "robinhood-intent-solver-engine",
+      "symbol": "CrossChainBridgeIntent",
+      "file_location": "robinhood-intent-solver-engine.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Customer-managed receipts first, then partner-routed XRPL RLUSD to Base native USDC. Inventory-backed payout is a later phase. Existing verified symbols supply prior-art schema references only.",
+    "isolation_boundaries": "User retains source signing. Partner performs and owns the payout. Source and destination verification are independent. Existing JIT estimates and Across event parsers do not authorize payouts. Ethereum and official Base RLUSD extensions require exact-route approval.",
+    "execution_flow": [
+      "Bind invoice, quote terms, native XRPL issuer, payer, deposit and Base token and recipient",
+      "Verify actual delivered funds in a validated XRP Ledger Payment and claim its identity once",
+      "Bind a provider payout or controlled attempt to the order",
+      "Verify ERC-20 credit on Base and track inclusion and chain-defined confirmation",
+      "Close the verified delivery or document an explicit refund or exception",
+      "For a later prefunded pilot, track destination cash restoration independently"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "order": "Immutable invoice, payer, token identities, exact output or approved minimum, receiver, refund terms",
+      "quote": "Source pay-in, routing provider reference, deposit instructions, expiry, fees and output terms",
+      "event": "Provider status or on-chain event with independently verified network and transaction reference"
+    },
+    "outputs": {
+      "receipt": "Order-bound XRPL transaction and independently verified Base contract log",
+      "status": "Customer delivery status separate from any inventory replenishment",
+      "exception": "Reason, owner, payout attempt and refund records where applicable"
+    },
+    "error_states": [
+      "ROUTE_UNVERIFIED",
+      "QUOTE_EXPIRED",
+      "MISSING_DELIVERED_AMOUNT",
+      "WRONG_ASSET_IDENTITY",
+      "PAYMENT_AMOUNT_MISMATCH",
+      "DUPLICATE_SOURCE_CLAIM",
+      "UNBOUND_PAYOUT",
+      "PAYOUT_AMBIGUOUS",
+      "REFUND_PENDING"
+    ]
+  },
+  "test_criteria": [
+    "Reject the same RLUSD symbol at a Base address outside the issuer-approved mapping",
+    "Verify exact XRPL delivery metadata in API v1 and v2 fixtures and reject missing metadata",
+    "Preserve required deposit tag and memo and bind each receipt to one order",
+    "Reject duplicate source claims and match distinct Base logs in a batch",
+    "Resume an ambiguous payout without paying twice or racing a refund",
+    "Treat an unverified provider quote and an unconfirmed treasury credit as unavailable"
+  ]
+}

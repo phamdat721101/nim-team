@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "meaning": "Existing mapping defect reproduced; no production fix applied",
+  "sourceHash": "d46d175d857f602c32aaa5c3925229ff088c8575b007c89f41dda07945c94d4e",
+  "docUrl": "https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/vault-methods/vault_info",
+  "observations": [
+    {
+      "mode": "official-example",
+      "expectedShareMptId": "00000001FCE5D5E313303F3D0C700789108CC6BE7D711493",
+      "expectedOutstandingAmount": "0",
+      "actual": {
+        "vaultId": "9E48171960CD9F62C3A7B6559315A510AE544C3F51E02947B5D4DAC8AA66C3BA",
+        "owner": "rJdYtgaiEgzL7xD2QdPKg5xoHkWc7CZjvm",
+        "asset": {
+          "mpt_issuance_id": "002F830036E4E56185F871D70CFFC7BDD554F897606BB6D3"
+        },
+        "totalAssets": "0",
+        "totalShares": "0",
+        "lossUnrealized": "0",
+        "sharesMPTId": ""
+      },
+      "rate": {
+        "deposit": 1,
+        "withdrawal": 1
+      },
+      "calls": [
+        {
+          "command": "vault_info",
+          "vault_id": "9E48171960CD9F62C3A7B6559315A510AE544C3F51E02947B5D4DAC8AA66C3BA"
+        },
+        {
+          "command": "vault_info",
+          "vault_id": "9E48171960CD9F62C3A7B6559315A510AE544C3F51E02947B5D4DAC8AA66C3BA"
+        }
+      ]
+    },
+    {
+      "mode": "synthetic-nonzero-shares",
+      "expectedShareMptId": "00000001FCE5D5E313303F3D0C700789108CC6BE7D711493",
+      "expectedOutstandingAmount": "1000000",
+      "actual": {
+        "vaultId": "9E48171960CD9F62C3A7B6559315A510AE544C3F51E02947B5D4DAC8AA66C3BA",
+        "owner": "rJdYtgaiEgzL7xD2QdPKg5xoHkWc7CZjvm",
+        "asset": {
+          "mpt_issuance_id": "002F830036E4E56185F871D70CFFC7BDD554F897606BB6D3"
+        },
+        "totalAssets": "2000000",
+        "totalShares": "0",
+        "lossUnrealized": "0",
+        "sharesMPTId": ""
+      },
+      "rate": {
+        "deposit": 1,
+        "withdrawal": 1
+      },
+      "calls": [
+        {
+          "command": "vault_info",
+          "vault_id": "9E48171960CD9F62C3A7B6559315A510AE544C3F51E02947B5D4DAC8AA66C3BA"
+        },
+        {
+          "command": "vault_info",
+          "vault_id": "9E48171960CD9F62C3A7B6559315A510AE544C3F51E02947B5D4DAC8AA66C3BA"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Official example plus synthetic nonzero extension; no live Vault object queried.",
+    "No signing, transaction submission, package installation or product source modification.",
+    "Reproduction confirms mapping; exact economic conversion requires asset units, Scale and rounding rules."
+  ]
+}

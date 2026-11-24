@@ -1,5 +1,8 @@
 # Session — XRPL Hub in APAC: 12-Product Synthesis
 
+> **⚠ Superseded by [2026-11-24-web3-community-baseline-refresh](../../cross-product/2026-11-24-web3-community-baseline-refresh/README.md) — community status, sizes, programs and channels re-verified on 2026-11-24 (XRPL SEA dormant, XRPL Grants invite-only, new Team1 VN / XRP Asia). Keeping this session for history.**
+
+
 **Date:** 2026-06-19 (Friday)
 **Topic:** [XRPL](../README.md)
 **Owner:** Pham

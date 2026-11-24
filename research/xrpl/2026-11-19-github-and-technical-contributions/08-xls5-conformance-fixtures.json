@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "specification": {
+    "id": "XLS-0005",
+    "revision": "68c8bbdaaaa05baeda7834c23bcbdb27757395e2",
+    "url": "https://github.com/XRPLF/XRPL-Standards/blob/68c8bbdaaaa05baeda7834c23bcbdb27757395e2/XLS-0005-tagged-addresses/README.md"
+  },
+  "note": "Non-normative candidate. A null tag is absent. The testNetwork boolean identifies the address prefix.",
+  "valid": [
+    {
+      "id": "main-prefix-absent-tag",
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": null,
+      "testNetwork": false,
+      "xAddress": "XVLhHMPHU98es4dbozjVtdWzVrDjtV5fdx1mHp98tDMoQXb",
+      "provenance": "XLS-5 published example"
+    },
+    {
+      "id": "main-prefix-zero-tag",
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": 0,
+      "testNetwork": false,
+      "xAddress": "XVLhHMPHU98es4dbozjVtdWzVrDjtV8AqEL4xcZj5whKbmc",
+      "provenance": "XLS-5 published example"
+    },
+    {
+      "id": "main-prefix-max-uint32-tag",
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": 4294967295,
+      "testNetwork": false,
+      "xAddress": "XVLhHMPHU98es4dbozjVtdWzVrDjtV18pX8yuPT7y4xaEHi",
+      "provenance": "XLS-5 published example"
+    },
+    {
+      "id": "test-prefix-absent-tag",
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": null,
+      "testNetwork": true,
+      "xAddress": "TVE26TYGhfLC7tQDno7G8dGtxSkYQn49b3qD26PK7FcGSKE",
+      "provenance": "cross-SDK derived"
+    },
+    {
+      "id": "test-prefix-zero-tag",
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": 0,
+      "testNetwork": true,
+      "xAddress": "TVE26TYGhfLC7tQDno7G8dGtxSkYQnSy8RHqGHoGJ59spi2",
+      "provenance": "cross-SDK derived"
+    },
+    {
+      "id": "test-prefix-max-uint32-tag",
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": 4294967295,
+      "testNetwork": true,
+      "xAddress": "TVE26TYGhfLC7tQDno7G8dGtxSkYQnXoy6kSDh6rZzApc69",
+      "provenance": "cross-SDK derived"
+    }
+  ],
+  "invalid": [
+    {
+      "id": "uint32-overflow",
+      "operation": "encode",
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": 4294967296,
+      "testNetwork": false
+    },
+    {
+      "id": "bad-checksum",
+      "operation": "decode",
+      "xAddress": "XVLhHMPHU98es4dbozjVtdWzVrDjtV5fdx1mHp98tDMoQXr"
+    },
+    {
+      "id": "truncated-untagged-payload",
+      "operation": "decode",
+      "xAddress": "fudACbXRW5QAw9XVj4N6zr2nRrxTp6VMnk7MuZtPHPYmWn"
+    }
+  ]
+}

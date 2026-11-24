@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "scope": "Offline candidate fixture for packaging review. Uses a public specification account, no wallet or network requests.",
+  "specification": "https://xls.xrpl.org/xls/XLS-0005-tagged-addresses.html",
+  "upstream_issue": "https://github.com/XRPLF/XRPL-Standards/issues/672",
+  "versions": {
+    "xrpl_py": "5.2.0",
+    "xrpl_js": "4.6.0"
+  },
+  "checked": {
+    "valid_roundtrips_per_sdk": 6,
+    "published_examples": 3,
+    "uint32_overflow_rejected_by_both": true,
+    "python_overflow_error_type": "XRPLAddressCodecException"
+  },
+  "valid_vectors": [
+    {
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": null,
+      "testNetwork": false,
+      "xAddress": "XVLhHMPHU98es4dbozjVtdWzVrDjtV5fdx1mHp98tDMoQXb",
+      "provenance": "XLS-5 published example"
+    },
+    {
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": 0,
+      "testNetwork": false,
+      "xAddress": "XVLhHMPHU98es4dbozjVtdWzVrDjtV8AqEL4xcZj5whKbmc",
+      "provenance": "XLS-5 published example"
+    },
+    {
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": 4294967295,
+      "testNetwork": false,
+      "xAddress": "XVLhHMPHU98es4dbozjVtdWzVrDjtV18pX8yuPT7y4xaEHi",
+      "provenance": "XLS-5 published example"
+    },
+    {
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": null,
+      "testNetwork": true,
+      "xAddress": "TVE26TYGhfLC7tQDno7G8dGtxSkYQn49b3qD26PK7FcGSKE",
+      "provenance": "cross-SDK derived"
+    },
+    {
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": 0,
+      "testNetwork": true,
+      "xAddress": "TVE26TYGhfLC7tQDno7G8dGtxSkYQnSy8RHqGHoGJ59spi2",
+      "provenance": "cross-SDK derived"
+    },
+    {
+      "classicAddress": "rGWrZyQqhTp9Xu7G5Pkayo7bXjH4k4QYpf",
+      "tag": 4294967295,
+      "testNetwork": true,
+      "xAddress": "TVE26TYGhfLC7tQDno7G8dGtxSkYQnXoy6kSDh6rZzApc69",
+      "provenance": "cross-SDK derived"
+    }
+  ]
+}

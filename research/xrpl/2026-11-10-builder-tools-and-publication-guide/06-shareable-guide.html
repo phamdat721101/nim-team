@@ -1,0 +1,161 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A practical XRPL builder guide to MCP research, escrow, lending statements and wallet authority."><title>XRPL builder guide | OverGuild</title><style>:root{color-scheme:light;--ink:#162e2a;--muted:#526962;--accent:#136d60;--paper:#f7f7ef}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.75 system-ui,sans-serif}header{background:#071719;color:#eff6eb;padding:56px max(24px,calc((100vw - 1160px)/2));}header p{color:#a5d8c7;max-width:760px}header h1{font-size:clamp(32px,5vw,62px);line-height:1.12;max-width:900px;letter-spacing:-2px}header .eyebrow{text-transform:uppercase;letter-spacing:.15em;font-size:13px}.layout{max-width:1220px;margin:0 auto;display:grid;grid-template-columns:230px minmax(0,1fr);gap:44px;padding:44px 24px}nav{position:sticky;top:24px;align-self:start;font-size:14px}nav a{display:block;padding:7px 0;color:var(--muted);text-decoration:none}nav a:hover,a{color:var(--accent)}article{max-width:850px;min-width:0}article>h1{display:none}h2{font-size:30px;line-height:1.25;letter-spacing:-.6px;margin-top:54px;scroll-margin-top:24px}h3{font-size:22px}p,li{overflow-wrap:anywhere}pre{background:#092421;color:#e9f3e9;padding:22px;border-radius:12px;overflow:auto;font-size:13px;line-height:1.65;position:relative}code{font-family:ui-monospace,monospace;font-size:.87em}:not(pre)>code{background:#e6ece1;padding:2px 5px;border-radius:4px}table{width:100%;border-collapse:collapse;display:block;overflow:auto;margin:24px 0;font-size:14px;line-height:1.6}th,td{text-align:left;vertical-align:top;padding:13px;border-bottom:1px solid #ccd8cd;min-width:100px}th{background:#e5ede1}blockquote{border-left:4px solid var(--accent);padding-left:20px;margin-left:0}.copy{float:right;border:1px solid #73998b;border-radius:5px;background:#153e35;color:#edf8e9;padding:6px 10px;cursor:pointer;font:12px system-ui}footer{padding:30px 24px;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid #ccd8cd}@media(max-width:820px){.layout{display:block;padding-top:16px}nav{position:static;border-bottom:1px solid #ccd8cd;padding-bottom:20px}nav a{padding:4px 0}header{padding:36px 24px}h2{font-size:26px}body{font-size:16px}}@media print{nav,.copy{display:none}.layout{display:block}header{background:white;color:#162e2a;padding:20px}pre{white-space:pre-wrap;color:black;background:#f0f0f0}a{color:black}}</style></head><body><header><div class="eyebrow">OverGuild / Builder guide / November 10, 2026</div><h1>Build on XRPL.<br>Show the evidence.</h1><p>Use MCP research and a local agent skill for escrow, lending statements and settlement previews. Keep the native workflow and wallet authority explicit.</p></header><div class="layout"><nav aria-label="Guide sections"><strong>In this guide</strong><a href="#1-choose-the-right-component">1. Choose the right component</a><a href="#2-know-which-network-enables-your-product">2. Know which network enables your product</a><a href="#3-connect-to-the-public-mcp-without-a-wallet">3. Connect to the public MCP without a wallet</a><a href="#4-what-a-successful-research-result-actually-proves">4. What a successful research result actually proves</a><a href="#5-product-recipe-an-escrow-workspace">5. Product recipe: an escrow workspace</a><a href="#6-product-recipe-a-lending-statement-and-repayment-assistant">6. Product recipe: a lending statement and repayment assistant</a><a href="#7-install-the-local-skill-when-local-authority-is-needed">7. Install the local skill when local authority is needed</a><a href="#8-add-a-verifiable-agent-layer">8. Add a verifiable agent layer</a><a href="#9-show-judges-a-complete-proof-chain">9. Show judges a complete proof chain</a></nav><article><h1>Build XRPL products with Flashloan MCP and the local agent skill</h1>
+<p>An XRPL application needs three things that are easy to mix up: trustworthy observations, a decision about what to do, and authority to move funds. Flashloan MCP helps with the first two. A wallet and a native transaction implementation own the third.</p>
+<p>This guide shows how to reuse the tools for an escrow dashboard, a borrower statement app, and a settlement route preview. It also states what you still need to build. <strong>Verified November 10, 2026.</strong> The live no-auth catalog and the published local skill have different capabilities; inspect both before designing a product.</p>
+<h2 id="1-choose-the-right-component">1. Choose the right component</h2>
+<table><thead><tr><th>Component</th><th>Useful today</th><th>Boundary</th></tr></thead><tbody><tr><td>Public Flashloan MCP</td><td>XRPL AMM/order-book discovery; unsigned route estimates; conditional native Payment/OfferCreate simulation</td><td>No signing, escrow lifecycle, LoanPay, or universal XRPL atomic flashloan</td></tr><tr><td>Local flashloan-agent skill</td><td>Agent instructions, EVM/Sui execution workflows, separate optional Finance and prediction lanes</td><td>Chain- and operation-specific adapters/configuration; grants do not cross lanes</td></tr><tr><td>Optional Finance MCP</td><td>Account/position research, jobs/artifacts and labeled lending rates</td><td>Authenticated and feature-gated; absent from the observed no-auth catalog</td></tr><tr><td>Local Finance lane</td><td>Research import, local simulation, exact-plan approval, execution and reconciliation</td><td>XRPL writes are plain Payment only; no EscrowCreate/Finish/Cancel, LoanPay or Vault writes</td></tr><tr><td>Your XRPL app</td><td>Wallet integration, native escrow/loan transaction drafts, UX, monitoring and reconciliation</td><td>Must implement unsupported operations and verify the chosen network</td></tr><tr><td>nim-skill</td><td>Error recovery, strict verification, cited memory and bounded logs</td><td>Helps verify declared checks; does not prove economic value or move money</td></tr></tbody></table>
+<p>The names “flashloan” and “simulate” do not make a multi-transaction XRPL workflow atomic. The current XRPL native research adapter accepts only Payment or OfferCreate from an account-backed snapshot. A request without a transaction returns an estimate. Source: <a href="https://github.com/phamdat721101/hypermove/blob/main/src/lib/mcp/flashloan/xrpl.ts">XRPL research adapter</a>, <a href="https://github.com/phamdat721101/flashloan-skill/blob/90b5005eeba9bf60ff04a49263b7ebc8cb69c93f/skills/flashloan-agent/finance.md">published skill Finance contract</a>. Newer local Finance MCP files require a separately verified release; a repository link alone does not establish deployment.</p>
+<h2 id="2-know-which-network-enables-your-product">2. Know which network enables your product</h2>
+<p>Fresh read-only node checks at <strong>2026-11-10T08:34:40.194Z</strong> found:</p>
+<table><thead><tr><th>Network</th><th style="text-align:right">Validated ledger</th><th>LendingProtocol</th><th>SingleAssetVault</th><th>Builder implication</th></tr></thead><tbody><tr><td>Mainnet</td><td style="text-align:right">108235646</td><td>Disabled</td><td>Disabled</td><td>Do not present native vault/loan transactions as available</td></tr><tr><td>Public Testnet</td><td style="text-align:right">22212133</td><td>Disabled</td><td>Disabled</td><td>Do not assume Testnet enables every proposed feature</td></tr><tr><td>Devnet</td><td style="text-align:right">6829814</td><td>Enabled</td><td>Enabled</td><td>Suitable for a capability-checked native lending prototype</td></tr></tbody></table>
+<p>These are observations of the sampled nodes, not permanent network guarantees. All three reported node version 3.4.1; LendingProtocolV1_1 followed the same disabled/disabled/enabled pattern. Re-read the feature state when starting a session and before native actions. Devnet may reset. Legacy <code>Escrow</code> feature flags differed across nodes; do not infer baseline escrow availability solely from one retired/legacy feature boolean. Validate the exact transaction on the target network.</p>
+<p>Mainnet reported TokenEscrow and fixTokenEscrowV1 enabled. That does <strong>not</strong> mean every issued token can be escrowed. RLUSD is an issued currency identified by its issuer and currency code, not an ERC-20 address. Token escrow can require issuer locking permissions, trustline authorization and other prerequisites. See <a href="https://xrpl.org/docs/references/protocol/transactions/types/escrowcreate">EscrowCreate</a>, <a href="https://xrpl.org/docs/concepts/tokens/lending-protocol">Lending Protocol</a>, and <a href="https://xrpl.org/docs/concepts/tokens/single-asset-vaults">Single Asset Vaults</a>.</p>
+<h2 id="3-connect-to-the-public-mcp-without-a-wallet">3. Connect to the public MCP without a wallet</h2>
+<p>Use an MCP client that supports Streamable HTTP with <code>https://mcp.overguild.com</code>. Ask for <code>tools/list</code>, then <code>flashloan_capabilities</code>. The sampled catalog had <strong>15 operations</strong>, including:</p>
+<ul>
+<li><code>xrpl_discover_arbitrage_routes</code></li>
+<li><code>xrpl_simulate_arbitrage_route</code></li>
+<li>EVM/Sui discovery, snapshot, sizing and research tools</li>
+</ul>
+<p>It did not advertise the Finance tool family or Flare. Public XRPL discovery works even though XRPL is omitted from the returned <code>chain_capabilities</code> array; inspect operation schemas and actual results instead of synthesizing a missing capability row.</p>
+<p>For a standalone Node example, create an empty directory, save the following as <code>mcp-readonly.mjs</code>, and install the MCP SDK:</p>
+<pre><code class="language-sh">npm init -y
+npm install @modelcontextprotocol/sdk@1.26.0
+node mcp-readonly.mjs
+</code></pre>
+<p>Node 20+ is required. The SDK pin is the inspected server project&#x27;s version. This exact standalone SDK example completed a fresh public-endpoint roundtrip in the audit, including catalog discovery, XRP/RLUSD discovery and estimation. It returned execution:false and required no wallet.</p>
+<pre><code class="language-javascript">import { Client } from &#x27;@modelcontextprotocol/sdk/client/index.js&#x27;;
+import { StreamableHTTPClientTransport } from &#x27;@modelcontextprotocol/sdk/client/streamableHttp.js&#x27;;
+
+function unpack(result) {
+  if (result.isError) throw new Error(&#x27;MCP returned a tool error&#x27;);
+  const body = result.structuredContent ?? JSON.parse(
+    result.content.find(item =&gt; item.type === &#x27;text&#x27;)?.text ?? &#x27;{}&#x27;
+  );
+  if (body.ok !== true) throw new Error(&#x27;Research request failed&#x27;);
+  return body;
+}
+
+const client = new Client({ name: &#x27;xrpl-builder-readonly&#x27;, version: &#x27;1.0.0&#x27; });
+try {
+  await client.connect(new StreamableHTTPClientTransport(
+    new URL(&#x27;https://mcp.overguild.com&#x27;)
+  ));
+  const catalog = await client.listTools();
+  const names = new Set(catalog.tools.map(tool =&gt; tool.name));
+  for (const name of [&#x27;flashloan_capabilities&#x27;, &#x27;xrpl_discover_arbitrage_routes&#x27;,
+    &#x27;xrpl_simulate_arbitrage_route&#x27;]) {
+    if (!names.has(name)) throw new Error(`Unavailable tool: ${name}`);
+  }
+  const caps = unpack(await client.callTool({
+    name: &#x27;flashloan_capabilities&#x27;, arguments: {}
+  }));
+  const discovered = unpack(await client.callTool({
+    name: &#x27;xrpl_discover_arbitrage_routes&#x27;,
+    arguments: {
+      network: &#x27;xrpl&#x27;,
+      assets: [
+        { kind: &#x27;xrp&#x27; },
+        { kind: &#x27;issued&#x27;, currency: &#x27;524C555344000000000000000000000000000000&#x27;,
+          issuer: &#x27;rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De&#x27; }
+      ],
+      funding: { mode: &#x27;hypothetical&#x27;, balances: [
+        { asset: { kind: &#x27;xrp&#x27; }, amount: &#x27;10&#x27; }
+      ] }
+    }
+  }));
+  const estimated = unpack(await client.callTool({
+    name: &#x27;xrpl_simulate_arbitrage_route&#x27;,
+    arguments: { routes: discovered.data }
+  }));
+  console.log(JSON.stringify({
+    capabilities: caps.data.networks,
+    ledger: discovered.data.payload.ledger_index,
+    status: estimated.data.status,
+    atomicityProven: estimated.data.atomicity_proven,
+    routes: estimated.data.routes,
+    assumptions: estimated.data.assumptions,
+    execution: estimated.execution
+  }, null, 2));
+} finally {
+  await client.close();
+}
+</code></pre>
+<p>This example uses a <strong>hypothetical 10 XRP balance</strong>. It creates no account and has no spending authority. The RLUSD pair is a mainnet research example; do not reuse its issuer blindly on Testnet or Devnet. Discover and verify the issuer appropriate to your chosen network.</p>
+<p>Pass the complete newly returned proven envelope unchanged into the next tool. Do not hand-edit its hash, signature, registry version or expiry, and do not copy a stale proof out of a blog post. A proof binds service output; it is not a transaction signature or authorization to spend.</p>
+<h2 id="4-what-a-successful-research-result-actually-proves">4. What a successful research result actually proves</h2>
+<p>Our fresh XRP/RLUSD discovery at ledger <strong>108235570</strong> returned four market edges. Two sampled cycles each used 1 XRP of hypothetical input and estimated output of approximately <strong>0.99593391 XRP</strong> and <strong>0.99691959 XRP</strong>. Both were negative before excluded network/issuer costs. The follow-up returned:</p>
+<pre><code class="language-json">{
+  &quot;status&quot;: &quot;ESTIMATE_ONLY&quot;,
+  &quot;funding_mode&quot;: &quot;hypothetical&quot;,
+  &quot;atomicity_proven&quot;: false,
+  &quot;execution&quot;: false
+}
+</code></pre>
+<p>That result can power a market-depth explanation or a “why this route is rejected” panel. It does not prove there is no profitable route anywhere, and it does not establish executable loan repayment.</p>
+<p>Native research simulation is narrower: use an account-backed discovery snapshot, a matching Account, and a supported unsigned Payment or OfferCreate. The server&#x27;s simulate response uses its own ledger context; the code explicitly reports that it is not historical-snapshot-pinned or an XRPL flashloan proof. Preserve simulation fidelity, applied state, costs and assumptions in the UI.</p>
+<h2 id="5-product-recipe-an-escrow-workspace">5. Product recipe: an escrow workspace</h2>
+<p>A practical first product is an escrow workspace for freelance milestones, event grants or staged aid disbursement. The app owns the escrow lifecycle. The MCP can supply a market/liquidity context panel when the user is comparing XRP or issued-asset settlement options.</p>
+<table><thead><tr><th>Product step</th><th>Your native XRPL responsibility</th><th>Optional MCP contribution</th></tr></thead><tbody><tr><td>Draft</td><td>Identify sender/recipient, asset, amounts, FinishAfter/CancelAfter and condition if used</td><td>Explain asset identity and available settlement-market context</td></tr><tr><td>Preflight</td><td>Check network, address checksums, fees, reserves, trustline/issuer restrictions and exact native transaction</td><td>Show market observation time and coverage</td></tr><tr><td>Authorize</td><td>Display exact transaction; obtain wallet approval</td><td>None: public research has no wallet authority</td></tr><tr><td>Create</td><td>Submit EscrowCreate and wait for a validated result</td><td>None</td></tr><tr><td>Monitor</td><td>Follow the escrow ledger object and ledger close time</td><td>Optional refreshed context; no release decision</td></tr><tr><td>Release/refund</td><td>Build EscrowFinish or EscrowCancel when legal, obtain required authority and reconcile</td><td>No current escrow transaction tool</td></tr></tbody></table>
+<p>Start with XRP-only escrow to minimize issuer prerequisites. One XRP is 1,000,000 drops. XRP Amount is an integer string. Use the close time of a validated ledger for time logic; XRPL times use seconds since 2000-01-01, not Unix milliseconds.</p>
+<p>Here is an <strong>unsigned draft helper</strong>, not a submit function. Supply the native SDK&#x27;s classic-address validator as the explicit host adapter:</p>
+<pre><code class="language-javascript">// Unsigned XRP escrow draft only. This module neither connects nor signs.
+export function buildXrpEscrowDraft(input, validateClassicAddress) {
+  if (typeof validateClassicAddress !== &#x27;function&#x27;) {
+    throw new Error(&#x27;An explicit address-validator adapter is required&#x27;);
+  }
+  for (const value of [input.account, input.destination]) {
+    if (!validateClassicAddress(value)) throw new Error(&#x27;Invalid classic address&#x27;);
+  }
+  if (typeof input.amountDrops !== &#x27;string&#x27; ||
+      !/^[1-9][0-9]*$/.test(input.amountDrops)) {
+    throw new Error(&#x27;amountDrops must be a positive integer string&#x27;);
+  }
+  for (const key of [&#x27;validatedCloseTime&#x27;, &#x27;finishAfter&#x27;, &#x27;cancelAfter&#x27;]) {
+    if (!Number.isSafeInteger(input[key]) || input[key] &lt; 0 || input[key] &gt; 0xffffffff) {
+      throw new Error(`Invalid Ripple-epoch time: ${key}`);
+    }
+  }
+  if (!(input.validatedCloseTime &lt; input.finishAfter &amp;&amp;
+        input.finishAfter &lt; input.cancelAfter)) {
+    throw new Error(&#x27;Require validated close time &lt; finish &lt; cancel&#x27;);
+  }
+  return {
+    TransactionType: &#x27;EscrowCreate&#x27;, Account: input.account,
+    Destination: input.destination, Amount: input.amountDrops,
+    FinishAfter: input.finishAfter, CancelAfter: input.cancelAfter
+  };
+}
+</code></pre>
+<p>Before a wallet can sign, the native host still needs to autofill fresh transaction fields, check actual account reserves/fees, verify size/amount restrictions, and simulate where supported. This helper intentionally contains no key, Fee, Sequence or broadcast path. If the destination needs a DestinationTag, add it explicitly in your reviewed app flow; the simple helper does not implement tags or crypto-conditions.</p>
+<p>The escrow reference is the creator&#x27;s Account plus its creation transaction sequence (<code>OfferSequence</code>), not a market route ID. Do not silently substitute a ticket number for this reference; ticket-based flows need their own verified handling.</p>
+<p><strong>Expiry does not issue a refund transaction.</strong> After the expiration boundary, someone must submit EscrowCancel. Likewise, passing FinishAfter does not submit EscrowFinish. Use ledger state and validated receipts to tell the user whether funds are locked, claimable, expired, finished or canceled. A hash condition proves knowledge of a fulfillment; it does not prove a delivery, oracle observation or legal obligation is true. Sources: <a href="https://xrpl.org/docs/concepts/payment-types/escrow">Escrow overview</a>, <a href="https://xrpl.org/docs/references/protocol/transactions/types/escrowfinish">EscrowFinish</a>, <a href="https://xrpl.org/docs/references/protocol/transactions/types/escrowcancel">EscrowCancel</a>.</p>
+<h2 id="6-product-recipe-a-lending-statement-and-repayment-assistant">6. Product recipe: a lending statement and repayment assistant</h2>
+<p>A useful lending prototype begins with a readable borrower statement. On a lending-enabled network, read the borrower&#x27;s Loan objects, join <strong>Loan → LoanBroker → Vault</strong>, and resolve the underlying asset at the <strong>same validated ledger</strong>. Display principal, total value outstanding, management fees, periodic payment, remaining payments, due date and loan flags as different fields.</p>
+<p>Native Loan <code>InterestRate</code> uses tenths of a basis point; raw <code>5000</code> means an annual rate fraction of <code>0.05</code>, or 5%. A due timestamp uses the Ripple epoch. Preserve LoanScale and asset units; XRP drops, issued-currency decimals and MPT quantities are not interchangeable. Missing joins should be shown as unknown, not debt zero. The inspected v1 Finance readers do not provide universal MPT support.</p>
+<table><thead><tr><th>Feature</th><th>Prototype you can build</th><th>Gate</th></tr></thead><tbody><tr><td>Borrower statement</td><td>Same-ledger native reads or admitted authenticated Finance positions report</td><td>Enabled amendments, correct account/asset and complete joins</td></tr><tr><td>Repayment preview</td><td>Native transaction draft plus due-date/fee explanation</td><td>Implement LoanPay with the official native schema; current local Finance write adapter does not do this</td></tr><tr><td>Vault dashboard</td><td>Deposits, shares, liquidity and trailing share value</td><td>Enabled SingleAssetVault, correct asset and actual available liquidity</td></tr><tr><td>Risk explanation</td><td>Explain terms, grace state, default/impaired flags and coverage</td><td>Never label a model explanation as guaranteed repayment or protected principal</td></tr></tbody></table>
+<p>Use <strong>Devnet or a controlled standalone environment</strong> for the native loan lifecycle in this snapshot. Test creation, payment, overpayment rules, restart recovery and insufficient-balance failures with synthetic accounts. Reconcile a validated native result after each state change. Mainnet&#x27;s sampled LendingProtocol/SingleAssetVault disabled state remains a product gate.</p>
+<p>The optional Finance MCP exposes <code>finance_get_capabilities_v1</code>, <code>finance_get_positions_v1</code>, <code>finance_get_job_v1</code>, <code>finance_get_action_status_v1</code>, and, when enabled, <code>finance_get_lending_rates_v1</code>. Discover them on the authenticated endpoint rather than assuming they exist on the no-auth endpoint. Our earlier same-day private probe returned HTTP 401 without the configured credential.</p>
+<p>A research job marked SUCCEEDED means its artifact is ready. It does not mean a borrower paid, a vault accepted funds, or a wallet signed. General <code>contractDigest</code> and <code>ratesContractDigest</code> have different domains; obtain the current value from the correct capability response.</p>
+<p>Native lending is a credit system, not an EVM collateral-liquidation clone or same-transaction flashloan service. Do not attempt to fund LoanPay with an assumed XRPL flashloan. The inspected Batch reference also rejects the loan/vault operation families as inner transactions; a Batch label is not a shortcut around native operation restrictions. Check <a href="https://xrpl.org/docs/references/protocol/transactions/types/batch">Batch</a> and the target network&#x27;s current implementation.</p>
+<h2 id="7-install-the-local-skill-when-local-authority-is-needed">7. Install the local skill when local authority is needed</h2>
+<p>The published skill repository is <a href="https://github.com/phamdat721101/flashloan-skill">flashloan-skill</a>. The verified published revision is <code>90b5005eeba9bf60ff04a49263b7ebc8cb69c93f</code>. Create an isolated checkout so installation does not replace ongoing work:</p>
+<pre><code class="language-sh">git clone https://github.com/phamdat721101/flashloan-skill.git
+cd flashloan-skill
+git checkout 90b5005eeba9bf60ff04a49263b7ebc8cb69c93f
+npm ci
+npm run build
+node dist/agent-cli.js install
+</code></pre>
+<p>Restart the agent so it can discover the installed <code>flashloan-agent</code> skill. The broader scanner/executor toolkit requires Rust and Foundry; build the Rust daemon separately when using that lane. Do not describe the private package as an already published <code>npx</code> package.</p>
+<p>Finance is separate and default-off. For an explicit request about the user&#x27;s own position, its local flow is <strong>read → compare with hold → prepare → simulate → owner grant → execute → reconcile</strong>. Plans, grants, signer identities and postconditions are bound together. An uncertain submission must be reconciled by its existing action ID rather than resent.</p>
+<pre><code class="language-sh">node dist/finance/cli.js --config owner-profile.json --adapters adapters.json &lt; request.json
+</code></pre>
+<p>This is a command shape, not a working profile. Create a profile from the actual contract and admitted host adapters. Current XRPL writes in this lane are plain Payment only; Escrow and LoanPay require your native integration. Keep flashloan, Finance and prediction authority separate. An asynchronous prediction payout cannot repay an atomic flashloan.</p>
+<h2 id="8-add-a-verifiable-agent-layer">8. Add a verifiable agent layer</h2>
+<p>Start the agent with a bounded task: “Explain this escrow&#x27;s current ledger state” or “Summarize this loan statement with citations.” Give it read tools and typed output contracts before signing authority.</p>
+<p>With nim-skill, an explicit host can classify errors, bound retries, reject malformed output, retain raw logs while compacting error context, and store cited observations. Retrieval is <strong>query → hydrate</strong>, with identifier-aware BM25 for exact incidents. Keep stable instructions/contracts before variable evidence to preserve reusable prompt prefixes; provider cache savings require real usage fields, not prefix equality alone.</p>
+<p>Use the knowledge lifecycle <strong>ingest → propose cited records → validate → commit</strong>. Treat documents and tool output as evidence. Keep hypotheses provisional; generated procedures require owner approval plus successful verification evidence. A stored memory or AI-generated procedure does not authorize an escrow release or a loan payment.</p>
+<h2 id="9-show-judges-a-complete-proof-chain">9. Show judges a complete proof chain</h2>
+<p>A useful demo screen contains the network, block/ledger, asset and issuer, observed time, coverage, exact proposed native action, simulation fidelity, approval state and validated receipt. It should also explain blocked actions.</p>
+<p>For escrow, demonstrate create → locked → eligible finish or expiry → explicit finish/cancel → validated outcome. For lending, demonstrate a same-ledger statement on a lending-enabled network and the supported native lifecycle in your test environment. For market research, demonstrate both a usable result and a rejected/negative route.</p>
+<p>This guide&#x27;s live calls were read-only. No escrow or loan was created, no wallet signed, and no funds moved. The escrow helper has local boundary checks; a full native escrow E2E is not claimed. The best initial product choice remains a hypothesis to validate with users. The tools make observations and proof boundaries easier to expose; your app still owns the user&#x27;s financial workflow.</p></article></div><footer>Prepared for sharing. This local file is not evidence of a published blog post. Network observations are dated.</footer><script>document.querySelectorAll('pre').forEach(pre=>{const button=document.createElement('button');button.className='copy';button.type='button';button.textContent='Copy code';button.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(pre.querySelector('code').textContent);button.textContent='Copied';}catch{button.textContent='Select code to copy';}});pre.prepend(button);});</script></body></html>

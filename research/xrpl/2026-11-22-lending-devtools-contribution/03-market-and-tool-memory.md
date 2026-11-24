@@ -1,0 +1,9 @@
+# XRPL lending tooling observations for November 22 UTC
+
+1. **Reference provenance.** VS1 announced the XRPL Lending Reference App on November 18. The checked XRPLF upstream head was the September 11 merge of the loan-delete action. [Launch](https://www.vs1.finance/blog/the-xrpl-lending-reference-app-is-live) · [Reference repository](https://github.com/XRPLF/XRPL-LendingReference)
+2. **SDK changes.** SDK pull requests 3532, 3533, 3534 and 3535 merged November 19 to 20. Package latest still reported 5.3.0. [SDK releases](https://github.com/XRPLF/xrpl.js/releases) · [Optional fields](https://github.com/XRPLF/xrpl.js/pull/3534)
+3. **Networks.** At 13:28 UTC the sampled Mainnet ledger 108497742 had SingleAssetVault, LendingProtocol and LendingProtocolV1_1 disabled. The sampled Devnet ledger 7157924 had them enabled. [Known amendments](https://xrpl.org/resources/known-amendments) · [RPC evidence](evidence/networks.json)
+4. **Public MCP.** The connected v3 tools returned issuer-qualified Payment verification, a receipt mismatch control and hypothetical XRP/RLUSD discovery at ledger 108497661. The advertised public operations had no native LoanPay. [Replay evidence](evidence/public-tooling.json)
+5. **Code result.** The reference ingester patch projects LoanManage default state and guards against substituting prior fields for missing after-state. Two focused cases failed on upstream. All 120 tests passed after the change. [Patch](evidence/loan-manage-projection.patch) · [Contribution](01-contribution.md)
+
+**Provisional reuse candidate.** Derive transaction-based accounting projections from the relevant object’s after-state. If the after-state container is absent, retain uncertainty. When the container is present, apply the protocol’s omission rules to individual fields. Procedure adoption requires owner approval.

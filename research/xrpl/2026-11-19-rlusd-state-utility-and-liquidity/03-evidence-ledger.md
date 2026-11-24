@@ -1,0 +1,34 @@
+# Evidence ledger and reproduction
+
+## Captured results
+
+Direct public ledger and market capture ran **2026-11-19 13:51:27–13:51:31 UTC**. The XRPL ledger closed at **13:51:21 UTC**. Supplemental books, feature status and historical Ethereum logs were retrieved by **13:53:59 UTC**. Both the supplemental XRPL books and the Curve quotes use the original ledger/block anchors. No transactions were submitted.
+
+| Evidence | Method and anchor |
+| --- | --- |
+| Token supply | Ethereum block **26,449,541** and the six additional EVM blocks in [the state table](./01-state-and-utility.md). Call `decimals()` (`0x313ce567`) and `totalSupply()` (`0x18160ddd`) at the pinned block. XRPL `gateway_balances` at ledger **108,433,481**, hash `43657163A0DAB495AEBB4493E3F1E72DD710E280A6001B3D517EDD1600ACF1EF`, gives **707,135,877.4015329** RLUSD in issuer obligations. [Token addresses](https://docs.ripple.com/products/stablecoin/overview/token-addresses), [XRPL gateway balances](https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/account-methods/gateway_balances), [Ethereum public RPC](https://ethereum-rpc.publicnode.com), [XRPL public RPC](https://xrplcluster.com/) |
+| Supply reconciliation | The same DefiLlama API response exposed **2,804,588,286.876625** in its Nov 19 daily series and **707,135,877.4015324** for XRPL in `currentChainBalances`. The XRPL daily series showed **714,385,967.421518**, aligning with the separately reported 00:11 UTC observation. The direct gross sum across all eight networks was **2,797,338,317.920664**. Use these labels and times together. [DefiLlama API](https://stablecoins.llama.fi/stablecoin/250), [Independent tracker](https://stableradar.com/coin/rlusd) |
+| XRPL funded offers | At the validated ledger, collect `book_offers` in both directions with official RLUSD and USDC identifiers, up to 100 offers per side. Use funded fields when returned and compute mid from top valid bid/ask. Sum quote quantity within 10 bps of mid. The USDC sample had 11 bid offers and 43 ask offers. Funded quotes exclude pathfinding and venue fees. [XRPL book method](https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/path-and-order-book-methods/book_offers), [Circle USDC addresses](https://developers.circle.com/stablecoins/usdc-contract-addresses) |
+| XRPL AMM | Run `amm_info` at the same ledger for XRP and the RLUSD issuer. Result contained `1,966,712,730,653` XRP drops, `1,944,301.000269188` RLUSD and `trading_fee: 315` in units of 1/100,000. [XRPL AMM method](https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/path-and-order-book-methods/amm_info) |
+| Ethereum Curve quote | At block **26,449,541**, call `coins(uint256)`, `balances(uint256)` and `get_dy(int128,int128,uint256)` at `0xd001ae433f254283fece51d4acce8c53263aa186`. Index 0 is USDC with 6 decimals. Index 1 is RLUSD with 18 decimals. Direct internal balances were **16,212,294.288952 USDC** and **14,564,572.317880 RLUSD**. A 1M RLUSD input returned integer `999821023263` USDC units. [Curve pool and contract](https://etherscan.io/address/0xd001ae433f254283fece51d4acce8c53263aa186) |
+| CEX depth | Binance `RLUSDUSDT` depth update **90,905,188**, top bid **1.0010**, top ask **1.0011**. Sum `price × quantity` for all quoted levels within 10 bps of mid. 24h ticker close epoch milliseconds **1795096287450**. Access depends on account and jurisdiction. [Depth API](https://data-api.binance.vision/api/v3/depth?symbol=RLUSDUSDT&limit=500), [Ticker API](https://data-api.binance.vision/api/v3/ticker/24hr?symbol=RLUSDUSDT) |
+| DEX index | `reserve_in_usd`, `volume_usd.h24` and 24h buy and sell counts from the RLUSD token-pools feed. A liquidity value can count both sides and depends on the indexer’s definition and timestamp. [Ethereum feed](https://api.geckoterminal.com/api/v2/networks/eth/tokens/0x8292bb45bf1ee4d140127049757c2e0ff06317ed/pools), [Base feed](https://api.geckoterminal.com/api/v2/networks/base/tokens/0x8d58c0c60b8d6b88fa98b291a646db34d0f98258/pools) |
+| Lending stage | `feature` from the XRPL public RPC returned `enabled: false` for SingleAssetVault, LendingProtocol and LendingProtocolV1_1. Ethereum Aave liquidity comes from Aave’s documented deployment and timestamped market snapshots. [XRPL known amendments](https://xrpl.org/resources/known-amendments), [Aave Horizon](https://aave.com/docs/aave-v3/horizon), [Horizon market](https://aavetracker.com/markets/ethereum-horizon/rlusd/) |
+
+## Ethereum supply events
+
+Query `eth_getLogs` for the official Ethereum token’s ERC-20 `Transfer` topic with either an all-zero sender or an all-zero recipient. Successful contiguous range **26,442,541–26,449,541**. All seven events involved the same nonzero address, `0xfbca8b5f5794456b59ad4177e5b212d0db600bb6`.
+
+| UTC, Nov 18 | Delta in RLUSD | Transaction |
+| --- | ---: | --- |
+| 18:40:11 | +14,000,000 | [d7f250…f1f3](https://etherscan.io/tx/0xd7f2505c2886c86f760c694b161da127b457e05f0223fd7bd42457d78fbdf1f3) |
+| 19:47:47 | +5,000 | [9f5e25…7cab](https://etherscan.io/tx/0x9f5e2520b5d23b9e7a105387cf91ebb922db459c74565a73c43f6e1110537cab) |
+| 19:50:23 | −5,000 | [6e57d1…0dea](https://etherscan.io/tx/0x6e57d1d504fe4b6f560d6644bdb71d2b2aafa3d6b1e458a00cd2754dd8cfd0ea) |
+| 21:01:59 | +100,000 | [a065cb…d15](https://etherscan.io/tx/0xa065cb81fb0740ba04228106beb796008b185678bf31738614a33ab3ccf5dd15) |
+| 21:04:47 | −100,000 | [ef7b74…b503](https://etherscan.io/tx/0xef7b74d5b460242c5cc56df09e9da600c7cc7e369b4d6cb2d85c8798a921b503) |
+| 21:35:59 | +27 | [2cdcf9…31c](https://etherscan.io/tx/0x2cdcf9c4a79357c1532520551b0001d0454ba1cfd77912192feb04d41895431c) |
+| 23:33:35 | +10,000,000.01 | [89f05e…b6e4](https://etherscan.io/tx/0x89f05e29b01880faeab33b5abded2bf2d5a4720a58ae52b28bfabd0a4f6eb6e4) |
+
+Earlier block ranges returned HTTP 403. A historical XRPL `gateway_balances` retry timed out, so the independent 00:11 observation anchors the older XRPL value. A 200-row XRPL issuer `account_tx` sample reached just six ledgers back and was insufficient for the within-day attribution. Coinbase returned 404 for `RLUSD-USD` book and stats and showed no RLUSD product in that API’s product list. Those failures limit the corresponding claims. On-chain Curve balances and an indexed reserve estimate also differed, so the direct `get_dy` result anchors the executable quote.
+
+**Candidate learning for review.** For multichain stablecoins, preserve a timestamp and a metric field name alongside each daily or current balance. Use funded book depth and block-pinned swap results when estimating conversion at a given size. Claim cross-chain movement of specific funds only where both transaction legs or an issuer routing record are available. The paired XRPL values and direct Curve quote above are examples of where the distinction changed the analysis.

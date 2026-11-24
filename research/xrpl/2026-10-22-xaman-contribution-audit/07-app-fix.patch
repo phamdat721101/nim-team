@@ -1,0 +1,95 @@
+diff --git a/src/common/utils/__tests__/codec.test.ts b/src/common/utils/__tests__/codec.test.ts
+index 713d08b..4226135 100644
+--- a/src/common/utils/__tests__/codec.test.ts
++++ b/src/common/utils/__tests__/codec.test.ts
+@@ -1,4 +1,5 @@
+-import { EncodeNFTokenID, DecodeNFTokenID } from '../codec';
++import { libraries } from 'xrpl-accountlib';
++import { EncodeNFTokenID, DecodeNFTokenID, NormalizeDestination } from '../codec';
+ 
+ describe('Utils.codec', () => {
+     describe('DecodeNFTokenID', () => {
+@@ -36,3 +37,11 @@ describe('Utils.codec', () => {
+         });
+     });
+ });
++
++describe('NormalizeDestination X-address tags', () => {
++    it.each([false, 0, 123, 4294967295])('preserves embedded tag %p', (tag) => {
++        const address = 'rPEPPER7kfTD9w2To4CQk6UCfuHM9c6GDY';
++        const to = libraries.rippleAddressCodec.classicAddressToXAddress(address, tag, false);
++        expect(NormalizeDestination({ to }).tag).toBe(tag === false ? undefined : tag);
++    });
++});
+diff --git a/src/common/utils/codec.ts b/src/common/utils/codec.ts
+index 9560bba..ec1d1ce 100644
+--- a/src/common/utils/codec.ts
++++ b/src/common/utils/codec.ts
+@@ -195,7 +195,7 @@ const NormalizeDestination = (destination: XrplDestination): XrplDestination & {
+             try {
+                 const decoded = libraries.rippleAddressCodec.xAddressToClassicAddress(destination.to);
+                 to = decoded.classicAddress;
+-                tag = Number(decoded.tag);
++                tag = decoded.tag === false ? undefined : Number(decoded.tag);
+ 
+                 xAddress = destination.to;
+             } catch {
+diff --git a/src/services/LinkingService.ts b/src/services/LinkingService.ts
+index 9556908..4472a91 100644
+--- a/src/services/LinkingService.ts
++++ b/src/services/LinkingService.ts
+@@ -221,8 +221,8 @@ class LinkingService {
+             // console.log(p.getTransaction().JsonForSigning);
+             // console.log(p.getTransaction().JsonRaw);
+ 
+-            if (typeof tag !== 'undefined' && tag !== 0) {
+-                payment.DestinationTag = Number(destination.tag);
++            if (typeof tag !== 'undefined') {
++                payment.DestinationTag = Number(tag);
+             }
+ 
+             // payment.Flags = {
+diff --git a/src/services/__tests__/LinkingService.test.ts b/src/services/__tests__/LinkingService.test.ts
+index f2f1cf9..62863d8 100644
+--- a/src/services/__tests__/LinkingService.test.ts
++++ b/src/services/__tests__/LinkingService.test.ts
+@@ -1,4 +1,5 @@
+ import { Alert, Linking } from 'react-native';
++import { libraries } from 'xrpl-accountlib';
+ 
+ import DataStorage from '@store/storage';
+ import { AccountRepository, CoreRepository } from '@store/repositories';
+@@ -213,6 +214,33 @@ describe('LinkinService', () => {
+                 navigatorSpy.mockRestore();
+             });
+         });
++        describe('Destination tag preservation', () => {
++            const destinationAddress = 'rPEPPER7kfTD9w2To4CQk6UCfuHM9c6GDY';
++            it.each([0, 123, 4294967295, false])('preserves normalized X-address tag %p', async (tag) => {
++                jest.spyOn(CodecUtils, 'NormalizeDestination').mockRestore();
++                const navigatorSpy = jest.spyOn(Navigator, 'showModal');
++                navigatorSpy.mockClear();
++                const to = libraries.rippleAddressCodec.classicAddressToXAddress(destinationAddress, tag, false);
++
++                await service.handleXrplDestination({ to, amount: 1 } as any);
++
++                expect(navigatorSpy).toHaveBeenCalled();
++                const { payload } = navigatorSpy.mock.calls[0][1] as { payload: Payload };
++                expect(payload.payload.request_json.DestinationTag).toBe(tag === false ? undefined : tag);
++                expect(payload.payload.request_json.Destination).toBe(destinationAddress);
++                navigatorSpy.mockRestore();
++            });
++
++            it('preserves an explicit zero destination tag on a classic address', async () => {
++                const navigatorSpy = jest.spyOn(Navigator, 'showModal');
++                navigatorSpy.mockClear();
++                await service.handleXrplDestination({ to: destinationAddress, tag: 0, amount: 1 } as any);
++                expect(navigatorSpy).toHaveBeenCalled();
++                const { payload } = navigatorSpy.mock.calls[0][1] as { payload: Payload };
++                expect(payload.payload.request_json.DestinationTag).toBe(0);
++                navigatorSpy.mockRestore();
++            });
++        });
+         describe('XApp', () => {
+             const mockURL = 'https://xaman.app/detect/xapp:xumm.sample.giraffe?test=true&blah=hi';
+ 

@@ -1,0 +1,123 @@
+--- a/packages/xrpl/test/integration/transactions/lendingProtocol.test.ts
++++ b/packages/xrpl/test/integration/transactions/lendingProtocol.test.ts
+@@ -1,8 +1,11 @@
++import { mkdirSync, writeFileSync } from 'node:fs'
++import { join } from 'node:path'
+ /* eslint-disable max-statements -- required to test entire flow */
+ 
+ import { assert } from 'chai'
+ 
+ import {
++  Client,
+   type MPTokenAuthorize,
+   type MPTokenIssuanceCreate,
+   type Payment,
+@@ -45,6 +48,7 @@
+   generateFundedWallet,
+   getLedgerCloseTime,
+   testTransaction,
++  ledgerAccept,
+   waitForAndForceProgressLedgerTime,
+ } from '../utils'
+ 
+@@ -56,10 +60,76 @@
+ // how long before each test case times out
+ const TIMEOUT = 20000
+ 
++
++// Local capture instrumentation, not an upstream SDK change.
++const creditFixtureDir = process.env.XRPL_CREDIT_FIXTURE_DIR
++type CreditClient = XrplIntegrationTestContext['client']
++
++async function preflightCreditCapture(client: CreditClient): Promise<void> {
++  if (!creditFixtureDir) throw new Error('XRPL_CREDIT_FIXTURE_DIR is required')
++  if (!['127.0.0.1', 'localhost', '[::1]'].includes(new URL(serverUrl).hostname)) {
++    throw new Error('Fixture capture requires an isolated loopback endpoint')
++  }
++  if (process.env.XRPL_ISOLATED_NODE_ACK !== 'yes') {
++    throw new Error('Explicit isolated-node acknowledgement is required')
++  }
++  const binaryDigest = process.env.XRPL_NODE_BINARY_SHA256
++  if (!binaryDigest || !/^[a-f0-9]{64}$/i.test(binaryDigest)) {
++    throw new Error('Record the native node binary SHA256 before capture')
++  }
++  const features = await client.request({ command: 'feature' })
++  for (const name of ['SingleAssetVault', 'LendingProtocolV1_1']) {
++    if (!Object.values(features.result.features).some((f) => f.name === name && f.enabled)) {
++      throw new Error(`Required amendment is inactive: ${name}`)
++    }
++  }
++  // ledger_accept is a standalone-only command. Reject before funding wallets
++  // if the endpoint cannot advance its own isolated ledger.
++  await ledgerAccept(client, 0)
++  const server = await client.request({ command: 'server_info' })
++  mkdirSync(creditFixtureDir, { recursive: true })
++  writeFileSync(join(creditFixtureDir, 'run-metadata.json'), JSON.stringify({
++    schema: 'xrpl-credit-node-capture/1', sourceCommit: '2829a0b7561f6b0a6ff191f1821da2ce406014c3',
++    capturedAt: new Date().toISOString(), server, features,
++    binarySha256: binaryDigest, binaryDigestVerification: 'operator-supplied; independently verify running binary',
++    fixtureStatus: 'UNVERIFIED_UNTIL_TEST_EXIT_AND_REPLAY_CHECK',
++  }, null, 2), { flag: 'wx' })
++}
++
++async function captureCreditStage(
++  client: CreditClient, stage: string,
++  ids: { loan: string; vault: string; broker: string; borrower: string },
++): Promise<void> {
++  if (!creditFixtureDir) throw new Error('Capture directory missing')
++  const ledger = await client.request({ command: 'ledger', ledger_index: 'validated' })
++  const ledgerHash = ledger.result.ledger_hash
++  const ledgerIndex = Number(ledger.result.ledger_index)
++  if (!ledgerHash || !Number.isInteger(ledgerIndex)) throw new Error('Missing ledger identity')
++  const objects = await Promise.all([ids.loan, ids.vault, ids.broker].map((index) =>
++    client.request({ command: 'ledger_entry', index, ledger_hash: ledgerHash }),
++  ))
++  const borrowerTransactions = await client.request({
++    command: 'account_tx', account: ids.borrower,
++    ledger_index_min: -1, ledger_index_max: ledgerIndex, forward: true, limit: 200,
++  })
++  if (borrowerTransactions.result.marker) throw new Error('Transaction history is incomplete')
++  writeFileSync(join(creditFixtureDir, `${stage}.json`), JSON.stringify({
++    schema: 'xrpl-credit-node-stage/1', stage, capturedAt: new Date().toISOString(),
++    ledger, ids, objects, borrowerTransactions, evidenceOrigin: 'direct-node-rpc',
++  }, null, 2), { flag: 'wx' })
++}
++
+ describe('Lending Protocol IT', () => {
+   let testContext: XrplIntegrationTestContext
+ 
+   beforeEach(async () => {
++    const probe = new Client(serverUrl)
++    await probe.connect()
++    try {
++      await preflightCreditCapture(probe)
++    } finally {
++      await probe.disconnect()
++    }
+     testContext = await setupClient(serverUrl)
+   }, TIMEOUT)
+ 
+@@ -246,6 +316,7 @@
+       assert.equal(loanObject.Borrower, borrowerWallet.address)
+       assert.equal(loanObject.PaymentRemaining, loanSetTx.PaymentTotal)
+ 
++      await captureCreditStage(testContext.client, 'origination', { loan: loanObjectId, vault: vaultObjectId, broker: loanBrokerObjectId, borrower: borrowerWallet.address })
+       // ========== STEP 5: Make Loan Payment ==========
+       // Borrower makes a periodic payment on the loan
+       const paymentAmount = '2500000'
+@@ -298,6 +369,7 @@
+       // In this case, ManagementFeeOutstanding should be zero, thus unspecified
+       assert.isUndefined(paidLoan.ManagementFeeOutstanding)
+ 
++      await captureCreditStage(testContext.client, 'partial-payment', { loan: loanObjectId, vault: vaultObjectId, broker: loanBrokerObjectId, borrower: borrowerWallet.address })
+       // ========== STEP 5B: Make Second Payment with tfLoanFullPayment Flag ==========
+       // Borrower makes the final payment with tfLoanFullPayment flag
+       // This flag indicates the borrower is making a full early repayment
+@@ -330,6 +402,7 @@
+       assert.isUndefined(finalLoan.PaymentRemaining)
+       assert.isUndefined(finalLoan.TotalValueOutstanding)
+       assert.isUndefined(finalLoan.NextPaymentDueDate)
++      await captureCreditStage(testContext.client, 'repaid', { loan: loanObjectId, vault: vaultObjectId, broker: loanBrokerObjectId, borrower: borrowerWallet.address })
+     },
+     TIMEOUT,
+   )

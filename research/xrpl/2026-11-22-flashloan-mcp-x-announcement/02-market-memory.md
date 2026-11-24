@@ -1,0 +1,7 @@
+# XRPL Flashloan MCP publication observations
+
+1. **Public tool scope.** The connected public Flashloan MCP on November 22 listed XRPL route discovery, market simulation, holder reports and RLUSD developer tools. A fresh historical payment replay returned verified with scope xrpl_payment_only. [Current capture](evidence/current-observations.json)
+2. **Connector availability.** Plugin discovery listed Metricool and reported it as available to install. No active X publishing tool or authorized account identity was found in this session. [Metricool X access](https://help.metricool.com/x-twitter-access-in-metricool-2bt66)
+3. **Channel behavior.** Metricool documents X as a paid-network add-on and its MCP scheduling guide describes a single X post. X documents user-authorized identity lookup and Create Post, and its automation rules prohibit non-API automation. [Metricool MCP formats](https://help.metricool.com/how-to-schedule-a-post-at-different-times-on-each-network-using-metricools-mcp-8tmhd) · [X identity](https://docs.x.com/x-api/users/get-my-user) · [X rules](https://help.x.com/en/rules-and-policies/x-automation)
+
+**Provisional learning.** Verify both the posting channel's exact supported format and the scope of each technical claim before asking the owner to approve a release announcement. An observed connector description and a public product capability each need their own evidence. Adoption of an operating procedure requires owner approval.

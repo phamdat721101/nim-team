@@ -1,0 +1,13 @@
+# XRPL: daily research and contribution shortlist
+
+**Research date:** 2026-11-12. **Status:** research draft ready for review; proposed rules and implementations await owner approval. Ad-hoc Thursday run requested by Pham. Captures around 06:24–06:33 UTC, with node reads at 06:27:17 UTC.
+
+1. **Build for the network that actually supports the feature.** Mainnet and Testnet have native lending and single-asset vaults disabled; Devnet has them enabled. Mainnet BatchV1_1, fixBatchV1_2, PermissionDelegationV1_1, TokenEscrow and PriceOracle are enabled. Native lending is a Devnet experiment today. See [node evidence](06-evidence-ledger.md).
+2. **Plan for the November 25 reset.** The [November 9 official advisory](https://xrpl.org/blog/2026/testnet-devnet-reset) schedules Testnet and Devnet resets, wiping their ledger objects. Rebuild demo accounts, trustlines, escrows and fixtures; endpoints and Network IDs stay the same.
+3. **Treat SDK releases, default branches and proposals separately.** npm latest and the latest xrpl.js release both report 5.3.0. [Precision issue #3316](https://github.com/XRPLF/xrpl.js/issues/3316) was reopened today: a maintainer says its breaking fix is moving to 6.0.0 while main remains releasable as 5.x. This is a compatibility discussion to join, not proof that 6.0.0 shipped.
+4. **Best immediate contribution:** extend a versioned fixture/example or review an existing change. Start with [CredentialCreate docs #4067](https://github.com/XRPLF/xrpl-dev-portal/issues/4067), [shared X-address vectors #672](https://github.com/XRPLF/XRPL-Standards/issues/672), or [Clio error parity #3293](https://github.com/XRPLF/clio/issues/3293). Several apparent bugs already have open PRs; see [the queue and draft contributions](03-contribution-opportunities.md).
+5. **Best product experiment:** a network-aware, reset-aware XRPL capability and settlement report shared by n-payment, payment-skill, HyperMove and OpenX. Keep native loan statements on Devnet and check spend policy before payment execution. These are proposed builds, not shipped capabilities.
+
+The captured RLUSD issuer obligations are **905,240,927.4515157 RLUSD, chain=xrpl, ledger 108276589**. This is an issuer-liability observation, not reserves, free float, total multichain supply or executable DEX depth. No current x402 usage count or commercial adoption metric was verified.
+
+Scope: 12 public repository queues, the XRPL-Standards discussions index and four focused discussions, official XRPL/Ripple pages, npm metadata and three public XRPL nodes. This is a bounded scan, not an exhaustive inventory of private Discord, Telegram, every ecosystem repository or every news item. The [evidence ledger](06-evidence-ledger.md) records access failures and limits.

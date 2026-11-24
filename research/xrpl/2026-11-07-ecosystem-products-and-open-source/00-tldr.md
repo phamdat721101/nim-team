@@ -1,0 +1,22 @@
+# XRPL ecosystem: product construction and open-source development
+
+Research date: November 7, 2026. Effort: L, bounded follow-up on the existing topic. Sources were retrieved today; product announcements below retain their original publication dates. This is an architectural deep dive, not a certification of current liquidity, safety or feature activation.
+
+**The central finding:** XRPL products are being built in several different ways: interfaces over native financial primitives; institutional APIs around fiat and stablecoin operations; agent payment and risk services; and wallet entry points into execution on other chains. These patterns have different dependencies and are not interchangeable.
+
+1. **Xaman Swap is a product built on an existing execution engine.** Its June 17 announcement describes path-finding across the native DEX and AMMs, presented through an xApp with user review and signing. The value is routing, presentation and distribution. We did not benchmark route quality. [Product explanation](https://xaman.app/blog/swap).
+2. **Ripple Mint makes issuance operations programmable.** Its July 23 announcement describes APIs, lifecycle webhooks, consistent reference IDs, balances, mint/redemption and supported cross-chain workflows. It is offered to existing RLUSD customers. The publicly described product opportunity is operational reconciliation; no open-source backend or unrestricted retail API access was established. [Ripple Mint](https://ripple.com/insights/ripple-mint/).
+3. **t54 is building a service stack around agent finance.** The public x402-secure SDK/proxy connects payment context to risk decisions; Trustline supplies the assessment service; Claw Credit advertises agent credit on XRPL, Solana and Base. Those are application/service claims, not evidence of activation of native XRPL lending. [x402-secure](https://www.t54.ai/x402-secure), [Claw Credit](https://claw.credit/).
+4. **Wallet integration can hide cross-chain complexity without eliminating it.** Xaman's February 26 Flare example says users sign on XRPL while minting, allocation and yield execution happen through Flare/Upshift infrastructure. A product visible in Xaman is not necessarily executing its strategy on native XRPL. [Flare xApp architecture](https://xaman.app/blog/flare).
+5. **The open-source work extends beyond the core node.** The reviewed Foundation repositories cover C++ execution, Clio data serving, SDKs, docs, standards and a new shared compile-time RPC validation DSL. Recent core commits concern tests and configuration handling; SDK commits concern precision and input/connection handling. These are default-branch observations, not proof of released binaries. [RPC specification design](https://github.com/XRPLF/rpc-spec/blob/develop/README.md), [Core commits](https://api.github.com/repos/XRPLF/rippled/commits?per_page=5), [SDK commits](https://api.github.com/repos/XRPLF/xrpl.js/commits?per_page=5).
+6. **The most immediate local compatibility question is the SDK version.** npm and GitHub currently identify `xrpl@5.3.0`; the local n-payment installation is `4.6.0`. The inspected default-branch SDK commit changes balance conversions to BigNumber, but its inclusion in the latest package was not established. Review compatibility before upgrading; do not advertise the unreleased change as a released feature. [Latest release](https://github.com/XRPLF/xrpl.js/releases/tag/xrpl%405.3.0), [npm latest](https://registry.npmjs.org/xrpl/latest).
+
+## Four-state research matrix
+
+| Context | Signals | Impact | Build with products |
+|---|---|---|---|
+| Existing n-payment XRPL clients and HyperMove readers | Current primary product pages, SDK release and repository evidence | Reuse the existing rail and distinguish service, execution-chain and activation dependencies | Start with a read-only XRPL capability and payment-evidence report; accompany it with upstream documentation/fixture contributions |
+
+The preferred first contribution is a small, reproducible compatibility/documentation artifact. A new general wallet, exchange or lending protocol is not justified by the evidence gathered here. The full product proposal remains provisional; no upstream issue/PR, account registration, financial transaction or dependency change was made.
+
+Locked sentence: XRPL's strongest product-building pattern is to make its native financial primitives easier to use and verify, while publishing reusable interfaces, examples and protocol improvements through separate review and activation stages.

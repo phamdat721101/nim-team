@@ -1,0 +1,100 @@
+{
+  "schema": "xrpl-credit-contribution-fixtures/1",
+  "status": "PROPOSED_NOT_IMPLEMENTED",
+  "network": "xrpl-native",
+  "fixtureOrigin": "synthetic rule examples; not node receipts",
+  "coreCommit": "651bb207b4fd876e60c361c0b9639bb805a2e948",
+  "documentFieldsChanged": [
+    "LoanOriginationFee",
+    "LoanServiceFee",
+    "LatePaymentFee",
+    "ClosePaymentFee",
+    "OverpaymentFee",
+    "InterestRate",
+    "LateInterestRate",
+    "CloseInterestRate",
+    "OverpaymentInterestRate",
+    "GracePeriod",
+    "PreviousPaymentDueDate",
+    "NextPaymentDueDate",
+    "PaymentRemaining",
+    "PrincipalOutstanding",
+    "TotalValueOutstanding",
+    "ManagementFeeOutstanding"
+  ],
+  "cases": [
+    {
+      "id": "complete-repaid",
+      "input": {
+        "objectRead": "complete",
+        "formatVerified": true,
+        "rawProjection": {
+          "LedgerEntryType": "Loan",
+          "Flags": 0
+        }
+      },
+      "expected": {
+        "defaultPaymentRemaining": 0,
+        "evidenceClass": "synthetic",
+        "canBroadcast": false
+      },
+      "note": "Projection only. A real fixture must retain the full returned object and node provenance."
+    },
+    {
+      "id": "partial-unknown",
+      "input": {
+        "objectRead": "partial",
+        "formatVerified": true,
+        "rawProjection": {}
+      },
+      "expected": {
+        "loanState": "UNKNOWN",
+        "canBroadcast": false
+      }
+    },
+    {
+      "id": "missing-object",
+      "input": {
+        "objectRead": "not-found"
+      },
+      "expected": {
+        "loanState": "UNKNOWN",
+        "canBroadcast": false
+      }
+    },
+    {
+      "id": "feature-inactive",
+      "input": {
+        "lendingEnabled": false,
+        "vaultEnabled": false
+      },
+      "expected": {
+        "prepareMainnetLoan": "UNSUPPORTED",
+        "canBroadcast": false
+      }
+    },
+    {
+      "id": "market-estimate",
+      "input": {
+        "fundingMode": "hypothetical",
+        "nativeTransactionProvided": false
+      },
+      "expected": {
+        "status": "ESTIMATE_ONLY",
+        "atomicityProven": false,
+        "canBroadcast": false
+      }
+    },
+    {
+      "id": "stale-market-proof",
+      "input": {
+        "expiresAt": "2026-11-07T07:56:46.648Z",
+        "nowAfterExpiry": true
+      },
+      "expected": {
+        "reusableAsLiveInput": false,
+        "canBroadcast": false
+      }
+    }
+  ]
+}

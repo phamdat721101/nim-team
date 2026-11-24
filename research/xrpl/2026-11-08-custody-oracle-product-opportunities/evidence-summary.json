@@ -1,0 +1,35 @@
+{
+  "observedAt": "2026-11-08T12:46:50.403Z",
+  "validatedLedger": {
+    "seq": 108196481,
+    "hash": "E67BC0B9B064702440C51E3147ED107F104744143A35500C45042930349BE3EE",
+    "age": 0,
+    "base_fee_xrp": 1e-05,
+    "reserve_base_xrp": 1,
+    "reserve_inc_xrp": 0.2
+  },
+  "features": {
+    "PriceOracle": true,
+    "MPTokensV1": true,
+    "Credentials": true,
+    "PermissionedDomains": true,
+    "PermissionDelegationV1_1": true,
+    "BatchV1_1": true,
+    "SingleAssetVault": false,
+    "LendingProtocol": false,
+    "LendingProtocolV1_1": false
+  },
+  "configuredOracle": {
+    "account": "rP24Lp7bcUHvEW7T7c8xkxtQKKd9fZyra7",
+    "documentId": 42,
+    "providerLabel": "diadata",
+    "publisherTime": 1794136215,
+    "publisherIdentityIndependentlyVerified": false
+  },
+  "reproduction": {
+    "timestampIsLocalReceipt": true,
+    "publisherAgeAtReadSeconds": 5897,
+    "missingPairFallback": 1,
+    "scope": "actual class run with captured RPC fixture; missing pair is controlled input, not market depeg or production-loss evidence"
+  }
+}

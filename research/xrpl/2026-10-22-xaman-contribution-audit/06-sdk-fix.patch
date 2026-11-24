@@ -1,0 +1,123 @@
+diff --git a/src/Payload.ts b/src/Payload.ts
+index 7befd06..59d5005 100644
+--- a/src/Payload.ts
++++ b/src/Payload.ts
+@@ -147,9 +147,9 @@ export class Payload {
+               return
+             }
+ 
+-            if (json?.signed || json?.expired) {
++            if (typeof json?.signed === 'boolean' || json?.expired) {
+               // The payload has been signed or expired, update the referenced payload
+-              const updatedPayloadDetails = await this.resolvePayload(payload)
++              const updatedPayloadDetails = await this.resolvePayload(payloadDetails.meta.uuid)
+               Object.assign(payloadDetails, {...updatedPayloadDetails})
+             }
+           } catch (e) {
+@@ -165,7 +165,7 @@ export class Payload {
+                 uuid: payloadDetails.meta.uuid,
+                 data: json,
+                 async resolve (resolveData?: unknown) {
+-                  await callbackPromise.resolve(resolveData || undefined)
++                  await callbackPromise.resolve(resolveData)
+                 },
+                 payload: payloadDetails
+               })
+@@ -225,7 +225,7 @@ export class Payload {
+       return {
+         payload: payloadDetails,
+         resolve (resolveData?: unknown) {
+-          callbackPromise.resolve(resolveData || undefined)
++          callbackPromise.resolve(resolveData)
+         },
+         resolved: callbackPromise.promise,
+         websocket: socket
+diff --git a/test/payload-subscribe-refresh.ts b/test/payload-subscribe-refresh.ts
+new file mode 100644
+index 0000000..7df7b44
+--- /dev/null
++++ b/test/payload-subscribe-refresh.ts
+@@ -0,0 +1,42 @@
++import {Payload} from '../src/Payload'
++import type {Meta} from '../src/Meta'
++import type {XummPayload} from '../src/types'
++import jsonFixtures from './fixtures/xumm-api.json'
++
++class TestWebSocket {
++  close = jest.fn()
++  onopen?: () => void
++  onmessage?: (event: {data: string}) => Promise<void>
++  onclose?: () => void
++}
++
++beforeAll(() => Object.assign(global, {MockedWebSocket: TestWebSocket}))
++afterAll(() => delete (global as any).MockedWebSocket)
++
++describe('Payload subscription terminal state refresh', () => {
++  for (const input of ['uuid', 'created', 'full']) {
++    it.each([{signed: false}, {signed: true}, {expired: true}])(
++      'refreshes before callback for ' + input + ' input on %p', async eventData => {
++        const initial = JSON.parse(JSON.stringify(jsonFixtures.payload.get)) as XummPayload
++        initial.meta.resolved = false
++        initial.meta.signed = false
++        initial.meta.expired = false
++        const updated = JSON.parse(JSON.stringify(initial)) as XummPayload
++        updated.meta.resolved = true
++        updated.meta.signed = 'signed' in eventData ? eventData.signed! : false
++        updated.meta.expired = 'expired' in eventData ? eventData.expired! : false
++        const call = jest.fn().mockResolvedValueOnce(initial).mockResolvedValueOnce(updated)
++        if (input === 'full') call.mockReset().mockResolvedValueOnce(updated)
++        const payload = new Payload({endpoint: 'https://xumm.app', call} as unknown as Meta)
++        const callback = jest.fn(event => { event.resolve(event.payload.meta.resolved) })
++        const arg = input === 'uuid' ? initial.meta.uuid
++          : input === 'created' ? {uuid: initial.meta.uuid} as any : initial
++        const subscription = await payload.subscribe(arg, callback)
++        await subscription.websocket.onmessage!({data: JSON.stringify(eventData)} as any)
++        expect(await subscription.resolved).toBe(true)
++        expect(subscription.payload.meta).toMatchObject(updated.meta)
++        expect(call).toHaveBeenLastCalledWith('payload/' + initial.meta.uuid, 'GET')
++      }
++    )
++  }
++})
+diff --git a/test/payload-subscribe-values.ts b/test/payload-subscribe-values.ts
+new file mode 100644
+index 0000000..3cb2a54
+--- /dev/null
++++ b/test/payload-subscribe-values.ts
+@@ -0,0 +1,35 @@
++import {Payload} from '../src/Payload'
++import type {Meta} from '../src/Meta'
++import type {XummPayload} from '../src/types'
++import jsonFixtures from './fixtures/xumm-api.json'
++
++class TestWebSocket {
++  close = jest.fn()
++  onopen?: () => void
++  onmessage?: (event: {data: string}) => Promise<void>
++  onclose?: () => void
++}
++
++beforeAll(() => Object.assign(global, {MockedWebSocket: TestWebSocket}))
++afterAll(() => delete (global as any).MockedWebSocket)
++
++describe('Payload subscription resolution values', () => {
++  const values = [false, 0, '', null, undefined, {signed: false}]
++
++  it.each(values)('preserves external resolve value %p', async value => {
++    const payload = new Payload({endpoint: 'https://xumm.app'} as Meta)
++    const subscription = await payload.subscribe((jsonFixtures.payload.get as unknown as XummPayload))
++    subscription.resolve(value)
++    expect(await subscription.resolved).toBe(value)
++    expect(subscription.websocket.close).toHaveBeenCalledWith(1000)
++  })
++
++  it.each(values)('preserves callback resolve value %p', async value => {
++    const payload = new Payload({endpoint: 'https://xumm.app'} as Meta)
++    const subscription = await payload.subscribe((jsonFixtures.payload.get as unknown as XummPayload), event => {
++      event.resolve(value)
++    })
++    await subscription.websocket.onmessage!({data: '{"opened":true}'} as any)
++    expect(await subscription.resolved).toBe(value)
++  })
++})

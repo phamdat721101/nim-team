@@ -1,0 +1,41 @@
+# Liquidity flows and execution
+
+## 1. Net supply moved toward Ethereum
+
+| DefiLlama UTC daily series | Global RLUSD | Ethereum | XRPL | Base |
+| --- | ---: | ---: | ---: | ---: |
+| Oct 20 | 2,402.347M | 1,460.994M | 941.353M | — |
+| Oct 28 | 2,598.710M | 1,596.830M | 1,001.880M | — |
+| Nov 1 | 2,417.196M | 1,709.838M | 707.358M | — |
+| Nov 12 | 2,701.444M | 1,811.598M | 873.741M | 16.104M |
+| Nov 18 | 2,788.146M | 2,050.840M | 721.199M | 16.107M |
+| Nov 19 | 2,804.588M | 2,073.990M | 714.386M | 16.212M |
+| Change Oct 20 to Nov 19 | **+402.241M** | **+612.997M** | **−226.967M** | — |
+| Change Nov 12 to Nov 19 | **+103.144M** | **+262.392M** | **−159.355M** | **+0.108M** |
+
+A dash marks a date without a Base observation in this series. Global, Ethereum and XRPL daily balances came from the same API. DefiLlama’s separate current chain field aligned with the fresh direct reads, including **707.136M** on XRPL. The Nov 19 daily series retained **714.386M** for XRPL, also seen in a tracker at 00:11 UTC. This accounts for the **7.25M** gap between the daily global observation and the 13:51 gross sample, apart from 121 RLUSD on the XRPL EVM sidechain. The 30-day comparison uses the daily series throughout. [DefiLlama API](https://stablecoins.llama.fi/stablecoin/250), [00:11 UTC XRPL tracker](https://stableradar.com/coin/rlusd)
+
+The Nov 18 to Nov 19 daily comparison shows **+23.15M Ethereum**, **−6.81M XRPL**, **+0.105M Base**, and **+16.44M globally**. A separate Ethereum event scan over blocks 26,442,541–26,449,541 captured five mints totaling **24,105,027.01**, and two burns totaling **105,000**, for **+24,000,027.01 net RLUSD**. All seven events used `0xfbca8b5f5794456b59ad4177e5b212d0db600bb6` as the nonzero address. The largest events were **14M** at 18:40 UTC and **10,000,000.01** at 23:33 UTC on Nov 18. The event scan and daily supply series have different cutoffs. Address ownership and end use were unresolved. [14M mint](https://etherscan.io/tx/0xd7f2505c2886c86f760c694b161da127b457e05f0223fd7bd42457d78fbdf1f3), [10M mint](https://etherscan.io/tx/0x89f05e29b01880faeab33b5abded2bf2d5a4720a58ae52b28bfabd0a4f6eb6e4), [Event ledger](./03-evidence-ledger.md)
+
+**Interpretation.** Global supply grew as the relative weight of XRPL fell. This is consistent with more Ethereum inventory and some cross-chain reallocation, a provisional interpretation. Proving the movement of specific funds requires a paired bridge message and both confirmed legs, or an issuer-attested routing record. Custodial deposits, fiat redemptions, and downstream merchant settlement cannot be inferred from these balances. Earlier Ethereum indexed-log ranges returned HTTP 403, so the direct transfer analysis covers only the successful interval. [Ripple Mint bridge workflow](https://docs.ripple.com/products/stablecoin/user-interface/tutorials/bridge-rlusd)
+
+## 2. Converting RLUSD by venue
+
+All order-book figures are quote-currency notional within 10 bps of the venue’s own midpoint at capture. An ask represents RLUSD a buyer can acquire, and a bid represents RLUSD a seller can convert. Figures are snapshot indications before fees unless explicitly included by the quote function.
+
+| Venue and pair | Measured liquidity or quote | What the figure measures |
+| --- | --- | --- |
+| Binance RLUSD/USDT | **10.43M bid / 12.86M ask** within 10 bps, **1.00105 USDT mid**, **1.0 bp** quoted spread, **91.36M USDT** 24h turnover | Public spot order book. The last price was 1.0011 USDT and 24h prints ranged 1.0009–1.0015 USDT. USDT is the quote asset, and each side can change before execution. [Depth API](https://data-api.binance.vision/api/v3/depth?symbol=RLUSDUSDT&limit=500), [24h ticker](https://data-api.binance.vision/api/v3/ticker/24hr?symbol=RLUSDUSDT) |
+| Ethereum Curve RLUSD/USDC | **1M RLUSD → 999,821.02 USDC** and **1M USDC → 999,711.37 RLUSD** | Block-pinned `get_dy` includes pool pricing and fees, before gas. On-chain internal balances were **16.21M USDC / 14.56M RLUSD**. The separate GeckoTerminal reserve indicator indicated **$39.32M** with **$8.27M** 24h volume. Pool quotes and direct balances anchor sizing. The difference from the feed reserve figure was unresolved. [Curve pool](https://etherscan.io/address/0xd001ae433f254283fece51d4acce8c53263aa186), [Indexer](https://www.geckoterminal.com/eth/pools/0xd001ae433f254283fece51d4acce8c53263aa186) |
+| Ethereum Uniswap V4 RLUSD/USDS | **$49.93M** indexed reserves, **$61.80M** 24h indexed turnover | USDS conversion pair. Uniswap also showed roughly $50M pool TVL. Sky governance documented onboarding parameters for Spark’s Liquidity Layer. Available depth depends on active ranges and the route. [Uniswap](https://app.uniswap.org/explore/pools/ethereum?chain=mainnet), [Sky proposal and pool ID](https://vote.sky.money/executive/template-executive-vote-initialize-sbe-beam-monthly-settlement-cycle-for-july-2026-lssky-sky-rewards-normalization-increase-buybacks-and-reactivate-lssky-usds-farm-adjust-grove-and-osero-dc-iam-parameters-rename-osero-chainlog-keys-update-safe-harbor-agreement-prime-agent-proxy-spells-august-13-2026) |
+| XRPL native RLUSD/USDC book | **486,142 USDC bid / 571,873 ask**, **0.999908 USDC mid**, **1.74 bps spread** | Funded offers at validated ledger 108,433,481. At this snapshot, a 1M RLUSD sale exceeded displayed 10 bps direct-book bid depth. This excludes pathfinding and AMM alternatives. [XRPL book method](https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/path-and-order-book-methods/book_offers) |
+| XRPL XRP/RLUSD book and AMM | **7.86 bps** XRP/RLUSD book spread. AMM held **1.944M RLUSD / 1.967M XRP** at a **0.315%** base fee. | The book quote uses XRP rather than dollars. AMM reserves represent inventory with price impact. [AMM account](https://livenet.xrpl.org/accounts/rhWTXC2m2gGGA9WozUaoMm6kLAVPb1tcS3) |
+| Base Uniswap V3 RLUSD/USDC | **$1.99M** indexed reserves and **$4,021** 24h indexed volume across 36 swaps | Base’s leading visible RLUSD pool. Depth at a given size depends on tick liquidity and requires a live quote. [Pool](https://www.geckoterminal.com/base/pools/0x091cd0ab1b5a131cf92a76700a77b48c7bee7985) |
+
+Nominal Curve quotes for an RLUSD sale were **9,998.53 USDC** on 10k, **99,985.01 USDC** on 100k, and **999,821.02 USDC** on 1M. For a USD-equivalent comparison, check the USDC or USDT unit price alongside the pool or exchange quote. Expected realized cost also depends on venue access, venue fees, transaction cost and the timing of a fill. [Curve contract](https://etherscan.io/address/0xd001ae433f254283fece51d4acce8c53263aa186)
+
+## 3. Adoption signals and outstanding attribution
+
+- Ethereum lending balances provide evidence of borrowed RLUSD. Horizon’s Nov 19 11:49 UTC borrow balance of **71.60M** compares with **76.6M** on Nov 1 and **94.5M** on Oct 1 in Aavescan’s midnight series. Different capture times still support a directional conclusion. Ethereum’s circulating supply grew faster than Horizon’s measured demand. [Horizon live](https://aavetracker.com/markets/ethereum-horizon/rlusd/), [Aavescan history](https://aavescan.com/horizon-v3/rlusd)
+- XRPL raw payment counts can be dominated by dust. Bitquery found that **99.6%** of XRPL RLUSD payments in its Sep 19–Oct 18 window went to three collector wallets, carrying **7,722 RLUSD** across about **7.79M payments**. The dated finding supports measuring delivered value, distinct counterparties, tagged exchange flows and filtered counts when assessing payment adoption. [Bitquery methodology](https://bitquery.io/investigations/rlusd-xrpl-dust-bots)
+- Retail distribution and custody are independently verifiable from their operator announcements. Public evidence did not resolve volumes for Coinbase conversions, Bitstamp institutional settlement, individual Ripple Payments corridors or BNY mint/redemption. Those flows remain unquantified. [Coinbase](https://www.coinbase.com/blog/rlusd-is-now-available-on-coinbase), [Ripple and Robinhood](https://ripple.com/ripple-press/ripple-and-robinhood-partner-to-power-the-next-generation-of-finance/), [BNY](https://ripple.com/ripple-press/ripple-expands-collaboration-with-bny-across-custody-and-tokenized-trade-finance/)

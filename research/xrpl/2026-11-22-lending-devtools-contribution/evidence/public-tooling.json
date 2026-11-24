@@ -1,0 +1,151 @@
+{
+  "schema": "xrpl-lending-devtools-observation/1",
+  "upstream": {
+    "reference": "XRPLF/XRPL-LendingReference",
+    "head": "0272ed8839c2d1eb371ef105bba3ff99348f727d",
+    "head_committed_at": "2026-09-11T08:15:21Z",
+    "announcement_date": "2026-11-18",
+    "sdk_latest": "5.3.0",
+    "reference_sdk": "5.1.0-batch.1",
+    "sdk_merged_prs": [
+      3532,
+      3533,
+      3534,
+      3535
+    ],
+    "core_latest": "3.4.1",
+    "open_core_prs": [
+      8719,
+      8727,
+      8735,
+      8730,
+      8732,
+      8708
+    ]
+  },
+  "patch": {
+    "files": [
+      "packages/ingester/src/state.ts",
+      "packages/ingester/src/state.test.ts"
+    ],
+    "red_failed": 2,
+    "focused_passed": 3,
+    "full_test_files_passed": 22,
+    "full_tests_passed": 120,
+    "typecheck": "passed",
+    "patch_reverse_check": "passed"
+  },
+  "mcp": {
+    "capabilities": {
+      "id": "698c5a7d-39f1-4f64-a261-01a5806e7be5",
+      "version": "flashloan.public.v3",
+      "xrpl_listed": true,
+      "xrpl_chain_row": false,
+      "methods": [
+        "flashloan_rlusd_devtools_v1",
+        "xrpl_discover_arbitrage_routes",
+        "xrpl_simulate_arbitrage_route",
+        "xrpl_get_holder_report_v1"
+      ],
+      "native_loan_pay_advertised": false,
+      "execution": false
+    },
+    "market": {
+      "id": "0f8df01b-60e4-4db4-b945-285fb94ac668",
+      "ledger": 108497661,
+      "edge_count": 4,
+      "funding": "hypothetical",
+      "hash": "e7bde781d35d9d10adc1a4b02dfd5adea809a614ce85d29c0be45846efa3ccf1"
+    },
+    "holder": {
+      "id": "80e2e115-ca3d-4127-954a-547ee9b7a1ac",
+      "report": {
+        "schema_version": "xrpl.holder_report.v1",
+        "status": "ESTIMATE_ONLY",
+        "network": "xrpl",
+        "sale": {
+          "xrp_amount_drops": "1000000000",
+          "xrp_amount": "1000",
+          "counter_asset": {
+            "kind": "issued",
+            "issuer": "rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De",
+            "currency": "524C555344000000000000000000000000000000"
+          },
+          "amm": {
+            "status": "ESTIMATE_ONLY",
+            "rlusd_out": "917.9219871713128",
+            "trading_fee_units_per_100000": 315
+          },
+          "book": {
+            "status": "ESTIMATE_ONLY",
+            "rlusd_out": "920.3468072600844"
+          },
+          "network_fee_xrp": null,
+          "issuer_transfer_cost_rlusd": null,
+          "account_eligibility": "NOT_CHECKED"
+        },
+        "source": {
+          "ledger_hash": "0AEB39B00D0B18D79B71DAB6A1FDE677B61C6075D9D890CDD9DAE230215B8005",
+          "ledger_index": 108497661,
+          "funding_mode": "hypothetical",
+          "issued_at": "2026-11-22T13:23:22.567Z",
+          "expires_at": "2026-11-22T13:33:22.567Z",
+          "content_hash": "e7bde781d35d9d10adc1a4b02dfd5adea809a614ce85d29c0be45846efa3ccf1"
+        },
+        "scenario": {
+          "inputs": {
+            "xrp_price_change_bps": -1000,
+            "holding_days": 30,
+            "assumed_xrp_apy_bps": 0,
+            "stablecoin_weight_bps": 5000
+          },
+          "xrp_yield_unit_growth_fraction": 0,
+          "xrp_yield_end_amount_drops": "1000000000",
+          "usd_return_fractions": {
+            "hold_xrp": -0.09999999999999998,
+            "xrp_yield": -0.09999999999999998,
+            "xrp_rlusd_50_50_amm_before_fees": -0.05131670194948623,
+            "xrp_rlusd_50_50_hold": -0.050000000000000044,
+            "xrp_rlusd_amm_vs_balanced_hold_delta": -0.0013167019494861876,
+            "xrp_rlusd_stablecoin_buffer": -0.04999999999999999
+          }
+        },
+        "realized_lp_fee_income": null,
+        "warnings": [
+          "XRPL market quotes are estimates; issuer transfer rules and transaction semantics require native simulation.",
+          "Auction-slot discounts are reported by native simulation; estimate conservatively uses the undiscounted fee.",
+          "Order-book depth is capped at 200 offers; quotes beyond it are rejected.",
+          "Order-book depth is capped at 200 offers; quotes beyond it are rejected.",
+          "Exit estimates use each venue in isolation. The AMM estimate includes its posted base swap fee; network and issuer costs are unknown.",
+          "Scenario returns are modeled before costs with RLUSD at USD parity. The LP model assumes a fee-free constant-product pool with a matched 50/50 starting allocation.",
+          "XRP yield is a user assumption, compounded over the specified horizon. The modeled end amount is rounded down to whole drops."
+        ]
+      }
+    },
+    "receipt": {
+      "id": "55f8f175-8072-4d29-a4f5-8726342cd4b8",
+      "receipt": {
+        "status": "verified",
+        "scope": "xrpl_payment_only",
+        "tx_hash": "667309149698DB929C5DF37DF27537DE88FEE20E18318A842982405FE93AEAC9",
+        "ledger_index": 108471718,
+        "payer": "rDa1rMpo4VeWZJwZqVP7792aByrrqkxSFN",
+        "recipient": "rDa1rMpo4VeWZJwZqVP7792aByrrqkxSFN",
+        "destination_tag": null,
+        "delivered_amount": {
+          "currency": "524C555344000000000000000000000000000000",
+          "issuer": "rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De",
+          "value": "89.460958635"
+        }
+      }
+    },
+    "mismatch": {
+      "id": "ac89d4cc-8f2c-48a8-bfad-aeed05325c0c",
+      "error": {
+        "code": "RECEIPT_MISMATCH",
+        "message": "XRPL receipt differs from the expected issued-token payment.",
+        "retryable": false
+      }
+    }
+  }
+}

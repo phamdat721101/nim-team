@@ -1,0 +1,679 @@
+{
+  "schema": 1,
+  "session": "xrpl-20261113",
+  "coverage": "11 successful latest-15 open repository queues, one guessed codec queue 404, five focused standards discussions; bounded public scan",
+  "archivePolicy": "Original public-source bodies remain in gitignored .nim/xrpl-20261113; this portable inventory preserves URLs, capture metadata and hashes. Native/MCP/reproduction packets are included separately.",
+  "rawFiles": [
+    {
+      "path": "github-raw.json",
+      "sha256": "81ae157f23012308eb8cb98d6648e9d6e60c6c9c402b6ce7ec61ba2016d6152c",
+      "bytes": 955898
+    },
+    {
+      "path": "docs-raw.json",
+      "sha256": "8c50a3ca04724a7834a3d3ee7ec67f5dbac2a312406782fe203f579fa9658f2a",
+      "bytes": 45674
+    },
+    {
+      "path": "docs-current.json",
+      "sha256": "08b16f47ef37b3baf3309dc23e0f29ab7f625ee976e252b106623605715e4bff",
+      "bytes": 150653
+    },
+    {
+      "path": "focused.json",
+      "sha256": "7c55e03d23d49ee0827f753b1228dec9c9b1cfab8bc934a4f3b7f2ca56ab5732",
+      "bytes": 210527
+    },
+    {
+      "path": "discussions-current.json",
+      "sha256": "bbbc0c48c64c88655b9e4ca31b0c28f465d0a159929ea712f25f09863a346255",
+      "bytes": 142469
+    },
+    {
+      "path": "standards.json",
+      "sha256": "34bb1c47c63d6d3b84991e787379758a45bfb27fa4735d1d6dea770879254658",
+      "bytes": 1200208
+    },
+    {
+      "path": "core.json",
+      "sha256": "a6e8d1fc93e362aa89de60c82e33f4fc9fe13756fb4e5f808163ce37ed65e96e",
+      "bytes": 576379
+    },
+    {
+      "path": "pinned.json",
+      "sha256": "068ae6e4bd8de1bb1487655e5f0c6e0860a44bc20aa6465672185b25fb0f32a8",
+      "bytes": 219574
+    },
+    {
+      "path": "nodes-current.json",
+      "sha256": "8b2d58411ec91cdbc495c969239865113b7db089ac47e7f2f13cf4f2b0b84357",
+      "bytes": 44465
+    },
+    {
+      "path": "vault-info-doc.json",
+      "sha256": "3b179277abeab6cbbdfc969bd856c71d9056408d4b42b400be3a1c08f00fcee3",
+      "bytes": 8885
+    },
+    {
+      "path": "mcp-discovery.json",
+      "sha256": "94a776eab052ed329a669f01c9d11cdbe28c10564edfaf906f15c6b53fdb7f7b",
+      "bytes": 33665
+    },
+    {
+      "path": "mcp-estimate.json",
+      "sha256": "7097ec929783bd761da5b0fa63ae645a4f68de4e786be6831dd26d81b98228a7",
+      "bytes": 2419
+    },
+    {
+      "path": "reproduction.json",
+      "sha256": "84b14db427f6431fdc23e2782fc11969e6e5072002f3a77c54d1ce700b64c9c9",
+      "bytes": 2547
+    }
+  ],
+  "resources": [
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:55.503Z",
+      "error": null,
+      "bodySha256": "1bfed78182883ece637c23e9b97b92a19d9f60a2217500b99fa7e82c5db97938",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl.js/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:55.545Z",
+      "error": null,
+      "bodySha256": "c954c81f1f5eacafd74d03a1097bff35ab4c1ae31024400115b1297f1319b80e",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl-py/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:55.541Z",
+      "error": null,
+      "bodySha256": "b9890b78b73a40da965360bd52f243e1983e50ee3b6c3bd7e019c3b77c7ce6e8",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl4j/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:55.547Z",
+      "error": null,
+      "bodySha256": "9733c2fcda6aac9f3b6503ba471ba7223410c7b8f29339ddee867d117a3beba4",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/clio/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:56.026Z",
+      "error": null,
+      "bodySha256": "b56ff7d21c959033d94574152f5d6a4d3f77c15d9bc281ee2a6c503a1b36942e",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rpc-spec/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:55.927Z",
+      "error": null,
+      "bodySha256": "4ed09b8ff287bad4495a8bd54a7282cd5b420096142321837fc72cf455f3fa9a",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:56.219Z",
+      "error": null,
+      "bodySha256": "75ac823be36163361dab9558247ee3d663237ec576cead62758276b2914ff70e",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl-dev-portal/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:55.987Z",
+      "error": null,
+      "bodySha256": "62ffbc885f848cc6a53c4574d9acebc24e87c632a16d3e32eef04f4e4bcf8561",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl-binary-codec/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 404,
+      "capturedAt": "2026-11-13T02:18:56.496Z",
+      "error": null,
+      "bodySha256": "d7d214ee884fa4170cb94c020d3e3d24bb9f3c2be3110cb1e4360851c287cbd3",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl-rust/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:56.679Z",
+      "error": null,
+      "bodySha256": "9ed9275eb43821f10e8174f06f718689eee98bc15d66922841359571984cbc9c",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPL-Labs/XUMM-SDK/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:56.660Z",
+      "error": null,
+      "bodySha256": "9d04635a8f4c899a5c28e10868922130e20137bd036c1a09ca2ae5bc4fbb546d",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPL-Labs/Xaman-App/issues?state=open&sort=updated&direction=desc&per_page=15",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:56.629Z",
+      "error": null,
+      "bodySha256": "93a071aece17416deb9cbd1ea229ad3520cb84cc7874f4fa4f62f9a29606b2c4",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/releases/latest",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:57.003Z",
+      "error": null,
+      "bodySha256": "32578b2976a84cbebcf7c56768a13ca410d75e302c47911fd65a0549f9486de6",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl.js/releases/latest",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:57.024Z",
+      "error": null,
+      "bodySha256": "7c1eb1372238907afaae46ce46bd216d0a93aaf054e3619c956e4d903fae466e",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/clio/releases/latest",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:57.019Z",
+      "error": null,
+      "bodySha256": "d6aaf2c594bd124713a83f7a45edf3bf8101fbc290775eca8b2c7b50b9554373",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://registry.npmjs.org/xrpl/latest",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/contents",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:18:57.416Z",
+      "error": null,
+      "bodySha256": "4d27210b3683d42d44a435a6febb9b8e5849c0e83cb381370243c9bc4f08bac6",
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://api.xrpscan.com/api/v1/amendments",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/github-raw.json"
+    },
+    {
+      "url": "https://xrpl.org/blog",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/docs-raw.json"
+    },
+    {
+      "url": "https://xrpl.org/blog/2026/testnet-devnet-reset",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/docs-raw.json"
+    },
+    {
+      "url": "https://xrpl.org/docs/concepts/tokens/lending-protocol",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/docs-raw.json"
+    },
+    {
+      "url": "https://xrpl.org/docs/concepts/tokens/single-asset-vaults",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/docs-raw.json"
+    },
+    {
+      "url": "https://xrpl.org/docs/references/protocol/transactions/types/batch",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/docs-raw.json"
+    },
+    {
+      "url": "https://xrpl.org/docs/references/protocol/ledger-data/ledger-entry-types/loan",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/docs-raw.json"
+    },
+    {
+      "url": "https://xrpl.org/resources/dev-tools/ai-tools",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/docs-raw.json"
+    },
+    {
+      "url": "https://github.com/XRPLF/XRPL-Standards/discussions",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:19:32.230Z",
+      "error": null,
+      "bodySha256": "9f8be1875ca7a4fb8e19363435ca4ad6a4e45853763ca289f1a5d9ae1968c9fe",
+      "localArchive": ".nim/xrpl-20261113/docs-raw.json"
+    },
+    {
+      "url": "https://xrpl.org/blog",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:52.843Z",
+      "error": null,
+      "bodySha256": "e710ff2b1cba2de226ff2c2f8c17811efe97910a55783de148f674f2e7035460",
+      "localArchive": ".nim/xrpl-20261113/docs-current.json"
+    },
+    {
+      "url": "https://xrpl.org/blog/2026/testnet-devnet-reset",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:52.859Z",
+      "error": null,
+      "bodySha256": "0aa68ffbee0012e94266b0a85069efee3144b76dd62f02a1ecc2071ab08eb71c",
+      "localArchive": ".nim/xrpl-20261113/docs-current.json"
+    },
+    {
+      "url": "https://xrpl.org/docs/concepts/tokens/lending-protocol",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:52.940Z",
+      "error": null,
+      "bodySha256": "191f9cec41fd94f1b65ddee62cf3e7968d9634e2a9d24b8ec65519e8757cc9e4",
+      "localArchive": ".nim/xrpl-20261113/docs-current.json"
+    },
+    {
+      "url": "https://xrpl.org/docs/concepts/tokens/single-asset-vaults",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:52.894Z",
+      "error": null,
+      "bodySha256": "7f04feba934d3aa32fd04d4d9e522731a5dce49f899e810541f05a05e0c0e53d",
+      "localArchive": ".nim/xrpl-20261113/docs-current.json"
+    },
+    {
+      "url": "https://xrpl.org/docs/references/protocol/transactions/types/batch",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:53.152Z",
+      "error": null,
+      "bodySha256": "e91e2449238f68c974d16ef69b5d1c1bcfedf0e7da5fafd802c4f3258062ca49",
+      "localArchive": ".nim/xrpl-20261113/docs-current.json"
+    },
+    {
+      "url": "https://xrpl.org/docs/references/protocol/ledger-data/ledger-entry-types/loan",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:52.930Z",
+      "error": null,
+      "bodySha256": "b2dc6d370b463c453848b4a1950c5a82ec8406afecef3a32970a506dc6369620",
+      "localArchive": ".nim/xrpl-20261113/docs-current.json"
+    },
+    {
+      "url": "https://xrpl.org/resources/dev-tools/ai-tools",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:52.908Z",
+      "error": null,
+      "bodySha256": "e3cdad87895c0fb712a2c4fedb163067dd6508a43fa9efb1226f6f8d054d2880",
+      "localArchive": ".nim/xrpl-20261113/docs-current.json"
+    },
+    {
+      "url": "https://github.com/XRPLF/XRPL-Standards/discussions",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/docs-current.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/contents/XLS-0065-single-asset-vault",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:45.274Z",
+      "error": null,
+      "bodySha256": "5f65ee0e24e067ec4e5c016f1257df6bb9c19eb070a5020122b7c13d97f00199",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/contents/XLS-0066-lending-protocol",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:45.261Z",
+      "error": null,
+      "bodySha256": "0565faa05daed0ca8c08081416c290a2b91e6991b3c9a8cf0070a478b5b4134f",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl.js/pulls/3589",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:45.385Z",
+      "error": null,
+      "bodySha256": "79338410e51fc9d3c4bf7bd258cfc878a4420eb0b88091df15b135dccf13cb6b",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl.js/pulls/3585",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:45.468Z",
+      "error": null,
+      "bodySha256": "f25e71f5033b9d8711fcb357f9917125dbc55ab16f564d7096dee87aa4804b74",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl.js/pulls/3534",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:45.837Z",
+      "error": null,
+      "bodySha256": "9881c47ad7e17dbee55285c78ca26dbf35ebfd9ce85bd9ceeecf0cb37cd31b5a",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/pulls/570",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:45.893Z",
+      "error": null,
+      "bodySha256": "ed6c714fa79abe506f3f5aafef24c462dbb513c366a5e71888d7f4cfcc55bd11",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/pulls/582",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:45.945Z",
+      "error": null,
+      "bodySha256": "7df8b1f8f0dd05fdc02f9e88f2d8b9175357ca11c9ec74cf4ad0c30f2567533d",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/pulls/680",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:45.940Z",
+      "error": null,
+      "bodySha256": "ace28ce3722934f571f0df900649aef03882f93430af5a3f9805480b3a37107c",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl-dev-portal/issues/3612",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:46.287Z",
+      "error": null,
+      "bodySha256": "7e5bcf7b3c21e93e87790ace13350a6dd0b07b646f91131f46fed04aeaa461a2",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl-dev-portal/issues/3612/comments",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:46.251Z",
+      "error": null,
+      "bodySha256": "2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl-dev-portal/pulls/4068",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:46.389Z",
+      "error": null,
+      "bodySha256": "5ee72628770e7eec5b9e2d16fa2f6e58d9431b0006a3f7f34ce421c1657ada15",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/issues/672/comments",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:46.261Z",
+      "error": null,
+      "bodySha256": "2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/pulls/8558",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:20:46.852Z",
+      "error": null,
+      "bodySha256": "e24fb79679b222860b0fec415a68dde945790390e672b93a0de163e3d2cd4436",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/contents/src/libxrpl/protocol/detail/ledger_entries.macro",
+      "status": 404,
+      "capturedAt": "2026-11-13T02:20:46.713Z",
+      "error": null,
+      "bodySha256": "0f74c8b9c1f03a2b9d2da1ebe4f7c027ecb616202d539401c259562157c5a216",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/contents/src/test/app/Lending_test.cpp",
+      "status": 404,
+      "capturedAt": "2026-11-13T02:20:46.696Z",
+      "error": null,
+      "bodySha256": "0f74c8b9c1f03a2b9d2da1ebe4f7c027ecb616202d539401c259562157c5a216",
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://github.com/XRPLF/XRPL-Standards/discussions/590",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://github.com/XRPLF/XRPL-Standards/discussions/676",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://github.com/XRPLF/XRPL-Standards/discussions/679",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://github.com/XRPLF/XRPL-Standards/discussions/675",
+      "status": null,
+      "capturedAt": null,
+      "error": "TypeError: Failed to fetch",
+      "bodySha256": null,
+      "localArchive": ".nim/xrpl-20261113/focused.json"
+    },
+    {
+      "url": "https://github.com/XRPLF/XRPL-Standards/discussions/590",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:22:45.765Z",
+      "error": null,
+      "bodySha256": "e94922dd7d3af9e4a77c2d4752488163884aad99695a93b9cce7cc54a41a5ee0",
+      "localArchive": ".nim/xrpl-20261113/discussions-current.json"
+    },
+    {
+      "url": "https://github.com/XRPLF/XRPL-Standards/discussions/676",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:22:45.725Z",
+      "error": null,
+      "bodySha256": "fc129f6208f81b0074dba933f7fdd5fdd03f78cbe5eb104784802e8ad7549b95",
+      "localArchive": ".nim/xrpl-20261113/discussions-current.json"
+    },
+    {
+      "url": "https://github.com/XRPLF/XRPL-Standards/discussions/679",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:22:45.756Z",
+      "error": null,
+      "bodySha256": "cb11f5f461985c5db0c865670cc1a43a9e33ac0f3ac1b8b3c44999d24f4e99b4",
+      "localArchive": ".nim/xrpl-20261113/discussions-current.json"
+    },
+    {
+      "url": "https://github.com/XRPLF/XRPL-Standards/discussions/675",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:22:45.715Z",
+      "error": null,
+      "bodySha256": "bec00a5dbbb38ecb4d3d6dda198dc2cb21fcd3c1740ca28d81076e8a8c43162e",
+      "localArchive": ".nim/xrpl-20261113/discussions-current.json"
+    },
+    {
+      "url": "https://github.com/XRPLF/XRPL-Standards/discussions/657",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:22:45.672Z",
+      "error": null,
+      "bodySha256": "7ad58642bfcc97a338f9c20786cdcc23268ba239dacbcf20ba879f10a549e563",
+      "localArchive": ".nim/xrpl-20261113/discussions-current.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/contents/XLS-0065-single-asset-vault/README.md",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:21:58.561Z",
+      "error": null,
+      "bodySha256": "b999811090499dc1b8e0edced82fda3f3cb22d1ec021973b5904cf0aba76372d",
+      "localArchive": ".nim/xrpl-20261113/standards.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/contents/XLS-0066-lending-protocol/README.md",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:21:57.419Z",
+      "error": null,
+      "bodySha256": "c3c4d87970e8713444d451089bba10759154bad0599cb78832f33cb696e22643",
+      "localArchive": ".nim/xrpl-20261113/standards.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/git/trees/develop?recursive=1",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:21:57.575Z",
+      "error": null,
+      "bodySha256": "dc0d2542295dc9a5126ed9f5b16ec83eeecc1aebf4a07796af0151573e7467ea",
+      "localArchive": ".nim/xrpl-20261113/standards.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl.js/contents/packages/xrpl/test/integration/single-signing/lendingProtocol.test.ts",
+      "status": 404,
+      "capturedAt": "2026-11-13T02:21:57.374Z",
+      "error": null,
+      "bodySha256": "0f74c8b9c1f03a2b9d2da1ebe4f7c027ecb616202d539401c259562157c5a216",
+      "localArchive": ".nim/xrpl-20261113/standards.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl.js/pulls/3589/comments",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:21:57.409Z",
+      "error": null,
+      "bodySha256": "2ba33ca0557f1bb5b7ba88d67f9d0093c7185a36ec51fe2b7bd9372d3e001d6d",
+      "localArchive": ".nim/xrpl-20261113/standards.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/issues/582/comments",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:21:57.574Z",
+      "error": null,
+      "bodySha256": "7c82028d0f3ba753cbe1d43dfdad5e6e7231d3455a4fd16bd1f354fba21e4bd4",
+      "localArchive": ".nim/xrpl-20261113/standards.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/issues/570/comments",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:21:57.414Z",
+      "error": null,
+      "bodySha256": "87f84d93f8c792cdf6e6aa38a6c6eba60e77e32e1677957d4e730befc91188da",
+      "localArchive": ".nim/xrpl-20261113/standards.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/contents/include/xrpl/protocol/detail/ledger_entries.macro",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:23:33.350Z",
+      "error": null,
+      "bodySha256": "97b2464f9145754a6c7938bad1cecc9679316c59fa9b97131af17519160d1c77",
+      "localArchive": ".nim/xrpl-20261113/core.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/contents/src/libxrpl/tx/transactors/lending/LoanPay.cpp",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:23:33.259Z",
+      "error": null,
+      "bodySha256": "34e455dac014c9f5b9418db316a0f611023fa4a8fdf17db6ecae3ad0b4d956cb",
+      "localArchive": ".nim/xrpl-20261113/core.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/contents/src/libxrpl/tx/transactors/lending/LoanBrokerSet.cpp",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:23:33.302Z",
+      "error": null,
+      "bodySha256": "ee9eca60712b5cc0ee9071d596dcdfe925b4025fdaedb9df38cf946d041e7e5f",
+      "localArchive": ".nim/xrpl-20261113/core.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl.js/git/trees/main?recursive=1",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:23:33.382Z",
+      "error": null,
+      "bodySha256": "0c6ea59f8d9e77a640ad166e8d3efe2d99f0b5d4eea7fec5094b1171ef81f9e6",
+      "localArchive": ".nim/xrpl-20261113/core.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/contents/XLS-0065-single-asset-vault/65.1",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:23:33.258Z",
+      "error": null,
+      "bodySha256": "c19092310685877173b9ad532b9685800b708bf952d8864b313427e31357ed60",
+      "localArchive": ".nim/xrpl-20261113/core.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/XRPL-Standards/contents/XLS-0066-lending-protocol/66.1",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:23:33.246Z",
+      "error": null,
+      "bodySha256": "ce7440a60479cc3a97dfe124a994581edb739b74731eeaa33683bcb20e037d98",
+      "localArchive": ".nim/xrpl-20261113/core.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/contents/include/xrpl/protocol/detail/ledger_entries.macro?ref=3.4.1",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:25:03.382Z",
+      "error": null,
+      "bodySha256": "60b08df8971e0dee25e281b1cda5c605f33b846a549ab825740324350ecafd0e",
+      "localArchive": ".nim/xrpl-20261113/pinned.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/xrpl.js/contents/packages/xrpl/test/integration/transactions/lendingProtocol.test.ts?ref=0ce90e29186139036018bac23b7b3ef2596dd990",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:25:03.518Z",
+      "error": null,
+      "bodySha256": "57d5e8bb3ab786aa1f776914ff5d1286be2303887fa1674c3acb264a1fac2fab",
+      "localArchive": ".nim/xrpl-20261113/pinned.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/contents/src/test/app/lending/LoanCashBasis_test.cpp?ref=8ab065668a02f9525f200c72d58aefb3bd5351e1",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:25:03.429Z",
+      "error": null,
+      "bodySha256": "20d7de09f42f8e266b7d5abef480996b4988cca76190bd22e1f7c2b427d87766",
+      "localArchive": ".nim/xrpl-20261113/pinned.json"
+    },
+    {
+      "url": "https://api.github.com/repos/XRPLF/rippled/contents/src/test/app/vault/VaultClosedEnded_test.cpp?ref=8ab065668a02f9525f200c72d58aefb3bd5351e1",
+      "status": 200,
+      "capturedAt": "2026-11-13T02:25:03.521Z",
+      "error": null,
+      "bodySha256": "286a796608c69ee6ecc40ce4f30fa628924bc39dfc711149f096e2d0b4be9074",
+      "localArchive": ".nim/xrpl-20261113/pinned.json"
+    },
+    {
+      "url": "https://xrpl.org/docs/references/http-websocket-apis/public-api-methods/vault-methods/vault_info",
+      "capturedAt": "2026-11-13T02:25:36.160Z"
+    }
+  ]
+}

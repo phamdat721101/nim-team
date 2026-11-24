@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "kind": "derived-public-devnet-vault-fixture",
+  "provenance": {
+    "capturedAt": "2026-11-13T07:02:51.184Z",
+    "network": "XRPL Devnet",
+    "server": "wss://s.devnet.rippletest.net:51233",
+    "rawPacketSha256": "2145b7f0c40f6962af37c912287d1fdf0a72acddc6d5b8d2c0e11f87259a9ee3",
+    "note": "Selected fields from a successful public validated RPC response; full packet is preserved in the local gitignored .nim archive."
+  },
+  "request": {
+    "command": "vault_info",
+    "vault_id": "000043C336CCCBBB883FB59510C6F71760BA01F6B8D23E1B833E33A3C5A63A91",
+    "ledger_index": 6908502
+  },
+  "response": {
+    "result": {
+      "validated": true,
+      "ledger_index": 6908502,
+      "ledger_hash": "67EB82A4394C1F1B871DB9BD859923C2D9A47ED17C272DCFCE67E48FCB8A15EB",
+      "vault": {
+        "Owner": "r25WqUQDuqSSgajbWZHcrDeu2apiP7zr2",
+        "Asset": {
+          "currency": "USD",
+          "issuer": "rMK8rhNLPQNCK9YqLM5TCFnfhz7ULSSwXe"
+        },
+        "AssetsTotal": "10000",
+        "Scale": 6,
+        "LEVersion": 1,
+        "VaultKind": 1,
+        "SubscriptionDate": 842762501,
+        "RedemptionDate": 842770501,
+        "ShareMPTID": "000000017C5C156335B88435BC816277CD30E15D8E56B4DE",
+        "shares": {
+          "OutstandingAmount": "10000000000"
+        }
+      }
+    }
+  },
+  "ledgerResponse": {
+    "result": {
+      "validated": true,
+      "ledger_index": 6908502,
+      "ledger_hash": "67EB82A4394C1F1B871DB9BD859923C2D9A47ED17C272DCFCE67E48FCB8A15EB",
+      "ledger": {
+        "close_time": 847868533
+      }
+    }
+  },
+  "expected": {
+    "info": {
+      "vaultId": "000043C336CCCBBB883FB59510C6F71760BA01F6B8D23E1B833E33A3C5A63A91",
+      "owner": "r25WqUQDuqSSgajbWZHcrDeu2apiP7zr2",
+      "asset": {
+        "currency": "USD",
+        "issuer": "rMK8rhNLPQNCK9YqLM5TCFnfhz7ULSSwXe"
+      },
+      "accountingVersion": 1,
+      "totalAssets": "10000",
+      "assetsAvailable": "0",
+      "totalShares": "10000000000",
+      "lossUnrealized": "0",
+      "sharesMPTId": "000000017C5C156335B88435BC816277CD30E15D8E56B4DE",
+      "scale": 6,
+      "vaultKind": 1,
+      "subscriptionDate": 842762501,
+      "redemptionDate": 842770501,
+      "ledgerIndex": 6908502,
+      "ledgerHash": "67EB82A4394C1F1B871DB9BD859923C2D9A47ED17C272DCFCE67E48FCB8A15EB"
+    },
+    "rate": {
+      "deposit": {
+        "numerator": "1",
+        "denominator": "1000000"
+      },
+      "lossAdjusted": {
+        "numerator": "1",
+        "denominator": "1000000"
+      },
+      "assetUnit": "issued",
+      "shareScale": 6,
+      "phase": "redemption",
+      "withdrawPermittedByPhase": true,
+      "validatedLedger": {
+        "index": 6908502,
+        "hash": "67EB82A4394C1F1B871DB9BD859923C2D9A47ED17C272DCFCE67E48FCB8A15EB",
+        "closeTime": 847868533
+      },
+      "executableQuote": false
+    },
+    "checks": {
+      "validatedLedger": true,
+      "shareMptId": true,
+      "issuedShares": true,
+      "omittedAvailableDefaultsZero": true,
+      "cashBasis": true,
+      "exactDepositRatio": true,
+      "redemptionPhase": true,
+      "noExecutionQuote": true
+    }
+  }
+}

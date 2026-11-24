@@ -1,0 +1,58 @@
+{
+  "schema_version": "flashloan.public.v3",
+  "request_id": "e87f616a-e472-47db-8f7e-9275ec0685bb",
+  "operation": "xrpl_simulate_arbitrage_route",
+  "ok": true,
+  "data": {
+    "status": "ESTIMATE_ONLY",
+    "snapshot_ledger_hash": "F70F6337F9C5E24BC8966632C59A2091655A608AE2C71B0513A4C95BD4C20C96",
+    "funding_mode": "hypothetical",
+    "routes": [
+      {
+        "id": "5d74cd18ebcc55e0c2677cd27a20bad723b14c50fdb373f9c58fa08336bb5dbd",
+        "funding_asset": "XRP",
+        "input": "1",
+        "estimated_output": "0.9982752211899899",
+        "estimated_profit": "-0.0017247788100101",
+        "edges": [
+          "fa3b9d604ecdd3dc9aebe0f8540f45700f5e0c9f39407a418fc522f11f6afaf6",
+          "053d9485df1b9b86d06a5d72cfe1bd5472709692bee794f87aad9d3c9e7f0ef1"
+        ],
+        "status": "ESTIMATE_ONLY"
+      },
+      {
+        "id": "7929d442c95204a0cd275d41577526c833e57c34b27cc67d61c455499bdfcb7b",
+        "funding_asset": "XRP",
+        "input": "1",
+        "estimated_output": "0.9945083135772425",
+        "estimated_profit": "-0.0054916864227575",
+        "edges": [
+          "8df6280b72079daf871fe28f3754829b559f100449f775a39bba6b4e2f355c4f",
+          "16cecab22012556164c05b3e04bfd60e2aeb96dd8e8283f045ceb6d317b57db8"
+        ],
+        "status": "ESTIMATE_ONLY"
+      }
+    ],
+    "evaluations": 4,
+    "complete": true,
+    "time_budget_ms": 5000,
+    "time_limited": false,
+    "assumptions": [
+      "Sizing samples 10% of declared available balances; no optimality claim.",
+      "Network and issuer transfer costs are not included in estimated_profit.",
+      "Each route uses distinct liquidity venues; multi-transaction atomicity is unproven."
+    ],
+    "warnings": [
+      "XRPL market quotes are estimates; issuer transfer rules and transaction semantics require native simulation.",
+      "Auction-slot discounts are reported by native simulation; estimate conservatively uses the undiscounted fee.",
+      "Order-book depth is capped at 200 offers; quotes beyond it are rejected."
+    ],
+    "atomicity_proven": false
+  },
+  "warnings": [
+    "XRPL market quotes are estimates; issuer transfer rules and transaction semantics require native simulation.",
+    "Auction-slot discounts are reported by native simulation; estimate conservatively uses the undiscounted fee.",
+    "Order-book depth is capped at 200 offers; quotes beyond it are rejected."
+  ],
+  "execution": false
+}
