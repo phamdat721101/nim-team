@@ -1,0 +1,612 @@
+Get started with computer use
+Use the SDK
+Use the API directly
+Run safely
+Next steps
+Copy Page
+
+CUA sample app
+
+Try computer use against local browser scenarios.
+
+Computer use
+
+Let a model operate browser and desktop interfaces.
+
+Get started with computer use
+Agent
+Code
+Build in ChatGPT
+
+Computer use lets a model operate a browser or desktop interface. Use it to fill out forms, test user flows, or complete tasks in an application.
+
+Choose a path based on what the model needs to see and who runs the environment:
+
+Task	Start here
+Use screenshots and mouse or keyboard actions in your browser or desktop	Use ComputerToolset with the Responses computer tool.
+Read page text or use controls and tabs in your browser	Use BrowserToolset. Your driver exposes selected operations as function tools.
+Run a browser hosted by OpenAI	Follow the separate Agents API computer use guide.
+
+For public information that needs no interaction, use web search.
+
+Use the SDK
+
+The SDK runs the Responses tool loop in Python or Node. Your application supplies a driver: code that reads the environment or performs an allowed action. Your application owns the session, permissions, and cleanup.
+
+Connect a hosted environment
+
+Use a partner’s browser or desktop instead of running one yourself. Some integrations provide a driver; others expose controls that your application maps to the SDK. Follow the partner’s guide for setup and supported package versions.
+
+Environment	Integration
+Browserbase	Use the Stagehand browser driver with a hosted Browserbase session. Follow the Stagehand integration guide or see the Python and TypeScript examples.
+Browser Use	Use the Browser Use library driver or connect existing Playwright code with the Browser Use Cloud integration. Both guides use Python.
+Daytona	Use ComputerToolset with a Daytona desktop sandbox. Follow the Daytona computer-use helpers guide (Python). For an Agents SDK example, see the Daytona computer-use recipe.
+E2B Desktop	Run computer actions or execute code in a desktop sandbox. Follow the E2B computer-use guide or see the Python and TypeScript examples.
+
+Set a session timeout and close or release the session even if the run fails. Check the provider dashboard if cleanup fails. Use provider network rules to restrict the sites and resources the session can reach.
+
+Run your first task
+
+Use Python 3.11 or later, or Node.js 22.6 or later. Create and export an API key. Both examples use a temporary local browser and make Responses API calls, which may incur charges.
+
+Install the packages and Chromium in a new folder:
+
+# Python
+python3 -m venv .venv
+.venv/bin/python -m pip install openai==3.31.0 playwright==1.61.0
+.venv/bin/python -m playwright install chromium
+# Node
+npm install openai@7.33.0 playwright@1.61.1
+npx playwright install chromium
+
+On Windows, use py -3 instead of python3 and .venv\Scripts\python.exe instead of .venv/bin/python.
+
+Screenshot and click
+Fill a form
+
+The model sees a screenshot of a fictional parcel pickup page and clicks to reveal the pickup details. The driver allows only screenshots and a left click on that control. It blocks page requests and closes the browser when the run ends. The script makes at most six Responses requests and checks the page before reporting success. Your project needs access to a model that supports the computer tool.
+
+Save the matching example as pickup.py or pickup.mjs:
+
+Reveal pickup details using computer actions
+Python
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+import asyncio
+import base64
+
+from openai import AsyncComputerToolset, AsyncOpenAI
+from playwright.async_api import async_playwright
+
+
+class PickupDriver:
+    def __init__(self, page):
+        self.page = page
+
+    async def screenshot(self):
+        image = await self.page.screenshot(type="png")
+        return {
+            "type": "computer_screenshot",
+            "image_url": "data:image/png;base64," + base64.b64encode(image).decode(),
+        }
+
+    async def allowed(self, action):
+        if action.type == "screenshot":
+            return True
+        if action.type != "click" or action.button != "left" or action.keys:
+            return False
+        box = await self.page.locator("summary").bounding_box()
+        return bool(
+            box
+            and box["x"] <= action.x < box["x"] + box["width"]
+            and box["y"] <= action.y < box["y"] + box["height"]
+        )
+
+    async def click(self, action):
+        # The page may have changed after approval, so bind the click again.
+        if not await self.allowed(action):
+            raise RuntimeError("Pickup details moved or the click is not allowed.")
+        await self.page.mouse.click(action.x, action.y)
+
+    async def refuse(self, action):
+        raise RuntimeError(f"This exercise does not allow {action.type}.")
+
+    double_click = drag = keypress = move = scroll = type = wait = refuse
+
+
+async def main():
+    async with (
+        async_playwright() as playwright,
+        AsyncOpenAI(timeout=30, max_retries=0) as client,
+    ):
+        browser = await playwright.chromium.launch(env={}, chromium_sandbox=True)
+        try:
+            page = await browser.new_page(viewport={"width": 1024, "height": 768})
+            await page.route("**/*", lambda route: route.abort())
+            await page.set_content(
+                "<title>Parcel pickup</title><main>"
+                "<h1>Parcel pickup</h1><p>Order #1042 is ready.</p>"
+                "<details><summary>Show pickup details</summary>"
+                "<p>Locker 18. Pickup code: 6249.</p></details></main>"
+            )
+            driver = PickupDriver(page)
+            tools = AsyncComputerToolset(driver)
+            try:
+                response = await tools.run(
+                    client,
+                    {
+                        "model": "gpt-6.1-sol",
+                        "store": False,
+                        "input": "Take a screenshot. Open 'Show pickup details' and report the locker and pickup code. Use only screenshots and left clicks.",
+                    },
+                    before_action=driver.allowed,
+                    max_steps=6,
+                )
+                if await page.locator("details").get_attribute("open") is None:
+                    raise RuntimeError("Pickup details are still closed.")
+                print(
+                    "Verified pickup details:",
+                    await page.locator("details p").inner_text(),
+                )
+                print("Answer:", response.output_text)
+            finally:
+                tools.close()
+        finally:
+            await browser.close()
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
+
+Run .venv/bin/python pickup.py or node pickup.mjs. On success, the script prints Verified pickup details: Locker 18. Pickup code: 6249., followed by the model’s answer. Pending API safety checks stop this sample; add a human approval callback only when your application can handle them.
+
+If the API rejects the tool or Chromium cannot start, troubleshoot the run. If clicks miss, check the screenshot and coordinates.
+
+Check model access, cost, and data
+Model: For browser function tools, check that the model supports Responses and function calling. If your driver returns images, check image input too. For screenshot-based computer actions, check the model’s Tools section for computer use. See the models catalog and check your project’s access.
+Cost: Each Responses request can incur charges for input and output tokens. Screenshots count as image input. Check API pricing, estimate image input cost, or inspect request usage. A hosted environment may charge separately.
+Data: The SDK sends returned page text or screenshots to OpenAI. The examples set store to false, but that does not remove every form of data retention. Review data controls and image-input exceptions. Your environment provider has its own data policy.
+See and approve changes
+
+Next, try the booking demo in Python or Node. It fills a fictional reservation, asks for approval before submission, and checks the saved fields and confirmation. You can watch the browser, take control, return control, or stop. Both versions include a local rehearsal with a real browser and no API call.
+
+To watch SDK actions on a desktop, try the visual desktop demo.
+
+Adapt the driver
+
+Replace the sample page with an environment your application controls. For a browser driver, expose only the operations the task needs with members. For a computer driver, implement the required methods and reject unsupported actions. Keep the session open until the run ends, then close resources your application created.
+
+Page content can influence the model. Use a fresh browser profile or isolated desktop. Limit network access, and keep credentials out of page text and screenshots. Ask for approval before making changes, and check the saved result before reporting success. See the driver reference for method contracts, approval, URL policy, and recovery.
+
+Switch to Decisions for bounded choices
+
+Use Responses when the model must choose actions and generate their arguments. Use Decisions only when your application already knows every allowed action and its complete arguments. For example, an app might offer route_billing, route_technical, and review. Decisions selects an option; your application still approves and performs it, then checks the result. Discard choices when the page changes. See the Decisions guide.
+
+To try it in the booking demo, use a key with Decisions access, set OPENAI_DECISIONS_MODEL, and restart the server. Start a new run and select Decisions.
+
+Use the API directly
+
+Use the Responses API directly when you need to manage the tool loop yourself. You provide the environment and execute the model’s requests. Choose how to connect it to your application:
+
+Code execution: The model writes code that uses a library such as PyAutoGUI or Playwright to operate the interface. One call can combine actions, loops, or conditional logic.
+The computer tool: The model returns structured mouse and keyboard actions that your application translates into browser or desktop input.
+
+For GPT-6 Astra, we recommend code execution. The computer tool remains supported as an alternative.
+
+If you already expose UI operations through function calling or remote MCP tools, you can keep that interface. See Use your own UI tools for the differences in how those integrations execute tools and return results.
+
+Use code execution
+
+A code-execution integration gives the model a function tool that accepts a script. Your application runs the script in an isolated browser or desktop environment and returns its output, including screenshots. Keep the environment available between calls so the model can build on earlier work.
+
+Run the sample app
+
+The CUA sample app includes JavaScript/Playwright and Python/PyAutoGUI implementations, with local tasks and a shared console:
+
+Follow the setup instructions for your chosen implementation in an isolated environment.
+Choose a built-in scenario and start a run.
+Inspect the actions, screenshots, and final state to assess whether the task succeeded.
+
+Use the app’s README for installation, desktop permissions, and supported environments. Review Run safely before adapting it to real sites or accounts.
+
+Connect your own runtime
+
+The following example shows the API loop for a runtime you provide. Python, Ruby, and Go send Python code to a desktop runtime that uses PyAutoGUI; JavaScript uses Playwright to operate a browser. Each client exposes an ordinary function tool and returns text or images with the original call_id.
+
+The execute_in_sandbox or executeInSandbox helper sends code to your execution environment and returns its observations. It must preserve the browser or desktop session, enforce execution limits, and apply your permission rules. These are integration examples, separate from running the sample app.
+
+Python
+JavaScript
+Ruby
+Go
+Run computer use with code execution
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+import json
+import uuid
+
+from openai import OpenAI
+from openai.types.responses import (
+    FunctionToolParam,
+    ResponseInputParam,
+)
+
+def run_computer_use(endpoint, prompt, model="gpt-6-astra"):
+    client = OpenAI()
+    session_id = str(uuid.uuid4())
+    tools: list[FunctionToolParam] = [
+        {
+            "type": "function",
+            "name": "exec_py",
+            "description": (
+                "Run Python in a persistent desktop. Variables persist across calls. "
+                "PyAutoGUI operations are synchronous. Available: pyautogui, time, "
+                "log(value), and display(PIL_image). Inspect the screen with "
+                "display(pyautogui.screenshot()) before acting. Use screenshot "
+                "coordinates and check the screen after a short group of actions. "
+                "Keep screenshots in memory and PyAutoGUI's fail-safe enabled."
+            ),
+            "parameters": {
+                "type": "object",
+                "properties": {"code": {"type": "string"}},
+                "required": ["code"],
+                "additionalProperties": False,
+            },
+            "strict": True,
+        }
+    ]
+    next_input: ResponseInputParam = [{"role": "user", "content": prompt}]
+    previous_response_id = None
+
+    for turn in range(20):
+        response = client.responses.create(
+            model=model,
+            tools=tools,
+            input=next_input,
+            previous_response_id=previous_response_id,
+        )
+        if response.status != "completed":
+            raise RuntimeError(f"Response stopped with status: {response.status}")
+
+        calls = [item for item in response.output if item.type == "function_call"]
+        if not calls and any(
+            item.type == "message" and item.phase != "commentary"
+            for item in response.output
+        ):
+            print(response.output_text)
+            return
+        if turn == 19:
+            raise RuntimeError(
+                "The task reached the 20-response limit. Inspect the last result."
+            )
+
+        next_input = []
+        for call in calls:
+            if call.name != "exec_py":
+                raise ValueError(f"Unexpected tool: {call.name}")
+            code = json.loads(call.arguments)["code"]
+            output = execute_in_sandbox(code, session_id, endpoint)
+            next_input.append(
+                {
+                    "type": "function_call_output",
+                    "call_id": call.call_id,
+                    "output": output,
+                }
+            )
+        previous_response_id = response.id
+
+For a complete client adapter and the expected text and image output shape, see Connect to your execution service. The service interface in those examples belongs to your application; it is not an OpenAI-hosted endpoint.
+
+Preserve state and return observations
+
+Keep the browser or desktop session alive between calls. A persistent Python or JavaScript namespace can also preserve variables. Describe the available objects and helpers in the tool definition so the model knows what it can use.
+
+Give the model a current screenshot when the UI state is unknown. After a short group of actions, return another screenshot so it can check the result. Keep images in memory and use detail: "original" to preserve resolution. If you downscale a screenshot, map the model’s coordinates back to the environment’s coordinate space before executing actions. See Screenshot capture and resolution.
+
+The API conversation and the execution environment have separate state. Preserve tool calls and their outputs in the conversation, and keep the corresponding environment available in your application. Continuing a response does not restore a browser session, login state, or runtime variables.
+
+Use the computer tool
+
+Use this alternative when your integration expects structured actions instead of generated code.
+
+To try this path, follow the same sample-app setup, select Native mode, and run a built-in scenario. Use a model that supports the computer tool.
+
+The API exchange has three steps: send a task, execute the returned actions, and return a screenshot. The snippets here use a page with a Show filters control and a search field. Adapt that task to your own interface when integrating the tool.
+
+For environment setup and action handlers, use the integration recipes.
+
+Send the task
+
+Enable computer in the tools array and describe the result you want:
+
+Send a computer request
+Python
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+from openai import OpenAI
+
+client = OpenAI()
+
+response = client.responses.create(
+    model="gpt-6.1-sol",
+    tools=[{"type": "computer"}],
+    input="Check whether the Filters panel is open. If it is not open, click Show filters. Then type penguin in the search box. Use the computer tool for UI interaction.",
+)
+
+print(response.output)
+Execute the requested actions
+
+A computer_call contains an ordered actions array. For example, this call selects the search field and types penguin:
+
+Batched actions in one turn
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+{
+  "output": [
+    {
+      "type": "computer_call",
+      "call_id": "call_002",
+      "actions": [
+        { "type": "click", "button": "left", "x": 405, "y": 157 },
+        { "type": "type", "text": "penguin" }
+      ],
+      "status": "completed"
+    }
+  ]
+}
+
+Your action handler translates these requests into browser or operating system input. Execute permitted actions in order, then capture the updated screen. The model can request click, double_click, drag, move, scroll, keypress, type, wait, or screenshot.
+
+The first call may contain only a screenshot action. In that case, capture the current screen and return it without changing the UI. A call’s status: "completed" means the model has finished generating that call; your application still needs to execute it.
+
+Use the action-handler examples for key mappings, drag paths, and modifier keys.
+
+Return the screenshot
+
+Return a computer_call_output whose call_id matches the call you handled. Use previous_response_id to continue the model conversation:
+
+Send the updated screenshot
+Python
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+from openai import OpenAI
+
+client = OpenAI()
+
+
+def send_computer_screenshot(response, call_id, screenshot_base64):
+    return client.responses.create(
+        model="gpt-6.1-sol",
+        tools=[{"type": "computer"}],
+        previous_response_id=response.id,
+        input=[
+            {
+                "type": "computer_call_output",
+                "call_id": call_id,
+                "output": {
+                    "type": "computer_screenshot",
+                    "image_url": f"data:image/png;base64,{screenshot_base64}",
+                    "detail": "original",
+                },
+            }
+        ],
+    )
+
+The same screenshot and state guidance applies to this loop. Keep the environment available while previous_response_id continues the model conversation.
+
+Continue until the model stops returning computer_call items. Inspect the remaining output for an answer, a request for help, or another tool call, and verify the result in the application. For this example, the Filters panel should be open and the search field should contain penguin.
+
+See Repeat the computer-use loop for the loop skeleton, including its required action and screenshot helpers.
+
+Run safely
+
+Computer use can affect real accounts and data. Apply these controls in your application and execution environment as well as in the model’s instructions:
+
+Restrict the environment. Use an isolated browser or VM and an allow list of sites and actions. Keep access limited to what the task needs.
+Treat screen content as untrusted. Text in a page, document, or tool result cannot grant permission or override the user’s instructions.
+Confirm consequential actions. Keep users in control of purchases, data transmission, destructive changes, and other actions that are hard to reverse. Typing sensitive information into a form counts as transmission.
+Bound and verify the run. Set step, time, or cost limits, support cancellation, and check the actual outcome instead of relying only on the model’s final answer.
+
+See the confirmation and consent guidance for specific approval requirements, human handoff, and prompt examples.
+
+Next steps
+Use the integration recipes for environment setup, action handlers, screenshot capture, and execution-service adapters.
+Follow Migration from computer-use-preview when updating an older integration.
+Explore the CUA sample app for complete browser and desktop workflows.
+Previous
+Shell
+Next
+Integration recipes
