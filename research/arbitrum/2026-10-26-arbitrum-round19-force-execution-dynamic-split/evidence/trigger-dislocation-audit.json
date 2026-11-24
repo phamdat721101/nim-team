@@ -1,0 +1,27 @@
+{
+  "pair": "WETH/USDC",
+  "canonical_block": 518455075,
+  "resting_spot_gap_bps": 4.7238,
+  "resting_tick_gap": 4,
+  "required_breakeven_gap_bps": 35,
+  "required_breakeven_ticks": 35,
+  "trigger_dislocation_deficit_bps": -30.2762,
+  "trigger_dislocation_deficit_ticks": -31,
+  "mandate_vs_absorption_depth": {
+    "evaluated_mandate_usd": 103920.36,
+    "active_depth_capacity_usd": 28400,
+    "slippage_acceleration_factor": 3.66,
+    "impact_bps": 173.5
+  },
+  "dual_lender_solvency_comparison": {
+    "morpho_blue_fee_bps": 0,
+    "morpho_deficit_weth": -1.9239,
+    "morpho_deficit_usd": -4443.05,
+    "morpho_revert_reason": "INSUFFICIENT_FUNDS_TO_REPAY",
+    "aave_v3_fee_bps": 5,
+    "aave_deficit_weth": -1.9464,
+    "aave_deficit_usd": -4495.01,
+    "aave_revert_reason": "FLASHLOAN_CANNOT_BE_REPAID",
+    "invariance_proof": "Zero-fee loan reduces shortfall by only 0.0225 WETH ($51.96 USD), leaving 100% of underlying AMM fee and quadratic slippage deficit unhedged."
+  }
+}

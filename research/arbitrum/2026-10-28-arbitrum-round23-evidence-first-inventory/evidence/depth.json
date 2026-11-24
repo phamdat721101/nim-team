@@ -1,0 +1,248 @@
+{
+  "status": "SNAPSHOT_MODEL",
+  "identity": {
+    "chain": "arbitrum",
+    "network": "42161",
+    "height": "519064879",
+    "blockHash": "0x0cf4f6e6daea01e1d97844aed02f9be4c654d8c2cba6f175283a9b972e0e58ee"
+  },
+  "snapshot_digest": "96e1a18b3e519829def8c519a80b2904376efb8a9efcb0d3694bf5c3310c9175",
+  "assumptions": [
+    "Bitmap reconstructed from all returned initialized ticks within provider-declared words.",
+    "Gross liquidity absent from MCP: synthetic minimal positive gross >= abs(net) supplied only for local structural validation; gross is not measured and is not used in swap arithmetic.",
+    "Unlocked assumed for research math; not a native simulation or execution admission."
+  ],
+  "source": "verified local executableDepth and projectPool integer functions",
+  "pools": [
+    {
+      "address": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+      "fee_pips": 500,
+      "active_liquidity": "3895741430941241812",
+      "depth": [
+        {
+          "bps": 10,
+          "side": "bid",
+          "inputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "outputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "inputAtoms": {
+            "value": "39628605258352535598",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "92139138053",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "92139138053",
+            "reason": null
+          }
+        },
+        {
+          "bps": 10,
+          "side": "ask",
+          "inputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "outputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "inputAtoms": {
+            "value": "94554279880",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "40586218701910298722",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "94554279880",
+            "reason": null
+          }
+        },
+        {
+          "bps": 25,
+          "side": "bid",
+          "inputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "outputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "inputAtoms": {
+            "value": "97964298280794007087",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "227603241736",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "227603241736",
+            "reason": null
+          }
+        },
+        {
+          "bps": 25,
+          "side": "ask",
+          "inputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "outputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "inputAtoms": {
+            "value": "237044356355",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "101672066664969779494",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "237044356355",
+            "reason": null
+          }
+        },
+        {
+          "bps": 50,
+          "side": "bid",
+          "inputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "outputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "inputAtoms": {
+            "value": "194888806909751383103",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "452225551093",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "452225551093",
+            "reason": null
+          }
+        },
+        {
+          "bps": 50,
+          "side": "ask",
+          "inputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "outputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "inputAtoms": {
+            "value": "473443378498",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "202815540059425048411",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "473443378498",
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "address": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+      "fee_pips": 3000,
+      "active_liquidity": "638150178138945675",
+      "depth": [
+        {
+          "bps": 10,
+          "side": "bid",
+          "inputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "outputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "inputAtoms": {
+            "value": "6638819859988109295",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "15396933713",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "15396933713",
+            "reason": null
+          }
+        },
+        {
+          "bps": 10,
+          "side": "ask",
+          "inputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "outputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "inputAtoms": {
+            "value": "15435543802",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "6608982485243382019",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "15435543802",
+            "reason": null
+          }
+        },
+        {
+          "bps": 25,
+          "side": "bid",
+          "inputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "outputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "inputAtoms": {
+            "value": "16615761877075574178",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "38506790597",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "38506790597",
+            "reason": null
+          }
+        },
+        {
+          "bps": 25,
+          "side": "ask",
+          "inputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "outputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "inputAtoms": {
+            "value": "38670235479",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "16544875872172639031",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "38670235479",
+            "reason": null
+          }
+        },
+        {
+          "bps": 50,
+          "side": "bid",
+          "inputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "outputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "inputAtoms": {
+            "value": "33277896490710070120",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "77024429731",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "77024429731",
+            "reason": null
+          }
+        },
+        {
+          "bps": 50,
+          "side": "ask",
+          "inputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "outputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "inputAtoms": {
+            "value": "77441293488",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "33091604185786641683",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "77441293488",
+            "reason": null
+          }
+        }
+      ]
+    }
+  ]
+}

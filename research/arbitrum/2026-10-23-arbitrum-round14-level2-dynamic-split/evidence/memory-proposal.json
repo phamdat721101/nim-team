@@ -1,0 +1,421 @@
+{
+  "proposalId": "e6bea1dfef4a08f685d1735dcf7674469e556c189f7867797b250efd915e14d1",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "arbitrum-r14-lessons-20261023",
+    "expectedSequence": 177,
+    "sourceVersions": [
+      "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+        "expectedUnits": 15,
+        "coveredUnits": 15,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r14-dynamic-split-trilemma-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T04:04:11.998Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r14-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Resting AMM liquidity on Arbitrum One across fresh rotated assets (ARB, GRAIL, RDNT, VRTX, CRV) between Camelot v3, Uniswap v3, and PancakeSwap v3 exhibits tight tick parity (<= 3.5 bps edge), strictly dominated by cumulative DEX swap fees (10 to 60 bps) and quadratic slippage kappa*S^2 on >$100k volume, yielding net deficits (-$14.80 to -$860.00 USD).",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R14_DYNAMIC_SPLIT_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R14_DYNAMIC_SPLIT_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+              "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+                "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+              },
+              "receiptHash": "420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r14-dynamic-split-trilemma-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T04:04:11.998Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r14-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-4cbf86dd14165106400b89a438820a4e",
+          "to": "arbitrum-r14-dynamic-split-trilemma-20261023",
+          "relation": "supports",
+          "fromVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+          "toVersionHash": "a429cff98ffa01abbe77cd7af05548361391e3939df719d1bab06eed99cd5716"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r14-multi-split-route-invariance-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T04:04:11.998Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r14-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Deploying the Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R14_MULTI_SPLIT_ROUTE_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R14_MULTI_SPLIT_ROUTE_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+              "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+                "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+              },
+              "receiptHash": "420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r14-multi-split-route-invariance-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T04:04:11.998Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r14-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-4cbf86dd14165106400b89a438820a4e",
+          "to": "arbitrum-r14-multi-split-route-invariance-20261023",
+          "relation": "supports",
+          "fromVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+          "toVersionHash": "6000e4dada0ddad9868f6c9dd7f0f28636a0d57eec75a943b3ee80880ed17666"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r14-capital-preservation-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T04:04:11.998Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r14-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.001955 ETH).",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R14_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R14_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+              "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+                "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+              },
+              "receiptHash": "420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r14-capital-preservation-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T04:04:11.998Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r14-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-4cbf86dd14165106400b89a438820a4e",
+          "to": "arbitrum-r14-capital-preservation-20261023",
+          "relation": "supports",
+          "fromVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+          "toVersionHash": "a3b63c97a213433ed571ee7a7f03632802126b3cffecc0a5cab04df1a8600ce7"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r14-mev-pga-dislocation-hypothesis-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-23T04:04:11.998Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r14-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: Clearing >$10.00 net profit on Arbitrum One requires Fast Feed sub-block sequencer streaming and PGA priority bids targeting live mempool/whale dislocation events rather than static resting pool sweeps.",
+          "claimType": "inference",
+          "failureClass": "ARBITRUM_R14_PGA_STREAMING_DISLOCATION_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R14_PGA_STREAMING_DISLOCATION_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+              "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+                "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+              },
+              "receiptHash": "420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r14-mev-pga-dislocation-hypothesis-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T04:04:11.998Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r14-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-4cbf86dd14165106400b89a438820a4e",
+          "to": "arbitrum-r14-mev-pga-dislocation-hypothesis-20261023",
+          "relation": "supports",
+          "fromVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+          "toVersionHash": "6c586e23408828b68be1992456b7c8b3edee0694afe4ff39f6507dfe1879bd0e"
+        }
+      }
+    ]
+  }
+}

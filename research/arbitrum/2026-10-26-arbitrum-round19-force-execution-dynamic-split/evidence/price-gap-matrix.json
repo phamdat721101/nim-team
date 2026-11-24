@@ -1,0 +1,42 @@
+{
+  "canonical_block": {
+    "number": 518455075,
+    "hex": "0x1ee6ff23",
+    "hash": "0xb2a47497b3f69e0852105486cc60257cf4e45a6c0dcd6879d037d1796a8a6e8f",
+    "baseFeeGwei": 0.020117904
+  },
+  "pools": {
+    "poolA": {
+      "address": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+      "pair": "WETH/USDC",
+      "feePips": 500,
+      "feeBps": 5,
+      "sqrtPriceX96": "3807357385404457970302976",
+      "tick": -198873,
+      "normalizedPriceUsd": 2309.3413,
+      "activeLiquidity": "3633072563671586407"
+    },
+    "poolB": {
+      "address": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+      "pair": "WETH/USDC",
+      "feePips": 3000,
+      "feeBps": 30,
+      "sqrtPriceX96": "3808256546797598522998784",
+      "tick": -198869,
+      "normalizedPriceUsd": 2310.4322,
+      "activeLiquidity": "642042621474354589"
+    }
+  },
+  "price_comparison": {
+    "gross_spot_gap_bps": 4.7238,
+    "gross_tick_diff": 4,
+    "swap_fee_toll_bps": 35,
+    "lender_fee_bps_aave": 5,
+    "lender_fee_bps_morpho": 0,
+    "net_edge_bps_balancer_or_morpho": -30.2762,
+    "net_edge_bps_aave": -35.2762,
+    "break_even_tick_threshold": 35,
+    "break_even_tick_threshold_aave": 40,
+    "status": "NEGATIVE_NET_DISLOCATION"
+  }
+}

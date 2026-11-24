@@ -1,0 +1,254 @@
+{
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 409,
+    "hits": [
+      {
+        "id": "arbitrum-r22-inventory-evidence-20261027:chunk:0",
+        "recordId": "arbitrum-r22-inventory-evidence-20261027",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Arbitrum R22 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots at Block 518778937; no native simulation or transaction occurred. State ch",
+        "score": 17.91415159684814,
+        "citations": [
+          {
+            "sourceId": "src-92bdd3d607f723a8eb32bde233b329b2",
+            "sourceVersionHash": "ed1de0c69b0fb0f838600a7369a019869f7f9cabefc3a9535aafda4abb0d8be3",
+            "contentHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "arbitrum-r21-inventory-evidence-20261027:chunk:0",
+        "recordId": "arbitrum-r21-inventory-evidence-20261027",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Arbitrum R21 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots; no native simulation or transaction occurred. Missing approved policy and",
+        "score": 15.351158338596845,
+        "citations": [
+          {
+            "sourceId": "src-91576e0e88fbc10557271042d130d99b",
+            "sourceVersionHash": "effbcff5f15f1825313cd208388699ba83b0539e6ee5c9acecd5001921583090",
+            "contentHash": "1537820cb5d6c87b4135d41d97332eb8e1623b42b9bb403bd844753a2b6d0f87",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "1537820cb5d6c87b4135d41d97332eb8e1623b42b9bb403bd844753a2b6d0f87"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "base-r68-policy-dependency-learning-20261027:chunk:0",
+        "recordId": "base-r68-policy-dependency-learning-20261027",
+        "kind": "fact",
+        "status": "provisional",
+        "summary": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any pro",
+        "score": 13.808799177127991,
+        "citations": [
+          {
+            "sourceId": "src-8637420a7aca59262672d2fbf93c4bf9",
+            "sourceVersionHash": "3b901984d00e620a0fb92368ae1b4ba8938ca8f5d3256bdfe5bcb612be2f103b",
+            "contentHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "base-r69-policy-dependency-learning-20261027:chunk:0",
+        "recordId": "base-r69-policy-dependency-learning-20261027",
+        "kind": "fact",
+        "status": "provisional",
+        "summary": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any pro",
+        "score": 13.808799177127991,
+        "citations": [
+          {
+            "sourceId": "src-a3aebcff78e857f622df90d4a705ea9a",
+            "sourceVersionHash": "795379655ff777f97be6b569bcd9117041bb38e05a2990fd265b572effba5ef3",
+            "contentHash": "97625741b48d186768cb81c2bb348c39b09d9e9b4bad60ff24511e1fc6827ec2",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "97625741b48d186768cb81c2bb348c39b09d9e9b4bad60ff24511e1fc6827ec2"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 458,
+    "budget": {
+      "limit": 1200,
+      "used": 710,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": [
+    {
+      "snapshotSequence": 409,
+      "slices": [
+        {
+          "id": "arbitrum-r22-inventory-evidence-20261027:chunk:0",
+          "recordId": "arbitrum-r22-inventory-evidence-20261027",
+          "kind": "fact",
+          "status": "active",
+          "summary": "Arbitrum R22 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots at Block 518778937; no native simulation or transaction occurred. State ch",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-92bdd3d607f723a8eb32bde233b329b2",
+              "sourceVersionHash": "ed1de0c69b0fb0f838600a7369a019869f7f9cabefc3a9535aafda4abb0d8be3",
+              "contentHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Arbitrum R22 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots at Block 518778937; no native simulation or transaction occurred. State change reversed favorable buy venue to 5 bps pool ($2343.90). Missing approved policy and economic inputs blocked actionable sizing. Directive 'force trade' changes neither authority boundary nor repayment/profit invariants."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 270
+    },
+    {
+      "snapshotSequence": 409,
+      "slices": [
+        {
+          "id": "arbitrum-r21-inventory-evidence-20261027:chunk:0",
+          "recordId": "arbitrum-r21-inventory-evidence-20261027",
+          "kind": "fact",
+          "status": "active",
+          "summary": "Arbitrum R21 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots; no native simulation or transaction occurred. Missing approved policy and",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-91576e0e88fbc10557271042d130d99b",
+              "sourceVersionHash": "effbcff5f15f1825313cd208388699ba83b0539e6ee5c9acecd5001921583090",
+              "contentHash": "1537820cb5d6c87b4135d41d97332eb8e1623b42b9bb403bd844753a2b6d0f87",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "1537820cb5d6c87b4135d41d97332eb8e1623b42b9bb403bd844753a2b6d0f87"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Arbitrum R21 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots; no native simulation or transaction occurred. Missing approved policy and economic inputs blocked actionable sizing. Directive 'force trade' changes neither authority boundary nor repayment/profit invariants."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 248
+    },
+    {
+      "snapshotSequence": 409,
+      "slices": [
+        {
+          "id": "base-r68-policy-dependency-learning-20261027:chunk:0",
+          "recordId": "base-r68-policy-dependency-learning-20261027",
+          "kind": "fact",
+          "status": "provisional",
+          "summary": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any pro",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-8637420a7aca59262672d2fbf93c4bf9",
+              "sourceVersionHash": "3b901984d00e620a0fb92368ae1b4ba8938ca8f5d3256bdfe5bcb612be2f103b",
+              "contentHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any procedural adoption requires owner approval and successful verification evidence."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 237
+    },
+    {
+      "snapshotSequence": 409,
+      "slices": [
+        {
+          "id": "base-r69-policy-dependency-learning-20261027:chunk:0",
+          "recordId": "base-r69-policy-dependency-learning-20261027",
+          "kind": "fact",
+          "status": "provisional",
+          "summary": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any pro",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-a3aebcff78e857f622df90d4a705ea9a",
+              "sourceVersionHash": "795379655ff777f97be6b569bcd9117041bb38e05a2990fd265b572effba5ef3",
+              "contentHash": "97625741b48d186768cb81c2bb348c39b09d9e9b4bad60ff24511e1fc6827ec2",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "97625741b48d186768cb81c2bb348c39b09d9e9b4bad60ff24511e1fc6827ec2"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any procedural adoption requires owner approval and successful verification evidence."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 237
+    }
+  ],
+  "episode": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "89fff7406095d59e525e3f289d6f7d461387931899d21db83267ed02aa921d29",
+      "sequence": 408,
+      "previousReceiptHash": "ac66dbec9f1cda78e3a04a8795749ca8530564662d8e22d9c33e62a49727f603",
+      "proposalHash": "b98358bb75d346d3a9ebf0849784e3685a3cd8cd8b58db42958caea998934c11",
+      "idempotencyKey": "ep-880e78ec37f7cd7fc34232626f164b68",
+      "recordsHash": "eb5fe5905a479244c2d14e0745ac068f97f2fdf8ebf17ceeb5a79b26574e44f0",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-27T15:32:38.997Z",
+      "receiptHash": "774223d69062439bba7f398aebbe020a10b0ab7b22e5c900152d1dcdcf12c895",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "failure": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "f875b8f3347a287834bab743db3c48f81b78c2fb73b40163ba711ad518b15044",
+      "sequence": 409,
+      "previousReceiptHash": "774223d69062439bba7f398aebbe020a10b0ab7b22e5c900152d1dcdcf12c895",
+      "proposalHash": "da739f361966104913c47424d2e7949237f9603ed75148911ba5fd4625b3f653",
+      "idempotencyKey": "ep-844e6f3cfeca6742c6cf029a2cf230e7",
+      "recordsHash": "35be6a8f58c0a7cf899fbc48936ae73d2e136ea205f58c38562dbc0f27e932fc",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-27T15:32:39.564Z",
+      "receiptHash": "ff809c275713e7ccd39784bb4096df2ca99209ac3933423b195fb04e0305f13c",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "procedure_approved": false
+}

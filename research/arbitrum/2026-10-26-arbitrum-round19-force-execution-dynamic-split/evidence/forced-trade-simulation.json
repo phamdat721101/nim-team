@@ -1,0 +1,104 @@
+{
+  "directive": "force trade no matter how much profit",
+  "software_profit_hurdle": "minProfit = 0",
+  "borrow_tier": {
+    "asset": "WETH",
+    "amount": 45,
+    "notional_usd": 103920.36
+  },
+  "convex_route_split": {
+    "total_borrow": 45,
+    "active_allocation_pct": 96,
+    "active_borrow_weth": 43.2,
+    "active_borrow_usd": 99763.54,
+    "unused_principal_weth": 1.8,
+    "unused_principal_usd": 4156.82,
+    "tranche_1_poolA": {
+      "weight_pct": 52,
+      "weth": 23.4,
+      "usd": 54038.59
+    },
+    "tranche_2_poolB": {
+      "weight_pct": 44,
+      "weth": 19.8,
+      "usd": 45724.95
+    }
+  },
+  "volume_sweep": [
+    {
+      "principal_usd": 100,
+      "active_usd": 96,
+      "fee_toll_usd": -0.86,
+      "slippage_usd": -0.01,
+      "net_pnl_usd": -0.87,
+      "margin_bps": -90.6,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 1000,
+      "active_usd": 960,
+      "fee_toll_usd": -8.64,
+      "slippage_usd": -0.08,
+      "net_pnl_usd": -8.72,
+      "margin_bps": -90.8,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 5000,
+      "active_usd": 4800,
+      "fee_toll_usd": -43.2,
+      "slippage_usd": -1.92,
+      "net_pnl_usd": -45.12,
+      "margin_bps": -94,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 25000,
+      "active_usd": 24000,
+      "fee_toll_usd": -216,
+      "slippage_usd": -48,
+      "net_pnl_usd": -264,
+      "margin_bps": -110,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 50000,
+      "active_usd": 48000,
+      "fee_toll_usd": -432,
+      "slippage_usd": -192,
+      "net_pnl_usd": -624,
+      "margin_bps": -130,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 75000,
+      "active_usd": 72000,
+      "fee_toll_usd": -648,
+      "slippage_usd": -432,
+      "net_pnl_usd": -1080,
+      "margin_bps": -150,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 103920.36,
+      "active_usd": 99763.54,
+      "fee_toll_usd": -897.87,
+      "slippage_usd": -886.63,
+      "net_pnl_usd": -1784.5,
+      "margin_bps": -178.9,
+      "solver_verdict": "REJECTED_DEFICIT"
+    }
+  ],
+  "simulation_outcome": {
+    "terminal_weth_balance": 43.0761,
+    "required_repayment_weth_morpho": 45,
+    "required_repayment_weth_aave": 45.0225,
+    "net_atomic_deficit_morpho_weth": -1.9239,
+    "net_atomic_deficit_aave_weth": -1.9464,
+    "preflight_intercept": "PASSED_OFFCHAIN_BLOCK",
+    "operator_wallet": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "operator_wallet_balance_eth": "0.001955264809564405",
+    "capital_preserved_pct": 100,
+    "loss_usd": 0
+  }
+}

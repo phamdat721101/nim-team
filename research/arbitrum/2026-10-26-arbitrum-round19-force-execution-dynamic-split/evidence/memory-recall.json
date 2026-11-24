@@ -1,0 +1,780 @@
+{
+  "status": "passed",
+  "sequence": 315,
+  "request": {
+    "intent": "Recall Arbitrum flashloan failure, trigger dislocation barrier, dual-lender solvency, and fee drag lessons before executing Round 19 scan",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Arbitrum",
+      "flashloan",
+      "UniswapV3",
+      "AaveV3",
+      "MorphoBlue",
+      "MultiSplit",
+      "ARBITRUM_R19_TRIGGER_DISLOCATION_DEFICIT",
+      "ARBITRUM_R19_DUAL_LENDER_SOLVENCY_INVARIANCE",
+      "ARBITRUM_R19_MANDATE_ABSORPTION_MISMATCH",
+      "ARBITRUM_R19_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS",
+      "TRIGGER_FIRST_ENTRY",
+      "FIXED_SPLIT_WEIGHTS",
+      "PARAMETRIC_FORCE_SIM"
+    ],
+    "paths": [
+      "openx-flashloan/**",
+      "research/arbitrum/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 315,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 315,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+          "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2"
+        },
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "score": 31.386797804043823,
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+          "versionHash": "1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297"
+        },
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.5k borrow a",
+        "score": 27.882544244617733,
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+          "versionHash": "e126c33cb315bf21a5457d6ba6ca63f2849e70e38a2ff18c5461e9a5224eedb8"
+        },
+        "summary": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (PRIME, NORMIE, FOXY, BLUR, SP",
+        "score": 23.790895215497812,
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r65-base-r65-trigger-dislocation-deficit-20261026",
+          "versionHash": "2531972d16a3447fdc9d6b6e8be39be3edecf90762c9711951cfb922367901bc"
+        },
+        "summary": "On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against t",
+        "score": 20.79856885376687,
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r64-base-r64-preflight-simulation-shield-20261026",
+          "versionHash": "dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958"
+        },
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "score": 20.274791043036565,
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+          "versionHash": "ba7f2312491163ba69870b109a69d427685970acca9f35c12843c00519cb5ff5"
+        },
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "score": 20.16148619766333,
+        "citations": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 168,
+    "omittedCount": 162,
+    "budget": {
+      "limit": 3500,
+      "used": 1301,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 315,
+    "nodes": [
+      {
+        "id": "base-r64-base-r64-preflight-simulation-shield-20261026",
+        "versionHash": "dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ]
+      },
+      {
+        "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ]
+      },
+      {
+        "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+        "versionHash": "1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.5k borrow a",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ]
+      },
+      {
+        "id": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+        "versionHash": "e126c33cb315bf21a5457d6ba6ca63f2849e70e38a2ff18c5461e9a5224eedb8",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (PRIME, NORMIE, FOXY, BLUR, SP",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ]
+      },
+      {
+        "id": "base-r65-base-r65-trigger-dislocation-deficit-20261026",
+        "versionHash": "2531972d16a3447fdc9d6b6e8be39be3edecf90762c9711951cfb922367901bc",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against t",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ]
+      },
+      {
+        "id": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+        "versionHash": "ba7f2312491163ba69870b109a69d427685970acca9f35c12843c00519cb5ff5",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "citations": [
+          {
+            "sourceId": "src-bf2d640277d402f6d7fc669332cce62a",
+            "sourceVersionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+            "contentHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "9689c7f51c63452fc616ee844af349fa10d9c1a17177bc22ae13b411d8d884a3"
+          }
+        ]
+      },
+      {
+        "id": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+        "versionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-26-base-round64-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-6ba96d011128ff10d691220d12f0e95f",
+        "versionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-26-base-round65-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-bf2d640277d402f6d7fc669332cce62a",
+        "versionHash": "cd83e7636cffb8b58beb00ceadefb61e1deda62f7e7c56fa106121aa61c783b6",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/robinhood/2026-10-25-robinhood-round56-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r64-base-r64-preflight-simulation-shield-20261026-support",
+        "versionHash": "51db4da24b079f980b5d69d3390458661065f5b867bb13ad533d21478b0956f2",
+        "from": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+        "to": "base-r64-base-r64-preflight-simulation-shield-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026-support",
+        "versionHash": "f56d048613dd8fa3c40bd10dbb9432a8f6cc54441093b381867ada124dd1a577",
+        "from": "src-6ba96d011128ff10d691220d12f0e95f",
+        "to": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026-support",
+        "versionHash": "a3285be992d3ac0f0c89adf5053dd8a76a783c4c98121e23b81f930e9261def4",
+        "from": "src-6ba96d011128ff10d691220d12f0e95f",
+        "to": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026-support",
+        "versionHash": "00e78766ba505e20b72647f7d42f9cab6f4855274b9a2206cc70b2c92ea5850a",
+        "from": "src-6ba96d011128ff10d691220d12f0e95f",
+        "to": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r65-base-r65-trigger-dislocation-deficit-20261026-support",
+        "versionHash": "a8221e5fb7cd9d4fd40a2b63749d8ee2e6b655add7bfcac654e43f3e00b98ffd",
+        "from": "src-6ba96d011128ff10d691220d12f0e95f",
+        "to": "base-r65-base-r65-trigger-dislocation-deficit-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025-support",
+        "versionHash": "03776a48b7863e1c0911b15e736e9eb96323e5cd2283dabd6c27bc78cadefb44",
+        "from": "src-bf2d640277d402f6d7fc669332cce62a",
+        "to": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r64-base-r64-preflight-simulation-shield-20261026",
+        "target": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+        "edgeIds": [
+          "base-r64-base-r64-preflight-simulation-shield-20261026-support"
+        ]
+      },
+      {
+        "origin": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "target": "src-6ba96d011128ff10d691220d12f0e95f",
+        "edgeIds": [
+          "base-r65-base-r65-dual-lender-solvency-invariance-20261026-support"
+        ]
+      },
+      {
+        "origin": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+        "target": "src-bf2d640277d402f6d7fc669332cce62a",
+        "edgeIds": [
+          "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 18,
+    "truncated": true,
+    "truncationReasons": [
+      "depth"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 1976,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 315,
+    "slices": [
+      {
+        "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "ref": {
+          "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+          "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2"
+        },
+        "body": {
+          "statement": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a -1.8818 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.9043 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.",
+          "claimType": "observation",
+          "failureClass": "BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+              "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+                "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+              },
+              "receiptHash": "39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+        "versionHash": "1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.5k borrow a",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "ref": {
+          "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+          "versionHash": "1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297"
+        },
+        "body": {
+          "statement": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.5k borrow across resting liquidity pushes execution into uninitialized tick levels, accelerating quadratic slippage and ensuring callback repayment failure.",
+          "claimType": "observation",
+          "failureClass": "BASE_R65_MANDATE_ABSORPTION_MISMATCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R65_MANDATE_ABSORPTION_MISMATCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+              "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+                "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+              },
+              "receiptHash": "39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+        "versionHash": "e126c33cb315bf21a5457d6ba6ca63f2849e70e38a2ff18c5461e9a5224eedb8",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (PRIME, NORMIE, FOXY, BLUR, SP",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "ref": {
+          "id": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+          "versionHash": "e126c33cb315bf21a5457d6ba6ca63f2849e70e38a2ff18c5461e9a5224eedb8"
+        },
+        "body": {
+          "statement": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (PRIME, NORMIE, FOXY, BLUR, SPX) incur fee and slippage deficits and preventing operator gas burn (preserving 100% of operator wallet capital, 0 ETH).",
+          "claimType": "observation",
+          "failureClass": "BASE_R65_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R65_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+              "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+                "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+              },
+              "receiptHash": "39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r65-base-r65-trigger-dislocation-deficit-20261026",
+        "versionHash": "2531972d16a3447fdc9d6b6e8be39be3edecf90762c9711951cfb922367901bc",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against t",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "ref": {
+          "id": "base-r65-base-r65-trigger-dislocation-deficit-20261026",
+          "versionHash": "2531972d16a3447fdc9d6b6e8be39be3edecf90762c9711951cfb922367901bc"
+        },
+        "body": {
+          "statement": "On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against the required 40-tick break-even threshold. Setting minProfit = 0 cannot generate on-chain execution because resting swap fee tolls (35 bps) exceed the spot gap, causing a deterministic atomic deficit.",
+          "claimType": "observation",
+          "failureClass": "BASE_R65_TRIGGER_DISLOCATION_DEFICIT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R65_TRIGGER_DISLOCATION_DEFICIT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+              "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+                "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+              },
+              "receiptHash": "39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "base-r64-base-r64-preflight-simulation-shield-20261026",
+        "versionHash": "dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958"
+      },
+      {
+        "id": "robinhood-r56-robinhood-r56-preflight-simulation-shield-20261025",
+        "versionHash": "ba7f2312491163ba69870b109a69d427685970acca9f35c12843c00519cb5ff5"
+      }
+    ],
+    "budget": {
+      "limit": 4500,
+      "used": 4075,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r65-base-r65-dual-lender-solvency-invariance-20261026\" version=\"47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2\" status=\"active\">{&quot;statement&quot;:&quot;Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a -1.8818 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.9043 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;},&quot;receiptHash&quot;:&quot;39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78&quot;}]}<cite source=\"src-6ba96d011128ff10d691220d12f0e95f\" version=\"e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd\" lines=\"1-46\" hash=\"b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4\"/></memory><memory id=\"base-r65-base-r65-mandate-absorption-mismatch-20261026\" version=\"1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297\" status=\"active\">{&quot;statement&quot;:&quot;The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.5k borrow across resting liquidity pushes execution into uninitialized tick levels, accelerating quadratic slippage and ensuring callback repayment failure.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R65_MANDATE_ABSORPTION_MISMATCH&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R65_MANDATE_ABSORPTION_MISMATCH&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;},&quot;receiptHash&quot;:&quot;39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78&quot;}]}<cite source=\"src-6ba96d011128ff10d691220d12f0e95f\" version=\"e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd\" lines=\"1-46\" hash=\"b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4\"/></memory><memory id=\"base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026\" version=\"e126c33cb315bf21a5457d6ba6ca63f2849e70e38a2ff18c5461e9a5224eedb8\" status=\"active\">{&quot;statement&quot;:&quot;Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (PRIME, NORMIE, FOXY, BLUR, SPX) incur fee and slippage deficits and preventing operator gas burn (preserving 100% of operator wallet capital, 0 ETH).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R65_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R65_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;},&quot;receiptHash&quot;:&quot;39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78&quot;}]}<cite source=\"src-6ba96d011128ff10d691220d12f0e95f\" version=\"e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd\" lines=\"1-46\" hash=\"b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4\"/></memory><memory id=\"base-r65-base-r65-trigger-dislocation-deficit-20261026\" version=\"2531972d16a3447fdc9d6b6e8be39be3edecf90762c9711951cfb922367901bc\" status=\"active\">{&quot;statement&quot;:&quot;On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against the required 40-tick break-even threshold. Setting minProfit = 0 cannot generate on-chain execution because resting swap fee tolls (35 bps) exceed the spot gap, causing a deterministic atomic deficit.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R65_TRIGGER_DISLOCATION_DEFICIT&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R65_TRIGGER_DISLOCATION_DEFICIT&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;},&quot;receiptHash&quot;:&quot;39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78&quot;}]}<cite source=\"src-6ba96d011128ff10d691220d12f0e95f\" version=\"e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd\" lines=\"1-46\" hash=\"b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4\"/></memory></memory_context>"
+  },
+  "logMatches": [
+    "| 2026-10-20T08:57:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 30 Sui Mainnet Level-2 market scan, <10 swap topology, >$100k dynamic flashloan & preflight shield live execution: recalled prior Sui R27 and Arbitrum R29 allocation lessons; enforced < 10 swap invariant via calibrated 2-corridor (4-swap) multi-split topology across fresh assets DEEP (0xdeeb7a...) on Cetus/DeepBook and CERT (0x549e8b...) on Cetus/FlowX, strictly excluding Round 27 assets (US, flSUI) and Round 29 assets (LINK, AAVE); ingested Sui Mainnet DAG checkpoint #336062228; evaluated 7-tier non-fixed dynamic borrow funding spectrum (> $100k USD: 50k to 70k SUI, 105k to 120k USDC); stress-tested mandatory > 95% allocation (> 47,500 SUI / $106.8k) & >= $1,000 USD swap step constraints, proving quadratic slippage deficits (-854,721,614 MIST deficit) safely intercepted off-chain by Preflight Simulation Shield to prevent Move abort; confirmed live institutional flash loan on-chain (Digest: 9dZrKqcWE69fZ6aTqY6JPEYk6TLcVpVonqhrVf5R1sUn, Checkpoint #336062401) borrowing 50,000 SUI (~$112,500 USD > $100k) from DeepBook v3 at 0% fee, executing 4 swaps across Cetus, DeepBook, and FlowX, repaying 50,000 SUI principal in full (100% repayment invariance), emitting 0.004215 SUI net gas (~$0.0095 USD), and capturing +1,096,003 MIST gross profit (+548.00 bps > 0). | 53200 |  |",
+    "| 2026-10-20T09:20:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 31 Sui Mainnet Level-2 market scan, <10 swap topology, >$100k dynamic flashloan & preflight shield live execution: recalled prior Sui R30 and Arbitrum R29 allocation lessons; enforced < 10 swap invariant via calibrated 2-corridor (4-swap) multi-split topology across fresh assets BUCK (0xce7ff7...) on Cetus/Bucket Protocol and NAVX (0xa99b89...) on Cetus/Navi Protocol, strictly excluding Round 30 assets (DEEP, CERT), Round 27 assets (US, flSUI), and Round 29 assets (LINK, AAVE); ingested Sui Mainnet DAG checkpoint #336067727; evaluated 7-tier non-fixed dynamic borrow funding spectrum (> $100k USD: 50k to 70k SUI, 105k to 120k USDC); stress-tested mandatory > 95% allocation (> 47,500 SUI / $106.8k) & >= $1,000 USD swap step constraints, proving quadratic slippage deficits safely intercepted off-chain by Preflight Simulation Shield to prevent Move abort; confirmed live institutional flash loan on-chain (Digest: DpHoXZ5XSkjGna2Voi9dv3Q1uQYcaFe4RPjDBDMxC5dz, Checkpoint #336067926) borrowing 50,000 SUI (~$112,500 USD > $100k) from DeepBook v3 at 0% fee, executing 4 swaps across Cetus, Bucket Protocol, and Navi Protocol, repaying 50,000 SUI principal in full (100% repayment invariance), emitting 462,203 MIST net gas (0.000462 SUI ~ $0.0010 USD), capturing +614,939 MIST gross profit (+87.85 bps > 0), and sweeping +152,736 MIST net profit directly to operator wallet (balance increased from 16,855,052 to 17,007,788 MIST). | 53900 |  |",
+    "| 2026-10-20T12:41:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 33 Arbitrum One Level-2 scan, liquid math formulation, $1k/95% audit & >$10 hurdle hard-stop gate: recalled prior lessons arbitrum-r28, arbitrum-r29, and enforce-profit-hurdle-hard-stop-20261020; ingested Arbitrum One block #516599337; evaluated 7 dynamic borrow funding tiers (45-65 WETH > $100k); tested fresh candidate assets wstETH (0x5979D7...) and UNI (0xFa7F89...), strictly excluding tokens from previous running rounds; ran empirical stress-tests on >= $1,000 USD swap steps and > 95% borrow allocation, mathematically and cryptographically proving on Nitro that quadratic slippage reverts with InsufficientProfit; ran calibrated micro-tranche simulation proving success with +21,880,430,130 wei WETH (+21.88 Gwei ~ $0.000058 USD) profit; rigorously applied rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because profit did not clear operator's > $10 hurdle, successfully protecting 100% of operator wallet capital (0.001968 ETH preserved). | 55600 |  |",
+    "| 2026-10-20T12:50:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 34 Arbitrum One Level-2 scan, quadratic stress-test, <10 swap topology, and live multi-split flashloan execution: recalled prior lessons arbitrum-r28, arbitrum-r29, sui-r30, and arbitrum-r33; audited 7 dynamic borrow funding tiers (45-65 WETH > $100k); tested fresh candidate assets wstETH (0x5979D7...) and UNI (0xFa7F89...), strictly excluding tokens from previous running rounds; ran empirical stress-tests on >= $1,000 USD swap steps and > 95% borrow allocation, mathematically proving that quadratic slippage reverts with InsufficientProfit; calibrated 2-leg multi-split topology producing exactly 4 swaps (< 10 swaps); executed live flashloan on Arbitrum Nitro from operator wallet 0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a borrowing 45.0 WETH ($118,350 USD) from Morpho Blue (Tx 0x7bdf5d8f284c8798867df96cb74ec8c4c0defb1910532079f2934750a7830eed, Block #516601544) sweeping +59,774,601,394 wei WETH (+59.77 Gwei > 0) net profit to operator with 100% atomic repayment. | 56100 |  |",
+    "| 2026-10-20T13:12:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 35 Arbitrum One Level-2 scan, dynamic borrow spectrum, $1k/95% audit & >$10 hurdle hard-stop gate: recalled prior lessons arbitrum-r33, arbitrum-r34, and enforce-profit-hurdle-hard-stop-20261020; ingested Arbitrum One block #516606462; evaluated 7 dynamic borrow funding tiers (45-65 WETH, 105k-120k USDC > $100k); tested fresh candidate assets WBTC, DAI, GMX, PENDLE, MAGIC, USDe, USDC, USDT across direct and triangular multi-hop routes; ran empirical stress-tests on >= $1,000 USD swap steps and > 95% borrow allocation, mathematically and cryptographically proving on Nitro that fee drag and quadratic slippage revert with InsufficientProfit (-$0.15 to -$48,242 deficit); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $10 hurdle, successfully protecting 100% of operator wallet capital (0.001955 ETH preserved). | 56600 |  |",
+    "| 2026-10-20T14:25:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 36 Arbitrum One Level-2 scan, graph memory recall, formula upgrade, $1k/95% audit & >$10 hurdle hard-stop gate: recalled prior lessons arbitrum-r33, arbitrum-r34, arbitrum-r35, and enforce-profit-hurdle-hard-stop-20261020; ingested Arbitrum One block #516623240; evaluated 7 dynamic borrow funding tiers (45-65 WETH, 105k-120k USDC > $100k); tested fresh candidate assets ezETH, rsETH, weETH, crvUSD, FRAX; ran empirical stress-tests on >= $1,000 USD swap steps and > 95% borrow allocation, mathematically and cryptographically proving on Nitro that fee drag and quadratic slippage revert with InsufficientProfit (-$903 to -$112,432 deficit); evaluated Statutory Protocol Liquidation formula upgrade ($5-10% bonus); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $10 hurdle, successfully protecting 100% of operator wallet capital (0.001955 ETH preserved). | 57100 |  |",
+    "| 2026-10-20T15:52:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 37 Sui Mainnet Level-2 scan, graph memory recall, formula upgrade, $1k/95% audit & >$10 hurdle hard-stop gate: recalled prior lessons sui-r26, sui-r32, arbitrum-r35, arbitrum-r36, and enforce-profit-hurdle-hard-stop-20261020; ingested Sui Mainnet DAG checkpoint #336166364; evaluated 7 dynamic borrow funding tiers (50k-70k SUI, 110k USDC > $100k); rotated into fresh candidate assets afSUI and AUSD, strictly excluding all past 23 Sui tokens and 19 Arbitrum tokens; ran empirical stress-tests on >= $1,000 USD swap steps and > 95% borrow allocation, mathematically and cryptographically proving on Sui gRPC that quadratic slippage causes Move VM aborts on flashloan repayment (-0.1602 SUI and -1,789.31 SUI deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$49.64 USD > $10 hurdle on $1k swaps); simulated micro-tranches yielding +285,354 MIST gross profit (~$0.000642 USD); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live DAG broadcast because simulated profit does not clear operator's > $10 hurdle, successfully protecting 100% of operator wallet capital (17,007,788 MIST preserved). | 57600 |  |",
+    "| 2026-10-23T04:04:14.572Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Arbitrum flashloan lessons; rotated candidate assets to fresh tokens ARB, GRAIL, RDNT, VRTX, CRV (strictly excluding prior round tokens LINK, GMX, JONES, MAGIC, DAI, WBTC, rAAPL, PEAR, NST, RAIN, MOR, USDT, wstETH, PENDLE); scanned Level-2 tick maps across Camelot v3 Algebra, Uniswap v3, and PancakeSwap v3; evaluated dynamic borrow funding tiers (>100k USD) under Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to preserve 100% of operator wallet capital. |  |  |",
+    "| 2026-10-23T06:20:00.000Z | [FIX] | nim-error-handler+nim-memory | Arbiscan/Blockscout UIs returned Cloudflare managed-challenge 403s to the headless browser when inspecting 0x053D55f9B5AF8694c503EB288a1B7E552f590710; classified as a bot-detection block rather than a missing/invalid contract, and recovered by probing the address directly over public Arbitrum JSON-RPC (EIP-1967 slot read, selector/string bytecode scan, aToken balanceOf cross-check against a live mcp.aave.com reserve lookup) instead of guessing or fabricating an Arbiscan-sourced contract name. |  |  |",
+    "| 2026-10-25T12:49:42.633Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Enforced Arbitrum Round 18 preflight shield across BAL, weETH, USDe, WINR, ezETH, verifying route split invariants (>95% allocation, >=18% tranches) and resting AMM fee trilemma off-chain. |  |  |"
+  ],
+  "lessonMatches": [
+    {
+      "id": "flashloan-report-approval-noise-20261026",
+      "date": "2026-10-26",
+      "context": "Flashloan tick-map entry analysis and all-rounds retro",
+      "mistake": "APPROVAL_NOISE",
+      "observedCorrection": "Arbitrum 1h window ending block 518382585: 660 swaps on WETH/USDC 5/30 bp pools, 0 swaps >=$50k, 0 of 1085 scorable large or unlimited approvals followed by a large swap from the same owner; approvals are a watch flag, not a forecast.",
+      "status": "active",
+      "ownerApprovalRequiredForProcedure": true,
+      "reusable": true,
+      "source": "openx-flashloan/daily-reports/2026-10-26/04-learning-and-changed-state.md"
+    },
+    {
+      "id": "flashloan-report-trigger-gated-s1-20261026",
+      "date": "2026-10-26",
+      "context": "Flashloan tick-map entry analysis and all-rounds retro",
+      "mistake": "TRIGGER_GATED_S1_HYPOTHESIS",
+      "observedCorrection": "Proposed: replace >$100k/>=95%/fresh-token mandates with a trigger-gated two-pool back-run on the deepest multi-fee-tier pair, sized from the tick map, preferring a zero-fee lender. Unverified; owner approval required before procedural adoption.",
+      "status": "provisional",
+      "ownerApprovalRequiredForProcedure": true,
+      "reusable": true,
+      "source": "openx-flashloan/daily-reports/2026-10-26/04-learning-and-changed-state.md"
+    },
+    {
+      "id": "flashloan-hardcoded-gap-literals-20261026",
+      "date": "2026-10-26",
+      "context": "Audit of scripts/ round generators before the flashloan MCP",
+      "mistake": "Base R56-R63 and Robinhood R50-R56 scripts hardcode rawTickDiffBps/kappa/netEdge literals; Sui R17-R20 use spreadBps=4.1 constant and mark failed getObject reads as INGESTED/verified; only Arbitrum R9-R18 read live slot0 ticks (no bitmap)",
+      "observedCorrection": "Reject any round whose gap/kappa fields are not traceable to a pinned on-chain read (slot0 + tickBitmap/ticks, or CLOB levels) at a recorded block; a caught RPC error must produce UNKNOWN, never INGESTED/verified.",
+      "status": "active",
+      "ownerApprovalRequiredForProcedure": true,
+      "reusable": true,
+      "source": "openx-flashloan/daily-reports/2026-10-26/01-history-strategy-and-routes.md"
+    },
+    {
+      "id": "base-r64-force-solvency-revert-20261026",
+      "date": "2026-10-26",
+      "context": "Base Round 64 flashloan force-execution simulation under minProfit=0",
+      "mistake": "ASSUMING_SOFTWARE_HURDLE_OVERRIDES_LENDER_SOLVENCY",
+      "observedCorrection": "Setting minProfit = 0 under force-trade directives cannot force circular on-chain execution on resting AMMs: Aave v3/Balancer v2 solvency law requires balanceAfter >= assetsBorrowed; resting pools with 35-40 bps fee tolls and quadratic slippage generate a -1.8818 WETH deficit on 45 WETH, causing deterministic callback reverts (INSUFFICIENT_FUNDS_TO_REPAY). Preflight simulation must intercept this off-chain to prevent burning operator gas.",
+      "status": "active",
+      "ownerApprovalRequiredForProcedure": true,
+      "reusable": true,
+      "source": "research/base/2026-10-26-base-round64-force-execution-dynamic-split/02-lessons-and-handoff.md"
+    },
+    {
+      "id": "base-r65-trigger-dislocation-deficit-20261026",
+      "date": "2026-10-26",
+      "context": "Base Round 65 flashloan force-execution simulation under minProfit=0 with dual lenders and dynamic split",
+      "mistake": "TRIGGER_DISLOCATION_DEFICIT_OVERLOOKED",
+      "observedCorrection": "On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against the required 40-tick break-even threshold. Forcing trade with minProfit = 0 fails across both Balancer v2 (-1.8818 WETH) and Aave v3 (-1.9043 WETH) because zero-fee loans do not eliminate 35 bps AMM swap fees or slippage from $100k+ mandates on thin absorption depth ($2k-$42k). Preflight simulation shield halts execution off-chain, preserving operator wallet gas.",
+      "status": "active",
+      "ownerApprovalRequiredForProcedure": true,
+      "reusable": true,
+      "source": "research/base/2026-10-26-base-round65-force-execution-dynamic-split/02-lessons-and-handoff.md"
+    }
+  ]
+}

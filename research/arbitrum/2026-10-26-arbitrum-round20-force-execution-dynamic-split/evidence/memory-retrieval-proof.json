@@ -1,0 +1,528 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 322,
+    "hits": [
+      {
+        "ref": {
+          "id": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026",
+          "versionHash": "eed6e9f8b111a7bcb11b6b507032064dbac9e60fa8123e12b7fe75e864b00fbf"
+        },
+        "summary": "Protocol solvency laws fail across both 0-fee (Morpho Blue) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Morpho Blue suffers a ",
+        "score": 23.124694239611188,
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r20-arbitrum-r20-mandate-absorption-mismatch-20261026",
+          "versionHash": "b3eef398c1164e509f7af3dd9b1584ee00c07142dfb54fd8b8866314133f6bbd"
+        },
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($5,000 to $28,400 USD) observed on dislocated pools; forcing a $103.6k borrow a",
+        "score": 22.523784046680888,
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r19-arbitrum-r19-dual-lender-solvency-invariance-20261026",
+          "versionHash": "51a9c63f41f1093b4d220e571c9298352e2e84ef30f4c3faf5f3d233169b17c4"
+        },
+        "summary": "Protocol solvency laws fail across both 0-fee (Morpho Blue) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Morpho Blue suffers a ",
+        "score": 20.27045923950213,
+        "citations": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r20-arbitrum-r20-trigger-dislocation-deficit-20261026",
+          "versionHash": "0b916898eacf55ac32310d30ddfffd82f6fe441c4607de4e56da106e186b756c"
+        },
+        "summary": "On Arbitrum One WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 14.54 bps (15-tick) spot gap, creating a -20 tick (-20.46 bps) deficit against t",
+        "score": 19.991638928278174,
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r19-arbitrum-r19-mandate-absorption-mismatch-20261026",
+          "versionHash": "70bf0f0601cd0191e5ceefa64df623a19dc9d7a625deca0d238750ac85626a8b"
+        },
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($5,000 to $28,400 USD) observed on dislocated pools; forcing a $103.9k borrow a",
+        "score": 19.46892595512258,
+        "citations": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r20-arbitrum-r20-preflight-shield-preserves-operator-gas-20261026",
+          "versionHash": "ab420aadc71f51a9b75cf71865650c73ccf1d66a61669182c6fdbad7b53634b7"
+        },
+        "summary": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (SYN, SILO, GHO, VELA, PREMIA)",
+        "score": 16.82056212423029,
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 136,
+    "omittedCount": 130,
+    "budget": {
+      "limit": 4000,
+      "used": 1311,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 322,
+    "nodes": [
+      {
+        "id": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026",
+        "versionHash": "eed6e9f8b111a7bcb11b6b507032064dbac9e60fa8123e12b7fe75e864b00fbf",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Morpho Blue) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Morpho Blue suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r20-arbitrum-r20-mandate-absorption-mismatch-20261026",
+        "versionHash": "b3eef398c1164e509f7af3dd9b1584ee00c07142dfb54fd8b8866314133f6bbd",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($5,000 to $28,400 USD) observed on dislocated pools; forcing a $103.6k borrow a",
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r20-arbitrum-r20-preflight-shield-preserves-operator-gas-20261026",
+        "versionHash": "ab420aadc71f51a9b75cf71865650c73ccf1d66a61669182c6fdbad7b53634b7",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (SYN, SILO, GHO, VELA, PREMIA)",
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r20-arbitrum-r20-trigger-dislocation-deficit-20261026",
+        "versionHash": "0b916898eacf55ac32310d30ddfffd82f6fe441c4607de4e56da106e186b756c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "On Arbitrum One WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 14.54 bps (15-tick) spot gap, creating a -20 tick (-20.46 bps) deficit against t",
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ]
+      },
+      {
+        "id": "src-582da5ceb4dd2e3351e897c084c68953",
+        "versionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/arbitrum/2026-10-26-arbitrum-round20-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026-support",
+        "versionHash": "c871cd6087f433ee5b18808ca39643827a485cd02deedaca2dd6c6ad7baf1d24",
+        "from": "src-582da5ceb4dd2e3351e897c084c68953",
+        "to": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r20-arbitrum-r20-mandate-absorption-mismatch-20261026-support",
+        "versionHash": "a90b206ac5bc7ba3dda867f49aa0f3570ff0c3336dd6e2fdfc19f40114025d2a",
+        "from": "src-582da5ceb4dd2e3351e897c084c68953",
+        "to": "arbitrum-r20-arbitrum-r20-mandate-absorption-mismatch-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r20-arbitrum-r20-preflight-shield-preserves-operator-gas-20261026-support",
+        "versionHash": "50c527e1fc0cf9edcac7ca46aad2eafc02228a79cc5c8bf433de13cb32e0b0ce",
+        "from": "src-582da5ceb4dd2e3351e897c084c68953",
+        "to": "arbitrum-r20-arbitrum-r20-preflight-shield-preserves-operator-gas-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r20-arbitrum-r20-trigger-dislocation-deficit-20261026-support",
+        "versionHash": "9e2a5dcba4e238b86e1485ebef6196f603a1aabf498bfeff1478c8ef0f6a5884",
+        "from": "src-582da5ceb4dd2e3351e897c084c68953",
+        "to": "arbitrum-r20-arbitrum-r20-trigger-dislocation-deficit-20261026",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026",
+        "target": "src-582da5ceb4dd2e3351e897c084c68953",
+        "edgeIds": [
+          "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 8,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 1239,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 322,
+    "slices": [
+      {
+        "id": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026",
+        "versionHash": "eed6e9f8b111a7bcb11b6b507032064dbac9e60fa8123e12b7fe75e864b00fbf",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Morpho Blue) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Morpho Blue suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026",
+          "versionHash": "eed6e9f8b111a7bcb11b6b507032064dbac9e60fa8123e12b7fe75e864b00fbf"
+        },
+        "body": {
+          "statement": "Protocol solvency laws fail across both 0-fee (Morpho Blue) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Morpho Blue suffers a -1.8742 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.8967 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R20_DUAL_LENDER_SOLVENCY_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "MorphoBlue",
+              "ARBITRUM_R20_DUAL_LENDER_SOLVENCY_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-be46c3780ed87c91c934b75950982ae5",
+              "versionHash": "a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-be46c3780ed87c91c934b75950982ae5",
+                "versionHash": "a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d"
+              },
+              "receiptHash": "17abd1d99575cf3f4328fc17b52e1f871f987a4b86243d0fe07186695aeacc70"
+            }
+          ]
+        }
+      },
+      {
+        "id": "arbitrum-r20-arbitrum-r20-mandate-absorption-mismatch-20261026",
+        "versionHash": "b3eef398c1164e509f7af3dd9b1584ee00c07142dfb54fd8b8866314133f6bbd",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($5,000 to $28,400 USD) observed on dislocated pools; forcing a $103.6k borrow a",
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r20-arbitrum-r20-mandate-absorption-mismatch-20261026",
+          "versionHash": "b3eef398c1164e509f7af3dd9b1584ee00c07142dfb54fd8b8866314133f6bbd"
+        },
+        "body": {
+          "statement": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($5,000 to $28,400 USD) observed on dislocated pools; forcing a $103.6k borrow across resting liquidity pushes execution into uninitialized tick levels, accelerating quadratic slippage and ensuring callback repayment failure.",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R20_MANDATE_ABSORPTION_MISMATCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "MorphoBlue",
+              "ARBITRUM_R20_MANDATE_ABSORPTION_MISMATCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-be46c3780ed87c91c934b75950982ae5",
+              "versionHash": "a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-be46c3780ed87c91c934b75950982ae5",
+                "versionHash": "a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d"
+              },
+              "receiptHash": "17abd1d99575cf3f4328fc17b52e1f871f987a4b86243d0fe07186695aeacc70"
+            }
+          ]
+        }
+      },
+      {
+        "id": "arbitrum-r20-arbitrum-r20-trigger-dislocation-deficit-20261026",
+        "versionHash": "0b916898eacf55ac32310d30ddfffd82f6fe441c4607de4e56da106e186b756c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "On Arbitrum One WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 14.54 bps (15-tick) spot gap, creating a -20 tick (-20.46 bps) deficit against t",
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r20-arbitrum-r20-trigger-dislocation-deficit-20261026",
+          "versionHash": "0b916898eacf55ac32310d30ddfffd82f6fe441c4607de4e56da106e186b756c"
+        },
+        "body": {
+          "statement": "On Arbitrum One WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 14.54 bps (15-tick) spot gap, creating a -20 tick (-20.46 bps) deficit against the required 35-tick break-even threshold. Setting minProfit = 0 cannot generate on-chain execution because resting swap fee tolls (35 bps) exceed the spot gap, causing a deterministic atomic deficit.",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R20_TRIGGER_DISLOCATION_DEFICIT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "MorphoBlue",
+              "ARBITRUM_R20_TRIGGER_DISLOCATION_DEFICIT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-be46c3780ed87c91c934b75950982ae5",
+              "versionHash": "a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-be46c3780ed87c91c934b75950982ae5",
+                "versionHash": "a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d"
+              },
+              "receiptHash": "17abd1d99575cf3f4328fc17b52e1f871f987a4b86243d0fe07186695aeacc70"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "arbitrum-r20-arbitrum-r20-preflight-shield-preserves-operator-gas-20261026",
+        "versionHash": "ab420aadc71f51a9b75cf71865650c73ccf1d66a61669182c6fdbad7b53634b7"
+      }
+    ],
+    "budget": {
+      "limit": 4000,
+      "used": 3106,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026\" version=\"eed6e9f8b111a7bcb11b6b507032064dbac9e60fa8123e12b7fe75e864b00fbf\" status=\"active\">{&quot;statement&quot;:&quot;Protocol solvency laws fail across both 0-fee (Morpho Blue) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Morpho Blue suffers a -1.8742 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.8967 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R20_DUAL_LENDER_SOLVENCY_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;MorphoBlue&quot;,&quot;ARBITRUM_R20_DUAL_LENDER_SOLVENCY_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-be46c3780ed87c91c934b75950982ae5&quot;,&quot;versionHash&quot;:&quot;a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-be46c3780ed87c91c934b75950982ae5&quot;,&quot;versionHash&quot;:&quot;a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d&quot;},&quot;receiptHash&quot;:&quot;17abd1d99575cf3f4328fc17b52e1f871f987a4b86243d0fe07186695aeacc70&quot;}]}<cite source=\"src-582da5ceb4dd2e3351e897c084c68953\" version=\"aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd\" lines=\"1-70\" hash=\"63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9\"/></memory><memory id=\"arbitrum-r20-arbitrum-r20-mandate-absorption-mismatch-20261026\" version=\"b3eef398c1164e509f7af3dd9b1584ee00c07142dfb54fd8b8866314133f6bbd\" status=\"active\">{&quot;statement&quot;:&quot;The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($5,000 to $28,400 USD) observed on dislocated pools; forcing a $103.6k borrow across resting liquidity pushes execution into uninitialized tick levels, accelerating quadratic slippage and ensuring callback repayment failure.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R20_MANDATE_ABSORPTION_MISMATCH&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;MorphoBlue&quot;,&quot;ARBITRUM_R20_MANDATE_ABSORPTION_MISMATCH&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-be46c3780ed87c91c934b75950982ae5&quot;,&quot;versionHash&quot;:&quot;a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-be46c3780ed87c91c934b75950982ae5&quot;,&quot;versionHash&quot;:&quot;a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d&quot;},&quot;receiptHash&quot;:&quot;17abd1d99575cf3f4328fc17b52e1f871f987a4b86243d0fe07186695aeacc70&quot;}]}<cite source=\"src-582da5ceb4dd2e3351e897c084c68953\" version=\"aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd\" lines=\"1-70\" hash=\"63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9\"/></memory><memory id=\"arbitrum-r20-arbitrum-r20-trigger-dislocation-deficit-20261026\" version=\"0b916898eacf55ac32310d30ddfffd82f6fe441c4607de4e56da106e186b756c\" status=\"active\">{&quot;statement&quot;:&quot;On Arbitrum One WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 14.54 bps (15-tick) spot gap, creating a -20 tick (-20.46 bps) deficit against the required 35-tick break-even threshold. Setting minProfit = 0 cannot generate on-chain execution because resting swap fee tolls (35 bps) exceed the spot gap, causing a deterministic atomic deficit.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R20_TRIGGER_DISLOCATION_DEFICIT&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;MorphoBlue&quot;,&quot;ARBITRUM_R20_TRIGGER_DISLOCATION_DEFICIT&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-be46c3780ed87c91c934b75950982ae5&quot;,&quot;versionHash&quot;:&quot;a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-be46c3780ed87c91c934b75950982ae5&quot;,&quot;versionHash&quot;:&quot;a0e2b77f7d5504990aa19fd3f351967116c9956ad2f1d11d293a1e1a6c390b5d&quot;},&quot;receiptHash&quot;:&quot;17abd1d99575cf3f4328fc17b52e1f871f987a4b86243d0fe07186695aeacc70&quot;}]}<cite source=\"src-582da5ceb4dd2e3351e897c084c68953\" version=\"aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd\" lines=\"1-70\" hash=\"63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

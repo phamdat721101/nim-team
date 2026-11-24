@@ -1,0 +1,83 @@
+{
+  "proposalId": "cfdebddbd984fc1bf5f2d86ff0e609d7683252da2ce13e2524fc49d18bdf1a99",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "arbitrum-r22-research-v1",
+    "expectedSequence": 406,
+    "sourceVersions": [
+      "ed1de0c69b0fb0f838600a7369a019869f7f9cabefc3a9535aafda4abb0d8be3"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-92bdd3d607f723a8eb32bde233b329b2",
+        "expectedUnits": 6,
+        "coveredUnits": 6,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "arbitrum-r22-inventory-evidence-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T15:32:36.190Z",
+        "origin": {
+          "actor": "antigravity",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-92bdd3d607f723a8eb32bde233b329b2",
+            "sourceVersionHash": "ed1de0c69b0fb0f838600a7369a019869f7f9cabefc3a9535aafda4abb0d8be3",
+            "contentHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Arbitrum R22 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots at Block 518778937; no native simulation or transaction occurred. State change reversed favorable buy venue to 5 bps pool ($2343.90). Missing approved policy and economic inputs blocked actionable sizing. Directive 'force trade' changes neither authority boundary nor repayment/profit invariants.",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "arbitrum-r22-policy-dependency-learning-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T15:32:36.190Z",
+        "origin": {
+          "actor": "antigravity",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-92bdd3d607f723a8eb32bde233b329b2",
+            "sourceVersionHash": "ed1de0c69b0fb0f838600a7369a019869f7f9cabefc3a9535aafda4abb0d8be3",
+            "contentHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning: dynamic spot dislocations can reverse favorable venue orientation as AMM states advance, but resting fee tolls continue to enforce an inescapable deficit without external triggers. A directive to force trades cannot bypass protocol-level solvency laws or profit floors. Any procedural adoption requires owner approval and successful verification evidence.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

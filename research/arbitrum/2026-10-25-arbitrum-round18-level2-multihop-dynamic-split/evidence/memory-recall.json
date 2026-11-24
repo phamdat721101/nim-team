@@ -1,0 +1,718 @@
+{
+  "request": {
+    "intent": "Recall Arbitrum Round 17 flashloan failure, dynamic split trilemma, and resting fee drag lessons before executing Round 18 scan",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Arbitrum",
+      "flashloan",
+      "MorphoBlue",
+      "Camelot",
+      "UniswapV3",
+      "PancakeSwapV3",
+      "MultiSplit",
+      "ARBITRUM_R17_RESTING_AMM_TRILEMMA",
+      "ARBITRUM_R17_ROUTE_SPLIT_INVARIANCE",
+      "ARBITRUM_R17_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY"
+    ],
+    "paths": [
+      "research/arbitrum/**",
+      "contracts/src/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 247,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 247,
+    "hits": [
+      {
+        "ref": {
+          "id": "arbitrum-r14-dynamic-split-trilemma-20261023",
+          "versionHash": "a429cff98ffa01abbe77cd7af05548361391e3939df719d1bab06eed99cd5716"
+        },
+        "summary": "Resting AMM liquidity on Arbitrum One across fresh rotated assets (ARB, GRAIL, RDNT, VRTX, CRV) between Camelot v3, Uniswap v3, and PancakeSwap v3 exhibits tigh",
+        "score": 32.05716519311829,
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r17-route-split-invariance-20261024",
+          "versionHash": "37aed3cd9244a2743db8a7624512ed1c680683a14f7ef2db03e8dd5ba8055f09"
+        },
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (52% and 44% tranches, each >=18% and >$100 USD) distributes volume but ",
+        "score": 31.028352265331556,
+        "citations": [
+          {
+            "sourceId": "src-fa80e06726139c03e9c87624c8bc71f8",
+            "sourceVersionHash": "35bf3d20943312cc7ddceb7c7a81779d24a673f95a427122b110c753baa55ab0",
+            "contentHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r17-capital-preservation-20261024",
+          "versionHash": "039c30c9519d8b5c19119d045fa21a0724d3cf2b26e3bae95fb8e4978e007f30"
+        },
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable multi-hop trades off-chain, preventing ",
+        "score": 29.73045681506342,
+        "citations": [
+          {
+            "sourceId": "src-fa80e06726139c03e9c87624c8bc71f8",
+            "sourceVersionHash": "35bf3d20943312cc7ddceb7c7a81779d24a673f95a427122b110c753baa55ab0",
+            "contentHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r14-multi-split-route-invariance-20261023",
+          "versionHash": "6000e4dada0ddad9868f6c9dd7f0f28636a0d57eec75a943b3ee80880ed17666"
+        },
+        "summary": "Deploying the Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but pr",
+        "score": 28.049006118977445,
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r16-route-split-invariance-20261024",
+          "versionHash": "29ef9f90a28d84fb88c7520ecb0e9a1deaee206c6955d9e3fd36869184b8da90"
+        },
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (52% and 44% tranches, each >=18% and >$100 USD) distributes volume but ",
+        "score": 27.98949632928254,
+        "citations": [
+          {
+            "sourceId": "src-6eea9b69df9c3c4150f6fa7bf066dfc2",
+            "sourceVersionHash": "0e45ff683dde8a775dcd41f468f994302bd970aa0de9281dc1ed3c8362e022a3",
+            "contentHash": "57b50fa75801b849827f98bf58e4da865615743adb2efea2df356d9ee1e6b7e5",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "57b50fa75801b849827f98bf58e4da865615743adb2efea2df356d9ee1e6b7e5"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r15-convex-split-invariance-20261023",
+          "versionHash": "1f383cd97b9cf189029fad2df67240b6c70ea8880804274decd7bab2c7b349e7"
+        },
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (52% and 44% tranches, each >=18% and >$100 USD) distributes volume but ",
+        "score": 27.067595978891983,
+        "citations": [
+          {
+            "sourceId": "src-678dc9f1acc81ff3c6556e336738a3e8",
+            "sourceVersionHash": "dd90a2d7e645b81de462c598fe042ea3a5c8426d2a89406b472e9dfaf1034566",
+            "contentHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 116,
+    "omittedCount": 110,
+    "budget": {
+      "limit": 3500,
+      "used": 1280,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 247,
+    "nodes": [
+      {
+        "id": "arbitrum-r14-dynamic-split-trilemma-20261023",
+        "versionHash": "a429cff98ffa01abbe77cd7af05548361391e3939df719d1bab06eed99cd5716",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM liquidity on Arbitrum One across fresh rotated assets (ARB, GRAIL, RDNT, VRTX, CRV) between Camelot v3, Uniswap v3, and PancakeSwap v3 exhibits tigh",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r14-multi-split-route-invariance-20261023",
+        "versionHash": "6000e4dada0ddad9868f6c9dd7f0f28636a0d57eec75a943b3ee80880ed17666",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but pr",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r15-convex-split-invariance-20261023",
+        "versionHash": "1f383cd97b9cf189029fad2df67240b6c70ea8880804274decd7bab2c7b349e7",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (52% and 44% tranches, each >=18% and >$100 USD) distributes volume but ",
+        "citations": [
+          {
+            "sourceId": "src-678dc9f1acc81ff3c6556e336738a3e8",
+            "sourceVersionHash": "dd90a2d7e645b81de462c598fe042ea3a5c8426d2a89406b472e9dfaf1034566",
+            "contentHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "85342d534fd7afb5d888d7635699a68d63d9ab50e0fedd9295538618ccb82d1c"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r16-route-split-invariance-20261024",
+        "versionHash": "29ef9f90a28d84fb88c7520ecb0e9a1deaee206c6955d9e3fd36869184b8da90",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (52% and 44% tranches, each >=18% and >$100 USD) distributes volume but ",
+        "citations": [
+          {
+            "sourceId": "src-6eea9b69df9c3c4150f6fa7bf066dfc2",
+            "sourceVersionHash": "0e45ff683dde8a775dcd41f468f994302bd970aa0de9281dc1ed3c8362e022a3",
+            "contentHash": "57b50fa75801b849827f98bf58e4da865615743adb2efea2df356d9ee1e6b7e5",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "57b50fa75801b849827f98bf58e4da865615743adb2efea2df356d9ee1e6b7e5"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r17-capital-preservation-20261024",
+        "versionHash": "039c30c9519d8b5c19119d045fa21a0724d3cf2b26e3bae95fb8e4978e007f30",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable multi-hop trades off-chain, preventing ",
+        "citations": [
+          {
+            "sourceId": "src-fa80e06726139c03e9c87624c8bc71f8",
+            "sourceVersionHash": "35bf3d20943312cc7ddceb7c7a81779d24a673f95a427122b110c753baa55ab0",
+            "contentHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r17-route-split-invariance-20261024",
+        "versionHash": "37aed3cd9244a2743db8a7624512ed1c680683a14f7ef2db03e8dd5ba8055f09",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (52% and 44% tranches, each >=18% and >$100 USD) distributes volume but ",
+        "citations": [
+          {
+            "sourceId": "src-fa80e06726139c03e9c87624c8bc71f8",
+            "sourceVersionHash": "35bf3d20943312cc7ddceb7c7a81779d24a673f95a427122b110c753baa55ab0",
+            "contentHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90"
+          }
+        ]
+      },
+      {
+        "id": "src-4cbf86dd14165106400b89a438820a4e",
+        "versionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/arbitrum/2026-10-23-arbitrum-round14-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-678dc9f1acc81ff3c6556e336738a3e8",
+        "versionHash": "dd90a2d7e645b81de462c598fe042ea3a5c8426d2a89406b472e9dfaf1034566",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/arbitrum/2026-10-23-arbitrum-round15-level2-multihop-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-6eea9b69df9c3c4150f6fa7bf066dfc2",
+        "versionHash": "0e45ff683dde8a775dcd41f468f994302bd970aa0de9281dc1ed3c8362e022a3",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/arbitrum/2026-10-24-arbitrum-round16-level2-multihop-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-fa80e06726139c03e9c87624c8bc71f8",
+        "versionHash": "35bf3d20943312cc7ddceb7c7a81779d24a673f95a427122b110c753baa55ab0",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/arbitrum/2026-10-24-arbitrum-round17-level2-multihop-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "arbitrum-r14-dynamic-split-trilemma-20261023-support",
+        "versionHash": "7f78a45b2a144ea2aaf9921cb44ca027ad32ab840ed3b67cdd49432f97d2fada",
+        "from": "src-4cbf86dd14165106400b89a438820a4e",
+        "to": "arbitrum-r14-dynamic-split-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r14-multi-split-route-invariance-20261023-support",
+        "versionHash": "9b57b9b41b75ae53d3918a5e42c7701630fda8dce4313ec4e5cc02f95dd9bbe8",
+        "from": "src-4cbf86dd14165106400b89a438820a4e",
+        "to": "arbitrum-r14-multi-split-route-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r15-convex-split-invariance-20261023-support",
+        "versionHash": "cfae18638852c7df0592e75e7d973a8f8d6a4ab912af1a24c8320810d03b0aed",
+        "from": "src-678dc9f1acc81ff3c6556e336738a3e8",
+        "to": "arbitrum-r15-convex-split-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r16-route-split-invariance-20261024-support",
+        "versionHash": "8e8b7a2f8b1b110a7df2f8d32d8d7607f1bf66c3df0f03a64cac5743e366a6e9",
+        "from": "src-6eea9b69df9c3c4150f6fa7bf066dfc2",
+        "to": "arbitrum-r16-route-split-invariance-20261024",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r17-capital-preservation-20261024-support",
+        "versionHash": "6a1231cf5cbda8ef6f928e17f4e742537fc97f866dbc7f190f2d814c7505d734",
+        "from": "src-fa80e06726139c03e9c87624c8bc71f8",
+        "to": "arbitrum-r17-capital-preservation-20261024",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r17-route-split-invariance-20261024-support",
+        "versionHash": "5aa8f74d963f9241dd5289253756129c264486df99bf0b68c74fa70798fbad5a",
+        "from": "src-fa80e06726139c03e9c87624c8bc71f8",
+        "to": "arbitrum-r17-route-split-invariance-20261024",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "arbitrum-r14-dynamic-split-trilemma-20261023",
+        "target": "src-4cbf86dd14165106400b89a438820a4e",
+        "edgeIds": [
+          "arbitrum-r14-dynamic-split-trilemma-20261023-support"
+        ]
+      },
+      {
+        "origin": "arbitrum-r15-convex-split-invariance-20261023",
+        "target": "src-678dc9f1acc81ff3c6556e336738a3e8",
+        "edgeIds": [
+          "arbitrum-r15-convex-split-invariance-20261023-support"
+        ]
+      },
+      {
+        "origin": "arbitrum-r16-route-split-invariance-20261024",
+        "target": "src-6eea9b69df9c3c4150f6fa7bf066dfc2",
+        "edgeIds": [
+          "arbitrum-r16-route-split-invariance-20261024-support"
+        ]
+      },
+      {
+        "origin": "arbitrum-r17-capital-preservation-20261024",
+        "target": "src-fa80e06726139c03e9c87624c8bc71f8",
+        "edgeIds": [
+          "arbitrum-r17-capital-preservation-20261024-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 22,
+    "truncated": true,
+    "truncationReasons": [
+      "depth"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 2018,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 247,
+    "slices": [
+      {
+        "id": "arbitrum-r14-dynamic-split-trilemma-20261023",
+        "versionHash": "a429cff98ffa01abbe77cd7af05548361391e3939df719d1bab06eed99cd5716",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM liquidity on Arbitrum One across fresh rotated assets (ARB, GRAIL, RDNT, VRTX, CRV) between Camelot v3, Uniswap v3, and PancakeSwap v3 exhibits tigh",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r14-dynamic-split-trilemma-20261023",
+          "versionHash": "a429cff98ffa01abbe77cd7af05548361391e3939df719d1bab06eed99cd5716"
+        },
+        "body": {
+          "statement": "Resting AMM liquidity on Arbitrum One across fresh rotated assets (ARB, GRAIL, RDNT, VRTX, CRV) between Camelot v3, Uniswap v3, and PancakeSwap v3 exhibits tight tick parity (<= 3.5 bps edge), strictly dominated by cumulative DEX swap fees (10 to 60 bps) and quadratic slippage kappa*S^2 on >$100k volume, yielding net deficits (-$14.80 to -$860.00 USD).",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R14_DYNAMIC_SPLIT_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R14_DYNAMIC_SPLIT_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+              "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+                "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+              },
+              "receiptHash": "420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd"
+            }
+          ]
+        }
+      },
+      {
+        "id": "arbitrum-r17-route-split-invariance-20261024",
+        "versionHash": "37aed3cd9244a2743db8a7624512ed1c680683a14f7ef2db03e8dd5ba8055f09",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (52% and 44% tranches, each >=18% and >$100 USD) distributes volume but ",
+        "citations": [
+          {
+            "sourceId": "src-fa80e06726139c03e9c87624c8bc71f8",
+            "sourceVersionHash": "35bf3d20943312cc7ddceb7c7a81779d24a673f95a427122b110c753baa55ab0",
+            "contentHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r17-route-split-invariance-20261024",
+          "versionHash": "37aed3cd9244a2743db8a7624512ed1c680683a14f7ef2db03e8dd5ba8055f09"
+        },
+        "body": {
+          "statement": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (52% and 44% tranches, each >=18% and >$100 USD) distributes volume but preserves compound fee tolls, proving that multi-split multi-hop routing cannot overcome resting fee drag without exogenous price dislocation.",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R17_ROUTE_SPLIT_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R17_ROUTE_SPLIT_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-785bf5674a01d994cb0c44fe644fc8b8",
+              "versionHash": "4f21bc51e5cb1a73f9a2c62f503a5e477e2d936c6e20322bbd3b341e90b6d863"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-785bf5674a01d994cb0c44fe644fc8b8",
+                "versionHash": "4f21bc51e5cb1a73f9a2c62f503a5e477e2d936c6e20322bbd3b341e90b6d863"
+              },
+              "receiptHash": "82819287a71519ef0cdb5b60c44064b956ee90102a470c5df36d8682d5ce3bc5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "arbitrum-r17-capital-preservation-20261024",
+        "versionHash": "039c30c9519d8b5c19119d045fa21a0724d3cf2b26e3bae95fb8e4978e007f30",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable multi-hop trades off-chain, preventing ",
+        "citations": [
+          {
+            "sourceId": "src-fa80e06726139c03e9c87624c8bc71f8",
+            "sourceVersionHash": "35bf3d20943312cc7ddceb7c7a81779d24a673f95a427122b110c753baa55ab0",
+            "contentHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r17-capital-preservation-20261024",
+          "versionHash": "039c30c9519d8b5c19119d045fa21a0724d3cf2b26e3bae95fb8e4978e007f30"
+        },
+        "body": {
+          "statement": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable multi-hop trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.001955 ETH).",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R17_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R17_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-785bf5674a01d994cb0c44fe644fc8b8",
+              "versionHash": "4f21bc51e5cb1a73f9a2c62f503a5e477e2d936c6e20322bbd3b341e90b6d863"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-785bf5674a01d994cb0c44fe644fc8b8",
+                "versionHash": "4f21bc51e5cb1a73f9a2c62f503a5e477e2d936c6e20322bbd3b341e90b6d863"
+              },
+              "receiptHash": "82819287a71519ef0cdb5b60c44064b956ee90102a470c5df36d8682d5ce3bc5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "arbitrum-r14-multi-split-route-invariance-20261023",
+        "versionHash": "6000e4dada0ddad9868f6c9dd7f0f28636a0d57eec75a943b3ee80880ed17666",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but pr",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r14-multi-split-route-invariance-20261023",
+          "versionHash": "6000e4dada0ddad9868f6c9dd7f0f28636a0d57eec75a943b3ee80880ed17666"
+        },
+        "body": {
+          "statement": "Deploying the Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R14_MULTI_SPLIT_ROUTE_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R14_MULTI_SPLIT_ROUTE_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+              "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+                "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+              },
+              "receiptHash": "420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "arbitrum-r16-route-split-invariance-20261024",
+        "versionHash": "29ef9f90a28d84fb88c7520ecb0e9a1deaee206c6955d9e3fd36869184b8da90"
+      },
+      {
+        "id": "arbitrum-r15-convex-split-invariance-20261023",
+        "versionHash": "1f383cd97b9cf189029fad2df67240b6c70ea8880804274decd7bab2c7b349e7"
+      }
+    ],
+    "budget": {
+      "limit": 4000,
+      "used": 3967,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"arbitrum-r14-dynamic-split-trilemma-20261023\" version=\"a429cff98ffa01abbe77cd7af05548361391e3939df719d1bab06eed99cd5716\" status=\"active\">{&quot;statement&quot;:&quot;Resting AMM liquidity on Arbitrum One across fresh rotated assets (ARB, GRAIL, RDNT, VRTX, CRV) between Camelot v3, Uniswap v3, and PancakeSwap v3 exhibits tight tick parity (&lt;= 3.5 bps edge), strictly dominated by cumulative DEX swap fees (10 to 60 bps) and quadratic slippage kappa*S^2 on &gt;$100k volume, yielding net deficits (-$14.80 to -$860.00 USD).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R14_DYNAMIC_SPLIT_RESTING_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;Camelot&quot;,&quot;ARBITRUM_R14_DYNAMIC_SPLIT_RESTING_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;contracts/src/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;},&quot;receiptHash&quot;:&quot;420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd&quot;}]}<cite source=\"src-4cbf86dd14165106400b89a438820a4e\" version=\"97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf\" lines=\"1-27\" hash=\"8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52\"/></memory><memory id=\"arbitrum-r17-route-split-invariance-20261024\" version=\"37aed3cd9244a2743db8a7624512ed1c680683a14f7ef2db03e8dd5ba8055f09\" status=\"active\">{&quot;statement&quot;:&quot;Deploying the Convex Route Split Formula across &gt;=2 distinct pools with &gt;95% allocation (52% and 44% tranches, each &gt;=18% and &gt;$100 USD) distributes volume but preserves compound fee tolls, proving that multi-split multi-hop routing cannot overcome resting fee drag without exogenous price dislocation.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R17_ROUTE_SPLIT_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;Camelot&quot;,&quot;ARBITRUM_R17_ROUTE_SPLIT_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;contracts/src/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-785bf5674a01d994cb0c44fe644fc8b8&quot;,&quot;versionHash&quot;:&quot;4f21bc51e5cb1a73f9a2c62f503a5e477e2d936c6e20322bbd3b341e90b6d863&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-785bf5674a01d994cb0c44fe644fc8b8&quot;,&quot;versionHash&quot;:&quot;4f21bc51e5cb1a73f9a2c62f503a5e477e2d936c6e20322bbd3b341e90b6d863&quot;},&quot;receiptHash&quot;:&quot;82819287a71519ef0cdb5b60c44064b956ee90102a470c5df36d8682d5ce3bc5&quot;}]}<cite source=\"src-fa80e06726139c03e9c87624c8bc71f8\" version=\"35bf3d20943312cc7ddceb7c7a81779d24a673f95a427122b110c753baa55ab0\" lines=\"1-27\" hash=\"d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90\"/></memory><memory id=\"arbitrum-r17-capital-preservation-20261024\" version=\"039c30c9519d8b5c19119d045fa21a0724d3cf2b26e3bae95fb8e4978e007f30\" status=\"active\">{&quot;statement&quot;:&quot;Strict enforcement of the on-chain InsufficientProfit revert guard and &gt;$10.00 net profit hurdle intercepts unprofitable multi-hop trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.001955 ETH).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R17_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;Camelot&quot;,&quot;ARBITRUM_R17_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;contracts/src/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-785bf5674a01d994cb0c44fe644fc8b8&quot;,&quot;versionHash&quot;:&quot;4f21bc51e5cb1a73f9a2c62f503a5e477e2d936c6e20322bbd3b341e90b6d863&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-785bf5674a01d994cb0c44fe644fc8b8&quot;,&quot;versionHash&quot;:&quot;4f21bc51e5cb1a73f9a2c62f503a5e477e2d936c6e20322bbd3b341e90b6d863&quot;},&quot;receiptHash&quot;:&quot;82819287a71519ef0cdb5b60c44064b956ee90102a470c5df36d8682d5ce3bc5&quot;}]}<cite source=\"src-fa80e06726139c03e9c87624c8bc71f8\" version=\"35bf3d20943312cc7ddceb7c7a81779d24a673f95a427122b110c753baa55ab0\" lines=\"1-27\" hash=\"d416eb49f890bb639a2da39a3f3647231cfb3187bdb06a2afd79eaeb81193d90\"/></memory><memory id=\"arbitrum-r14-multi-split-route-invariance-20261023\" version=\"6000e4dada0ddad9868f6c9dd7f0f28636a0d57eec75a943b3ee80880ed17666\" status=\"active\">{&quot;statement&quot;:&quot;Deploying the Route Split Formula across &gt;=2 distinct pools with &gt;95% allocation (e.g. 52% and 44% tranches, each &gt;=18% and &gt;$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R14_MULTI_SPLIT_ROUTE_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;Camelot&quot;,&quot;ARBITRUM_R14_MULTI_SPLIT_ROUTE_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;contracts/src/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;},&quot;receiptHash&quot;:&quot;420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd&quot;}]}<cite source=\"src-4cbf86dd14165106400b89a438820a4e\" version=\"97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf\" lines=\"1-27\" hash=\"8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52\"/></memory></memory_context>"
+  },
+  "executionAuthority": false
+}

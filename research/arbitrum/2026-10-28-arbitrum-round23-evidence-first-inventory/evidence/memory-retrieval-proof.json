@@ -1,0 +1,254 @@
+{
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 469,
+    "hits": [
+      {
+        "id": "arbitrum-r23-inventory-evidence-20261028:chunk:0",
+        "recordId": "arbitrum-r23-inventory-evidence-20261028",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Arbitrum R23 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots at Block 519064879; no native simulation or transaction occurred. Spot gap",
+        "score": 16.850944227976534,
+        "citations": [
+          {
+            "sourceId": "src-60890048fa3a07ad687396098a4e9bd7",
+            "sourceVersionHash": "25e7b53b5470a53b30ed73b5ac512403c3036b80399b54d3809d53cf2ee65753",
+            "contentHash": "c0a7b2b84414d9a3ff6e2f2b55c31f79352d488ea441b0aa8c84c149ca32d95d",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "c0a7b2b84414d9a3ff6e2f2b55c31f79352d488ea441b0aa8c84c149ca32d95d"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "arbitrum-r21-inventory-evidence-20261027:chunk:0",
+        "recordId": "arbitrum-r21-inventory-evidence-20261027",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Arbitrum R21 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots; no native simulation or transaction occurred. Missing approved policy and",
+        "score": 14.362124849766674,
+        "citations": [
+          {
+            "sourceId": "src-91576e0e88fbc10557271042d130d99b",
+            "sourceVersionHash": "effbcff5f15f1825313cd208388699ba83b0539e6ee5c9acecd5001921583090",
+            "contentHash": "1537820cb5d6c87b4135d41d97332eb8e1623b42b9bb403bd844753a2b6d0f87",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "1537820cb5d6c87b4135d41d97332eb8e1623b42b9bb403bd844753a2b6d0f87"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "arbitrum-r22-inventory-evidence-20261027:chunk:0",
+        "recordId": "arbitrum-r22-inventory-evidence-20261027",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Arbitrum R22 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots at Block 518778937; no native simulation or transaction occurred. State ch",
+        "score": 13.531430189439824,
+        "citations": [
+          {
+            "sourceId": "src-92bdd3d607f723a8eb32bde233b329b2",
+            "sourceVersionHash": "ed1de0c69b0fb0f838600a7369a019869f7f9cabefc3a9535aafda4abb0d8be3",
+            "contentHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "base-r68-policy-dependency-learning-20261027:chunk:0",
+        "recordId": "base-r68-policy-dependency-learning-20261027",
+        "kind": "fact",
+        "status": "provisional",
+        "summary": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any pro",
+        "score": 12.708982922282754,
+        "citations": [
+          {
+            "sourceId": "src-8637420a7aca59262672d2fbf93c4bf9",
+            "sourceVersionHash": "3b901984d00e620a0fb92368ae1b4ba8938ca8f5d3256bdfe5bcb612be2f103b",
+            "contentHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 503,
+    "budget": {
+      "limit": 1200,
+      "used": 707,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": [
+    {
+      "snapshotSequence": 469,
+      "slices": [
+        {
+          "id": "arbitrum-r23-inventory-evidence-20261028:chunk:0",
+          "recordId": "arbitrum-r23-inventory-evidence-20261028",
+          "kind": "fact",
+          "status": "active",
+          "summary": "Arbitrum R23 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots at Block 519064879; no native simulation or transaction occurred. Spot gap",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-60890048fa3a07ad687396098a4e9bd7",
+              "sourceVersionHash": "25e7b53b5470a53b30ed73b5ac512403c3036b80399b54d3809d53cf2ee65753",
+              "contentHash": "c0a7b2b84414d9a3ff6e2f2b55c31f79352d488ea441b0aa8c84c149ca32d95d",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "c0a7b2b84414d9a3ff6e2f2b55c31f79352d488ea441b0aa8c84c149ca32d95d"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Arbitrum R23 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots at Block 519064879; no native simulation or transaction occurred. Spot gap at rest is 0.0517 bps vs 40.1253 bps fee toll. Missing approved policy and economic inputs blocked actionable sizing. Directive 'force trade' changes neither authority boundary nor repayment/profit invariants."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 267
+    },
+    {
+      "snapshotSequence": 469,
+      "slices": [
+        {
+          "id": "arbitrum-r21-inventory-evidence-20261027:chunk:0",
+          "recordId": "arbitrum-r21-inventory-evidence-20261027",
+          "kind": "fact",
+          "status": "active",
+          "summary": "Arbitrum R21 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots; no native simulation or transaction occurred. Missing approved policy and",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-91576e0e88fbc10557271042d130d99b",
+              "sourceVersionHash": "effbcff5f15f1825313cd208388699ba83b0539e6ee5c9acecd5001921583090",
+              "contentHash": "1537820cb5d6c87b4135d41d97332eb8e1623b42b9bb403bd844753a2b6d0f87",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "1537820cb5d6c87b4135d41d97332eb8e1623b42b9bb403bd844753a2b6d0f87"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Arbitrum R21 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots; no native simulation or transaction occurred. Missing approved policy and economic inputs blocked actionable sizing. Directive 'force trade' changes neither authority boundary nor repayment/profit invariants."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 248
+    },
+    {
+      "snapshotSequence": 469,
+      "slices": [
+        {
+          "id": "arbitrum-r22-inventory-evidence-20261027:chunk:0",
+          "recordId": "arbitrum-r22-inventory-evidence-20261027",
+          "kind": "fact",
+          "status": "active",
+          "summary": "Arbitrum R22 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots at Block 518778937; no native simulation or transaction occurred. State ch",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-92bdd3d607f723a8eb32bde233b329b2",
+              "sourceVersionHash": "ed1de0c69b0fb0f838600a7369a019869f7f9cabefc3a9535aafda4abb0d8be3",
+              "contentHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "6da4fd7df1be5701146819f8418fc07e6dc600cff479a50229eaed0bfd16a366"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Arbitrum R22 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots at Block 518778937; no native simulation or transaction occurred. State change reversed favorable buy venue to 5 bps pool ($2343.90). Missing approved policy and economic inputs blocked actionable sizing. Directive 'force trade' changes neither authority boundary nor repayment/profit invariants."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 270
+    },
+    {
+      "snapshotSequence": 469,
+      "slices": [
+        {
+          "id": "base-r68-policy-dependency-learning-20261027:chunk:0",
+          "recordId": "base-r68-policy-dependency-learning-20261027",
+          "kind": "fact",
+          "status": "provisional",
+          "summary": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any pro",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-8637420a7aca59262672d2fbf93c4bf9",
+              "sourceVersionHash": "3b901984d00e620a0fb92368ae1b4ba8938ca8f5d3256bdfe5bcb612be2f103b",
+              "contentHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any procedural adoption requires owner approval and successful verification evidence."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 237
+    }
+  ],
+  "episode": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "5da5fdd75a277ae442556429ad2e5e7789faae518b0491226ce62edb947c2a84",
+      "sequence": 468,
+      "previousReceiptHash": "72640a7a20f4a9790f0167a846046bf78b311673e9098373ece3e84651f65a0c",
+      "proposalHash": "b15e5f36cb612300352a49b46971ba49cf441527e9d1463a1ca00923d5a8b97f",
+      "idempotencyKey": "ep-e44f411b8ce9680b9281138c44d702ce",
+      "recordsHash": "7c39fc1af6b04c250a43c9451d6f8cc9179a548497250b3e80bb313a1eadd73b",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-28T13:59:17.613Z",
+      "receiptHash": "2ffc940ba01ca61a8e6f259aac9906080f55b44cdf9ae7144bde588d8b28f21f",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "failure": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "b40069178ad4d7590268c6dc2d9d61d731b20375f13949708eef740040ed8b29",
+      "sequence": 469,
+      "previousReceiptHash": "2ffc940ba01ca61a8e6f259aac9906080f55b44cdf9ae7144bde588d8b28f21f",
+      "proposalHash": "726e698996a48ac941a9a07ed01220f21c138618882de449dcd06739eecfcd29",
+      "idempotencyKey": "ep-b619c7f5a9d18f44321265a08a5b0f48",
+      "recordsHash": "6b7d0c87881d9a88f5ef90e4cf1943697cc9957321a685893e371e49632c908b",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-28T13:59:18.179Z",
+      "receiptHash": "c184d6676e582bd2ebf981ed8b6c1a5ed343e837851a0ba5e086f3e8e9200096",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "procedure_approved": false
+}

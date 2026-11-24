@@ -1,0 +1,832 @@
+{
+  "request": {
+    "intent": "Recall Arbitrum flashloan failure, quadratic slippage, and resting AMM trilemma lessons before executing Round 14 scan",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Arbitrum",
+      "flashloan",
+      "MorphoBlue",
+      "Camelot",
+      "UniswapV3",
+      "PancakeSwapV3",
+      "MultiSplit",
+      "ARBITRUM_R13_NEGATIVE_PROFIT_FORMULA",
+      "ARBITRUM_R12_MULTI_PROTOCOL_ALLOCATION",
+      "ARBITRUM_R11_PREFLIGHT_SHIELD_CAPITAL_PRESERVATION"
+    ],
+    "paths": [
+      "research/arbitrum/**",
+      "contracts/src/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 175,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 175,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r54-upgrade-path-20261023",
+          "versionHash": "93a9d1de4172f24763519ade5b47222133b1c73933d825fd7a212e2b44367325"
+        },
+        "summary": "Provisional: integrating mempool/fast-feed event detection or liquidation triggers on Morpho Blue with AeroSplitFlashExecutor may capture transient dislocations",
+        "score": 11.815988282180678,
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: rejected",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r55-event-driven-opportunity-20261023",
+          "versionHash": "cb965e11c02962baef4a5a6f385ca93f333595b247cd95275fb0ed95cf886f4e"
+        },
+        "summary": "Provisional: Live execution on AeroSplitFlashExecutor should transition from passive resting AMM scans to event-driven triggers (Morpho Blue liquidation callbac",
+        "score": 11.334213907848751,
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: rejected",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "lesson-flashloan-new-venue-event-coverage-20261019",
+          "versionHash": "72179cda8c0ac131c943a821957baea4b732059a0cc6a19d0a1cb74964102080"
+        },
+        "summary": "A new venue can invalidate the previous audit decoder event list. R24 needed event::SwapEvent and R26 needed generic spot_dex::SwapEvent; expanded decoding reco",
+        "score": 10.531639384448251,
+        "citations": [
+          {
+            "sourceId": "src-756ac33d45f2da97150d0d8b32797c55",
+            "sourceVersionHash": "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+            "contentHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82",
+            "startLine": 1,
+            "endLine": 48,
+            "quoteHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: rejected",
+          "identifier: rejected",
+          "path: rejected",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+          "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+        },
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "score": 10.195794927128212,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: rejected",
+          "identifier: rejected",
+          "path: rejected",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "lesson-flashloan-token-profit-vs-gas-20261018",
+          "versionHash": "bd2812349fcf8bde138c1f8a41374fd4e9d8fa79cd68ec7c879b483076704ffd"
+        },
+        "summary": "Positive callback token profit and distinct-pool swaps do not prove positive operator economic P&L; R18 lost after gas and R12 lost even before gas.",
+        "score": 8.251409514367376,
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: rejected",
+          "identifier: rejected",
+          "path: rejected",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "lesson-sui-native-router-accounting-20261018",
+          "versionHash": "7b51269dce536dc9e992ce9ae8c008ee8ad691bfbf522b72ec88e0f041565d7b"
+        },
+        "summary": "Use settlement-native effects and decoded protocol hops when auditing Sui flashloan reports. USDC-only deltas miss native losses; quote profit is not realized p",
+        "score": 7.378930803810695,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: rejected",
+          "identifier: rejected",
+          "path: rejected",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 45,
+    "omittedCount": 39,
+    "budget": {
+      "limit": 3500,
+      "used": 1379,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 175,
+    "nodes": [
+      {
+        "id": "base-r54-upgrade-path-20261023",
+        "versionHash": "93a9d1de4172f24763519ade5b47222133b1c73933d825fd7a212e2b44367325",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: integrating mempool/fast-feed event detection or liquidation triggers on Morpho Blue with AeroSplitFlashExecutor may capture transient dislocations",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ]
+      },
+      {
+        "id": "base-r55-event-driven-opportunity-20261023",
+        "versionHash": "cb965e11c02962baef4a5a6f385ca93f333595b247cd95275fb0ed95cf886f4e",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: Live execution on AeroSplitFlashExecutor should transition from passive resting AMM scans to event-driven triggers (Morpho Blue liquidation callbac",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ]
+      },
+      {
+        "id": "lesson-flashloan-new-venue-event-coverage-20261019",
+        "versionHash": "72179cda8c0ac131c943a821957baea4b732059a0cc6a19d0a1cb74964102080",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "A new venue can invalidate the previous audit decoder event list. R24 needed event::SwapEvent and R26 needed generic spot_dex::SwapEvent; expanded decoding reco",
+        "citations": [
+          {
+            "sourceId": "src-756ac33d45f2da97150d0d8b32797c55",
+            "sourceVersionHash": "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+            "contentHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82",
+            "startLine": 1,
+            "endLine": 48,
+            "quoteHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82"
+          }
+        ]
+      },
+      {
+        "id": "lesson-flashloan-token-profit-vs-gas-20261018",
+        "versionHash": "bd2812349fcf8bde138c1f8a41374fd4e9d8fa79cd68ec7c879b483076704ffd",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Positive callback token profit and distinct-pool swaps do not prove positive operator economic P&L; R18 lost after gas and R12 lost even before gas.",
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ]
+      },
+      {
+        "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      },
+      {
+        "id": "lesson-sui-native-router-accounting-20261018",
+        "versionHash": "7b51269dce536dc9e992ce9ae8c008ee8ad691bfbf522b72ec88e0f041565d7b",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Use settlement-native effects and decoded protocol hops when auditing Sui flashloan reports. USDC-only deltas miss native losses; quote profit is not realized p",
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97"
+          }
+        ]
+      },
+      {
+        "id": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "versionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-aerodrome-l2-split-flashloan/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "versionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-r55-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "flashloan-r22-r26-economic-loss-20261019",
+        "versionHash": "b55c34c899a97d3a0b4f4adfd0ea36f6e14f34926453bf0daa73bf4e204546b2",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Five later checked flashloan transactions ARB-R22/R23 and SUI-R24/R25/R26 all lose after gas. Sui losses total18550570 MIST; actual pool swaps16/15/14. Checked ",
+        "citations": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 1,
+            "endLine": 66,
+            "quoteHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-r18-gas-loss-20261018",
+        "versionHash": "b79446ca59173caef37067603aaa494081482f74bfb4b28292259e6edd0dab4a",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Receipt at block 515980848 contains two distinct-pool swaps, 170232510258 wei WETH gain, 7.395e-6 ETH gas and negative gas-adjusted net at the audit mark.",
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ]
+      },
+      {
+        "id": "sui-r21-native-loss-20261019",
+        "versionHash": "f6e1a060b8a9bae9ccc0df8dd7e3cddcfa4e27221af7d858a6732991500d33f3",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R21 actual swap surplus is 1320059 MIST before 4926411 MIST gas. Sender native delta is -3606352 MIST; other recipients balance credits are not operator inc",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      },
+      {
+        "id": "sui-r21-route-metadata-20261019",
+        "versionHash": "bc3d4458eb5c87da582e466418e775b33aef61c9c437478b473adbcb08cf3635",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R21 has 18 protocol swaps and six high-level router calls. FLOWX_AMM router IDs repeat for incompatible pairs, so distinct physical pool count is unresolved",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      },
+      {
+        "id": "sui-r21-allocation-evidence-20261019",
+        "versionHash": "82a60f0f3906bd056fcbb203b62bbad3466d58dc0e4aa862ad3adb5b44a8f739",
+        "kind": "fact",
+        "status": "active",
+        "summary": "R21 deploys 0.030 SUI of a 50000 SUI loan. Its 95-percent-allocation audit extrapolates two 10000 SUI quotes, rather than simulating a complete full-allocation ",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r54-upgrade-path-20261023-support",
+        "versionHash": "d9ce88f6a05dddf8194caa4d2eea9e5abb80d7f1070f8826921c60d2073b4dd9",
+        "from": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "to": "base-r54-upgrade-path-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r55-event-driven-opportunity-20261023-support",
+        "versionHash": "a1e615a0f7f887aaeb7358b59450bf8be0c26c81f365de2a43f748ee4d450866",
+        "from": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "to": "base-r55-event-driven-opportunity-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-r26-observation-supports-lesson-20261019",
+        "versionHash": "48ad8b5f61b819f298362fbf5fc756f6e9cbbf4e896ca46460892ed1b053931d",
+        "from": "flashloan-r22-r26-economic-loss-20261019",
+        "to": "lesson-flashloan-new-venue-event-coverage-20261019",
+        "relation": "supports",
+        "binding": "snapshot"
+      },
+      {
+        "id": "flashloan-gas-lesson-link-20261018",
+        "versionHash": "1d68e53fedf5534f15dede8341872240de96e4adcf9eedbdd7e6c762f21faefc",
+        "from": "flashloan-r18-gas-loss-20261018",
+        "to": "lesson-flashloan-token-profit-vs-gas-20261018",
+        "relation": "supports",
+        "binding": "snapshot"
+      },
+      {
+        "id": "sui-refresh-evidence-link-0-20261019",
+        "versionHash": "3a91f7d1ccf51882c23ef8e8c6379ca1ac7eac2dadb7278ae48d8c65665e0de9",
+        "from": "sui-r21-native-loss-20261019",
+        "to": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "relation": "supports",
+        "binding": "snapshot"
+      },
+      {
+        "id": "sui-refresh-evidence-link-1-20261019",
+        "versionHash": "9697905fe508b44f70f42dec95b1a2ef04ca5256999a36f3476989e729ca5ef6",
+        "from": "sui-r21-route-metadata-20261019",
+        "to": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "relation": "supports",
+        "binding": "snapshot"
+      },
+      {
+        "id": "sui-refresh-evidence-link-2-20261019",
+        "versionHash": "f80fe7a1601680b4ec483662a3dfbfcd7ae0061fe144f7958ec643b13a1954d6",
+        "from": "sui-r21-allocation-evidence-20261019",
+        "to": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "relation": "supports",
+        "binding": "snapshot"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r54-upgrade-path-20261023",
+        "target": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "edgeIds": [
+          "base-r54-upgrade-path-20261023-support"
+        ]
+      },
+      {
+        "origin": "base-r55-event-driven-opportunity-20261023",
+        "target": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "edgeIds": [
+          "base-r55-event-driven-opportunity-20261023-support"
+        ]
+      },
+      {
+        "origin": "lesson-flashloan-new-venue-event-coverage-20261019",
+        "target": "flashloan-r22-r26-economic-loss-20261019",
+        "edgeIds": [
+          "flashloan-r26-observation-supports-lesson-20261019"
+        ]
+      },
+      {
+        "origin": "lesson-flashloan-token-profit-vs-gas-20261018",
+        "target": "flashloan-r18-gas-loss-20261018",
+        "edgeIds": [
+          "flashloan-gas-lesson-link-20261018"
+        ]
+      },
+      {
+        "origin": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "target": "sui-r21-native-loss-20261019",
+        "edgeIds": [
+          "sui-refresh-evidence-link-0-20261019"
+        ]
+      },
+      {
+        "origin": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "target": "sui-r21-route-metadata-20261019",
+        "edgeIds": [
+          "sui-refresh-evidence-link-1-20261019"
+        ]
+      },
+      {
+        "origin": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "target": "sui-r21-allocation-evidence-20261019",
+        "edgeIds": [
+          "sui-refresh-evidence-link-2-20261019"
+        ]
+      }
+    ],
+    "inspectedEdges": 8,
+    "truncated": true,
+    "truncationReasons": [
+      "budget"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 2841,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 175,
+    "slices": [
+      {
+        "id": "base-r54-upgrade-path-20261023",
+        "versionHash": "93a9d1de4172f24763519ade5b47222133b1c73933d825fd7a212e2b44367325",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: integrating mempool/fast-feed event detection or liquidation triggers on Morpho Blue with AeroSplitFlashExecutor may capture transient dislocations",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "ref": {
+          "id": "base-r54-upgrade-path-20261023",
+          "versionHash": "93a9d1de4172f24763519ade5b47222133b1c73933d825fd7a212e2b44367325"
+        },
+        "body": {
+          "statement": "Provisional: integrating mempool/fast-feed event detection or liquidation triggers on Morpho Blue with AeroSplitFlashExecutor may capture transient dislocations where spread alpha exceeds roundtrip fees, whereas passive resting scans remain trilemma-bound.",
+          "claimType": "inference",
+          "failureClass": "BASE_R54_AERO_EVENT_DRIVEN_ARBITRAGE_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R54_AERO_EVENT_DRIVEN_ARBITRAGE_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+              "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+                "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+              },
+              "receiptHash": "ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r55-event-driven-opportunity-20261023",
+        "versionHash": "cb965e11c02962baef4a5a6f385ca93f333595b247cd95275fb0ed95cf886f4e",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: Live execution on AeroSplitFlashExecutor should transition from passive resting AMM scans to event-driven triggers (Morpho Blue liquidation callbac",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "ref": {
+          "id": "base-r55-event-driven-opportunity-20261023",
+          "versionHash": "cb965e11c02962baef4a5a6f385ca93f333595b247cd95275fb0ed95cf886f4e"
+        },
+        "body": {
+          "statement": "Provisional: Live execution on AeroSplitFlashExecutor should transition from passive resting AMM scans to event-driven triggers (Morpho Blue liquidation callbacks, large pending DEX swaps via fast feed) where exogenous price displacement exceeds 100 bps.",
+          "claimType": "inference",
+          "failureClass": "BASE_R55_EVENT_DRIVEN_FAST_FEED_ADMISSION_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R55_EVENT_DRIVEN_FAST_FEED_ADMISSION_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-04e3bfd54db38407a2071fa262723c06",
+              "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-04e3bfd54db38407a2071fa262723c06",
+                "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+              },
+              "receiptHash": "1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d"
+            }
+          ]
+        }
+      },
+      {
+        "id": "lesson-flashloan-new-venue-event-coverage-20261019",
+        "versionHash": "72179cda8c0ac131c943a821957baea4b732059a0cc6a19d0a1cb74964102080",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "A new venue can invalidate the previous audit decoder event list. R24 needed event::SwapEvent and R26 needed generic spot_dex::SwapEvent; expanded decoding reco",
+        "citations": [
+          {
+            "sourceId": "src-756ac33d45f2da97150d0d8b32797c55",
+            "sourceVersionHash": "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+            "contentHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82",
+            "startLine": 1,
+            "endLine": 48,
+            "quoteHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82"
+          }
+        ],
+        "ref": {
+          "id": "lesson-flashloan-new-venue-event-coverage-20261019",
+          "versionHash": "72179cda8c0ac131c943a821957baea4b732059a0cc6a19d0a1cb74964102080"
+        },
+        "body": {
+          "statement": "A new venue can invalidate the previous audit decoder event list. R24 needed event::SwapEvent and R26 needed generic spot_dex::SwapEvent; expanded decoding reconciled actual swaps to16/15/14. Match native protocol swaps to router legs and balances before asserting hop counts.",
+          "claimType": "observation",
+          "failureClass": "incomplete-venue-event-decoder",
+          "trigger": {
+            "action": "flashloan-report",
+            "identifiers": [
+              "SwapEvent",
+              "spot_dex",
+              "router",
+              "netProfitMist"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "typescript",
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Canonical event and balance pages complete"
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-479540ced688b34a9594cbf2be86070a",
+              "versionHash": "46bda4774965dcdf073ad218844b976ea821ff9184d6d582dd3bceaf99d871da"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-479540ced688b34a9594cbf2be86070a",
+                "versionHash": "46bda4774965dcdf073ad218844b976ea821ff9184d6d582dd3bceaf99d871da"
+              },
+              "receiptHash": "f76f57f37c752a1251353f7b46381a44fa6ef5cfdceb7abde5bc6e40c7deba0b"
+            }
+          ]
+        }
+      },
+      {
+        "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ],
+        "ref": {
+          "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+          "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+        },
+        "body": {
+          "statement": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R21 requires 18-swap native reconciliation and unresolved FlowX identity to remain explicit.",
+          "claimType": "observation",
+          "failureClass": "settlement-and-route-accounting",
+          "trigger": {
+            "action": "flashloan-report",
+            "identifiers": [
+              "netProfitMist",
+              "expectedTotalProfit",
+              "SwapEvent",
+              "pool::Swap"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "typescript",
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Complete canonical event and balance-change pages are available"
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-461452c23db6ed1e6076869326386f0d",
+              "versionHash": "ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-461452c23db6ed1e6076869326386f0d",
+                "versionHash": "ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51"
+              },
+              "receiptHash": "b2736a572429294c051626c599cd6cbb11409c418724dc6b6d4a53fd4274cdfd"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "lesson-flashloan-token-profit-vs-gas-20261018",
+        "versionHash": "bd2812349fcf8bde138c1f8a41374fd4e9d8fa79cd68ec7c879b483076704ffd"
+      },
+      {
+        "id": "lesson-sui-native-router-accounting-20261018",
+        "versionHash": "7b51269dce536dc9e992ce9ae8c008ee8ad691bfbf522b72ec88e0f041565d7b"
+      }
+    ],
+    "budget": {
+      "limit": 4000,
+      "used": 3972,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r54-upgrade-path-20261023\" version=\"93a9d1de4172f24763519ade5b47222133b1c73933d825fd7a212e2b44367325\" status=\"provisional\">{&quot;statement&quot;:&quot;Provisional: integrating mempool/fast-feed event detection or liquidation triggers on Morpho Blue with AeroSplitFlashExecutor may capture transient dislocations where spread alpha exceeds roundtrip fees, whereas passive resting scans remain trilemma-bound.&quot;,&quot;claimType&quot;:&quot;inference&quot;,&quot;failureClass&quot;:&quot;BASE_R54_AERO_EVENT_DRIVEN_ARBITRAGE_HYPOTHESIS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R54_AERO_EVENT_DRIVEN_ARBITRAGE_HYPOTHESIS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[&quot;Owner approval and successful execution verification are required before procedural reuse.&quot;],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;},&quot;receiptHash&quot;:&quot;ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971&quot;}]}<cite source=\"src-a24c57c9bea8ed1f51f3a7119f74f984\" version=\"2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636\" lines=\"1-27\" hash=\"0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359\"/></memory><memory id=\"base-r55-event-driven-opportunity-20261023\" version=\"cb965e11c02962baef4a5a6f385ca93f333595b247cd95275fb0ed95cf886f4e\" status=\"provisional\">{&quot;statement&quot;:&quot;Provisional: Live execution on AeroSplitFlashExecutor should transition from passive resting AMM scans to event-driven triggers (Morpho Blue liquidation callbacks, large pending DEX swaps via fast feed) where exogenous price displacement exceeds 100 bps.&quot;,&quot;claimType&quot;:&quot;inference&quot;,&quot;failureClass&quot;:&quot;BASE_R55_EVENT_DRIVEN_FAST_FEED_ADMISSION_HYPOTHESIS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R55_EVENT_DRIVEN_FAST_FEED_ADMISSION_HYPOTHESIS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[&quot;Owner approval and successful execution verification are required before procedural reuse.&quot;],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-04e3bfd54db38407a2071fa262723c06&quot;,&quot;versionHash&quot;:&quot;f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-04e3bfd54db38407a2071fa262723c06&quot;,&quot;versionHash&quot;:&quot;f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e&quot;},&quot;receiptHash&quot;:&quot;1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d&quot;}]}<cite source=\"src-9ad6bb870eea0bc20b75797cf5a6c168\" version=\"8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d\" lines=\"1-27\" hash=\"0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1\"/></memory><memory id=\"lesson-flashloan-new-venue-event-coverage-20261019\" version=\"72179cda8c0ac131c943a821957baea4b732059a0cc6a19d0a1cb74964102080\" status=\"provisional\">{&quot;statement&quot;:&quot;A new venue can invalidate the previous audit decoder event list. R24 needed event::SwapEvent and R26 needed generic spot_dex::SwapEvent; expanded decoding reconciled actual swaps to16/15/14. Match native protocol swaps to router legs and balances before asserting hop counts.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;incomplete-venue-event-decoder&quot;,&quot;trigger&quot;:{&quot;action&quot;:&quot;flashloan-report&quot;,&quot;identifiers&quot;:[&quot;SwapEvent&quot;,&quot;spot_dex&quot;,&quot;router&quot;,&quot;netProfitMist&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;typescript&quot;,&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[&quot;Canonical event and balance pages complete&quot;],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-479540ced688b34a9594cbf2be86070a&quot;,&quot;versionHash&quot;:&quot;46bda4774965dcdf073ad218844b976ea821ff9184d6d582dd3bceaf99d871da&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-479540ced688b34a9594cbf2be86070a&quot;,&quot;versionHash&quot;:&quot;46bda4774965dcdf073ad218844b976ea821ff9184d6d582dd3bceaf99d871da&quot;},&quot;receiptHash&quot;:&quot;f76f57f37c752a1251353f7b46381a44fa6ef5cfdceb7abde5bc6e40c7deba0b&quot;}]}<cite source=\"src-756ac33d45f2da97150d0d8b32797c55\" version=\"b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73\" lines=\"1-48\" hash=\"e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82\"/></memory><memory id=\"lesson-sui-evidence-applied-not-recalled-20261019\" version=\"e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077\" status=\"provisional\">{&quot;statement&quot;:&quot;Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R21 requires 18-swap native reconciliation and unresolved FlowX identity to remain explicit.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;settlement-and-route-accounting&quot;,&quot;trigger&quot;:{&quot;action&quot;:&quot;flashloan-report&quot;,&quot;identifiers&quot;:[&quot;netProfitMist&quot;,&quot;expectedTotalProfit&quot;,&quot;SwapEvent&quot;,&quot;pool::Swap&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;typescript&quot;,&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[&quot;Complete canonical event and balance-change pages are available&quot;],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-461452c23db6ed1e6076869326386f0d&quot;,&quot;versionHash&quot;:&quot;ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-461452c23db6ed1e6076869326386f0d&quot;,&quot;versionHash&quot;:&quot;ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51&quot;},&quot;receiptHash&quot;:&quot;b2736a572429294c051626c599cd6cbb11409c418724dc6b6d4a53fd4274cdfd&quot;}]}<cite source=\"src-0b59752924c5fa94eb22109f304db50e\" version=\"dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a\" lines=\"1-79\" hash=\"fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70\"/></memory></memory_context>"
+  },
+  "executionAuthority": false
+}

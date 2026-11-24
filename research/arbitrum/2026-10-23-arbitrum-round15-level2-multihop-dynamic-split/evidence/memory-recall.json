@@ -1,0 +1,784 @@
+{
+  "request": {
+    "intent": "Recall Arbitrum Round 14 flashloan failure, dynamic split trilemma, and resting fee drag lessons before executing Round 15 scan",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Arbitrum",
+      "flashloan",
+      "MorphoBlue",
+      "Camelot",
+      "UniswapV3",
+      "PancakeSwapV3",
+      "MultiSplit",
+      "ARBITRUM_R14_DYNAMIC_SPLIT_RESTING_TRILEMMA",
+      "ARBITRUM_R14_MULTI_SPLIT_ROUTE_INVARIANCE",
+      "ARBITRUM_R14_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY"
+    ],
+    "paths": [
+      "research/arbitrum/**",
+      "contracts/src/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 179,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 179,
+    "hits": [
+      {
+        "ref": {
+          "id": "arbitrum-r14-dynamic-split-trilemma-20261023",
+          "versionHash": "a429cff98ffa01abbe77cd7af05548361391e3939df719d1bab06eed99cd5716"
+        },
+        "summary": "Resting AMM liquidity on Arbitrum One across fresh rotated assets (ARB, GRAIL, RDNT, VRTX, CRV) between Camelot v3, Uniswap v3, and PancakeSwap v3 exhibits tigh",
+        "score": 41.55924875631135,
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r14-multi-split-route-invariance-20261023",
+          "versionHash": "6000e4dada0ddad9868f6c9dd7f0f28636a0d57eec75a943b3ee80880ed17666"
+        },
+        "summary": "Deploying the Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but pr",
+        "score": 38.17887105952328,
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r14-capital-preservation-20261023",
+          "versionHash": "a3b63c97a213433ed571ee7a7f03632802126b3cffecc0a5cab04df1a8600ce7"
+        },
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "score": 37.309667088308956,
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r14-mev-pga-dislocation-hypothesis-20261023",
+          "versionHash": "6c586e23408828b68be1992456b7c8b3edee0694afe4ff39f6507dfe1879bd0e"
+        },
+        "summary": "Provisional: Clearing >$10.00 net profit on Arbitrum One requires Fast Feed sub-block sequencer streaming and PGA priority bids targeting live mempool/whale dis",
+        "score": 19.798792803049828,
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r54-upgrade-path-20261023",
+          "versionHash": "93a9d1de4172f24763519ade5b47222133b1c73933d825fd7a212e2b44367325"
+        },
+        "summary": "Provisional: integrating mempool/fast-feed event detection or liquidation triggers on Morpho Blue with AeroSplitFlashExecutor may capture transient dislocations",
+        "score": 9.745474698968726,
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: rejected",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+          "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+        },
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "score": 8.395583245231226,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: rejected",
+          "identifier: rejected",
+          "path: rejected",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 49,
+    "omittedCount": 43,
+    "budget": {
+      "limit": 3500,
+      "used": 1332,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 179,
+    "nodes": [
+      {
+        "id": "arbitrum-r14-capital-preservation-20261023",
+        "versionHash": "a3b63c97a213433ed571ee7a7f03632802126b3cffecc0a5cab04df1a8600ce7",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r14-dynamic-split-trilemma-20261023",
+        "versionHash": "a429cff98ffa01abbe77cd7af05548361391e3939df719d1bab06eed99cd5716",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM liquidity on Arbitrum One across fresh rotated assets (ARB, GRAIL, RDNT, VRTX, CRV) between Camelot v3, Uniswap v3, and PancakeSwap v3 exhibits tigh",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r14-mev-pga-dislocation-hypothesis-20261023",
+        "versionHash": "6c586e23408828b68be1992456b7c8b3edee0694afe4ff39f6507dfe1879bd0e",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: Clearing >$10.00 net profit on Arbitrum One requires Fast Feed sub-block sequencer streaming and PGA priority bids targeting live mempool/whale dis",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r14-multi-split-route-invariance-20261023",
+        "versionHash": "6000e4dada0ddad9868f6c9dd7f0f28636a0d57eec75a943b3ee80880ed17666",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but pr",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ]
+      },
+      {
+        "id": "base-r54-upgrade-path-20261023",
+        "versionHash": "93a9d1de4172f24763519ade5b47222133b1c73933d825fd7a212e2b44367325",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: integrating mempool/fast-feed event detection or liquidation triggers on Morpho Blue with AeroSplitFlashExecutor may capture transient dislocations",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ]
+      },
+      {
+        "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      },
+      {
+        "id": "src-4cbf86dd14165106400b89a438820a4e",
+        "versionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/arbitrum/2026-10-23-arbitrum-round14-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "versionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-aerodrome-l2-split-flashloan/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "sui-r21-native-loss-20261019",
+        "versionHash": "f6e1a060b8a9bae9ccc0df8dd7e3cddcfa4e27221af7d858a6732991500d33f3",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R21 actual swap surplus is 1320059 MIST before 4926411 MIST gas. Sender native delta is -3606352 MIST; other recipients balance credits are not operator inc",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      },
+      {
+        "id": "sui-r21-route-metadata-20261019",
+        "versionHash": "bc3d4458eb5c87da582e466418e775b33aef61c9c437478b473adbcb08cf3635",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R21 has 18 protocol swaps and six high-level router calls. FLOWX_AMM router IDs repeat for incompatible pairs, so distinct physical pool count is unresolved",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      },
+      {
+        "id": "sui-r21-allocation-evidence-20261019",
+        "versionHash": "82a60f0f3906bd056fcbb203b62bbad3466d58dc0e4aa862ad3adb5b44a8f739",
+        "kind": "fact",
+        "status": "active",
+        "summary": "R21 deploys 0.030 SUI of a 50000 SUI loan. Its 95-percent-allocation audit extrapolates two 10000 SUI quotes, rather than simulating a complete full-allocation ",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "id": "arbitrum-r14-capital-preservation-20261023-support",
+        "versionHash": "466159a97f68878d66b676f032dd0f498f8917197b632a2ffedd38f14a897670",
+        "from": "src-4cbf86dd14165106400b89a438820a4e",
+        "to": "arbitrum-r14-capital-preservation-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r14-dynamic-split-trilemma-20261023-support",
+        "versionHash": "7f78a45b2a144ea2aaf9921cb44ca027ad32ab840ed3b67cdd49432f97d2fada",
+        "from": "src-4cbf86dd14165106400b89a438820a4e",
+        "to": "arbitrum-r14-dynamic-split-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r14-mev-pga-dislocation-hypothesis-20261023-support",
+        "versionHash": "682d659b14717cd97fc12bc8ce6e9dd0359d332a49088e9f6403d12939de1af2",
+        "from": "src-4cbf86dd14165106400b89a438820a4e",
+        "to": "arbitrum-r14-mev-pga-dislocation-hypothesis-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r14-multi-split-route-invariance-20261023-support",
+        "versionHash": "9b57b9b41b75ae53d3918a5e42c7701630fda8dce4313ec4e5cc02f95dd9bbe8",
+        "from": "src-4cbf86dd14165106400b89a438820a4e",
+        "to": "arbitrum-r14-multi-split-route-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r54-upgrade-path-20261023-support",
+        "versionHash": "d9ce88f6a05dddf8194caa4d2eea9e5abb80d7f1070f8826921c60d2073b4dd9",
+        "from": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "to": "base-r54-upgrade-path-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-refresh-evidence-link-0-20261019",
+        "versionHash": "3a91f7d1ccf51882c23ef8e8c6379ca1ac7eac2dadb7278ae48d8c65665e0de9",
+        "from": "sui-r21-native-loss-20261019",
+        "to": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "relation": "supports",
+        "binding": "snapshot"
+      },
+      {
+        "id": "sui-refresh-evidence-link-1-20261019",
+        "versionHash": "9697905fe508b44f70f42dec95b1a2ef04ca5256999a36f3476989e729ca5ef6",
+        "from": "sui-r21-route-metadata-20261019",
+        "to": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "relation": "supports",
+        "binding": "snapshot"
+      },
+      {
+        "id": "sui-refresh-evidence-link-2-20261019",
+        "versionHash": "f80fe7a1601680b4ec483662a3dfbfcd7ae0061fe144f7958ec643b13a1954d6",
+        "from": "sui-r21-allocation-evidence-20261019",
+        "to": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "relation": "supports",
+        "binding": "snapshot"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "arbitrum-r14-capital-preservation-20261023",
+        "target": "src-4cbf86dd14165106400b89a438820a4e",
+        "edgeIds": [
+          "arbitrum-r14-capital-preservation-20261023-support"
+        ]
+      },
+      {
+        "origin": "base-r54-upgrade-path-20261023",
+        "target": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "edgeIds": [
+          "base-r54-upgrade-path-20261023-support"
+        ]
+      },
+      {
+        "origin": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "target": "sui-r21-native-loss-20261019",
+        "edgeIds": [
+          "sui-refresh-evidence-link-0-20261019"
+        ]
+      },
+      {
+        "origin": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "target": "sui-r21-route-metadata-20261019",
+        "edgeIds": [
+          "sui-refresh-evidence-link-1-20261019"
+        ]
+      },
+      {
+        "origin": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "target": "sui-r21-allocation-evidence-20261019",
+        "edgeIds": [
+          "sui-refresh-evidence-link-2-20261019"
+        ]
+      }
+    ],
+    "inspectedEdges": 19,
+    "truncated": true,
+    "truncationReasons": [
+      "depth"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 2508,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 179,
+    "slices": [
+      {
+        "id": "arbitrum-r14-dynamic-split-trilemma-20261023",
+        "versionHash": "a429cff98ffa01abbe77cd7af05548361391e3939df719d1bab06eed99cd5716",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM liquidity on Arbitrum One across fresh rotated assets (ARB, GRAIL, RDNT, VRTX, CRV) between Camelot v3, Uniswap v3, and PancakeSwap v3 exhibits tigh",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r14-dynamic-split-trilemma-20261023",
+          "versionHash": "a429cff98ffa01abbe77cd7af05548361391e3939df719d1bab06eed99cd5716"
+        },
+        "body": {
+          "statement": "Resting AMM liquidity on Arbitrum One across fresh rotated assets (ARB, GRAIL, RDNT, VRTX, CRV) between Camelot v3, Uniswap v3, and PancakeSwap v3 exhibits tight tick parity (<= 3.5 bps edge), strictly dominated by cumulative DEX swap fees (10 to 60 bps) and quadratic slippage kappa*S^2 on >$100k volume, yielding net deficits (-$14.80 to -$860.00 USD).",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R14_DYNAMIC_SPLIT_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R14_DYNAMIC_SPLIT_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+              "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+                "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+              },
+              "receiptHash": "420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd"
+            }
+          ]
+        }
+      },
+      {
+        "id": "arbitrum-r14-multi-split-route-invariance-20261023",
+        "versionHash": "6000e4dada0ddad9868f6c9dd7f0f28636a0d57eec75a943b3ee80880ed17666",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but pr",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r14-multi-split-route-invariance-20261023",
+          "versionHash": "6000e4dada0ddad9868f6c9dd7f0f28636a0d57eec75a943b3ee80880ed17666"
+        },
+        "body": {
+          "statement": "Deploying the Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% and 44% tranches, each >=18% and >$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R14_MULTI_SPLIT_ROUTE_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R14_MULTI_SPLIT_ROUTE_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+              "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+                "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+              },
+              "receiptHash": "420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd"
+            }
+          ]
+        }
+      },
+      {
+        "id": "arbitrum-r14-capital-preservation-20261023",
+        "versionHash": "a3b63c97a213433ed571ee7a7f03632802126b3cffecc0a5cab04df1a8600ce7",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r14-capital-preservation-20261023",
+          "versionHash": "a3b63c97a213433ed571ee7a7f03632802126b3cffecc0a5cab04df1a8600ce7"
+        },
+        "body": {
+          "statement": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.001955 ETH).",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R14_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R14_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+              "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+                "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+              },
+              "receiptHash": "420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd"
+            }
+          ]
+        }
+      },
+      {
+        "id": "arbitrum-r14-mev-pga-dislocation-hypothesis-20261023",
+        "versionHash": "6c586e23408828b68be1992456b7c8b3edee0694afe4ff39f6507dfe1879bd0e",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: Clearing >$10.00 net profit on Arbitrum One requires Fast Feed sub-block sequencer streaming and PGA priority bids targeting live mempool/whale dis",
+        "citations": [
+          {
+            "sourceId": "src-4cbf86dd14165106400b89a438820a4e",
+            "sourceVersionHash": "97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf",
+            "contentHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52"
+          }
+        ],
+        "ref": {
+          "id": "arbitrum-r14-mev-pga-dislocation-hypothesis-20261023",
+          "versionHash": "6c586e23408828b68be1992456b7c8b3edee0694afe4ff39f6507dfe1879bd0e"
+        },
+        "body": {
+          "statement": "Provisional: Clearing >$10.00 net profit on Arbitrum One requires Fast Feed sub-block sequencer streaming and PGA priority bids targeting live mempool/whale dislocation events rather than static resting pool sweeps.",
+          "claimType": "inference",
+          "failureClass": "ARBITRUM_R14_PGA_STREAMING_DISLOCATION_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "MorphoBlue",
+              "Camelot",
+              "ARBITRUM_R14_PGA_STREAMING_DISLOCATION_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "contracts/src/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+              "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-cac333b43280a8a5cccd4d25e118f3a3",
+                "versionHash": "76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385"
+              },
+              "receiptHash": "420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "base-r54-upgrade-path-20261023",
+        "versionHash": "93a9d1de4172f24763519ade5b47222133b1c73933d825fd7a212e2b44367325"
+      },
+      {
+        "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+      }
+    ],
+    "budget": {
+      "limit": 4000,
+      "used": 3984,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"arbitrum-r14-dynamic-split-trilemma-20261023\" version=\"a429cff98ffa01abbe77cd7af05548361391e3939df719d1bab06eed99cd5716\" status=\"active\">{&quot;statement&quot;:&quot;Resting AMM liquidity on Arbitrum One across fresh rotated assets (ARB, GRAIL, RDNT, VRTX, CRV) between Camelot v3, Uniswap v3, and PancakeSwap v3 exhibits tight tick parity (&lt;= 3.5 bps edge), strictly dominated by cumulative DEX swap fees (10 to 60 bps) and quadratic slippage kappa*S^2 on &gt;$100k volume, yielding net deficits (-$14.80 to -$860.00 USD).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R14_DYNAMIC_SPLIT_RESTING_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;Camelot&quot;,&quot;ARBITRUM_R14_DYNAMIC_SPLIT_RESTING_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;contracts/src/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;},&quot;receiptHash&quot;:&quot;420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd&quot;}]}<cite source=\"src-4cbf86dd14165106400b89a438820a4e\" version=\"97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf\" lines=\"1-27\" hash=\"8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52\"/></memory><memory id=\"arbitrum-r14-multi-split-route-invariance-20261023\" version=\"6000e4dada0ddad9868f6c9dd7f0f28636a0d57eec75a943b3ee80880ed17666\" status=\"active\">{&quot;statement&quot;:&quot;Deploying the Route Split Formula across &gt;=2 distinct pools with &gt;95% allocation (e.g. 52% and 44% tranches, each &gt;=18% and &gt;$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R14_MULTI_SPLIT_ROUTE_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;Camelot&quot;,&quot;ARBITRUM_R14_MULTI_SPLIT_ROUTE_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;contracts/src/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;},&quot;receiptHash&quot;:&quot;420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd&quot;}]}<cite source=\"src-4cbf86dd14165106400b89a438820a4e\" version=\"97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf\" lines=\"1-27\" hash=\"8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52\"/></memory><memory id=\"arbitrum-r14-capital-preservation-20261023\" version=\"a3b63c97a213433ed571ee7a7f03632802126b3cffecc0a5cab04df1a8600ce7\" status=\"active\">{&quot;statement&quot;:&quot;Strict enforcement of the on-chain InsufficientProfit revert guard and &gt;$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.001955 ETH).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R14_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;Camelot&quot;,&quot;ARBITRUM_R14_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_TREASURY&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;contracts/src/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;},&quot;receiptHash&quot;:&quot;420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd&quot;}]}<cite source=\"src-4cbf86dd14165106400b89a438820a4e\" version=\"97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf\" lines=\"1-27\" hash=\"8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52\"/></memory><memory id=\"arbitrum-r14-mev-pga-dislocation-hypothesis-20261023\" version=\"6c586e23408828b68be1992456b7c8b3edee0694afe4ff39f6507dfe1879bd0e\" status=\"provisional\">{&quot;statement&quot;:&quot;Provisional: Clearing &gt;$10.00 net profit on Arbitrum One requires Fast Feed sub-block sequencer streaming and PGA priority bids targeting live mempool/whale dislocation events rather than static resting pool sweeps.&quot;,&quot;claimType&quot;:&quot;inference&quot;,&quot;failureClass&quot;:&quot;ARBITRUM_R14_PGA_STREAMING_DISLOCATION_HYPOTHESIS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Arbitrum&quot;,&quot;flashloan&quot;,&quot;MorphoBlue&quot;,&quot;Camelot&quot;,&quot;ARBITRUM_R14_PGA_STREAMING_DISLOCATION_HYPOTHESIS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;contracts/src/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[&quot;Owner approval and successful execution verification are required before procedural reuse.&quot;],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-cac333b43280a8a5cccd4d25e118f3a3&quot;,&quot;versionHash&quot;:&quot;76408275c9f1be9e1b4fc7bed405b696d933c4a1e9a09776519c8c98a64ed385&quot;},&quot;receiptHash&quot;:&quot;420f1dbd31a0ec17f2e2503e7bea00b9673cab9aae4af3a7bf8ac305083196fd&quot;}]}<cite source=\"src-4cbf86dd14165106400b89a438820a4e\" version=\"97f14c080ab07ce39c8c08496903bb40468c3287cdaa5ef6d7828e95b7b859cf\" lines=\"1-27\" hash=\"8fcfe6a984f51e6a8028306b611949032c82725f97511c2b974fb81408a17e52\"/></memory></memory_context>"
+  },
+  "executionAuthority": false
+}

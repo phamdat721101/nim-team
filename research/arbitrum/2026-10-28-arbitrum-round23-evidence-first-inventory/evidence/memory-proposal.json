@@ -1,0 +1,83 @@
+{
+  "proposalId": "dff9a94464d1a546e1fde2c0bd6b7fdd13f205b4f9ecab7219d79a9a93bb16f2",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "arbitrum-r23-research-v1",
+    "expectedSequence": 466,
+    "sourceVersions": [
+      "25e7b53b5470a53b30ed73b5ac512403c3036b80399b54d3809d53cf2ee65753"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-60890048fa3a07ad687396098a4e9bd7",
+        "expectedUnits": 6,
+        "coveredUnits": 6,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "arbitrum-r23-inventory-evidence-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T13:59:14.215Z",
+        "origin": {
+          "actor": "antigravity",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-60890048fa3a07ad687396098a4e9bd7",
+            "sourceVersionHash": "25e7b53b5470a53b30ed73b5ac512403c3036b80399b54d3809d53cf2ee65753",
+            "contentHash": "c0a7b2b84414d9a3ff6e2f2b55c31f79352d488ea441b0aa8c84c149ca32d95d",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "c0a7b2b84414d9a3ff6e2f2b55c31f79352d488ea441b0aa8c84c149ca32d95d"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Arbitrum R23 acquired fresh inventory (60 pools) and two reviewed WETH/USDC snapshots at Block 519064879; no native simulation or transaction occurred. Spot gap at rest is 0.0517 bps vs 40.1253 bps fee toll. Missing approved policy and economic inputs blocked actionable sizing. Directive 'force trade' changes neither authority boundary nor repayment/profit invariants.",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "arbitrum-r23-policy-dependency-learning-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-28T13:59:14.215Z",
+        "origin": {
+          "actor": "antigravity",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-60890048fa3a07ad687396098a4e9bd7",
+            "sourceVersionHash": "25e7b53b5470a53b30ed73b5ac512403c3036b80399b54d3809d53cf2ee65753",
+            "contentHash": "c0a7b2b84414d9a3ff6e2f2b55c31f79352d488ea441b0aa8c84c149ca32d95d",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "c0a7b2b84414d9a3ff6e2f2b55c31f79352d488ea441b0aa8c84c149ca32d95d"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning: on Arbitrum Uniswap v3 WETH/USDC at block 519064879, resting spot dislocation collapsed to 0.0517 bps while fee toll remains 40.1253 bps. Active liquidity depth in the 5 bp pool is 5.7x deeper than the 30 bp pool (DEEP_LOW_FEE). Forcing trade execution under a negative net edge guarantees on-chain callback revert (INSUFFICIENT_FUNDS_TO_REPAY). Actionable sizing requires verified external trigger displacement, approved risk policy, and exact fee/valuation models.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

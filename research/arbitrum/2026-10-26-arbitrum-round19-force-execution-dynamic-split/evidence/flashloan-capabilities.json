@@ -1,0 +1,36 @@
+{
+  "schema_version": "flashloan.public.v2",
+  "request_id": "493a7004-a140-47a2-81e4-ba6469cf4008",
+  "operation": "flashloan_capabilities",
+  "network": "arbitrum",
+  "chainId": 42161,
+  "execution": false,
+  "can_execute": false,
+  "reviewed_deployments": [
+    {
+      "network": "arbitrum",
+      "address": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+      "adapter": "UNISWAP_V3",
+      "version": "uniswap-v3"
+    },
+    {
+      "network": "arbitrum",
+      "address": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+      "adapter": "UNISWAP_V3",
+      "version": "uniswap-v3"
+    },
+    {
+      "network": "arbitrum",
+      "address": "0x794a61358d6845594f94dc1db02a252b5b4814ad",
+      "adapter": "AAVE_V3",
+      "version": "aave-v3"
+    }
+  ],
+  "limits": {
+    "body_bytes": 2097152,
+    "tokens": 30,
+    "pools": 4,
+    "routes": 3,
+    "evaluations": 500
+  }
+}

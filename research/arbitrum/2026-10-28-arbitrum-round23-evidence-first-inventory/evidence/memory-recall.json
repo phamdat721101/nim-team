@@ -1,0 +1,1814 @@
+{
+  "status": "passed",
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 464,
+    "hits": [
+      {
+        "id": "ep-0a0aafb60a0196d6b333808ec9b2291c:chunk:0",
+        "recordId": "ep-0a0aafb60a0196d6b333808ec9b2291c",
+        "kind": "episode",
+        "status": "active",
+        "summary": "arbitrum-force-execution-scan-and-lessons Verify Arbitrum One pool depth, evaluate fresh candidate tokens DPX, PLS, SPA, VRTX, GNS, audit Trigger Dislocation Ba",
+        "score": 19.398734320607158,
+        "citations": [],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-be46c3780ed87c91c934b75950982ae5:chunk:0",
+        "recordId": "ep-be46c3780ed87c91c934b75950982ae5",
+        "kind": "episode",
+        "status": "active",
+        "summary": "arbitrum-force-execution-scan-and-lessons Verify Arbitrum One pool depth, evaluate fresh candidate tokens SYN, SILO, GHO, VELA, PREMIA, audit Trigger Dislocatio",
+        "score": 19.398734320607158,
+        "citations": [],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-6ee4dde4f40800448c5aeccd21cb3e0f:chunk:3",
+        "recordId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+        "kind": "source",
+        "status": "active",
+        "summary": "# 1. overview (≥ 3-word intent) → graph → hydrate nim-skill memory query \"flashloan next round entry trigger hop split evidence class\" --include-provisional --t",
+        "score": 18.06457085198139,
+        "citations": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "12b2152114d9d438c0d0d24922dc16a80a0b7f6998057cb9a31cf62eda5cc300",
+            "contentHash": "cb61e78df6ca38b50ff0d406b3313e84d09323c974a39254ced2ba5935e3e703",
+            "startLine": 32,
+            "endLine": 45,
+            "quoteHash": "114480398032a190479eb3d9d0b44ed6847e29acc1513d88871969b16ba05908"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-840e2df95444f63bf8200502f15da125:chunk:0",
+        "recordId": "src-840e2df95444f63bf8200502f15da125",
+        "kind": "source",
+        "status": "active",
+        "summary": "# 02 — Lessons Learned, Error-Recovery Verification & Handoff ## 1. Forensic Analysis: Protocol Solvency vs. Software Hurdle Round 19 definitively verified that",
+        "score": 16.725642912255005,
+        "citations": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "8276011dd7cbd25683454a12eceb37333fd369c8a22230ca772863c1a7dfc989"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 463,
+    "budget": {
+      "limit": 1800,
+      "used": 535,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "queryHydrated": [
+    {
+      "id": "ep-0a0aafb60a0196d6b333808ec9b2291c:chunk:0",
+      "result": {
+        "snapshotSequence": 464,
+        "slices": [
+          {
+            "id": "ep-0a0aafb60a0196d6b333808ec9b2291c:chunk:0",
+            "recordId": "ep-0a0aafb60a0196d6b333808ec9b2291c",
+            "kind": "episode",
+            "status": "active",
+            "summary": "arbitrum-force-execution-scan-and-lessons Verify Arbitrum One pool depth, evaluate fresh candidate tokens DPX, PLS, SPA, VRTX, GNS, audit Trigger Dislocation Ba",
+            "score": 0,
+            "citations": [],
+            "conflictsWith": [],
+            "text": "arbitrum-force-execution-scan-and-lessons\nVerify Arbitrum One pool depth, evaluate fresh candidate tokens DPX, PLS, SPA, VRTX, GNS, audit Trigger Dislocation Barrier (-31 ticks), execute dual-lender solvency audit (minProfit=0), and verify protocol solvency invariant\nSUCCESS\nLevel-2 pool depth scan completed on Arbitrum One across Uniswap v3, Morpho Blue, and Aave v3 for fresh rotated tokens DPX, PLS, SPA, VRTX, GNS (35 prior round tokens excluded). Audited Trigger Dislocation Barrier: 4-tick resting gap leaves a 31-tick deficit against the 35-tick break-even threshold. Proved that executing zero-hurdle trade (minProfit=0) triggers atomic repayment failure on both Morpho Blue (-1.9239 WETH) and Aave v3 (-1.9464 WETH), safely halting broadcast via preflight simulation shield to preserve 100% of operator wallet capital (0.001955 ETH)."
+          }
+        ],
+        "omittedIds": [],
+        "estimatedTokens": 303
+      }
+    },
+    {
+      "id": "ep-be46c3780ed87c91c934b75950982ae5:chunk:0",
+      "result": {
+        "snapshotSequence": 464,
+        "slices": [
+          {
+            "id": "ep-be46c3780ed87c91c934b75950982ae5:chunk:0",
+            "recordId": "ep-be46c3780ed87c91c934b75950982ae5",
+            "kind": "episode",
+            "status": "active",
+            "summary": "arbitrum-force-execution-scan-and-lessons Verify Arbitrum One pool depth, evaluate fresh candidate tokens SYN, SILO, GHO, VELA, PREMIA, audit Trigger Dislocatio",
+            "score": 0,
+            "citations": [],
+            "conflictsWith": [],
+            "text": "arbitrum-force-execution-scan-and-lessons\nVerify Arbitrum One pool depth, evaluate fresh candidate tokens SYN, SILO, GHO, VELA, PREMIA, audit Trigger Dislocation Barrier (-20 ticks), execute dual-lender solvency audit (minProfit=0), and verify protocol solvency invariant\nSUCCESS\nLevel-2 pool depth scan completed on Arbitrum One across Uniswap v3, Morpho Blue, and Aave v3 for fresh rotated tokens SYN, SILO, GHO, VELA, PREMIA (40 prior round tokens excluded). Audited Trigger Dislocation Barrier: 15-tick resting gap leaves a 20-tick deficit against the 35-tick break-even threshold. Proved that executing zero-hurdle trade (minProfit=0) triggers atomic repayment failure on both Morpho Blue (-1.8742 WETH) and Aave v3 (-1.8967 WETH), safely halting broadcast via preflight simulation shield to preserve 100% of operator wallet capital (0.001955 ETH)."
+          }
+        ],
+        "omittedIds": [],
+        "estimatedTokens": 305
+      }
+    },
+    {
+      "id": "src-6ee4dde4f40800448c5aeccd21cb3e0f:chunk:3",
+      "result": {
+        "snapshotSequence": 464,
+        "slices": [
+          {
+            "id": "src-6ee4dde4f40800448c5aeccd21cb3e0f:chunk:3",
+            "recordId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "kind": "source",
+            "status": "active",
+            "summary": "# 1. overview (≥ 3-word intent) → graph → hydrate nim-skill memory query \"flashloan next round entry trigger hop split evidence class\" --include-provisional --t",
+            "score": 0,
+            "citations": [
+              {
+                "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+                "sourceVersionHash": "12b2152114d9d438c0d0d24922dc16a80a0b7f6998057cb9a31cf62eda5cc300",
+                "contentHash": "cb61e78df6ca38b50ff0d406b3313e84d09323c974a39254ced2ba5935e3e703",
+                "startLine": 32,
+                "endLine": 45,
+                "quoteHash": "114480398032a190479eb3d9d0b44ed6847e29acc1513d88871969b16ba05908"
+              }
+            ],
+            "conflictsWith": [],
+            "text": "# 1. overview (≥ 3-word intent) → graph → hydrate\nnim-skill memory query \"flashloan next round entry trigger hop split evidence class\" --include-provisional --top-k 8\nnim-skill memory graph flashloan-daily-20261027-recall-not-enforced --relationship contradicts   # 10 disputed R64–R67 claims\nnim-skill memory hydrate flashloan-daily-20261027-hop-thin-leg-only flashloan-daily-20261027-trigger-entry-band --include-provisional\n# 2. identifier-aware BM25 over the local logs\nnim-skill search \"RECALL_NOT_ENFORCED PARAMETRIC_FORCE_SIM UNUSED_PRINCIPAL\" --files .nim/lessons.jsonl .nim/agent-support-log.md --top-k 6\n```\n\nThen fill the [daily sheet](./00-daily-sheet.md) §9 **recall-applied** table. For each recalled id, check the round's artifact against it before saving, not after.\n\n## Locked sentence\n\nMemory that is recalled but not checked against the next artifact is a log, not a lesson.\n"
+          }
+        ],
+        "omittedIds": [],
+        "estimatedTokens": 401
+      }
+    },
+    {
+      "id": "src-840e2df95444f63bf8200502f15da125:chunk:0",
+      "result": {
+        "snapshotSequence": 464,
+        "slices": [
+          {
+            "id": "src-840e2df95444f63bf8200502f15da125:chunk:0",
+            "recordId": "src-840e2df95444f63bf8200502f15da125",
+            "kind": "source",
+            "status": "active",
+            "summary": "# 02 — Lessons Learned, Error-Recovery Verification & Handoff ## 1. Forensic Analysis: Protocol Solvency vs. Software Hurdle Round 19 definitively verified that",
+            "score": 0,
+            "citations": [
+              {
+                "sourceId": "src-840e2df95444f63bf8200502f15da125",
+                "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+                "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+                "startLine": 1,
+                "endLine": 27,
+                "quoteHash": "8276011dd7cbd25683454a12eceb37333fd369c8a22230ca772863c1a7dfc989"
+              }
+            ],
+            "conflictsWith": [],
+            "text": "# 02 — Lessons Learned, Error-Recovery Verification & Handoff\n\n## 1. Forensic Analysis: Protocol Solvency vs. Software Hurdle\n\nRound 19 definitively verified that uncollateralized DeFi lending enforces an immutable **Protocol Solvency Law Invariant**:\n$$\\text{balanceAfter} \\ge \\text{assetsBorrowed} \\times (1 + \\phi_{\\text{flash}})$$\n\nWhen an operator issues a force-trade directive (`force trade no matter how much profit`), software-level guards like `minProfit = 0` only disable off-chain hurdle checks. They cannot relax or override the smart contract code of Morpho Blue or Aave v3.\n\nIn resting AMM markets, spot prices across fee tiers reflect arbitrage equilibrium. For WETH/USDC on Arbitrum One:\n- The resting spot gap is only **+4.72 bps** (4 ticks).\n- Round-trip swap fee tolls extract **35.0 bps** ($5 + 30\\text{ bps}$).\n- Price impact on a $100k+ trade adds **~178.9 bps** of quadratic slippage.\n\nAttempting to execute this circular cycle yields a net deficit of **-1.9239 WETH** (-$4,443.05 USD). Because the executor contract does not hold auxiliary capital, the repayment transaction reverts atomically.\n\n---\n\n## 2. Trigger Dislocation Barrier & Mandate-Absorption Mismatch\n\nTwo structural barriers prevent forced execution on resting depth:\n\n### 1. Trigger Dislocation Barrier\n- Break-even threshold on WETH/USDC multi-tier pools requires $\\ge 35\\text{ ticks}$ (35.0 bps).\n- At resting state, the gap is only $4\\text{ ticks}$ (+4.72 bps).\n- The resulting **-31 tick deficit** ensures that every executed trade loses capital linearly on fees.\n"
+          }
+        ],
+        "omittedIds": [],
+        "estimatedTokens": 571
+      }
+    }
+  ],
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 464,
+    "hits": [
+      {
+        "ref": {
+          "id": "flashloan-daily-20261027-unused-principal-shortfall",
+          "versionHash": "bc332a3ce67176ae77d0bfe3e02e8ff819b4697f9cf42dfa80d8266acf11b7c0"
+        },
+        "summary": "Base R64-R67 force-trade shortfall of 1.8818 WETH is 1.8 WETH undeployed principal plus a constant 18.93 bps of active volume; unused principal stays on the exe",
+        "score": 37.91502071387541,
+        "citations": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+            "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+            "startLine": 1,
+            "endLine": 44,
+            "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-daily-20261027-recall-not-enforced",
+          "versionHash": "c276bc6fa1a8b9b9ed38d072bafe5be6fe65d88f5d266982289803a6b931e5ff"
+        },
+        "summary": "Base R66 and R67 recalled the PARAMETRIC_FORCE_SIM lesson (committed 2026-10-26) and still saved a state-independent force-trade shortfall (1.8817920000000044 W",
+        "score": 37.45685832421262,
+        "citations": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+            "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+            "startLine": 1,
+            "endLine": 44,
+            "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable",
+          "Conflicting evidence requires inspection"
+        ],
+        "conflictRefs": [
+          {
+            "id": "base-r64-base-r64-preflight-simulation-shield-20261026",
+            "versionHash": "dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958"
+          },
+          {
+            "id": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+            "versionHash": "e126c33cb315bf21a5457d6ba6ca63f2849e70e38a2ff18c5461e9a5224eedb8"
+          },
+          {
+            "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+            "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2"
+          },
+          {
+            "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+            "versionHash": "1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297"
+          },
+          {
+            "id": "base-r66-base-r66-preflight-shield-preserves-operator-gas-20261026",
+            "versionHash": "53e4332c3000e81de68a70b924f60e37b423a625960e6bcb26138575036a8f7f"
+          },
+          {
+            "id": "base-r66-base-r66-dual-lender-solvency-invariance-20261026",
+            "versionHash": "b54688c9423ea7f9fa0a8af6d4a05c35cec41560b5e324392560af28a527b67b"
+          },
+          {
+            "id": "base-r66-base-r66-mandate-absorption-mismatch-20261026",
+            "versionHash": "07e7e069cb7c39f514efb7aba6c9fb905ed1320fe9bfa35bda5ac2cf55b41324"
+          },
+          {
+            "id": "base-r67-base-r67-preflight-shield-preserves-operator-gas-20261026",
+            "versionHash": "96bada588a96068ced511f3d92e9b24fc4cfeb97e8c16ed5ead95bd105909804"
+          },
+          {
+            "id": "base-r67-base-r67-dual-lender-solvency-invariance-20261026",
+            "versionHash": "f4253a4b77359f3c02d4393018d36fb70845f383421600e369f7b20ce66caea1"
+          },
+          {
+            "id": "base-r67-base-r67-mandate-absorption-mismatch-20261026",
+            "versionHash": "04d20606d10b9f4bc5b33d65f6c38def90711c2e25271a7c5bb0087120f90b9b"
+          }
+        ]
+      },
+      {
+        "ref": {
+          "id": "flashloan-daily-20261027-l2-opposite-depth",
+          "versionHash": "6f39a8a7e417673bb0a9207871326e18315c14680c91d7aabb0f5f9835f906cd"
+        },
+        "summary": "At Base block 53140237 and Arbitrum block 518622655 (2026-10-27), WETH/USDC buy depth to +10 bp is $952k (30 bp) vs $22k (5 bp) on Base and $89k (5 bp) vs $16k ",
+        "score": 29.435586460168835,
+        "citations": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+            "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+            "startLine": 1,
+            "endLine": 44,
+            "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-daily-20261027-approval-unvalidated",
+          "versionHash": "6c5ac310b2e28a67b0c65ba11230d8f01da24d56a9450ba48239c9894ac22733"
+        },
+        "summary": "Arbitrum WETH/USDC approval study (14,400 blocks): 0 of 1,085 large approvals preceded a >= $50k swap and recall is undefined; the 6 h rerun file is 0 bytes. Ap",
+        "score": 27.871560427378697,
+        "citations": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+            "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+            "startLine": 1,
+            "endLine": 44,
+            "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+          "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+        },
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "score": 25.784990283911313,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: rejected",
+          "identifier: rejected",
+          "path: applicable",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-daily-20261028-force-trade-solvency",
+          "versionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42"
+        },
+        "summary": "Operator directives such as force trade cannot override protocol repayment solvency invariants or software hurdle rules. In resting AMM pools, trading without a",
+        "score": 23.13357314842999,
+        "citations": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable",
+          "Conflicting evidence requires inspection"
+        ],
+        "conflictRefs": [
+          {
+            "id": "base-r64-base-r64-preflight-simulation-shield-20261026",
+            "versionHash": "dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958"
+          },
+          {
+            "id": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+            "versionHash": "e126c33cb315bf21a5457d6ba6ca63f2849e70e38a2ff18c5461e9a5224eedb8"
+          },
+          {
+            "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+            "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2"
+          },
+          {
+            "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+            "versionHash": "1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297"
+          },
+          {
+            "id": "base-r66-base-r66-preflight-shield-preserves-operator-gas-20261026",
+            "versionHash": "53e4332c3000e81de68a70b924f60e37b423a625960e6bcb26138575036a8f7f"
+          },
+          {
+            "id": "base-r66-base-r66-dual-lender-solvency-invariance-20261026",
+            "versionHash": "b54688c9423ea7f9fa0a8af6d4a05c35cec41560b5e324392560af28a527b67b"
+          },
+          {
+            "id": "base-r66-base-r66-mandate-absorption-mismatch-20261026",
+            "versionHash": "07e7e069cb7c39f514efb7aba6c9fb905ed1320fe9bfa35bda5ac2cf55b41324"
+          },
+          {
+            "id": "base-r67-base-r67-preflight-shield-preserves-operator-gas-20261026",
+            "versionHash": "96bada588a96068ced511f3d92e9b24fc4cfeb97e8c16ed5ead95bd105909804"
+          },
+          {
+            "id": "base-r67-base-r67-dual-lender-solvency-invariance-20261026",
+            "versionHash": "f4253a4b77359f3c02d4393018d36fb70845f383421600e369f7b20ce66caea1"
+          },
+          {
+            "id": "base-r67-base-r67-mandate-absorption-mismatch-20261026",
+            "versionHash": "04d20606d10b9f4bc5b33d65f6c38def90711c2e25271a7c5bb0087120f90b9b"
+          }
+        ]
+      },
+      {
+        "ref": {
+          "id": "flashloan-ops-hop-control-20261026",
+          "versionHash": "3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e"
+        },
+        "summary": "Proposed: choose extra hops or split branches only when matched-state, same-principal native quotes/simulations improve net output after incremental costs and c",
+        "score": 18.516134281371773,
+        "citations": [
+          {
+            "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+            "sourceVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+            "contentHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a",
+            "startLine": 1,
+            "endLine": 96,
+            "quoteHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "action: rejected",
+          "identifier: rejected",
+          "path: applicable",
+          "stack: applicable",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-daily-20261028-approval-prediction-invalidity",
+          "versionHash": "aa74244642aef7feb093c8a04d96aca8ff88e662f4fa9023f057e7f01e4b453e"
+        },
+        "summary": "ERC-20 Approval events possess 0.0% precision (0/1,085) for predicting large swaps over 14,400 blocks. Allowances represent permissions rather than execution in",
+        "score": 17.89118278396285,
+        "citations": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 200,
+    "omittedCount": 212,
+    "budget": {
+      "limit": 3000,
+      "used": 2508,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "Candidate cap may hide additional lessons"
+    ]
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 464,
+    "nodes": [
+      {
+        "id": "flashloan-daily-20261027-approval-unvalidated",
+        "versionHash": "6c5ac310b2e28a67b0c65ba11230d8f01da24d56a9450ba48239c9894ac22733",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Arbitrum WETH/USDC approval study (14,400 blocks): 0 of 1,085 large approvals preceded a >= $50k swap and recall is undefined; the 6 h rerun file is 0 bytes. Ap",
+        "citations": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+            "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+            "startLine": 1,
+            "endLine": 44,
+            "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-daily-20261027-l2-opposite-depth",
+        "versionHash": "6f39a8a7e417673bb0a9207871326e18315c14680c91d7aabb0f5f9835f906cd",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "At Base block 53140237 and Arbitrum block 518622655 (2026-10-27), WETH/USDC buy depth to +10 bp is $952k (30 bp) vs $22k (5 bp) on Base and $89k (5 bp) vs $16k ",
+        "citations": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+            "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+            "startLine": 1,
+            "endLine": 44,
+            "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-daily-20261027-recall-not-enforced",
+        "versionHash": "c276bc6fa1a8b9b9ed38d072bafe5be6fe65d88f5d266982289803a6b931e5ff",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Base R66 and R67 recalled the PARAMETRIC_FORCE_SIM lesson (committed 2026-10-26) and still saved a state-independent force-trade shortfall (1.8817920000000044 W",
+        "citations": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+            "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+            "startLine": 1,
+            "endLine": 44,
+            "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-daily-20261027-unused-principal-shortfall",
+        "versionHash": "bc332a3ce67176ae77d0bfe3e02e8ff819b4697f9cf42dfa80d8266acf11b7c0",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Base R64-R67 force-trade shortfall of 1.8818 WETH is 1.8 WETH undeployed principal plus a constant 18.93 bps of active volume; unused principal stays on the exe",
+        "citations": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+            "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+            "startLine": 1,
+            "endLine": 44,
+            "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-daily-20261028-approval-prediction-invalidity",
+        "versionHash": "aa74244642aef7feb093c8a04d96aca8ff88e662f4fa9023f057e7f01e4b453e",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "ERC-20 Approval events possess 0.0% precision (0/1,085) for predicting large swaps over 14,400 blocks. Allowances represent permissions rather than execution in",
+        "citations": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-daily-20261028-force-trade-solvency",
+        "versionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Operator directives such as force trade cannot override protocol repayment solvency invariants or software hurdle rules. In resting AMM pools, trading without a",
+        "citations": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-ops-hop-control-20261026",
+        "versionHash": "3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Proposed: choose extra hops or split branches only when matched-state, same-principal native quotes/simulations improve net output after incremental costs and c",
+        "citations": [
+          {
+            "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+            "sourceVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+            "contentHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a",
+            "startLine": 1,
+            "endLine": 96,
+            "quoteHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a"
+          }
+        ]
+      },
+      {
+        "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      },
+      {
+        "id": "base-r64-base-r64-preflight-simulation-shield-20261026",
+        "versionHash": "dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ]
+      },
+      {
+        "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "id": "flashloan-daily-20261027-contradicts-base-r64-base-r64-preflight-simulation-shield-20261026",
+        "versionHash": "c98451597977a027665945837af2676f4579a96281577241898e69163a6b7c1b",
+        "from": "flashloan-daily-20261027-recall-not-enforced",
+        "to": "base-r64-base-r64-preflight-simulation-shield-20261026",
+        "relation": "contradicts",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-daily-20261027-contradicts-base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "versionHash": "e7c83fc5ed850554be1bfd66aee4a3ac63963f3267655c9ab191d90a624fd0e4",
+        "from": "flashloan-daily-20261027-recall-not-enforced",
+        "to": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "relation": "contradicts",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "flashloan-daily-20261027-recall-not-enforced",
+        "target": "base-r64-base-r64-preflight-simulation-shield-20261026",
+        "edgeIds": [
+          "flashloan-daily-20261027-contradicts-base-r64-base-r64-preflight-simulation-shield-20261026"
+        ]
+      },
+      {
+        "origin": "flashloan-daily-20261027-recall-not-enforced",
+        "target": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "edgeIds": [
+          "flashloan-daily-20261027-contradicts-base-r65-base-r65-dual-lender-solvency-invariance-20261026"
+        ]
+      }
+    ],
+    "inspectedEdges": 5,
+    "truncated": true,
+    "truncationReasons": [
+      "budget"
+    ],
+    "budget": {
+      "limit": 2200,
+      "used": 2098,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records",
+      "Stale pinned relationship omitted; query its earlier snapshot"
+    ]
+  },
+  "hydrated": [
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 464,
+      "slices": [
+        {
+          "id": "flashloan-daily-20261027-unused-principal-shortfall",
+          "versionHash": "bc332a3ce67176ae77d0bfe3e02e8ff819b4697f9cf42dfa80d8266acf11b7c0",
+          "kind": "lesson",
+          "status": "active",
+          "summary": "Base R64-R67 force-trade shortfall of 1.8818 WETH is 1.8 WETH undeployed principal plus a constant 18.93 bps of active volume; unused principal stays on the exe",
+          "citations": [
+            {
+              "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+              "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+              "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+              "startLine": 1,
+              "endLine": 44,
+              "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-daily-20261027-unused-principal-shortfall",
+            "versionHash": "bc332a3ce67176ae77d0bfe3e02e8ff819b4697f9cf42dfa80d8266acf11b7c0"
+          },
+          "body": {
+            "statement": "Base R64-R67 force-trade shortfall of 1.8818 WETH is 1.8 WETH undeployed principal plus a constant 18.93 bps of active volume; unused principal stays on the executor and is not a loss.",
+            "claimType": "observation",
+            "failureClass": "UNUSED_PRINCIPAL_BOOKED_AS_SHORTFALL",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "identifiers": [
+                "flashloan",
+                "Base",
+                "Arbitrum",
+                "WETH/USDC",
+                "UNUSED_PRINCIPAL_BOOKED_AS_SHORTFALL"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/base/**",
+                "research/arbitrum/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-2e4a94cfdae9631441e8767f0ab1b56b",
+                "versionHash": "db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-2e4a94cfdae9631441e8767f0ab1b56b",
+                  "versionHash": "db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e"
+                },
+                "receiptHash": "50156883c9dc849f1674594fbeabb280e0c938604e42939f3593961ba9970bc4"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1800,
+        "used": 960,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-daily-20261027-unused-principal-shortfall\" version=\"bc332a3ce67176ae77d0bfe3e02e8ff819b4697f9cf42dfa80d8266acf11b7c0\" status=\"active\">{&quot;statement&quot;:&quot;Base R64-R67 force-trade shortfall of 1.8818 WETH is 1.8 WETH undeployed principal plus a constant 18.93 bps of active volume; unused principal stays on the executor and is not a loss.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;UNUSED_PRINCIPAL_BOOKED_AS_SHORTFALL&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;Base&quot;,&quot;Arbitrum&quot;,&quot;WETH/USDC&quot;,&quot;UNUSED_PRINCIPAL_BOOKED_AS_SHORTFALL&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-2e4a94cfdae9631441e8767f0ab1b56b&quot;,&quot;versionHash&quot;:&quot;db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-2e4a94cfdae9631441e8767f0ab1b56b&quot;,&quot;versionHash&quot;:&quot;db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e&quot;},&quot;receiptHash&quot;:&quot;50156883c9dc849f1674594fbeabb280e0c938604e42939f3593961ba9970bc4&quot;}]}<cite source=\"src-6ee4dde4f40800448c5aeccd21cb3e0f\" version=\"a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6\" lines=\"1-44\" hash=\"abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861\"/></memory></memory_context>"
+    },
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 464,
+      "slices": [
+        {
+          "id": "flashloan-daily-20261027-recall-not-enforced",
+          "versionHash": "c276bc6fa1a8b9b9ed38d072bafe5be6fe65d88f5d266982289803a6b931e5ff",
+          "kind": "lesson",
+          "status": "active",
+          "summary": "Base R66 and R67 recalled the PARAMETRIC_FORCE_SIM lesson (committed 2026-10-26) and still saved a state-independent force-trade shortfall (1.8817920000000044 W",
+          "citations": [
+            {
+              "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+              "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+              "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+              "startLine": 1,
+              "endLine": 44,
+              "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-daily-20261027-recall-not-enforced",
+            "versionHash": "c276bc6fa1a8b9b9ed38d072bafe5be6fe65d88f5d266982289803a6b931e5ff"
+          },
+          "body": {
+            "statement": "Base R66 and R67 recalled the PARAMETRIC_FORCE_SIM lesson (committed 2026-10-26) and still saved a state-independent force-trade shortfall (1.8817920000000044 WETH at both 15- and 24-tick gaps) with no calldata or eth_call payload. Recall must be checked against the produced artifact before it is saved.",
+            "claimType": "observation",
+            "failureClass": "RECALL_NOT_ENFORCED",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "identifiers": [
+                "flashloan",
+                "Base",
+                "Arbitrum",
+                "WETH/USDC",
+                "RECALL_NOT_ENFORCED"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/base/**",
+                "research/arbitrum/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-2e4a94cfdae9631441e8767f0ab1b56b",
+                "versionHash": "db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-2e4a94cfdae9631441e8767f0ab1b56b",
+                  "versionHash": "db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e"
+                },
+                "receiptHash": "50156883c9dc849f1674594fbeabb280e0c938604e42939f3593961ba9970bc4"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1800,
+        "used": 998,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-daily-20261027-recall-not-enforced\" version=\"c276bc6fa1a8b9b9ed38d072bafe5be6fe65d88f5d266982289803a6b931e5ff\" status=\"active\">{&quot;statement&quot;:&quot;Base R66 and R67 recalled the PARAMETRIC_FORCE_SIM lesson (committed 2026-10-26) and still saved a state-independent force-trade shortfall (1.8817920000000044 WETH at both 15- and 24-tick gaps) with no calldata or eth_call payload. Recall must be checked against the produced artifact before it is saved.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;RECALL_NOT_ENFORCED&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;Base&quot;,&quot;Arbitrum&quot;,&quot;WETH/USDC&quot;,&quot;RECALL_NOT_ENFORCED&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-2e4a94cfdae9631441e8767f0ab1b56b&quot;,&quot;versionHash&quot;:&quot;db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-2e4a94cfdae9631441e8767f0ab1b56b&quot;,&quot;versionHash&quot;:&quot;db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e&quot;},&quot;receiptHash&quot;:&quot;50156883c9dc849f1674594fbeabb280e0c938604e42939f3593961ba9970bc4&quot;}]}<cite source=\"src-6ee4dde4f40800448c5aeccd21cb3e0f\" version=\"a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6\" lines=\"1-44\" hash=\"abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861\"/></memory></memory_context>"
+    },
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 464,
+      "slices": [
+        {
+          "id": "flashloan-daily-20261027-l2-opposite-depth",
+          "versionHash": "6f39a8a7e417673bb0a9207871326e18315c14680c91d7aabb0f5f9835f906cd",
+          "kind": "lesson",
+          "status": "active",
+          "summary": "At Base block 53140237 and Arbitrum block 518622655 (2026-10-27), WETH/USDC buy depth to +10 bp is $952k (30 bp) vs $22k (5 bp) on Base and $89k (5 bp) vs $16k ",
+          "citations": [
+            {
+              "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+              "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+              "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+              "startLine": 1,
+              "endLine": 44,
+              "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-daily-20261027-l2-opposite-depth",
+            "versionHash": "6f39a8a7e417673bb0a9207871326e18315c14680c91d7aabb0f5f9835f906cd"
+          },
+          "body": {
+            "statement": "At Base block 53140237 and Arbitrum block 518622655 (2026-10-27), WETH/USDC buy depth to +10 bp is $952k (30 bp) vs $22k (5 bp) on Base and $89k (5 bp) vs $16k (30 bp) on Arbitrum; resting gaps 25 and 26 ticks against a 35 bp round-trip fee.",
+            "claimType": "observation",
+            "failureClass": "L2_OPPOSITE_DEPTH_STRUCTURE",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "identifiers": [
+                "flashloan",
+                "Base",
+                "Arbitrum",
+                "WETH/USDC",
+                "L2_OPPOSITE_DEPTH_STRUCTURE"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/base/**",
+                "research/arbitrum/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-2e4a94cfdae9631441e8767f0ab1b56b",
+                "versionHash": "db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-2e4a94cfdae9631441e8767f0ab1b56b",
+                  "versionHash": "db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e"
+                },
+                "receiptHash": "50156883c9dc849f1674594fbeabb280e0c938604e42939f3593961ba9970bc4"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1800,
+        "used": 973,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-daily-20261027-l2-opposite-depth\" version=\"6f39a8a7e417673bb0a9207871326e18315c14680c91d7aabb0f5f9835f906cd\" status=\"active\">{&quot;statement&quot;:&quot;At Base block 53140237 and Arbitrum block 518622655 (2026-10-27), WETH/USDC buy depth to +10 bp is $952k (30 bp) vs $22k (5 bp) on Base and $89k (5 bp) vs $16k (30 bp) on Arbitrum; resting gaps 25 and 26 ticks against a 35 bp round-trip fee.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;L2_OPPOSITE_DEPTH_STRUCTURE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;Base&quot;,&quot;Arbitrum&quot;,&quot;WETH/USDC&quot;,&quot;L2_OPPOSITE_DEPTH_STRUCTURE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-2e4a94cfdae9631441e8767f0ab1b56b&quot;,&quot;versionHash&quot;:&quot;db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-2e4a94cfdae9631441e8767f0ab1b56b&quot;,&quot;versionHash&quot;:&quot;db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e&quot;},&quot;receiptHash&quot;:&quot;50156883c9dc849f1674594fbeabb280e0c938604e42939f3593961ba9970bc4&quot;}]}<cite source=\"src-6ee4dde4f40800448c5aeccd21cb3e0f\" version=\"a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6\" lines=\"1-44\" hash=\"abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861\"/></memory></memory_context>"
+    },
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 464,
+      "slices": [
+        {
+          "id": "flashloan-daily-20261027-approval-unvalidated",
+          "versionHash": "6c5ac310b2e28a67b0c65ba11230d8f01da24d56a9450ba48239c9894ac22733",
+          "kind": "lesson",
+          "status": "active",
+          "summary": "Arbitrum WETH/USDC approval study (14,400 blocks): 0 of 1,085 large approvals preceded a >= $50k swap and recall is undefined; the 6 h rerun file is 0 bytes. Ap",
+          "citations": [
+            {
+              "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+              "sourceVersionHash": "a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6",
+              "contentHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861",
+              "startLine": 1,
+              "endLine": 44,
+              "quoteHash": "abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-daily-20261027-approval-unvalidated",
+            "versionHash": "6c5ac310b2e28a67b0c65ba11230d8f01da24d56a9450ba48239c9894ac22733"
+          },
+          "body": {
+            "statement": "Arbitrum WETH/USDC approval study (14,400 blocks): 0 of 1,085 large approvals preceded a >= $50k swap and recall is undefined; the 6 h rerun file is 0 bytes. Approval events are descriptive only and a 0-byte evidence file must fail verification.",
+            "claimType": "observation",
+            "failureClass": "APPROVAL_SIGNAL_UNVALIDATED",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "identifiers": [
+                "flashloan",
+                "Base",
+                "Arbitrum",
+                "WETH/USDC",
+                "APPROVAL_SIGNAL_UNVALIDATED"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/base/**",
+                "research/arbitrum/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-2e4a94cfdae9631441e8767f0ab1b56b",
+                "versionHash": "db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-2e4a94cfdae9631441e8767f0ab1b56b",
+                  "versionHash": "db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e"
+                },
+                "receiptHash": "50156883c9dc849f1674594fbeabb280e0c938604e42939f3593961ba9970bc4"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1800,
+        "used": 978,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-daily-20261027-approval-unvalidated\" version=\"6c5ac310b2e28a67b0c65ba11230d8f01da24d56a9450ba48239c9894ac22733\" status=\"active\">{&quot;statement&quot;:&quot;Arbitrum WETH/USDC approval study (14,400 blocks): 0 of 1,085 large approvals preceded a &gt;= $50k swap and recall is undefined; the 6 h rerun file is 0 bytes. Approval events are descriptive only and a 0-byte evidence file must fail verification.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;APPROVAL_SIGNAL_UNVALIDATED&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;Base&quot;,&quot;Arbitrum&quot;,&quot;WETH/USDC&quot;,&quot;APPROVAL_SIGNAL_UNVALIDATED&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-2e4a94cfdae9631441e8767f0ab1b56b&quot;,&quot;versionHash&quot;:&quot;db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-2e4a94cfdae9631441e8767f0ab1b56b&quot;,&quot;versionHash&quot;:&quot;db990621cb6ae0cf0c6df126fb3f4b4c0d42eeed3fb81ed1d54bd89e5592bc5e&quot;},&quot;receiptHash&quot;:&quot;50156883c9dc849f1674594fbeabb280e0c938604e42939f3593961ba9970bc4&quot;}]}<cite source=\"src-6ee4dde4f40800448c5aeccd21cb3e0f\" version=\"a5f33e6f40ca4dfeb6915c25de3a211f78d92f125883e1953e340de5f29949a6\" lines=\"1-44\" hash=\"abe69763e2395dc81376d11449969ad3905078e05446a56b788f378196d54861\"/></memory></memory_context>"
+    },
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 464,
+      "slices": [
+        {
+          "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+          "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077",
+          "kind": "lesson",
+          "status": "provisional",
+          "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+          "citations": [
+            {
+              "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+              "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+              "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+              "startLine": 1,
+              "endLine": 79,
+              "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+            }
+          ],
+          "ref": {
+            "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+            "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+          },
+          "body": {
+            "statement": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R21 requires 18-swap native reconciliation and unresolved FlowX identity to remain explicit.",
+            "claimType": "observation",
+            "failureClass": "settlement-and-route-accounting",
+            "trigger": {
+              "action": "flashloan-report",
+              "identifiers": [
+                "netProfitMist",
+                "expectedTotalProfit",
+                "SwapEvent",
+                "pool::Swap"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "typescript",
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [
+              "Complete canonical event and balance-change pages are available"
+            ],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-461452c23db6ed1e6076869326386f0d",
+                "versionHash": "ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-461452c23db6ed1e6076869326386f0d",
+                  "versionHash": "ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51"
+                },
+                "receiptHash": "b2736a572429294c051626c599cd6cbb11409c418724dc6b6d4a53fd4274cdfd"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1800,
+        "used": 1000,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"lesson-sui-evidence-applied-not-recalled-20261019\" version=\"e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077\" status=\"provisional\">{&quot;statement&quot;:&quot;Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R21 requires 18-swap native reconciliation and unresolved FlowX identity to remain explicit.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;settlement-and-route-accounting&quot;,&quot;trigger&quot;:{&quot;action&quot;:&quot;flashloan-report&quot;,&quot;identifiers&quot;:[&quot;netProfitMist&quot;,&quot;expectedTotalProfit&quot;,&quot;SwapEvent&quot;,&quot;pool::Swap&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;typescript&quot;,&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[&quot;Complete canonical event and balance-change pages are available&quot;],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-461452c23db6ed1e6076869326386f0d&quot;,&quot;versionHash&quot;:&quot;ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-461452c23db6ed1e6076869326386f0d&quot;,&quot;versionHash&quot;:&quot;ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51&quot;},&quot;receiptHash&quot;:&quot;b2736a572429294c051626c599cd6cbb11409c418724dc6b6d4a53fd4274cdfd&quot;}]}<cite source=\"src-0b59752924c5fa94eb22109f304db50e\" version=\"dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a\" lines=\"1-79\" hash=\"fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70\"/></memory></memory_context>"
+    },
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 464,
+      "slices": [
+        {
+          "id": "flashloan-daily-20261028-force-trade-solvency",
+          "versionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+          "kind": "lesson",
+          "status": "active",
+          "summary": "Operator directives such as force trade cannot override protocol repayment solvency invariants or software hurdle rules. In resting AMM pools, trading without a",
+          "citations": [
+            {
+              "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+              "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+              "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+              "startLine": 1,
+              "endLine": 84,
+              "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-daily-20261028-force-trade-solvency",
+            "versionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42"
+          },
+          "body": {
+            "statement": "Operator directives such as force trade cannot override protocol repayment solvency invariants or software hurdle rules. In resting AMM pools, trading without an exogenous dislocation produces mathematically guaranteed reverts.",
+            "claimType": "observation",
+            "failureClass": "FORCE_TRADE_SOLVENCY_INVARIANT",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "identifiers": [
+                "flashloan",
+                "Base",
+                "Arbitrum",
+                "WETH/USDC",
+                "FORCE_TRADE_SOLVENCY_INVARIANT"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/base/**",
+                "research/arbitrum/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+                "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+                  "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+                },
+                "receiptHash": "665bdb6afcd7ccc96137a596a6596e5626d841f4ce05a89cac055852bc15c9df"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1800,
+        "used": 971,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-daily-20261028-force-trade-solvency\" version=\"3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42\" status=\"active\">{&quot;statement&quot;:&quot;Operator directives such as force trade cannot override protocol repayment solvency invariants or software hurdle rules. In resting AMM pools, trading without an exogenous dislocation produces mathematically guaranteed reverts.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;FORCE_TRADE_SOLVENCY_INVARIANT&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;Base&quot;,&quot;Arbitrum&quot;,&quot;WETH/USDC&quot;,&quot;FORCE_TRADE_SOLVENCY_INVARIANT&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-a510c7d043dbcdc81d51f44d2569ebd0&quot;,&quot;versionHash&quot;:&quot;063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-a510c7d043dbcdc81d51f44d2569ebd0&quot;,&quot;versionHash&quot;:&quot;063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1&quot;},&quot;receiptHash&quot;:&quot;665bdb6afcd7ccc96137a596a6596e5626d841f4ce05a89cac055852bc15c9df&quot;}]}<cite source=\"src-3c238c744eee927ccfd25aceb599ccd0\" version=\"e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9\" lines=\"1-84\" hash=\"99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3\"/></memory></memory_context>"
+    },
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 464,
+      "slices": [
+        {
+          "id": "flashloan-ops-hop-control-20261026",
+          "versionHash": "3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e",
+          "kind": "lesson",
+          "status": "provisional",
+          "summary": "Proposed: choose extra hops or split branches only when matched-state, same-principal native quotes/simulations improve net output after incremental costs and c",
+          "citations": [
+            {
+              "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+              "sourceVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+              "contentHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a",
+              "startLine": 1,
+              "endLine": 96,
+              "quoteHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-ops-hop-control-20261026",
+            "versionHash": "3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e"
+          },
+          "body": {
+            "statement": "Proposed: choose extra hops or split branches only when matched-state, same-principal native quotes/simulations improve net output after incremental costs and coverage checks. The reporting controls are specified but no new execution workflow has been verified; owner approval is required before procedural adoption.",
+            "claimType": "inference",
+            "failureClass": "MATCHED_HOP_CONTROL",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "action": "report",
+              "identifiers": [
+                "flashloan",
+                "operational",
+                "principal",
+                "bounded",
+                "approval",
+                "MATCHED_HOP_CONTROL"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-2e45eea496181bab020b3fe143468e44",
+                "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-2e45eea496181bab020b3fe143468e44",
+                  "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+                },
+                "receiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1800,
+        "used": 1007,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-ops-hop-control-20261026\" version=\"3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e\" status=\"provisional\">{&quot;statement&quot;:&quot;Proposed: choose extra hops or split branches only when matched-state, same-principal native quotes/simulations improve net output after incremental costs and coverage checks. The reporting controls are specified but no new execution workflow has been verified; owner approval is required before procedural adoption.&quot;,&quot;claimType&quot;:&quot;inference&quot;,&quot;failureClass&quot;:&quot;MATCHED_HOP_CONTROL&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;action&quot;:&quot;report&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;operational&quot;,&quot;principal&quot;,&quot;bounded&quot;,&quot;approval&quot;,&quot;MATCHED_HOP_CONTROL&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;},&quot;receiptHash&quot;:&quot;21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3&quot;}]}<cite source=\"src-cf8f8a317b4f950ffc571472f5e57ee0\" version=\"24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6\" lines=\"1-96\" hash=\"a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a\"/></memory></memory_context>"
+    },
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 464,
+      "slices": [
+        {
+          "id": "flashloan-daily-20261028-approval-prediction-invalidity",
+          "versionHash": "aa74244642aef7feb093c8a04d96aca8ff88e662f4fa9023f057e7f01e4b453e",
+          "kind": "lesson",
+          "status": "active",
+          "summary": "ERC-20 Approval events possess 0.0% precision (0/1,085) for predicting large swaps over 14,400 blocks. Allowances represent permissions rather than execution in",
+          "citations": [
+            {
+              "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+              "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+              "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+              "startLine": 1,
+              "endLine": 84,
+              "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-daily-20261028-approval-prediction-invalidity",
+            "versionHash": "aa74244642aef7feb093c8a04d96aca8ff88e662f4fa9023f057e7f01e4b453e"
+          },
+          "body": {
+            "statement": "ERC-20 Approval events possess 0.0% precision (0/1,085) for predicting large swaps over 14,400 blocks. Allowances represent permissions rather than execution intent, and modern aggregators bypass on-chain approvals via Permit2. Approvals must remain descriptive.",
+            "claimType": "observation",
+            "failureClass": "APPROVAL_PREDICTION_INVALIDITY",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "identifiers": [
+                "flashloan",
+                "Base",
+                "Arbitrum",
+                "WETH/USDC",
+                "APPROVAL_PREDICTION_INVALIDITY"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/base/**",
+                "research/arbitrum/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+                "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+                  "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+                },
+                "receiptHash": "665bdb6afcd7ccc96137a596a6596e5626d841f4ce05a89cac055852bc15c9df"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1800,
+        "used": 996,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-daily-20261028-approval-prediction-invalidity\" version=\"aa74244642aef7feb093c8a04d96aca8ff88e662f4fa9023f057e7f01e4b453e\" status=\"active\">{&quot;statement&quot;:&quot;ERC-20 Approval events possess 0.0% precision (0/1,085) for predicting large swaps over 14,400 blocks. Allowances represent permissions rather than execution intent, and modern aggregators bypass on-chain approvals via Permit2. Approvals must remain descriptive.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;APPROVAL_PREDICTION_INVALIDITY&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;Base&quot;,&quot;Arbitrum&quot;,&quot;WETH/USDC&quot;,&quot;APPROVAL_PREDICTION_INVALIDITY&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;,&quot;research/arbitrum/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-a510c7d043dbcdc81d51f44d2569ebd0&quot;,&quot;versionHash&quot;:&quot;063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-a510c7d043dbcdc81d51f44d2569ebd0&quot;,&quot;versionHash&quot;:&quot;063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1&quot;},&quot;receiptHash&quot;:&quot;665bdb6afcd7ccc96137a596a6596e5626d841f4ce05a89cac055852bc15c9df&quot;}]}<cite source=\"src-3c238c744eee927ccfd25aceb599ccd0\" version=\"e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9\" lines=\"1-84\" hash=\"99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3\"/></memory></memory_context>"
+    }
+  ],
+  "bm25": [
+    {
+      "query": "fixed split weights",
+      "hits": [
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"id\":\"flashloan-report-fixed-split-20261026\",\"date\":\"2026-10-26\",\"context\":\"Flashloan tick-map entry analysis and all-rounds retro\",\"mistake\":\"FIXED_SPLIT_WEIGHTS\",\"observedCorrection\":\"Base R62/R63 and Robinhood R55/R56 report identical 52/44 tranches, so the weights are not optimizer output; measured optimal fee-tier splits on Oct 26 tick maps ranged 0/100 to 42/58 with 0-5 bps slippage gain.\",\"status\":\"active\",\"ownerApprovalRequiredForProcedure\":true,\"reusable\":true,\"source\":\"openx-flashloan/daily-reports/2026-10-26/04-learning-and-changed-state.md\"}",
+          "score": 15.576728857347096
+        },
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"id\":\"flashloan-report-principal-split-20261023\",\"date\":\"2026-10-23\",\"context\":\"Daily flashloan report reconciliation\",\"mistake\":\"PRINCIPAL_AND_SPLIT_LABEL_MISMATCH\",\"observedCorrection\":\"Base R55 saved best evaluation values 40 WETH at 96271.02 USD, below its stated greater-than-100000 USD requirement; branch weights are 49.92 and 46.08 percent rather than narrative 52 and 44.\",\"status\":\"observation\",\"ownerApprovalRequiredForProcedure\":true,\"reusable\":true,\"source\":\"openx-flashloan/daily-reports/2026-10-23/04-learning-and-changed-state.md\"}",
+          "score": 9.67831752310768
+        }
+      ]
+    },
+    {
+      "query": "cross quote tick comparison",
+      "hits": [
+        {
+          "sourcePath": ".nim/agent-support-log.md",
+          "headerPath": [
+            "2026-10-15 — XRPL daily research (v4.64)"
+          ],
+          "text": "[Source: .nim/agent-support-log.md > 2026-10-15 — XRPL daily research (v4.64)]\n| 2026-10-25T15:26:55.582Z | [FIX] | nim-search+nim-memory+nim-enforcer+nim-cache+nim-logcompact+nim-workspace+nim-error-handler | Recalled prior prefund/telemetry errors; found cross-quote tick comparison and missing depth; strict gate blocked delivery when a 2600-token hydration omitted one lesson, recovered by bounded per-record hydration. 675 strict checks passed; three cited observation lessons retrieved through graph/hydrate. Errors-only log compaction 62855 to 1418 characters. Stable prefix verified; provider savings unmeasured. No trading action or procedure approval. |  |  |",
+          "score": 13.751738237051569
+        },
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"id\":\"flashloan-report-cross-quote-20261025\",\"date\":\"2026-10-25\",\"context\":\"Daily saved flashloan evidence audit\",\"mistake\":\"ARB_R18_CROSS_QUOTE_TICKS\",\"observedCorrection\":\"Arbitrum R18 saved USDe/WETH and USDe/USDC tick comparisons subtract ticks across quote assets; their displayed gap and derived optimal size do not establish executable arbitrage.\",\"status\":\"active\",\"ownerApprovalRequiredForProcedure\":true,\"reusable\":true,\"source\":\"openx-flashloan/daily-reports/2026-10-25/02-level2-liquidity-ticks-and-approvals.md\"}",
+          "score": 11.209303624495192
+        }
+      ]
+    },
+    {
+      "query": "PARAMETRIC_FORCE_SIM",
+      "hits": [
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"id\":\"flashloan-report-parametric-sim-20261026\",\"date\":\"2026-10-26\",\"context\":\"Flashloan tick-map entry analysis and all-rounds retro\",\"mistake\":\"PARAMETRIC_FORCE_SIM\",\"observedCorrection\":\"Base R63 and Robinhood R56 force-trade proofs are parametric sweeps (constant kappa, no calldata or eth_call payload, two shortfalls for the same 45 WETH case, model revert labels); they are not simulations and are not performance.\",\"status\":\"active\",\"ownerApprovalRequiredForProcedure\":true,\"reusable\":true,\"source\":\"openx-flashloan/daily-reports/2026-10-26/04-learning-and-changed-state.md\"}",
+          "score": 21.447147581319662
+        },
+        {
+          "sourcePath": ".nim/agent-support-log.md",
+          "headerPath": [
+            "2026-10-26 — sivax new-topic slice 1 (scaffold + prompt v1.00)"
+          ],
+          "text": "[Source: .nim/agent-support-log.md > 2026-10-26 — sivax new-topic slice 1 (scaffold + prompt v1.00)]\n| 2026-10-27T03:25:21.551Z | [FIX] | nim-memory+nim-search | BM25 recall + lessons graph surfaced PARAMETRIC_FORCE_SIM (2026-10-26); auditing R66/R67 against it caught a repeated mistake the rounds had recalled but not applied (RECALL_NOT_ENFORCED). Committed 9 lessons (3 provisional) + 10 contradicts + 1 supersedes link at seq 362; no record deleted. |  |  |",
+          "score": 16.169598119179376
+        }
+      ]
+    },
+    {
+      "query": "UNUSED_PRINCIPAL_BOOKED_AS_SHORTFALL",
+      "hits": [
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"id\": \"flashloan-daily-20261027-unused-principal-shortfall\", \"date\": \"2026-10-27\", \"context\": \"Flashloan daily report 2026-10-27 (R66/R67 audit + fresh Base/Arbitrum L2 tick maps)\", \"mistake\": \"UNUSED_PRINCIPAL_BOOKED_AS_SHORTFALL\", \"observedCorrection\": \"Base R64-R67 force-trade shortfall of 1.8818 WETH is 1.8 WETH undeployed principal plus a constant 18.93 bps of active volume; unused principal stays on the executor and is not a loss.\", \"claimType\": \"observation\", \"status\": \"active\", \"reusable\": true, \"ownerApprovalRequiredForProcedure\": true, \"source\": \"openx-flashloan/daily-reports/2026-10-27/03-lessons-and-memory.md\"}",
+          "score": 31.953395515907893
+        },
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"date\": \"2026-10-26\", \"context\": \"Daily operational flashloan report\", \"status\": \"active\", \"reusable\": true, \"ownerApprovalRequiredForProcedure\": true, \"source\": \"openx-flashloan/daily-reports/2026-10-26/operational-review/04-memory-and-handoff.md\", \"id\": \"flashloan-ops-principal-basis-20261026\", \"mistake\": \"Claimed swap return and unused loan principal were not reconciled on an explicit terminal-balance basis.\", \"observedCorrection\": \"Report the conditional Base R64 1.8 WETH difference; keep realized P&L unknown without native results and receipts.\"}",
+          "score": 11.288773640014742
+        }
+      ]
+    },
+    {
+      "query": "bounded search coverage",
+      "hits": [
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"date\": \"2026-10-26\", \"context\": \"Daily operational flashloan report\", \"status\": \"active\", \"reusable\": true, \"ownerApprovalRequiredForProcedure\": true, \"source\": \"openx-flashloan/daily-reports/2026-10-26/operational-review/04-memory-and-handoff.md\", \"id\": \"flashloan-ops-bounded-search-20261026\", \"mistake\": \"Treating a solver evaluation-budget stop as no opportunity would overstate search coverage.\", \"observedCorrection\": \"Preserved Arbitrum INCONCLUSIVE separately from Base NO_OPPORTUNITY on a completed bounded grid.\"}",
+          "score": 11.88568798164243
+        },
+        {
+          "sourcePath": ".nim/agent-support-log.md",
+          "headerPath": [
+            "2026-10-15 — XRPL daily research (v4.64)"
+          ],
+          "text": "[Source: .nim/agent-support-log.md > 2026-10-15 — XRPL daily research (v4.64)]\n| 2026-10-20T13:50:32.011Z | [FIX] | nim-memory+nim-search | Query-hydrate and identifier-aware BM25 recalled gas versus surplus and event-decoder coverage lessons; canonical effects disproved four-swap claims for R27/R30/R31, each twelve conversion legs. Prefix append rejected secret-shaped serialized metadata; bounded source-text hydration retained memory boundary. |  |  |",
+          "score": 10.269507523046883
+        }
+      ]
+    },
+    {
+      "query": "APPROVAL_SIGNAL_UNVALIDATED",
+      "hits": [
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"id\": \"flashloan-daily-20261027-approval-unvalidated\", \"date\": \"2026-10-27\", \"context\": \"Flashloan daily report 2026-10-27 (R66/R67 audit + fresh Base/Arbitrum L2 tick maps)\", \"mistake\": \"APPROVAL_SIGNAL_UNVALIDATED\", \"observedCorrection\": \"Arbitrum WETH/USDC approval study (14,400 blocks): 0 of 1,085 large approvals preceded a >= $50k swap and recall is undefined; the 6 h rerun file is 0 bytes. Approval events are descriptive only and a 0-byte evidence file must fail verification.\", \"claimType\": \"observation\", \"status\": \"active\", \"reusable\": true, \"ownerApprovalRequiredForProcedure\": true, \"source\": \"openx-flashloan/daily-reports/2026-10-27/03-lessons-and-memory.md\"}",
+          "score": 18.47126523813516
+        },
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"id\": \"flashloan-ops-zero-labels-20261026\", \"date\": \"2026-10-26\", \"context\": \"Flashloan approval forecast audit\", \"mistake\": \"Zero positive future-swap labels do not identify recall or establish general predictive uselessness.\", \"observedCorrection\": \"Kept the descriptive zero hit fraction separate from undefined recall and unvalidated forecast accuracy; retained censorship and attribution limits.\", \"status\": \"active\", \"reusable\": true, \"ownerApprovalRequiredForProcedure\": true, \"source\": \"openx-flashloan/daily-reports/2026-10-26/operational-review/02-level2-entry-and-approvals.md\"}",
+          "score": 11.276274643432384
+        }
+      ]
+    },
+    {
+      "query": "TRIGGER_DISLOCATION_DEFICIT_OVERLOOKED",
+      "hits": [
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"id\":\"base-r65-trigger-dislocation-deficit-20261026\",\"date\":\"2026-10-26\",\"context\":\"Base Round 65 flashloan force-execution simulation under minProfit=0 with dual lenders and dynamic split\",\"mistake\":\"TRIGGER_DISLOCATION_DEFICIT_OVERLOOKED\",\"observedCorrection\":\"On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against the required 40-tick break-even threshold. Forcing trade with minProfit = 0 fails across both Balancer v2 (-1.8818 WETH) and Aave v3 (-1.9043 WETH) because zero-fee loans do not eliminate 35 bps AMM swap fees or slippage from $100k+ mandates on thin absorption depth ($2k-$42k). Preflight simulation shield halts execution off-chain, preserving operator wallet gas.\",\"status\":\"active\",\"ownerApprovalRequiredForProcedure\":true,\"reusable\":true,\"source\":\"research/base/2026-10-26-base-round65-force-execution-dynamic-split/02-lessons-and-handoff.md\"}",
+          "score": 16.924599381275005
+        },
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"id\":\"arbitrum-r19-trigger-dislocation-deficit-20261026\",\"date\":\"2026-10-26\",\"context\":\"Arbitrum Round 19 flashloan force-execution simulation under minProfit=0 with dual lenders and dynamic split\",\"mistake\":\"TRIGGER_DISLOCATION_DEFICIT_OVERLOOKED\",\"observedCorrection\":\"On Arbitrum One WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 4.72 bps (4-tick) spot gap, creating a -31 tick (-30.28 bps) deficit against the required 35-tick break-even threshold. Forcing trade with minProfit = 0 fails across both Morpho Blue (-1.9239 WETH) and Aave v3 (-1.9464 WETH) because zero-fee loans do not eliminate 35 bps AMM swap fees or slippage from $100k+ mandates on thin absorption depth ($28.4k). Preflight simulation shield halts execution off-chain, preserving operator wallet gas.\",\"status\":\"active\",\"ownerApprovalRequiredForProcedure\":true,\"reusable\":true,\"source\":\"research/arbitrum/2026-10-26-arbitrum-round19-force-execution-dynamic-split/02-lessons-and-handoff.md\"}",
+          "score": 16.924599381275005
+        }
+      ]
+    },
+    {
+      "query": "L2_OPPOSITE_DEPTH_STRUCTURE",
+      "hits": [
+        {
+          "sourcePath": ".nim/lessons.jsonl",
+          "headerPath": [],
+          "text": "[Source: .nim/lessons.jsonl]\n{\"id\": \"flashloan-daily-20261027-l2-opposite-depth\", \"date\": \"2026-10-27\", \"context\": \"Flashloan daily report 2026-10-27 (R66/R67 audit + fresh Base/Arbitrum L2 tick maps)\", \"mistake\": \"L2_OPPOSITE_DEPTH_STRUCTURE\", \"observedCorrection\": \"At Base block 53140237 and Arbitrum block 518622655 (2026-10-27), WETH/USDC buy depth to +10 bp is $952k (30 bp) vs $22k (5 bp) on Base and $89k (5 bp) vs $16k (30 bp) on Arbitrum; resting gaps 25 and 26 ticks against a 35 bp round-trip fee.\", \"claimType\": \"observation\", \"status\": \"active\", \"reusable\": true, \"ownerApprovalRequiredForProcedure\": true, \"source\": \"openx-flashloan/daily-reports/2026-10-27/03-lessons-and-memory.md\"}",
+          "score": 22.095620084379654
+        },
+        {
+          "sourcePath": ".nim/agent-support-log.md",
+          "headerPath": [
+            "2026-10-26 — sivax new-topic slice 1 (scaffold + prompt v1.00)"
+          ],
+          "text": "[Source: .nim/agent-support-log.md > 2026-10-26 — sivax new-topic slice 1 (scaffold + prompt v1.00)]\n| 2026-10-27T15:15:39.704Z | [FIX] | nim-search+nim-memory+nim-workspace+nim-enforcer+nim-cache+nim-logcompact+nim-error-handler | Arbitrum R21: identifier-aware BM25 and per-ID query/hydration applied evidence-label, trigger-dislocation, opposite depth structure, and unused-principal lessons; prompt v4 enforced strict refusal to bypass profit hurdles or solvency invariants under force-trade directive; AS-SCP untracked hydration failure handled with verified partial local file fallback; verified dependencies compiled (SPEC-2026-421621); CLMM depth confirmed DEEP_LOW_FEE (5.97x deeper on 5 bps pool); 59 verification checks passed; 2 cited memory facts committed (1 observation, 1 provisional inference, zero procedures approved); changed state handed off. |  |  |",
+          "score": 12.622375870365111
+        }
+      ]
+    }
+  ],
+  "as_scp": {
+    "overview": {
+      "query_hash": "q_408b315e",
+      "total_candidates": 30,
+      "vfs_serp_path": "/Users/phamdat/biz-team/bd-team/.nim/search_serp/q_408b315e",
+      "candidates": [
+        {
+          "entity_id": "file::research/base/2026-10-28-base-round74-evidence-first-inventory/evidence/memory-recall.json",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-28-base-round74-evidence-first-inventory/evidence/memory-recall.json",
+          "uri": "file://research/base/2026-10-28-base-round74-evidence-first-inventory/evidence/memory-recall.json",
+          "gist": "{",
+          "score": 19.99222057216567,
+          "token_cost": 1
+        },
+        {
+          "entity_id": "file::research/base/2026-10-28-base-round73-evidence-first-inventory/evidence/memory-recall.json",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-28-base-round73-evidence-first-inventory/evidence/memory-recall.json",
+          "uri": "file://research/base/2026-10-28-base-round73-evidence-first-inventory/evidence/memory-recall.json",
+          "gist": "{",
+          "score": 19.946155467439816,
+          "token_cost": 1
+        },
+        {
+          "entity_id": "file::research/base/2026-10-28-base-round72-evidence-first-inventory/evidence/memory-recall.json",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-28-base-round72-evidence-first-inventory/evidence/memory-recall.json",
+          "uri": "file://research/base/2026-10-28-base-round72-evidence-first-inventory/evidence/memory-recall.json",
+          "gist": "{",
+          "score": 19.818588731611896,
+          "token_cost": 1
+        },
+        {
+          "entity_id": "file::research/base/2026-10-28-base-round71-evidence-first-inventory/evidence/memory-recall.json",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-28-base-round71-evidence-first-inventory/evidence/memory-recall.json",
+          "uri": "file://research/base/2026-10-28-base-round71-evidence-first-inventory/evidence/memory-recall.json",
+          "gist": "{",
+          "score": 19.297124752748417,
+          "token_cost": 1
+        },
+        {
+          "entity_id": "file::openx-flashloan/daily-reports/2026-10-28/03-lessons-and-memory.md",
+          "entity_type": "CodeFile",
+          "title": "openx-flashloan/daily-reports/2026-10-28/03-lessons-and-memory.md",
+          "uri": "file://openx-flashloan/daily-reports/2026-10-28/03-lessons-and-memory.md",
+          "gist": "# Lessons, Graph Memory Layer and Next-Round Retrieval — 2026-10-28",
+          "score": 19.135567391826836,
+          "token_cost": 17
+        },
+        {
+          "entity_id": "file::research/base/2026-10-28-base-round70-evidence-first-inventory/evidence/memory-recall.json",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-28-base-round70-evidence-first-inventory/evidence/memory-recall.json",
+          "uri": "file://research/base/2026-10-28-base-round70-evidence-first-inventory/evidence/memory-recall.json",
+          "gist": "{",
+          "score": 19.127497915725556,
+          "token_cost": 1
+        },
+        {
+          "entity_id": "file::research/robinhood/2026-10-27-robinhood-round58-evidence-first-inventory/evidence/memory-recall.json",
+          "entity_type": "CodeFile",
+          "title": "research/robinhood/2026-10-27-robinhood-round58-evidence-first-inventory/evidence/memory-recall.json",
+          "uri": "file://research/robinhood/2026-10-27-robinhood-round58-evidence-first-inventory/evidence/memory-recall.json",
+          "gist": "{",
+          "score": 18.797751767521156,
+          "token_cost": 1
+        },
+        {
+          "entity_id": "file::research/base/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/base/README.md",
+          "uri": "file://research/base/README.md",
+          "gist": "# Base Network — Research Topic",
+          "score": 18.588784955517674,
+          "token_cost": 8
+        },
+        {
+          "entity_id": "file::research/cross-product/2026-10-28-flashloan-prompt-v5-upgrade-analysis/evidence/memory-recall.json",
+          "entity_type": "CodeFile",
+          "title": "research/cross-product/2026-10-28-flashloan-prompt-v5-upgrade-analysis/evidence/memory-recall.json",
+          "uri": "file://research/cross-product/2026-10-28-flashloan-prompt-v5-upgrade-analysis/evidence/memory-recall.json",
+          "gist": "{",
+          "score": 18.12590627248829,
+          "token_cost": 1
+        },
+        {
+          "entity_id": "file::openx-flashloan/daily-reports/2026-10-27/04-rounds-21-24-57-58-68-69-addendum.md",
+          "entity_type": "CodeFile",
+          "title": "openx-flashloan/daily-reports/2026-10-27/04-rounds-21-24-57-58-68-69-addendum.md",
+          "uri": "file://openx-flashloan/daily-reports/2026-10-27/04-rounds-21-24-57-58-68-69-addendum.md",
+          "gist": "# Addendum: 8 evidence-first-inventory rounds not yet in files 00–03",
+          "score": 17.662007175364273,
+          "token_cost": 17
+        },
+        {
+          "entity_id": "file::research/arbitrum/2026-10-27-arbitrum-round22-evidence-first-inventory/evidence/memory-recall.json",
+          "entity_type": "CodeFile",
+          "title": "research/arbitrum/2026-10-27-arbitrum-round22-evidence-first-inventory/evidence/memory-recall.json",
+          "uri": "file://research/arbitrum/2026-10-27-arbitrum-round22-evidence-first-inventory/evidence/memory-recall.json",
+          "gist": "{",
+          "score": 17.519048128897587,
+          "token_cost": 1
+        },
+        {
+          "entity_id": "file::openx-flashloan/daily-reports/2026-10-28/rounds.csv",
+          "entity_type": "CodeFile",
+          "title": "openx-flashloan/daily-reports/2026-10-28/rounds.csv",
+          "uri": "file://openx-flashloan/daily-reports/2026-10-28/rounds.csv",
+          "gist": "date,round_id,chain,phase,strategy,route,deployed_notional,tx,block_or_checkpoint,status,swap_legs_or_events,distinct_pools,borrow,swept,prefund,",
+          "score": 17.473820405339445,
+          "token_cost": 37
+        },
+        {
+          "entity_id": "file::research/arbitrum/2026-10-27-arbitrum-round21-evidence-first-inventory/evidence/memory-recall.json",
+          "entity_type": "CodeFile",
+          "title": "research/arbitrum/2026-10-27-arbitrum-round21-evidence-first-inventory/evidence/memory-recall.json",
+          "uri": "file://research/arbitrum/2026-10-27-arbitrum-round21-evidence-first-inventory/evidence/memory-recall.json",
+          "gist": "{",
+          "score": 17.309412664462354,
+          "token_cost": 1
+        },
+        {
+          "entity_id": "file::research/base/2026-10-26-base-round66-force-execution-dynamic-split/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-26-base-round66-force-execution-dynamic-split/README.md",
+          "uri": "file://research/base/2026-10-26-base-round66-force-execution-dynamic-split/README.md",
+          "gist": "# Base Flashloan Round 66 — Force-Execution Simulation, Solvency Invariant Proof & Dynamic Split",
+          "score": 17.175960412007736,
+          "token_cost": 24
+        },
+        {
+          "entity_id": "file::research/base/2026-10-26-base-round65-force-execution-dynamic-split/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-26-base-round65-force-execution-dynamic-split/README.md",
+          "uri": "file://research/base/2026-10-26-base-round65-force-execution-dynamic-split/README.md",
+          "gist": "# Base Flashloan Round 65 — Force-Execution Simulation, Solvency Invariant Proof & Dynamic Split",
+          "score": 17.172047571627203,
+          "token_cost": 24
+        },
+        {
+          "entity_id": "file::research/base/2026-10-26-base-round67-force-execution-dynamic-split/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/README.md",
+          "uri": "file://research/base/2026-10-26-base-round67-force-execution-dynamic-split/README.md",
+          "gist": "# Base Flashloan Round 67 — Force-Execution Simulation, Solvency Invariant Proof & Dynamic Split",
+          "score": 17.172047571627203,
+          "token_cost": 24
+        },
+        {
+          "entity_id": "file::research/base/2026-10-28-base-round70-evidence-first-inventory/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-28-base-round70-evidence-first-inventory/README.md",
+          "uri": "file://research/base/2026-10-28-base-round70-evidence-first-inventory/README.md",
+          "gist": "# Base R70 evidence-first inventory — 2026-10-28",
+          "score": 17.127618744434805,
+          "token_cost": 12
+        },
+        {
+          "entity_id": "file::research/base/2026-10-28-base-round71-evidence-first-inventory/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-28-base-round71-evidence-first-inventory/README.md",
+          "uri": "file://research/base/2026-10-28-base-round71-evidence-first-inventory/README.md",
+          "gist": "# Base R71 evidence-first inventory — 2026-10-28",
+          "score": 17.127618744434805,
+          "token_cost": 12
+        },
+        {
+          "entity_id": "file::research/base/2026-10-28-base-round72-evidence-first-inventory/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-28-base-round72-evidence-first-inventory/README.md",
+          "uri": "file://research/base/2026-10-28-base-round72-evidence-first-inventory/README.md",
+          "gist": "# Base R72 evidence-first inventory — 2026-10-28",
+          "score": 17.127618744434805,
+          "token_cost": 12
+        },
+        {
+          "entity_id": "file::research/base/2026-10-28-base-round73-evidence-first-inventory/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-28-base-round73-evidence-first-inventory/README.md",
+          "uri": "file://research/base/2026-10-28-base-round73-evidence-first-inventory/README.md",
+          "gist": "# Base R73 evidence-first inventory — 2026-10-28",
+          "score": 17.127618744434805,
+          "token_cost": 12
+        },
+        {
+          "entity_id": "file::research/base/2026-10-28-base-round74-evidence-first-inventory/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-28-base-round74-evidence-first-inventory/README.md",
+          "uri": "file://research/base/2026-10-28-base-round74-evidence-first-inventory/README.md",
+          "gist": "# Base R74 evidence-first inventory — 2026-10-28",
+          "score": 17.127618744434805,
+          "token_cost": 12
+        },
+        {
+          "entity_id": "file::research/arbitrum/2026-10-26-arbitrum-round20-force-execution-dynamic-split/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/arbitrum/2026-10-26-arbitrum-round20-force-execution-dynamic-split/README.md",
+          "uri": "file://research/arbitrum/2026-10-26-arbitrum-round20-force-execution-dynamic-split/README.md",
+          "gist": "# Arbitrum Round 20: Force-Execution Simulation, Dual-Lender Solvency Invariant Proof & Dynamic Multi-Split",
+          "score": 17.079587241954727,
+          "token_cost": 27
+        },
+        {
+          "entity_id": "file::research/arbitrum/2026-10-26-arbitrum-round19-force-execution-dynamic-split/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/arbitrum/2026-10-26-arbitrum-round19-force-execution-dynamic-split/README.md",
+          "uri": "file://research/arbitrum/2026-10-26-arbitrum-round19-force-execution-dynamic-split/README.md",
+          "gist": "# Arbitrum Round 19: Force-Execution Simulation, Dual-Lender Solvency Invariant Proof & Dynamic Multi-Split",
+          "score": 16.98436071630813,
+          "token_cost": 27
+        },
+        {
+          "entity_id": "file::research/robinhood/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/robinhood/README.md",
+          "uri": "file://research/robinhood/README.md",
+          "gist": "# Robinhood Chain — Research Topic",
+          "score": 16.79323265275056,
+          "token_cost": 9
+        },
+        {
+          "entity_id": "file::research/sui/2026-10-26-sui-round21-force-execution-dynamic-split/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/sui/2026-10-26-sui-round21-force-execution-dynamic-split/README.md",
+          "uri": "file://research/sui/2026-10-26-sui-round21-force-execution-dynamic-split/README.md",
+          "gist": "# Sui Round 21: Force-Execution Simulation, Move Hot-Potato Solvency Invariant Proof & Dynamic Multi-Split",
+          "score": 16.734370025226298,
+          "token_cost": 27
+        },
+        {
+          "entity_id": "file::research/sui/2026-10-26-sui-round22-force-execution-dynamic-split/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/sui/2026-10-26-sui-round22-force-execution-dynamic-split/README.md",
+          "uri": "file://research/sui/2026-10-26-sui-round22-force-execution-dynamic-split/README.md",
+          "gist": "# Sui Round 22: Force-Execution Simulation, Move Hot-Potato Solvency Invariant Proof & Dynamic Multi-Split",
+          "score": 16.724221140220678,
+          "token_cost": 27
+        },
+        {
+          "entity_id": "file::research/robinhood/2026-10-27-robinhood-round57-evidence-first-inventory/00-tldr.md",
+          "entity_type": "CodeFile",
+          "title": "research/robinhood/2026-10-27-robinhood-round57-evidence-first-inventory/00-tldr.md",
+          "uri": "file://research/robinhood/2026-10-27-robinhood-round57-evidence-first-inventory/00-tldr.md",
+          "gist": "# Robinhood R57 — fresh inventory and native admission audit",
+          "score": 16.60686583301471,
+          "token_cost": 15
+        },
+        {
+          "entity_id": "file::research/robinhood/2026-10-27-robinhood-round58-evidence-first-inventory/00-tldr.md",
+          "entity_type": "CodeFile",
+          "title": "research/robinhood/2026-10-27-robinhood-round58-evidence-first-inventory/00-tldr.md",
+          "uri": "file://research/robinhood/2026-10-27-robinhood-round58-evidence-first-inventory/00-tldr.md",
+          "gist": "# Robinhood R58 — fresh inventory and native admission audit",
+          "score": 16.56791847440797,
+          "token_cost": 15
+        },
+        {
+          "entity_id": "file::research/base/2026-10-28-base-round70-evidence-first-inventory/evidence/memory-retrieval-proof.json",
+          "entity_type": "CodeFile",
+          "title": "research/base/2026-10-28-base-round70-evidence-first-inventory/evidence/memory-retrieval-proof.json",
+          "uri": "file://research/base/2026-10-28-base-round70-evidence-first-inventory/evidence/memory-retrieval-proof.json",
+          "gist": "{",
+          "score": 16.390843960723544,
+          "token_cost": 1
+        },
+        {
+          "entity_id": "file::research/arbitrum/README.md",
+          "entity_type": "CodeFile",
+          "title": "research/arbitrum/README.md",
+          "uri": "file://research/arbitrum/README.md",
+          "gist": "# Topic -- Arbitrum",
+          "score": 16.16721710724609,
+          "token_cost": 5
+        }
+      ]
+    },
+    "origin": "file::research/arbitrum/2026-10-27-arbitrum-round22-evidence-first-inventory/README.md",
+    "graph": {
+      "exit": 0,
+      "stdout": "{\"origin_node_id\":\"file::research/arbitrum/2026-10-27-arbitrum-round22-evidence-first-inventory/README.md\",\"traversed_edges\":[]}\n",
+      "stderr": ""
+    },
+    "hydrate": {
+      "exit": 1,
+      "stdout": "",
+      "stderr": "nim: node_id could not be resolved to a real file + line range: file::research/arbitrum/2026-10-27-arbitrum-round22-evidence-first-inventory/README.md\n"
+    },
+    "fallback": {
+      "path": "research/arbitrum/2026-10-27-arbitrum-round22-evidence-first-inventory/README.md",
+      "sha256": "adf275174429c63a2c427aa54281f2b606730450a77647a8d2683ebfe0aaf9a2",
+      "first_lines": [
+        "# Arbitrum R22 evidence-first inventory — 2026-10-27",
+        "",
+        "Takeaways: fresh evidence replaces prior artifacts; the reviewed resting spot gap fails the fee-only screen; actionable sizing remains input-blocked.",
+        "",
+        "| File | Purpose |",
+        "|---|---|",
+        "| [00-tldr.md](./00-tldr.md) | Outcome and measured scope |",
+        "| [01-changed-state-handoff.md](./01-changed-state-handoff.md) | Changed state and unresolved gates |",
+        "| [evidence/](./evidence/) | Original MCP responses, recall, typed records, verification and memory receipts |",
+        "",
+        "Cross-references: [Arbitrum topic](../README.md), [previous round](../2026-10-27-arbitrum-round21-evidence-first-inventory/README.md), [daily lessons](../../cross-product/2026-10-27-flashloan-l2-trigger-band-and-recall-enforcement/README.md).",
+        "",
+        "Locked sentence: Fresh inventory and snapshot math support bounded research, while missing approved economic inputs block actionable sizing.",
+        ""
+      ]
+    }
+  },
+  "sequencing": "Durable query and per-ID hydration plus identifier-aware BM25 completed before fresh capabilities and inventory acquisition."
+}

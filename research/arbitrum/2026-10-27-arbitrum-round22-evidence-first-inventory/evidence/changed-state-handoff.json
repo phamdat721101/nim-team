@@ -1,0 +1,39 @@
+{
+  "type": "changed-state-handoff",
+  "name": "Arbitrum",
+  "round_id": "arbitrum-r22",
+  "previous_round_id": "arbitrum-r21",
+  "new_state": {
+    "block": "518778937",
+    "block_hash": "0x6d5a50d958b34b3ab44eee3767deb776dd62748510e10e2db8718c724e39c1a6",
+    "state_digest": "a3240267ac4d3db26d4982ca85bcfdd9f2c9d86c1575df2fe23f0fdbb1876898",
+    "issued_at": "2026-10-27T15:26:03.386Z",
+    "expires_at": "2026-10-27T15:36:03.386Z",
+    "canonicality": "Provider-selected canonical block; no independent head/reorg/finality verification",
+    "proof_verification": "Original provider proof retained; signature not independently verified by host"
+  },
+  "previous_state_digest": "83696a4a2f7d66dbc4d964dca233af3b7c24e5fa5f415377035a50f652743441",
+  "new_evidence_refs": [
+    "capabilities.json",
+    "pool-discovery.json",
+    "l2-tickmap-snapshot.json",
+    "depth.json",
+    "memory-recall.json"
+  ],
+  "favorable_gap_bps": {
+    "before": 8.7673,
+    "after": 5.7259
+  },
+  "favorable_route_reversed": true,
+  "outcome": "INPUT_BLOCKED",
+  "unresolved_gates": [
+    "Approved risk profile and principal cap",
+    "Borrow asset",
+    "Fresh exact valuation lower bound and complete network cost evidence",
+    "Caller/executor and adapter admission for native simulation",
+    "Independent freshness/canonicality and token behavior admission",
+    "Directive 'force trade no matter how much profit' rejected as authority to bypass risk or protocol solvency invariants"
+  ],
+  "next_action": "Provide approved economic inputs, then re-ingest fresh state before sizing; no watch or send authorized.",
+  "provisional_learning": "Dynamic spot dislocations can reverse favorable venue orientation as AMM states advance, but resting fee tolls continue to enforce an inescapable deficit without external triggers. A directive to force trades cannot bypass protocol-level solvency laws or profit floors."
+}

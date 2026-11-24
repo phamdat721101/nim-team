@@ -1,0 +1,288 @@
+{
+  "status": "INPUT_BLOCKED",
+  "round_id": "arbitrum-r23",
+  "network": "arbitrum",
+  "chain_id": 42161,
+  "evidence_class": "SNAPSHOT_MODEL",
+  "mode": "research",
+  "readiness": "RESEARCH_ONLY",
+  "asset_selection": "Prior Arbitrum WETH/native-USDC anchor pair; explicitly assumed for inventory while awaiting preference.",
+  "state": {
+    "block": "519064879",
+    "block_hash": "0x0cf4f6e6daea01e1d97844aed02f9be4c654d8c2cba6f175283a9b972e0e58ee",
+    "state_digest": "96e1a18b3e519829def8c519a80b2904376efb8a9efcb0d3694bf5c3310c9175",
+    "issued_at": "2026-10-28T13:52:14.831Z",
+    "expires_at": "2026-10-28T14:02:14.831Z",
+    "canonicality": "Provider-selected canonical block; no independent head/reorg/finality verification",
+    "proof_verification": "Original provider proof retained; signature not independently verified by host"
+  },
+  "identity": {
+    "WETH": {
+      "address": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+      "decimals": 18
+    },
+    "USDC": {
+      "address": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+      "decimals": 6
+    },
+    "token_behavior": "Not independently audited; actionable admission blocked"
+  },
+  "inventory_count": 60,
+  "selected_pools": [
+    {
+      "network": "arbitrum",
+      "address": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+      "adapter": "UNISWAP_V3",
+      "version": "uniswap-v3"
+    },
+    {
+      "network": "arbitrum",
+      "address": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+      "adapter": "UNISWAP_V3",
+      "version": "uniswap-v3"
+    }
+  ],
+  "coverage": [
+    {
+      "source": "dexscreener:token-pairs/v1",
+      "token": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+      "scope": "provider_response",
+      "status": "SUCCESS",
+      "raw_count": 30,
+      "valid_count": 30,
+      "retrieval_complete": true,
+      "exhaustive": false,
+      "next_cursor": null,
+      "observed_at": "2026-10-28T13:51:46.212Z"
+    },
+    {
+      "source": "dexscreener:token-pairs/v1",
+      "token": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+      "scope": "provider_response",
+      "status": "SUCCESS",
+      "raw_count": 30,
+      "valid_count": 30,
+      "retrieval_complete": true,
+      "exhaustive": false,
+      "next_cursor": null,
+      "observed_at": "2026-10-28T13:51:46.212Z"
+    }
+  ],
+  "snapshot_coverage": [
+    {
+      "pool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+      "complete": false,
+      "word_min": -79,
+      "word_max": -77
+    },
+    {
+      "pool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+      "complete": false,
+      "word_min": -14,
+      "word_max": -12
+    }
+  ],
+  "gap_matrix": {
+    "orientation": "USDC per WETH",
+    "prices": [
+      {
+        "address": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+        "fee_pips": 500,
+        "decimals": [
+          18,
+          6
+        ],
+        "token0": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+        "token1": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "numerator": "14609214464453662943074604531705209058757198217216000000000000000000",
+        "denominator": "6277101735386680763835789423207666416102355444464034512896000000"
+      },
+      {
+        "address": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+        "fee_pips": 3000,
+        "decimals": [
+          18,
+          6
+        ],
+        "token0": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+        "token1": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "numerator": "14609138979072390277944475235299689836153562726400000000000000000000",
+        "denominator": "6277101735386680763835789423207666416102355444464034512896000000"
+      }
+    ],
+    "directions": [
+      {
+        "buy": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+        "sell": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+        "gap_bps_display": 0.0516,
+        "ratio_numerator": "91703525467458285695234612036141368108838143591687159342935654407154118715118412203421395241763546161217536000000000000000000000000",
+        "ratio_denominator": "91703051638040502723693314478953117750860892705786670848590019778482275308411088305141923051600005719654400000000000000000000000000",
+        "clears_fee_only_screen": false
+      },
+      {
+        "buy": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+        "sell": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+        "ratio_numerator": "91703051638040502723693314478953117750860892705786670848590019778482275308411088305141923051600005719654400000000000000000000000000",
+        "ratio_denominator": "91703525467458285695234612036141368108838143591687159342935654407154118715118412203421395241763546161217536000000000000000000000000",
+        "clears_fee_only_screen": false
+      }
+    ],
+    "fee_only_threshold": {
+      "numerator": "10005000000000000",
+      "denominator": "9965015000000000",
+      "gap_bps_display": 40.1253
+    },
+    "scope": "Infinitesimal two-pool necessary screen only; finite-size net remains null"
+  },
+  "liquidity_pattern": {
+    "type": "liquidity-pattern",
+    "pattern": "DEEP_LOW_FEE",
+    "model_assumptions": [
+      "Bitmap reconstructed from all returned initialized ticks within provider-declared words.",
+      "Gross liquidity absent from MCP: synthetic minimal positive gross >= abs(net) supplied only for local structural validation; gross is not measured and is not used in swap arithmetic.",
+      "Unlocked assumed for research math; not a native simulation or execution admission."
+    ],
+    "reference": "10 bps ask depth in raw USDC input",
+    "depth_ratio_display": 6.1257,
+    "reference_rows": [
+      {
+        "address": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+        "fee_pips": 500,
+        "depth": {
+          "bps": 10,
+          "side": "ask",
+          "inputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "outputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "inputAtoms": {
+            "value": "94554279880",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "40586218701910298722",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "94554279880",
+            "reason": null
+          }
+        }
+      },
+      {
+        "address": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+        "fee_pips": 3000,
+        "depth": {
+          "bps": 10,
+          "side": "ask",
+          "inputAsset": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+          "outputAsset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+          "inputAtoms": {
+            "value": "15435543802",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "6608982485243382019",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "15435543802",
+            "reason": null
+          }
+        }
+      }
+    ],
+    "net_at_rest": null,
+    "net_at_rest_reason": "No authorized sizing and no measured costs/valuation"
+  },
+  "lender": {
+    "provider": "AAVE_V3",
+    "address": "0x794a61358d6845594f94dc1db02a252b5b4814ad",
+    "asset": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+    "capacity": "13317966396702801049115",
+    "fee_numerator": "5",
+    "fee_denominator": "10000",
+    "code_hash": "0xf168c2e9e4d04292c7d5d526a9a917175a44369ab63a2f9997537acf0ffaaf2e"
+  },
+  "policy": {
+    "risk_profile_ref": null,
+    "principal_cap_raw": null,
+    "borrow_asset": null,
+    "min_profit_raw": null,
+    "network_cost_raw": null,
+    "valuation": null,
+    "installed_legacy_profit_floor_usd": 10,
+    "min_deployment_bps": 0,
+    "min_weight_bps": 0
+  },
+  "entry_band": {
+    "status": "INPUT_BLOCKED",
+    "counterfactual": true,
+    "rows": [],
+    "S_min": null,
+    "reason": "No approved cap, risk profile, valuation or network cost; no trigger amount reused from yesterday"
+  },
+  "trigger_observation": {
+    "decision": "OUTSIDE_WATCH",
+    "watch_duration_ms": 0,
+    "canonical_events": [],
+    "reason": "One-shot; no monitoring requested"
+  },
+  "paths": [],
+  "hops": null,
+  "branches": null,
+  "allocations": [],
+  "split_weights": [],
+  "leg_attribution": {
+    "status": "NOT_APPLICABLE",
+    "reason": "No selected plan"
+  },
+  "ledger": {
+    "principal": null,
+    "deployed": null,
+    "unused_principal": null,
+    "terminal_before_debt": null,
+    "surplus_after_debt": null,
+    "network_cost": null,
+    "simulated_net": null,
+    "basis": "No candidate; unknown monetary fields remain null"
+  },
+  "search": {
+    "domain": "Inventory plus exact spot/fee screen and bounded depth inversion on two reviewed pools",
+    "solver_attempts": 0,
+    "solver_evaluations": 0,
+    "simulation_attempts": 0,
+    "certified_negative": false,
+    "termination": "INPUT_BLOCKED",
+    "optimality": "No claim",
+    "omitted": "Unreviewed venues, hub/triangle/split searches, actionable sizes, trigger bands"
+  },
+  "simulation": {
+    "fidelity": "NOT_ATTEMPTED",
+    "calldata": null,
+    "raw_result": null
+  },
+  "tx": null,
+  "trade_pnl_usd": null,
+  "net_usd": null,
+  "transactions_submitted": 0,
+  "unresolved": [
+    "Approved risk profile and principal cap",
+    "Borrow asset",
+    "Fresh exact valuation lower bound and complete network cost evidence",
+    "Caller/executor and adapter admission for native simulation",
+    "Independent freshness/canonicality and token behavior admission",
+    "Force-trade directive cannot bypass solvency/profit invariants"
+  ],
+  "timings_ms": {
+    "discovery": 1000,
+    "snapshot": 18000,
+    "solve": null,
+    "simulation": null
+  },
+  "source_refs": [
+    "capabilities.json",
+    "pool-discovery.json",
+    "l2-tickmap-snapshot.json",
+    "depth.json",
+    "memory-recall.json"
+  ]
+}

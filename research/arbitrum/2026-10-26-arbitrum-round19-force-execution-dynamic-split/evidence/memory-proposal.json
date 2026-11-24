@@ -1,0 +1,423 @@
+{
+  "proposalId": "bae9e4d0b0e950bc7dd06956931519c92a0eaf5497303ec6824d1debcae42e34",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "arbitrum-r19-lessons-20261026",
+    "expectedSequence": 317,
+    "sourceVersions": [
+      "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-840e2df95444f63bf8200502f15da125",
+        "expectedUnits": 47,
+        "coveredUnits": 47,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r19-arbitrum-r19-trigger-dislocation-deficit-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T13:49:10.287Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r19-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "On Arbitrum One WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 4.72 bps (4-tick) spot gap, creating a -31 tick (-30.28 bps) deficit against the required 35-tick break-even threshold. Setting minProfit = 0 cannot generate on-chain execution because resting swap fee tolls (35 bps) exceed the spot gap, causing a deterministic atomic deficit.",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R19_TRIGGER_DISLOCATION_DEFICIT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "MorphoBlue",
+              "ARBITRUM_R19_TRIGGER_DISLOCATION_DEFICIT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-0a0aafb60a0196d6b333808ec9b2291c",
+              "versionHash": "82aa156ade89f94f4b454806f74af5b379cf7efd07a517ed7fbcbf934b0b5b3c"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-0a0aafb60a0196d6b333808ec9b2291c",
+                "versionHash": "82aa156ade89f94f4b454806f74af5b379cf7efd07a517ed7fbcbf934b0b5b3c"
+              },
+              "receiptHash": "86a849d01a510b03ec843f2a59d45deb762bda066ca37af12d2ff97d37c6b79f"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r19-arbitrum-r19-trigger-dislocation-deficit-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T13:49:10.287Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r19-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-840e2df95444f63bf8200502f15da125",
+          "to": "arbitrum-r19-arbitrum-r19-trigger-dislocation-deficit-20261026",
+          "relation": "supports",
+          "fromVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+          "toVersionHash": "0720f13da98b04bf05ea3fdf4f6e435f3d8b25339ce2862cb1e9ea3063a5edf3"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r19-arbitrum-r19-dual-lender-solvency-invariance-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T13:49:10.287Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r19-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Protocol solvency laws fail across both 0-fee (Morpho Blue) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Morpho Blue suffers a -1.9239 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.9464 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R19_DUAL_LENDER_SOLVENCY_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "MorphoBlue",
+              "ARBITRUM_R19_DUAL_LENDER_SOLVENCY_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-0a0aafb60a0196d6b333808ec9b2291c",
+              "versionHash": "82aa156ade89f94f4b454806f74af5b379cf7efd07a517ed7fbcbf934b0b5b3c"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-0a0aafb60a0196d6b333808ec9b2291c",
+                "versionHash": "82aa156ade89f94f4b454806f74af5b379cf7efd07a517ed7fbcbf934b0b5b3c"
+              },
+              "receiptHash": "86a849d01a510b03ec843f2a59d45deb762bda066ca37af12d2ff97d37c6b79f"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r19-arbitrum-r19-dual-lender-solvency-invariance-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T13:49:10.287Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r19-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-840e2df95444f63bf8200502f15da125",
+          "to": "arbitrum-r19-arbitrum-r19-dual-lender-solvency-invariance-20261026",
+          "relation": "supports",
+          "fromVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+          "toVersionHash": "51a9c63f41f1093b4d220e571c9298352e2e84ef30f4c3faf5f3d233169b17c4"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r19-arbitrum-r19-mandate-absorption-mismatch-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T13:49:10.287Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r19-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($5,000 to $28,400 USD) observed on dislocated pools; forcing a $103.9k borrow across resting liquidity pushes execution into uninitialized tick levels, accelerating quadratic slippage and ensuring callback repayment failure.",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R19_MANDATE_ABSORPTION_MISMATCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "MorphoBlue",
+              "ARBITRUM_R19_MANDATE_ABSORPTION_MISMATCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-0a0aafb60a0196d6b333808ec9b2291c",
+              "versionHash": "82aa156ade89f94f4b454806f74af5b379cf7efd07a517ed7fbcbf934b0b5b3c"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-0a0aafb60a0196d6b333808ec9b2291c",
+                "versionHash": "82aa156ade89f94f4b454806f74af5b379cf7efd07a517ed7fbcbf934b0b5b3c"
+              },
+              "receiptHash": "86a849d01a510b03ec843f2a59d45deb762bda066ca37af12d2ff97d37c6b79f"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r19-arbitrum-r19-mandate-absorption-mismatch-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T13:49:10.287Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r19-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-840e2df95444f63bf8200502f15da125",
+          "to": "arbitrum-r19-arbitrum-r19-mandate-absorption-mismatch-20261026",
+          "relation": "supports",
+          "fromVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+          "toVersionHash": "70bf0f0601cd0191e5ceefa64df623a19dc9d7a625deca0d238750ac85626a8b"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r19-arbitrum-r19-preflight-shield-preserves-operator-gas-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T13:49:10.287Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r19-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (DPX, PLS, SPA, VRTX, GNS) incur fee and slippage deficits and preventing operator gas burn (preserving 100% of operator wallet capital, 0.001955 ETH).",
+          "claimType": "observation",
+          "failureClass": "ARBITRUM_R19_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Arbitrum",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "MorphoBlue",
+              "ARBITRUM_R19_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-0a0aafb60a0196d6b333808ec9b2291c",
+              "versionHash": "82aa156ade89f94f4b454806f74af5b379cf7efd07a517ed7fbcbf934b0b5b3c"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-0a0aafb60a0196d6b333808ec9b2291c",
+                "versionHash": "82aa156ade89f94f4b454806f74af5b379cf7efd07a517ed7fbcbf934b0b5b3c"
+              },
+              "receiptHash": "86a849d01a510b03ec843f2a59d45deb762bda066ca37af12d2ff97d37c6b79f"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "arbitrum-r19-arbitrum-r19-preflight-shield-preserves-operator-gas-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T13:49:10.287Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "arbitrum-r19-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-840e2df95444f63bf8200502f15da125",
+          "to": "arbitrum-r19-arbitrum-r19-preflight-shield-preserves-operator-gas-20261026",
+          "relation": "supports",
+          "fromVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+          "toVersionHash": "1c40904ddf3f65af82d3d972281b183c15f5003329c68b68305ac62532cc1352"
+        }
+      }
+    ]
+  }
+}

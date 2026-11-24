@@ -1,0 +1,64 @@
+{
+  "borrow_tiers": [
+    {
+      "tier": 1,
+      "asset": "WETH",
+      "amount": 45,
+      "notional_usd": 103920.36,
+      "active_pct": 96,
+      "tranche1_pct": 52,
+      "tranche2_pct": 44
+    },
+    {
+      "tier": 2,
+      "asset": "WETH",
+      "amount": 55,
+      "notional_usd": 127013.77,
+      "active_pct": 96,
+      "tranche1_pct": 52,
+      "tranche2_pct": 44
+    },
+    {
+      "tier": 3,
+      "asset": "WETH",
+      "amount": 75,
+      "notional_usd": 173200.6,
+      "active_pct": 96,
+      "tranche1_pct": 52,
+      "tranche2_pct": 44
+    },
+    {
+      "tier": 4,
+      "asset": "USDC",
+      "amount": 110000,
+      "notional_usd": 110000,
+      "active_pct": 96,
+      "tranche1_pct": 52,
+      "tranche2_pct": 44
+    },
+    {
+      "tier": 5,
+      "asset": "USDC",
+      "amount": 140000,
+      "notional_usd": 140000,
+      "active_pct": 96,
+      "tranche1_pct": 52,
+      "tranche2_pct": 44
+    },
+    {
+      "tier": 6,
+      "asset": "USDC",
+      "amount": 175000,
+      "notional_usd": 175000,
+      "active_pct": 96,
+      "tranche1_pct": 52,
+      "tranche2_pct": 44
+    }
+  ],
+  "compliance": {
+    "all_tiers_above_100k_usd": true,
+    "allocation_above_95_pct": true,
+    "tranches_above_18_pct": true,
+    "swaps_above_100_usd": true
+  }
+}
