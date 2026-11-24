@@ -1,0 +1,293 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "project_name": "sentinel_rollover_ui",
+  "version": "1.0.0",
+  "stack": {
+    "framework": "Next.js 15 (App Router)",
+    "styling": "Tailwind CSS v4",
+    "web3": "Wagmi v2 + Viem + TanStack Query",
+    "icons": "Lucide React",
+    "font_system": {
+      "display_serif": "Newsreader / Playfair Display (Editorial headers)",
+      "ui_sans": "Geist Sans / Inter (Labels, navigation)",
+      "telemetry_mono": "Geist Mono / JetBrains Mono (Financial figures, tabular-nums)"
+    }
+  },
+  "design_tokens": {
+    "theme": "cyber_terminal_brutalism",
+    "colors": {
+      "bg_base": "#0C0C0C",
+      "surface_card": "#141414",
+      "surface_elevated": "#1A1A1A",
+      "surface_input": "#111111",
+      "border_hairline": "#232323",
+      "border_hover": "#2F2F2F",
+      "text_primary": "#FFFFFF",
+      "text_secondary": "#D4D4D4",
+      "text_muted": "#737373",
+      "accent_bull_green": "#1BDE3F",
+      "accent_bull_subtle": "#015815",
+      "accent_alert_crimson": "#FF3B30",
+      "accent_alert_subtle": "#4A0D0A",
+      "accent_warning_amber": "#FF9500"
+    },
+    "borders": {
+      "default": "1px solid #232323",
+      "radius_card": "8px",
+      "radius_pill": "9999px"
+    },
+    "effects": {
+      "box_shadow": "none",
+      "backdrop_blur": "none",
+      "telemetry_class": "font-mono tabular-nums tracking-tight"
+    }
+  },
+  "user_flow_views": [
+    {
+      "view_id": "VIEW_1_SCANNER_RADAR",
+      "route": "/dashboard",
+      "title": "Collateral Sentinel & Position Radar",
+      "layout": "bento_grid",
+      "components": [
+        {
+          "component_id": "GLOBAL_STATUS_HEADER",
+          "type": "terminal_navbar",
+          "props": {
+            "breadcrumbs": ["ARBITRUM_ONE", "DOLOMITE_MARGIN", "PENDLE_MARKETS"],
+            "rpc_latency_indicator": true,
+            "wallet_connect_button": {
+              "variant": "outline_pill",
+              "states": ["DISCONNECTED", "CONNECTING", "CONNECTED"]
+            }
+          }
+        },
+        {
+          "component_id": "PORTFOLIO_SUMMARY_STRIP",
+          "type": "bento_strip",
+          "metrics": [
+            {
+              "label": "TOTAL PLEDGED PT VALUE",
+              "data_key": "total_collateral_usd",
+              "format": "currency",
+              "style": "telemetry_mono"
+            },
+            {
+              "label": "AGGREGATE DEBT",
+              "data_key": "total_debt_usd",
+              "format": "currency",
+              "style": "telemetry_mono"
+            },
+            {
+              "label": "NET CARRY SPREAD",
+              "data_key": "net_carry_apy",
+              "format": "percentage",
+              "badge": {
+                "positive_color": "#1BDE3F",
+                "negative_color": "#FF3B30"
+              }
+            },
+            {
+              "label": "SOLVENCY STATUS",
+              "data_key": "worst_case_health_factor",
+              "format": "decimal_2",
+              "threshold_color_rules": [
+                { "condition": ">= 1.25", "color": "#1BDE3F", "text": "SAFE" },
+                { "condition": "between 1.10 and 1.24", "color": "#FF9500", "text": "DEFENSE_TRIGGERED" },
+                { "condition": "< 1.10", "color": "#FF3B30", "text": "IMMINENT_LIQUIDATION" }
+              ]
+            }
+          ]
+        },
+        {
+          "component_id": "ACTIVE_POSITIONS_GRID",
+          "type": "data_table_cards",
+          "datasource": "morpho_blue_graphql_plus_multicall",
+          "columns": [
+            "Asset Pair (e.g., PT-eETH / USDC)",
+            "Maturity & Pull-to-Par Progress",
+            "Collateral vs Debt Units",
+            "Liquidation Runway %",
+            "Opportunity Spread",
+            "Quick Action"
+          ],
+          "card_template": {
+            "header": {
+              "title": "{collateral_symbol}",
+              "badge": "[EPOCH_{epoch_date}]",
+              "status_dot": "{is_urgent ? '#FF3B30' : '#1BDE3F'}"
+            },
+            "capacity_bar": {
+              "label": "Pull-to-Par Elapsed",
+              "current": "{elapsed_seconds}",
+              "max": "{total_duration_seconds}",
+              "color": "#1BDE3F"
+            },
+            "cta_button": {
+              "label": "Run Stress Backtest",
+              "action": "NAVIGATE_TO_SIMULATION",
+              "style": "bg-[#1BDE3F] text-black hover:bg-[#16BD35] font-semibold"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "view_id": "VIEW_2_BACKTEST_SIMULATOR",
+      "route": "/simulate/[positionId]",
+      "title": "Pre-Flight Simulation & Stress Test",
+      "layout": "split_pane",
+      "components": [
+        {
+          "pane": "LEFT_CONTROL_PANEL",
+          "component_id": "SCENARIO_GENERATOR",
+          "controls": [
+            {
+              "id": "target_pool_selector",
+              "type": "dropdown_pill",
+              "label": "Select Target Epoch Market",
+              "endpoint": "/api/markets/pendle-arbitrum"
+            },
+            {
+              "id": "oracle_shock_slider",
+              "type": "slider",
+              "label": "Simulated Collateral Price Shock",
+              "bounds": { "min": -35, "max": 0, "step": 1, "default": 0 },
+              "unit": "%"
+            },
+            {
+              "id": "target_utilization_slider",
+              "type": "slider",
+              "label": "Target Pool Utilization Squeeze",
+              "bounds": { "min": 50, "max": 99, "step": 1, "default": 80 },
+              "unit": "%"
+            },
+            {
+              "id": "time_warp_control",
+              "type": "segmented_tabs",
+              "label": "Time-Warp Boundary",
+              "options": ["CURRENT_BLOCK", "T-48H", "T-24H", "TERMINAL_T"]
+            }
+          ],
+          "action_trigger": {
+            "label": "Execute Fork Simulation",
+            "endpoint": "/api/simulate/anvil-run",
+            "loading_indicator": "Spinning up ephemeral Anvil block fork..."
+          }
+        },
+        {
+          "pane": "RIGHT_RESULTS_VIEWPORT",
+          "component_id": "SIMULATION_TRACE_CARDS",
+          "cards": [
+            {
+              "title": "Solvency Invariant Verification",
+              "metric_comparison": {
+                "before_hf": "{current_hf}",
+                "simulated_post_hf": "{post_sim_hf}",
+                "min_observed_hf": "{stress_min_hf}",
+                "status": "{stress_min_hf >= 1.20 ? 'PASSED' : 'FAILED_MARGIN'}"
+              }
+            },
+            {
+              "title": "Fee & Slippage Waterfall",
+              "breakdown": [
+                { "name": "Balancer Flash Loan (0%)", "cost_usd": 0.00 },
+                { "name": "Pendle PT Secondary AMM Slippage", "cost_usd": "{calc_slippage}" },
+                { "name": "Arbitrum Execution L2 Gas", "cost_usd": "{calc_gas}" },
+                { "name": "Net Annual Interest Saved", "benefit_usd": "{annual_savings}" }
+              ],
+              "net_delta_banner": "Net Economic Gain: +${net_gain}/yr (Payback: {payback_days} days)"
+            },
+            {
+              "title": "Execution Path Trace",
+              "type": "atomic_sequence_visualizer",
+              "steps": [
+                "1. Flash-Borrow {debt_amount} USDC [Balancer Vault]",
+                "2. Repay Old Loan [Dolomite Market #{id}]",
+                "3. Release & Redeem {pt_amount} [Pendle Router]",
+                "4. Mint New Epoch PT [Pendle Market #{target_id}]",
+                "5. Pledge New PT & Borrow {debt_amount} USDC [Target Market]",
+                "6. Repay Balancer Flash Loan [Single Block Settlement]"
+              ]
+            }
+          ],
+          "approval_banner": {
+            "condition": "simulation_status === 'SUCCESS' && stress_min_hf >= 1.20",
+            "cta_label": "Proceed to 1-Click Rollover",
+            "action": "OPEN_EXECUTION_DRAWER"
+          }
+        }
+      ]
+    },
+    {
+      "view_id": "VIEW_3_ONE_CLICK_DRAWER",
+      "route": "slide_over_modal",
+      "title": "Atomic Intent Execution",
+      "layout": "drawer_right_480px",
+      "components": [
+        {
+          "component_id": "INTENT_RECEIPT_PANEL",
+          "type": "terminal_manifest",
+          "fields": [
+            { "label": "FROM_POOL", "value": "PT-eETH-26DEC2026 (Dolomite)" },
+            { "label": "TO_POOL", "value": "PT-eETH-26MAR2027 (Morpho Blue)" },
+            { "label": "FLASH_PRINCIPAL", "value": "50,000.00 USDC" },
+            { "label": "MAX_SLIPPAGE_TOLERANCE", "value": "0.30% (Hard Rule)" },
+            { "label": "TARGET_LLTV", "value": "86.00%" },
+            { "label": "OUT_OF_POCKET_COST", "value": "$0.00 (Gasless Paymaster Enabled)" }
+          ]
+        },
+        {
+          "component_id": "SAFETY_INVARIANTS_CHECKLIST",
+          "type": "checklist_verified",
+          "items": [
+            { "text": "Tenderly/Anvil Dry-Run Passed with 0 Reverts", "verified": true },
+            { "text": "Target Headroom >= Requested Debt", "verified": true },
+            { "text": "Oracle Basis Divergence < 12 bps", "verified": true },
+            { "text": "Flash loan bridge settles in block", "verified": true }
+          ]
+        },
+        {
+          "component_id": "EXECUTION_INTERACTION_GATE",
+          "type": "dual_trigger",
+          "elements": [
+            {
+              "type": "swipe_to_execute_slider",
+              "label": "Swipe Right to Execute Roll-Over",
+              "auth_method": "Passkey / WebAuthn / EIP-1193",
+              "on_complete": "BROADCAST_ATOMIC_BUNDLE"
+            },
+            {
+              "type": "webmcp_action_bridge",
+              "description": "Registers window.modelContext tool for browser agent execution",
+              "tool_schema": {
+                "name": "execute_defi_rollover",
+                "params": {
+                  "position_id": "string",
+                  "max_slippage_bps": "number",
+                  "min_post_health_factor": "number"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "component_id": "LIVE_CONFIRMATION_TELEMETRY",
+          "type": "terminal_output",
+          "states": {
+            "IDLE": "Awaiting authorization...",
+            "SUBMITTING": "Broadcasting atomic bundle to block builder via private RPC...",
+            "MINED": "Confirmed in block #{block_number}. Tx Hash: {tx_hash}",
+            "REVERTED": "Transaction reverted by pre-flight invariant check. Zero assets lost."
+          }
+        }
+      ]
+    }
+  ],
+  "implementation_guidelines_for_agent": [
+    "1. Strict Typography: Apply `font-variant-numeric: tabular-nums` to every price, APY, TVL, and countdown element.",
+    "2. Border-Driven Layout: Use 1px solid borders (#232323) for container separation. Avoid soft box-shadows and blurred colored glows.",
+    "3. Accent Color Discipline: Reserve #1BDE3F strictly for actionable CTAs, positive delta values, and verified statuses. Never use it as a general background.",
+    "4. State Integrity: Keep simulation state distinct from live wallet state. Re-run local simulation whenever input parameters shift.",
+    "5. Pre-Execution Invariant: Disable the 1-Click execution button if the simulated post-rollover Health Factor drops below 1.20 or if pool utilization exceeds 95%."
+  ]
+}

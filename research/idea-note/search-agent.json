@@ -1,0 +1,336 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "prd_metadata": {
+        "title": "Agentic Search Skill & Spec Compilation Pipeline (AS-SCP)",
+        "version": "1.0.0",
+        "status": "READY_FOR_ENGINEERING",
+        "target_release": "2026.Q4",
+        "architectural_foundation": [
+            "Hornet Dev / Waterloo Dynamic Workspace Expansion (VFS SERP)",
+            "Mixbread 4-Tier Knowledge Harness & Late-Interaction Retrieval",
+            "Exa Token-Efficient Extraction Sub-200ms",
+            "Glean / Monday.com Multi-Entity Enterprise Context Graph",
+            "Intent Layers / Karpathy Markdown Repositories"
+        ]
+    },
+    "executive_summary": {
+        "vision": "Provide an autonomous agent with a multi-tiered, token-efficient search engine skill that progressively maps, filters, and hydrates context to compile unambiguous, ground-truth software specifications.",
+        "core_value_prop": "Reduces context-window token burn by 70% while closing the 'Oracle Gap'—ensuring specification pipelines consume verified dependencies, APIs, and business rules without hallucinated keywords or truncated files.",
+        "target_users": [
+            "Autonomous coding agents (Claude Code, Cursor, OpenHands)",
+            "Specification generation pipelines",
+            "Product-engineering AI swarms"
+        ]
+    },
+    "problem_analysis": {
+        "limitations_of_legacy_search": {
+            "grep_regex": {
+                "failure_mode": "Blind to synonyms, AST scope, barrel re-exports, and multi-line declarations; dumps unbounded line streams into context[cite: 70, 73].",
+                "impact": "Triggers context rot, rate limits, and hallucinated variable omissions[cite: 73]."
+            },
+            "naive_vector_rag": {
+                "failure_mode": "Compresses multi-concept documents into lossy single vectors; fails on precise identifiers, SKUs, and exact symbol lookup[cite: 2, 70].",
+                "impact": "Retrieves semantic distractors rather than authoritative files[cite: 73]."
+            },
+            "mcp_schema_bloat": {
+                "failure_mode": "Injects dozens of multi-kilobyte JSON tool definitions into every prompt turn[cite: 16, 74].",
+                "impact": "Exhausts 20-30% of working context before execution begins[cite: 16]."
+            }
+        }
+    },
+    "pipeline_architecture": {
+        "stage_1_indexing_and_graph_construction": {
+            "name": "Hybrid Ingestion & Relational Graph",
+            "components": [
+                {
+                    "engine": "Optimized BM25 (Hornet Pattern)",
+                    "configuration": "k1=1.2, b=0.75, tokenized symbol & path indexing",
+                    "purpose": "Deterministic literal retrieval for classes, error codes, and config keys[cite: 2]."
+                },
+                {
+                    "engine": "Late-Interaction ColBERTv2 / Dense Neural (Mixbread Pattern)",
+                    "configuration": "Token-to-token similarity matrix computation",
+                    "purpose": "Intent-based semantic retrieval over ambiguous documentation and user stories[cite: 70]."
+                },
+                {
+                    "engine": "Workspace Entity Graph (Glean/Monday Pattern)",
+                    "nodes": [
+                        "CodeFile",
+                        "Symbol",
+                        "PR",
+                        "JiraIssue",
+                        "SlackDiscussion",
+                        "Author"
+                    ],
+                    "edges": [
+                        "IMPLEMENTS",
+                        "CALLS",
+                        "DISCUSSED_IN",
+                        "DEPRECATED_BY",
+                        "OWNED_BY"
+                    ],
+                    "purpose": "Ground queries in organizational reality and author recency[cite: 74, 129]."
+                }
+            ]
+        },
+        "stage_2_progressive_retrieval_tiers": {
+            "tier_1_overview_scan": {
+                "primitive": "overview_search(query, domain_scope, max_results=30)",
+                "payload_per_result": "<= 40 tokens (Title, Entity ID, 1-line gist, URI)",
+                "context_impact": "< 1,200 tokens total[cite: 70]."
+            },
+            "tier_2_facet_and_graph_filtering": {
+                "primitive": "filter_candidates(entity_ids, metadata_facets, graph_depth=1)",
+                "parameters": [
+                    "recency_cutoff",
+                    "file_types",
+                    "connected_pr_status",
+                    "service_boundary"
+                ],
+                "context_impact": "In-memory pruning; zero additional context tokens[cite: 70]."
+            },
+            "tier_3_targeted_hydration": {
+                "primitive": "hydrate_nodes(selected_ids, mode='structured_snippet')",
+                "payload_per_result": "<= 150 tokens (AST interface, function signature, relevant block)[cite: 1, 70].",
+                "context_impact": "< 1,500 tokens total."
+            },
+            "tier_4_exact_coordinate_verification": {
+                "primitive": "verify_coordinate(file_path, line_offset, window=20)",
+                "purpose": "Final read-pass to confirm exact local variables prior to spec synthesis[cite: 70]."
+            }
+        },
+        "stage_3_dynamic_workspace_mounting": {
+            "mechanism": "Virtual File System (VFS) SERP[cite: 2]",
+            "behavior": "Rather than dumping search payloads into prompt chat, the retrieval engine mounts results as virtual files under `.agent/search_serp/{query_hash}/`[cite: 2]. The agent navigates results using lightweight filesystem tools (`ls`, `head -n 20`, `jq`)[cite: 2, 7]."
+        },
+        "stage_4_spec_compiler": {
+            "input_stream": [
+                "Hydrated nodes",
+                "Graph metadata",
+                "User requirements prompt"
+            ],
+            "output_artifact": "Production-ready technical specification (JSON / Markdown) conforming to the Spec Envelope schema."
+        }
+    },
+    "agent_skill_definition": {
+        "skill_name": "agent_spec_search_engine",
+        "description": "Progressive multi-tier search and knowledge synthesizer to generate authoritative engineering specifications without context exhaustion.",
+        "tools": [
+            {
+                "name": "search_overview",
+                "description": "Run wide hybrid retrieval across code and enterprise context. Returns top candidate summaries without full text[cite: 70].",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "declarative_intent": {
+                            "type": "string",
+                            "description": "A single concise declarative sentence describing the evidence needed (avoid caveman keywords)[cite: 70]."
+                        },
+                        "scope": {
+                            "type": "string",
+                            "enum": [
+                                "codebase",
+                                "specs",
+                                "discussions",
+                                "all"
+                            ]
+                        }
+                    },
+                    "required": [
+                        "declarative_intent"
+                    ]
+                }
+            },
+            {
+                "name": "traverse_context_graph",
+                "description": "Traverse relational connections between code symbols, specifications, tickets, and owners[cite: 74].",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "origin_node_id": {
+                            "type": "string"
+                        },
+                        "relationship_type": {
+                            "type": "string",
+                            "enum": [
+                                "IMPLEMENTS",
+                                "CALLS",
+                                "DEPENDS_ON",
+                                "SUPERSEDES"
+                            ]
+                        }
+                    },
+                    "required": [
+                        "origin_node_id",
+                        "relationship_type"
+                    ]
+                }
+            },
+            {
+                "name": "hydrate_spec_context",
+                "description": "Materialize bounded snippets and type definitions for filtered node IDs directly into the workspace VFS[cite: 2].",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "node_ids": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            },
+                            "maxItems": 10
+                        },
+                        "extraction_granularity": {
+                            "type": "string",
+                            "enum": [
+                                "signatures_only",
+                                "full_block",
+                                "dependencies_table"
+                            ]
+                        }
+                    },
+                    "required": [
+                        "node_ids"
+                    ]
+                }
+            },
+            {
+                "name": "compile_specification_artifact",
+                "description": "Compile verified evidence into a final structured specification file saved to `.agent/specs/`.",
+                "parameters": {
+                    "type": "object",
+                    "properties": {
+                        "spec_title": {
+                            "type": "string"
+                        },
+                        "structured_content": {
+                            "type": "object"
+                        }
+                    },
+                    "required": [
+                        "spec_title",
+                        "structured_content"
+                    ]
+                }
+            }
+        ],
+        "system_instructions_prompt": "You are a Principal Context Engineer. Never execute full-file cat or unrestricted grep commands[cite: 70, 73]. Adhere to the 4-tier retrieval loop: 1. State your information need as a declarative sentence via search_overview[cite: 70]. 2. Inspect summaries and prune via traverse_context_graph[cite: 70, 74]. 3. Hydrate only the top 5-10 strictly relevant nodes via hydrate_spec_context[cite: 70]. 4. Synthesize your final specification into the verified JSON schema."
+    },
+    "data_schemas": {
+        "spec_envelope_schema": {
+            "type": "object",
+            "required": [
+                "spec_id",
+                "feature_name",
+                "dependencies",
+                "architecture",
+                "data_contracts",
+                "test_criteria"
+            ],
+            "properties": {
+                "spec_id": {
+                    "type": "string",
+                    "example": "SPEC-2026-0919"
+                },
+                "feature_name": {
+                    "type": "string"
+                },
+                "source_evidence": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "source_uri": {
+                                "type": "string"
+                            },
+                            "entity_id": {
+                                "type": "string"
+                            },
+                            "hash": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                },
+                "dependencies": {
+                    "type": "array",
+                    "items": {
+                        "type": "object",
+                        "properties": {
+                            "package_or_module": {
+                                "type": "string"
+                            },
+                            "symbol": {
+                                "type": "string"
+                            },
+                            "file_location": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                },
+                "architecture": {
+                    "type": "object",
+                    "properties": {
+                        "pattern": {
+                            "type": "string"
+                        },
+                        "isolation_boundaries": {
+                            "type": "string"
+                        },
+                        "execution_flow": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                },
+                "data_contracts": {
+                    "type": "object",
+                    "properties": {
+                        "inputs": {
+                            "type": "object"
+                        },
+                        "outputs": {
+                            "type": "object"
+                        },
+                        "error_states": {
+                            "type": "array",
+                            "items": {
+                                "type": "string"
+                            }
+                        }
+                    }
+                },
+                "test_criteria": {
+                    "type": "array",
+                    "items": {
+                        "type": "string"
+                    }
+                }
+            }
+        }
+    },
+    "evaluation_metrics_and_slos": {
+        "retrieval_quality": {
+            "ndcg_at_10": ">= 0.88 across technical document corpora[cite: 70]",
+            "oracle_gap": "<= 4.0 points on complex workspace benchmarks[cite: 70]",
+            "exact_match_recall": "1.00 on symbol and configuration lookups[cite: 2]"
+        },
+        "efficiency_and_cost": {
+            "p95_retrieval_latency_ms": "<= 350ms",
+            "average_tokens_consumed_per_query_loop": "<= 3,500 tokens",
+            "tool_call_reduction": ">= 25% fewer tool invocations vs standard bash/grep loops[cite: 3]"
+        },
+        "specification_accuracy": {
+            "symbol_hallucination_rate": "0.00% (Strict lint enforcement against AST index)",
+            "spec_to_code_compilation_success": ">= 92% first-pass pass rate on synthetic test harnesses[cite: 45]"
+        }
+    },
+    "implementation_roadmap": {
+        "phase_1_hybrid_engine": "Deploy Hornet-tuned BM25 + ColBERTv2 microservice with local embedding cache[cite: 2, 70].",
+        "phase_2_vfs_and_harness": "Implement Virtual File System mounting for search result SERP and windowed hydration tools[cite: 2, 70].",
+        "phase_3_graph_linker": "Ingest Git commit history, AST symbols, and PR links into the workspace relational graph[cite: 74, 82].",
+        "phase_4_rl_tuning": "Run on-policy reinforcement learning with dual retrieval and trajectory rewards to eliminate caveman query behavior[cite: 70]."
+    }
+}
