@@ -1,0 +1,45 @@
+{
+  "name": "bd-team-dream-cycle-loop",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Daily nim-skill-harnessed learn-and-improve loop against HyperMove MCP's Dream Cycle tools. Isolated package.json (bd-team itself is not a Node project) so `npm install` here does not touch the rest of the workspace.",
+  "scripts": {
+    "auth": "tsx hypermove-auth.ts",
+    "dream:loop": "tsx dream-cycle-daily-loop.ts",
+    "openx:local": "tsx report-openx-local.ts",
+    "openx:local:full": "tsx report-openx-local.ts full",
+    "openx:local:verify": "tsx report-openx-local.ts verify",
+    "openx:local:sync": "tsx report-openx-local.ts sync",
+    "live:status": "tsx run-live-flashloan-engine.ts --status",
+    "live:deploy": "tsx deploy-live-receiver.ts",
+    "live:sim": "tsx run-live-flashloan-engine.ts --simulate-arb",
+    "live:scan": "tsx run-live-flashloan-engine.ts --scan-aave",
+    "live:daemon": "tsx run-live-flashloan-engine.ts --daemon",
+    "volatile:radar": "tsx live-volatile-dex-radar.ts",
+    "volatile:watch": "tsx live-volatile-dex-radar.ts --watch",
+    "arb:scan": "tsx execute-arbitrum-dex-arbitrage.ts",
+    "arb:execute": "tsx execute-arbitrum-dex-arbitrage.ts --live",
+    "arb:watch": "tsx execute-arbitrum-dex-arbitrage.ts --watch",
+    "arb:autotrade": "tsx execute-arbitrum-dex-arbitrage.ts --watch --live",
+    "arb:deploy": "tsx execute-arbitrum-dex-arbitrage.ts --deploy",
+    "test": "npx tsc --noEmit && tsx smoke-hypermove-auth.ts && tsx smoke-dream-loop-harness.ts && tsx smoke-cumulative-budget-gate.ts && tsx smoke-once-per-day-gate.ts"
+  },
+  "dependencies": {
+    "@cetusprotocol/aggregator-sdk": "^1.7.5",
+    "@limitless-exchange/sdk": "^1.3.0",
+    "@naviprotocol/lending": "^2.2.0",
+    "@scallop-io/sui-scallop-sdk": "^5.4.3",
+    "ethers": "^6.17.0",
+    "nim-skill": "github:phamdat721101/nim-skill#5f11f2ad9d866409313cc2870f766cac0527d25d",
+    "viem": "^2.57.17"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
