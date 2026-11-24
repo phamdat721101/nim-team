@@ -1,0 +1,828 @@
+{
+  "request": {
+    "intent": "Recall Sui flashloan failure and resting AMM trilemma lessons before executing Round 15 scan",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Sui",
+      "flashloan",
+      "DeepBook",
+      "Cetus",
+      "Turbos",
+      "FlowX",
+      "HotPotato",
+      "PTB",
+      "RESTING_AMM_FEE_DEFICIT",
+      "QUOTE_FAILURE_AS_NUMERIC_LOSS"
+    ],
+    "paths": [
+      "research/sui/**",
+      "openx-flashloan/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 165,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 165,
+    "hits": [
+      {
+        "ref": {
+          "id": "flashloan-next-trade-quote-failure-20261021",
+          "versionHash": "5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679"
+        },
+        "summary": "R45 quote exceptions return fixed negative values (-14.20/-19.80 USD); its triangle is fixed at -520 USD. These are not successful measured quote outputs.",
+        "score": 18.58233208900482,
+        "citations": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 6,
+            "endLine": 27,
+            "quoteHash": "ad7d4c1530762164c55838e19aad15f2797fefa943f92cee89d30a5d257b5864"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+          "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+        },
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "score": 11.221921729721355,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: rejected",
+          "identifier: rejected",
+          "path: applicable",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r55-non-usdc-trilemma-20261023",
+          "versionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4"
+        },
+        "summary": "Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on >$18k swap",
+        "score": 10.60240988020872,
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-lesson-numeric-fallback-20261021",
+          "versionHash": "4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9"
+        },
+        "summary": "In saved R46-R48, economic deficits and liquidation returns are constants; R48 broadcast-success is a status assignment without a send. In Base R45 quote except",
+        "score": 8.678240760491573,
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r54-resting-trilemma-20261023",
+          "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78"
+        },
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "score": 8.518708214977952,
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-lesson-permission-20261020",
+          "versionHash": "35c8e4bf56114044fe2ef88fe750d3b2cac6ec2ceb819e7f2746aee95320c49b"
+        },
+        "summary": "R22 forty allowance observations were permission snapshots, not forty Approval events; no attributed prospective allowance-to-swap outcome sample was establishe",
+        "score": 8.442267192124001,
+        "citations": [
+          {
+            "sourceId": "src-756ac33d45f2da97150d0d8b32797c55",
+            "sourceVersionHash": "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+            "contentHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82",
+            "startLine": 1,
+            "endLine": 48,
+            "quoteHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 37,
+    "omittedCount": 31,
+    "budget": {
+      "limit": 3500,
+      "used": 1299,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 165,
+    "nodes": [
+      {
+        "id": "base-r54-resting-trilemma-20261023",
+        "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ]
+      },
+      {
+        "id": "base-r55-non-usdc-trilemma-20261023",
+        "versionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on >$18k swap",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-lesson-numeric-fallback-20261021",
+        "versionHash": "4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "In saved R46-R48, economic deficits and liquidation returns are constants; R48 broadcast-success is a status assignment without a send. In Base R45 quote except",
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-lesson-permission-20261020",
+        "versionHash": "35c8e4bf56114044fe2ef88fe750d3b2cac6ec2ceb819e7f2746aee95320c49b",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "R22 forty allowance observations were permission snapshots, not forty Approval events; no attributed prospective allowance-to-swap outcome sample was establishe",
+        "citations": [
+          {
+            "sourceId": "src-756ac33d45f2da97150d0d8b32797c55",
+            "sourceVersionHash": "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+            "contentHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82",
+            "startLine": 1,
+            "endLine": 48,
+            "quoteHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-next-trade-quote-failure-20261021",
+        "versionHash": "5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "R45 quote exceptions return fixed negative values (-14.20/-19.80 USD); its triangle is fixed at -520 USD. These are not successful measured quote outputs.",
+        "citations": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 6,
+            "endLine": 27,
+            "quoteHash": "ad7d4c1530762164c55838e19aad15f2797fefa943f92cee89d30a5d257b5864"
+          }
+        ]
+      },
+      {
+        "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      },
+      {
+        "id": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "versionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-aerodrome-l2-split-flashloan/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "versionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-r55-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-d58806f6c39794103076261a0177b1ac",
+        "versionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-21/04-learning-and-changed-state.md",
+        "citations": []
+      },
+      {
+        "id": "src-756ac33d45f2da97150d0d8b32797c55",
+        "versionHash": "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-19/06-level2-tick-map-and-approval-evidence.md",
+        "citations": []
+      },
+      {
+        "id": "flashloan-lesson-gas-20261020",
+        "versionHash": "d9bea1ee78dd12ab8016efbdf01f816ce6883c8d4e9ec0f2c783817f275b5391",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Arbitrum R28/R29/R34 had positive WETH sweeps but all lost after transaction gas; R31 on Sui is a counterexample to claiming every tiny trade loses.",
+        "citations": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ]
+      },
+      {
+        "id": "src-5679cbfd0f049a4817fb2ea192dce105",
+        "versionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-21/evidence/next-trade-memory/source-base.md",
+        "citations": []
+      },
+      {
+        "id": "sui-r21-native-loss-20261019",
+        "versionHash": "f6e1a060b8a9bae9ccc0df8dd7e3cddcfa4e27221af7d858a6732991500d33f3",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R21 actual swap surplus is 1320059 MIST before 4926411 MIST gas. Sender native delta is -3606352 MIST; other recipients balance credits are not operator inc",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      },
+      {
+        "id": "sui-r21-route-metadata-20261019",
+        "versionHash": "bc3d4458eb5c87da582e466418e775b33aef61c9c437478b473adbcb08cf3635",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R21 has 18 protocol swaps and six high-level router calls. FLOWX_AMM router IDs repeat for incompatible pairs, so distinct physical pool count is unresolved",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r54-resting-trilemma-20261023-support",
+        "versionHash": "5530a9149df52f498318dfcf131285ad73eddd6643165819357f6873c5237fdb",
+        "from": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "to": "base-r54-resting-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r55-non-usdc-trilemma-20261023-support",
+        "versionHash": "eef8a5e3c36d74c7f75e2abf2f4795b2dd2a0a6114eeb5f60d4776cf2c1c2aba",
+        "from": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "to": "base-r55-non-usdc-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-lesson-numeric-source-edge-20261021",
+        "versionHash": "6255972c9c846dd8815c1c4215f09351311c008269fb0d160aabcf77c0bc50d2",
+        "from": "src-d58806f6c39794103076261a0177b1ac",
+        "to": "flashloan-lesson-numeric-fallback-20261021",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-next-trade-prior-related-20261021",
+        "versionHash": "76486434da638d03e2b5caaed655ca8ea487cb7be484e5bc27c1aba086f3cda1",
+        "from": "flashloan-lesson-numeric-fallback-20261021",
+        "to": "flashloan-next-trade-quote-failure-20261021",
+        "relation": "related",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-lesson-edge-12-20261020",
+        "versionHash": "3ce6db9f7170f1148c416b6d28ff282728548a73d8cc2b6b87779d835a45c6ba",
+        "from": "src-756ac33d45f2da97150d0d8b32797c55",
+        "to": "flashloan-lesson-permission-20261020",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-lesson-edge-13-20261020",
+        "versionHash": "15321b44aafc92ba7af6b90baab30d48b6ac591f6d3c53f94e695ab1e20532e0",
+        "from": "flashloan-lesson-gas-20261020",
+        "to": "flashloan-lesson-permission-20261020",
+        "relation": "related",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-next-trade-edge-quote-failure-0-20261021",
+        "versionHash": "9b059f1c0bb450e73226d255fa51484973a364d566b9d3feefc0bff6a3c7e49a",
+        "from": "src-5679cbfd0f049a4817fb2ea192dce105",
+        "to": "flashloan-next-trade-quote-failure-20261021",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-refresh-evidence-link-0-20261019",
+        "versionHash": "3a91f7d1ccf51882c23ef8e8c6379ca1ac7eac2dadb7278ae48d8c65665e0de9",
+        "from": "sui-r21-native-loss-20261019",
+        "to": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "relation": "supports",
+        "binding": "snapshot"
+      },
+      {
+        "id": "sui-refresh-evidence-link-1-20261019",
+        "versionHash": "9697905fe508b44f70f42dec95b1a2ef04ca5256999a36f3476989e729ca5ef6",
+        "from": "sui-r21-route-metadata-20261019",
+        "to": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "relation": "supports",
+        "binding": "snapshot"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r54-resting-trilemma-20261023",
+        "target": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "edgeIds": [
+          "base-r54-resting-trilemma-20261023-support"
+        ]
+      },
+      {
+        "origin": "base-r55-non-usdc-trilemma-20261023",
+        "target": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "edgeIds": [
+          "base-r55-non-usdc-trilemma-20261023-support"
+        ]
+      },
+      {
+        "origin": "flashloan-lesson-numeric-fallback-20261021",
+        "target": "src-d58806f6c39794103076261a0177b1ac",
+        "edgeIds": [
+          "flashloan-lesson-numeric-source-edge-20261021"
+        ]
+      },
+      {
+        "origin": "flashloan-lesson-permission-20261020",
+        "target": "src-756ac33d45f2da97150d0d8b32797c55",
+        "edgeIds": [
+          "flashloan-lesson-edge-12-20261020"
+        ]
+      },
+      {
+        "origin": "flashloan-lesson-permission-20261020",
+        "target": "flashloan-lesson-gas-20261020",
+        "edgeIds": [
+          "flashloan-lesson-edge-13-20261020"
+        ]
+      },
+      {
+        "origin": "flashloan-next-trade-quote-failure-20261021",
+        "target": "src-5679cbfd0f049a4817fb2ea192dce105",
+        "edgeIds": [
+          "flashloan-next-trade-edge-quote-failure-0-20261021"
+        ]
+      },
+      {
+        "origin": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "target": "sui-r21-native-loss-20261019",
+        "edgeIds": [
+          "sui-refresh-evidence-link-0-20261019"
+        ]
+      },
+      {
+        "origin": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "target": "sui-r21-route-metadata-20261019",
+        "edgeIds": [
+          "sui-refresh-evidence-link-1-20261019"
+        ]
+      }
+    ],
+    "inspectedEdges": 11,
+    "truncated": true,
+    "truncationReasons": [
+      "budget"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 2874,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 165,
+    "slices": [
+      {
+        "id": "flashloan-next-trade-quote-failure-20261021",
+        "versionHash": "5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "R45 quote exceptions return fixed negative values (-14.20/-19.80 USD); its triangle is fixed at -520 USD. These are not successful measured quote outputs.",
+        "citations": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 6,
+            "endLine": 27,
+            "quoteHash": "ad7d4c1530762164c55838e19aad15f2797fefa943f92cee89d30a5d257b5864"
+          }
+        ],
+        "ref": {
+          "id": "flashloan-next-trade-quote-failure-20261021",
+          "versionHash": "5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679"
+        },
+        "body": {
+          "statement": "R45 quote exceptions return fixed negative values (-14.20/-19.80 USD); its triangle is fixed at -520 USD. These are not successful measured quote outputs.",
+          "claimType": "observation",
+          "failureClass": "QUOTE_FAILURE_AS_NUMERIC_LOSS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Robinhood",
+              "QUOTE_FAILURE_AS_NUMERIC_LOSS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+              "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+                "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+              },
+              "receiptHash": "b32d809dc20ca7063b3390f09ab50be4b79b520b36b396f177e7f233490b0519"
+            }
+          ]
+        }
+      },
+      {
+        "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ],
+        "ref": {
+          "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+          "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+        },
+        "body": {
+          "statement": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R21 requires 18-swap native reconciliation and unresolved FlowX identity to remain explicit.",
+          "claimType": "observation",
+          "failureClass": "settlement-and-route-accounting",
+          "trigger": {
+            "action": "flashloan-report",
+            "identifiers": [
+              "netProfitMist",
+              "expectedTotalProfit",
+              "SwapEvent",
+              "pool::Swap"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "typescript",
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Complete canonical event and balance-change pages are available"
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-461452c23db6ed1e6076869326386f0d",
+              "versionHash": "ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-461452c23db6ed1e6076869326386f0d",
+                "versionHash": "ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51"
+              },
+              "receiptHash": "b2736a572429294c051626c599cd6cbb11409c418724dc6b6d4a53fd4274cdfd"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r55-non-usdc-trilemma-20261023",
+        "versionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on >$18k swap",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "ref": {
+          "id": "base-r55-non-usdc-trilemma-20261023",
+          "versionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4"
+        },
+        "body": {
+          "statement": "Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on >$18k swaps, yielding deeper deficits (-$22.40 to -$1,840.00 USD) and reinforcing the Resting AMM Trilemma on Base Mainnet.",
+          "claimType": "observation",
+          "failureClass": "BASE_R55_NON_USDC_MEMECOIN_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R55_NON_USDC_MEMECOIN_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-04e3bfd54db38407a2071fa262723c06",
+              "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-04e3bfd54db38407a2071fa262723c06",
+                "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+              },
+              "receiptHash": "1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d"
+            }
+          ]
+        }
+      },
+      {
+        "id": "flashloan-lesson-numeric-fallback-20261021",
+        "versionHash": "4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "In saved R46-R48, economic deficits and liquidation returns are constants; R48 broadcast-success is a status assignment without a send. In Base R45 quote except",
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204"
+          }
+        ],
+        "ref": {
+          "id": "flashloan-lesson-numeric-fallback-20261021",
+          "versionHash": "4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9"
+        },
+        "body": {
+          "statement": "In saved R46-R48, economic deficits and liquidation returns are constants; R48 broadcast-success is a status assignment without a send. In Base R45 quote exceptions can retain numeric fallback deficits. Some Base calls perform real quotes; classify each numeric result separately. These historical outputs do not establish executable economics or included transactions.",
+          "claimType": "observation",
+          "failureClass": "ASSUMPTION_AND_FALLBACK_AS_MEASUREMENT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "ASSUMPTION_AND_FALLBACK_AS_MEASUREMENT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-4660d32681ccb7a720a32bf1f2695348",
+              "versionHash": "95894442974d1246676c015f7cdc745dc4d300c441ae16e9638d3b9d4f6b535b"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-4660d32681ccb7a720a32bf1f2695348",
+                "versionHash": "95894442974d1246676c015f7cdc745dc4d300c441ae16e9638d3b9d4f6b535b"
+              },
+              "receiptHash": "093f8dc7d6137b18e4976df582b0fb2b59f3913913851fd2b45a01d2ac537a80"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "base-r54-resting-trilemma-20261023",
+        "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78"
+      },
+      {
+        "id": "flashloan-lesson-permission-20261020",
+        "versionHash": "35c8e4bf56114044fe2ef88fe750d3b2cac6ec2ceb819e7f2746aee95320c49b"
+      }
+    ],
+    "budget": {
+      "limit": 4000,
+      "used": 3800,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"flashloan-next-trade-quote-failure-20261021\" version=\"5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679\" status=\"active\">{&quot;statement&quot;:&quot;R45 quote exceptions return fixed negative values (-14.20/-19.80 USD); its triangle is fixed at -520 USD. These are not successful measured quote outputs.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;QUOTE_FAILURE_AS_NUMERIC_LOSS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;Base&quot;,&quot;Robinhood&quot;,&quot;QUOTE_FAILURE_AS_NUMERIC_LOSS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-928af75b93eeaad0cf023c9ee3f77e88&quot;,&quot;versionHash&quot;:&quot;5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-928af75b93eeaad0cf023c9ee3f77e88&quot;,&quot;versionHash&quot;:&quot;5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5&quot;},&quot;receiptHash&quot;:&quot;b32d809dc20ca7063b3390f09ab50be4b79b520b36b396f177e7f233490b0519&quot;}]}<cite source=\"src-5679cbfd0f049a4817fb2ea192dce105\" version=\"d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450\" lines=\"6-27\" hash=\"ad7d4c1530762164c55838e19aad15f2797fefa943f92cee89d30a5d257b5864\"/></memory><memory id=\"lesson-sui-evidence-applied-not-recalled-20261019\" version=\"e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077\" status=\"provisional\">{&quot;statement&quot;:&quot;Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R21 requires 18-swap native reconciliation and unresolved FlowX identity to remain explicit.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;settlement-and-route-accounting&quot;,&quot;trigger&quot;:{&quot;action&quot;:&quot;flashloan-report&quot;,&quot;identifiers&quot;:[&quot;netProfitMist&quot;,&quot;expectedTotalProfit&quot;,&quot;SwapEvent&quot;,&quot;pool::Swap&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;typescript&quot;,&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[&quot;Complete canonical event and balance-change pages are available&quot;],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-461452c23db6ed1e6076869326386f0d&quot;,&quot;versionHash&quot;:&quot;ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-461452c23db6ed1e6076869326386f0d&quot;,&quot;versionHash&quot;:&quot;ff9ece68b2d8e0713b8e5ef59667c30223bddf06a9e65fd7063298d8ccdb5d51&quot;},&quot;receiptHash&quot;:&quot;b2736a572429294c051626c599cd6cbb11409c418724dc6b6d4a53fd4274cdfd&quot;}]}<cite source=\"src-0b59752924c5fa94eb22109f304db50e\" version=\"dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a\" lines=\"1-79\" hash=\"fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70\"/></memory><memory id=\"base-r55-non-usdc-trilemma-20261023\" version=\"b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4\" status=\"active\">{&quot;statement&quot;:&quot;Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on &gt;$18k swaps, yielding deeper deficits (-$22.40 to -$1,840.00 USD) and reinforcing the Resting AMM Trilemma on Base Mainnet.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R55_NON_USDC_MEMECOIN_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R55_NON_USDC_MEMECOIN_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-04e3bfd54db38407a2071fa262723c06&quot;,&quot;versionHash&quot;:&quot;f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-04e3bfd54db38407a2071fa262723c06&quot;,&quot;versionHash&quot;:&quot;f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e&quot;},&quot;receiptHash&quot;:&quot;1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d&quot;}]}<cite source=\"src-9ad6bb870eea0bc20b75797cf5a6c168\" version=\"8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d\" lines=\"1-27\" hash=\"0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1\"/></memory><memory id=\"flashloan-lesson-numeric-fallback-20261021\" version=\"4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9\" status=\"active\">{&quot;statement&quot;:&quot;In saved R46-R48, economic deficits and liquidation returns are constants; R48 broadcast-success is a status assignment without a send. In Base R45 quote exceptions can retain numeric fallback deficits. Some Base calls perform real quotes; classify each numeric result separately. These historical outputs do not establish executable economics or included transactions.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ASSUMPTION_AND_FALLBACK_AS_MEASUREMENT&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;action&quot;:&quot;scan&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;ASSUMPTION_AND_FALLBACK_AS_MEASUREMENT&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-4660d32681ccb7a720a32bf1f2695348&quot;,&quot;versionHash&quot;:&quot;95894442974d1246676c015f7cdc745dc4d300c441ae16e9638d3b9d4f6b535b&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-4660d32681ccb7a720a32bf1f2695348&quot;,&quot;versionHash&quot;:&quot;95894442974d1246676c015f7cdc745dc4d300c441ae16e9638d3b9d4f6b535b&quot;},&quot;receiptHash&quot;:&quot;093f8dc7d6137b18e4976df582b0fb2b59f3913913851fd2b45a01d2ac537a80&quot;}]}<cite source=\"src-d58806f6c39794103076261a0177b1ac\" version=\"ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497\" lines=\"1-15\" hash=\"c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204\"/></memory></memory_context>"
+  },
+  "executionAuthority": false
+}

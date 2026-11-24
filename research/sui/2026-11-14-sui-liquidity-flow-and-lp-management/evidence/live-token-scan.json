@@ -1,0 +1,622 @@
+{
+  "timestamp": "2026-11-14T06:58:21.335Z",
+  "suiPriceUsd": 0.7768999999999999,
+  "results": [
+    {
+      "symbol": "DEEP",
+      "name": "DeepBook Token",
+      "type": "0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+      "decimals": 6,
+      "routes": {
+        "Micro ($8.30 USD)": {
+          "suiIn": 10,
+          "tokenOut": 573.063577,
+          "effectivePriceInSui": 17.450070814743125,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 9.990185457,
+            "spreadBps": -9,
+            "estProfitUsd": -0.0076249184566999995,
+            "sellProvider": "CETUS"
+          }
+        },
+        "Medium ($83.00 USD)": {
+          "suiIn": 100,
+          "tokenOut": 5730.507517,
+          "effectivePriceInSui": 17.45046136024465,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 99.921014311,
+            "spreadBps": -7,
+            "estProfitUsd": -0.06136398178409999,
+            "sellProvider": "DEEPBOOKV3"
+          }
+        },
+        "Whale ($830.00 USD)": {
+          "suiIn": 1000,
+          "tokenOut": 57292.303857,
+          "effectivePriceInSui": 17.45435132956029,
+          "provider": "CETUS",
+          "hops": 3,
+          "roundTrip": {
+            "suiReturned": 998.767469642,
+            "spreadBps": -12,
+            "estProfitUsd": -0.9575528351302,
+            "sellProvider": "CETUS"
+          }
+        }
+      },
+      "depthSlippage": {
+        "microPrice": 17.450070814743125,
+        "whalePrice": 17.45435132956029,
+        "slippageBps": 2.4530071325257987
+      },
+      "skewImbalance": null,
+      "topProvider": null,
+      "crossVenueGapBps": 0,
+      "prePumpSignal": "⚡ ULTRA_DEEP_ACCUMULATION (Whale-ready concentrated LP)"
+    },
+    {
+      "symbol": "NAVX",
+      "name": "NAVI Protocol Token",
+      "type": "0xa99b8952d4f7d947ea77fe0ecdcc9e5fc0bcab2841d6e2a5aa00c3044e5544b5::navx::NAVX",
+      "decimals": 9,
+      "routes": {
+        "Micro ($8.30 USD)": {
+          "suiIn": 10,
+          "tokenOut": 968.68993405,
+          "effectivePriceInSui": 0.010323220721610016,
+          "provider": "CETUS",
+          "hops": 4,
+          "roundTrip": {
+            "suiReturned": 9.961412574,
+            "spreadBps": -38,
+            "estProfitUsd": -0.029978571259399997,
+            "sellProvider": "CETUS"
+          }
+        },
+        "Medium ($83.00 USD)": {
+          "suiIn": 100,
+          "tokenOut": 9680.593640576,
+          "effectivePriceInSui": 0.010329945012964097,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 99.40889538,
+            "spreadBps": -59,
+            "estProfitUsd": -0.45922917927799994,
+            "sellProvider": "CETUS"
+          }
+        },
+        "Whale ($830.00 USD)": {
+          "suiIn": 1000,
+          "tokenOut": 96350.833402735,
+          "effectivePriceInSui": 0.010378737419116234,
+          "provider": "DEEPBOOKV3",
+          "hops": 12,
+          "roundTrip": {
+            "suiReturned": 984.727583501,
+            "spreadBps": -152,
+            "estProfitUsd": -11.865140378073098,
+            "sellProvider": "CETUS"
+          }
+        }
+      },
+      "depthSlippage": {
+        "microPrice": 0.010323220721610016,
+        "whalePrice": 0.010378737419116234,
+        "slippageBps": 53.778466045972074
+      },
+      "skewImbalance": null,
+      "topProvider": null,
+      "crossVenueGapBps": 0,
+      "prePumpSignal": "⚡ ULTRA_DEEP_ACCUMULATION (Whale-ready concentrated LP)"
+    },
+    {
+      "symbol": "CETUS",
+      "name": "Cetus Protocol Token",
+      "type": "0x06864a6f921804860930db6ddbe2e16acdf8504495ea7481637a1c8b9a8fe54b::cetus::CETUS",
+      "decimals": 9,
+      "routes": {
+        "Micro ($8.30 USD)": {
+          "suiIn": 10,
+          "tokenOut": 437.47435503,
+          "effectivePriceInSui": 0.02285848275452454,
+          "provider": "CETUS",
+          "hops": 7,
+          "roundTrip": {
+            "suiReturned": 9.981554264,
+            "spreadBps": -18,
+            "estProfitUsd": -0.0143304922984,
+            "sellProvider": "CETUSDLMM"
+          }
+        },
+        "Medium ($83.00 USD)": {
+          "suiIn": 100,
+          "tokenOut": 4371.803625116,
+          "effectivePriceInSui": 0.02287385449463015,
+          "provider": "CETUS",
+          "hops": 3,
+          "roundTrip": {
+            "suiReturned": 99.754462956,
+            "spreadBps": -24,
+            "estProfitUsd": -0.19075772948359998,
+            "sellProvider": "CETUSDLMM"
+          }
+        },
+        "Whale ($830.00 USD)": {
+          "suiIn": 1000,
+          "tokenOut": 43693.09669388,
+          "effectivePriceInSui": 0.022886910648749415,
+          "provider": "DEEPBOOKV3",
+          "hops": 4,
+          "roundTrip": {
+            "suiReturned": 995.197903727,
+            "spreadBps": -48,
+            "estProfitUsd": -3.7307485944936998,
+            "sellProvider": "DIPCOIN"
+          }
+        }
+      },
+      "depthSlippage": {
+        "microPrice": 0.02285848275452454,
+        "whalePrice": 0.022886910648749415,
+        "slippageBps": 12.436474690888561
+      },
+      "skewImbalance": null,
+      "topProvider": null,
+      "crossVenueGapBps": 0,
+      "prePumpSignal": "⚡ ULTRA_DEEP_ACCUMULATION (Whale-ready concentrated LP)"
+    },
+    {
+      "symbol": "NS",
+      "name": "Sui Name Service",
+      "type": "0x5145494a5f5100e645e4b0aa950fa6b68f614e8c59e17bc5ded3495123a79178::ns::NS",
+      "decimals": 6,
+      "routes": {
+        "Micro ($8.30 USD)": {
+          "suiIn": 10,
+          "tokenOut": 938.426539,
+          "effectivePriceInSui": 10.65613512023662,
+          "provider": "CETUS",
+          "hops": 4,
+          "roundTrip": {
+            "suiReturned": 9.960344883,
+            "spreadBps": -39,
+            "estProfitUsd": -0.030808060397299993,
+            "sellProvider": "DIPCOIN"
+          }
+        },
+        "Medium ($83.00 USD)": {
+          "suiIn": 100,
+          "tokenOut": 9390.422915,
+          "effectivePriceInSui": 10.649147637457604,
+          "provider": "CETUS",
+          "hops": 5,
+          "roundTrip": {
+            "suiReturned": 99.790524258,
+            "spreadBps": -20,
+            "estProfitUsd": -0.16274170395979998,
+            "sellProvider": "DEEPBOOKV3"
+          }
+        },
+        "Whale ($830.00 USD)": {
+          "suiIn": 1000,
+          "tokenOut": 93670.360161,
+          "effectivePriceInSui": 10.675735614565873,
+          "provider": "DEEPBOOKV3",
+          "hops": 7,
+          "roundTrip": {
+            "suiReturned": 991.706466265,
+            "spreadBps": -82,
+            "estProfitUsd": -6.4432463587215,
+            "sellProvider": "DEEPBOOKV3"
+          }
+        }
+      },
+      "depthSlippage": {
+        "microPrice": 10.65613512023662,
+        "whalePrice": 10.675735614565873,
+        "slippageBps": 18.393624056090577
+      },
+      "skewImbalance": null,
+      "topProvider": null,
+      "crossVenueGapBps": 0,
+      "prePumpSignal": "⚡ ULTRA_DEEP_ACCUMULATION (Whale-ready concentrated LP)"
+    },
+    {
+      "symbol": "HIPPO",
+      "name": "Sudeng Meme Coin",
+      "type": "0x8993129d72e733985f7f1a00396cbd055bad6f817fee36576ce483c8bbb8b87b::sudeng::SUDENG",
+      "decimals": 9,
+      "routes": {
+        "Micro ($8.30 USD)": {
+          "suiIn": 10,
+          "tokenOut": 106535.440113736,
+          "effectivePriceInSui": 0.00009386547790410511,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 9.94569803,
+            "spreadBps": -54,
+            "estProfitUsd": -0.042187200492999996,
+            "sellProvider": "CETUS"
+          }
+        },
+        "Medium ($83.00 USD)": {
+          "suiIn": 100,
+          "tokenOut": 1063252.593351965,
+          "effectivePriceInSui": 0.0000940510285375785,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 99.065894222,
+            "spreadBps": -93,
+            "estProfitUsd": -0.7257067789282,
+            "sellProvider": "CETUS"
+          }
+        },
+        "Whale ($830.00 USD)": {
+          "suiIn": 1000,
+          "tokenOut": 10428943.897170657,
+          "effectivePriceInSui": 0.00009588698624328558,
+          "provider": "CETUS",
+          "hops": 4,
+          "roundTrip": {
+            "suiReturned": 953.368195909,
+            "spreadBps": -466,
+            "estProfitUsd": -36.228248598297895,
+            "sellProvider": "CETUS"
+          }
+        }
+      },
+      "depthSlippage": {
+        "microPrice": 0.00009386547790410511,
+        "whalePrice": 0.00009588698624328558,
+        "slippageBps": 215.36228060817876
+      },
+      "skewImbalance": null,
+      "topProvider": null,
+      "crossVenueGapBps": 0,
+      "prePumpSignal": "STABLE_TRADING"
+    },
+    {
+      "symbol": "BLUB",
+      "name": "Blub Meme Coin",
+      "type": "0xfa7ac3951fdca92c5200d468d31a365eb03b2be9936fde615e69f0c1274ad3a0::BLUB::BLUB",
+      "decimals": 2,
+      "routes": {
+        "Micro ($8.30 USD)": {
+          "suiIn": 10,
+          "tokenOut": 1915488213.3,
+          "effectivePriceInSui": 0.052206011660975014,
+          "provider": "CETUS",
+          "hops": 2,
+          "roundTrip": {
+            "suiReturned": 9.873038426,
+            "spreadBps": -126,
+            "estProfitUsd": -0.09863644684059998,
+            "sellProvider": "CETUS"
+          }
+        },
+        "Medium ($83.00 USD)": {
+          "suiIn": 100,
+          "tokenOut": 19127642021.65,
+          "effectivePriceInSui": 0.0522803594331246,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 97.838221346,
+            "spreadBps": -216,
+            "estProfitUsd": -1.6794858362925997,
+            "sellProvider": "CETUS"
+          }
+        },
+        "Whale ($830.00 USD)": {
+          "suiIn": 1000,
+          "tokenOut": 188990801940.95,
+          "effectivePriceInSui": 0.05291262800781432,
+          "provider": "TURBOS",
+          "hops": 3,
+          "roundTrip": {
+            "suiReturned": 954.755483106,
+            "spreadBps": -452,
+            "estProfitUsd": -35.1504651749486,
+            "sellProvider": "CETUS"
+          }
+        }
+      },
+      "depthSlippage": {
+        "microPrice": 0.052206011660975014,
+        "whalePrice": 0.05291262800781432,
+        "slippageBps": 135.35152836957982
+      },
+      "skewImbalance": null,
+      "topProvider": null,
+      "crossVenueGapBps": 0,
+      "prePumpSignal": "STABLE_TRADING"
+    },
+    {
+      "symbol": "FUD",
+      "name": "Fud The Pug Meme",
+      "type": "0x76cb819b01abed502bee8a702b4c2d547532c12f25001c9dea795a5e631c26f1::fud::FUD",
+      "decimals": 7,
+      "routes": {
+        "Micro ($8.30 USD)": {
+          "suiIn": 10,
+          "tokenOut": 22887647.7537141,
+          "effectivePriceInSui": 0.00004369168954191567,
+          "provider": "TURBOS",
+          "hops": 7,
+          "roundTrip": {
+            "suiReturned": 9.761522706,
+            "spreadBps": -238,
+            "estProfitUsd": -0.1852730097086,
+            "sellProvider": "TURBOS"
+          }
+        },
+        "Medium ($83.00 USD)": {
+          "suiIn": 100,
+          "tokenOut": 223219093.9694825,
+          "effectivePriceInSui": 0.00004479903498473636,
+          "provider": "TURBOS",
+          "hops": 9,
+          "roundTrip": {
+            "suiReturned": 92.972113675,
+            "spreadBps": -702,
+            "estProfitUsd": -5.459964885892499,
+            "sellProvider": "TURBOS"
+          }
+        },
+        "Whale ($830.00 USD)": {
+          "suiIn": 1000,
+          "tokenOut": 1918259191.9710188,
+          "effectivePriceInSui": 0.0000521305986274199,
+          "provider": "TURBOS",
+          "hops": 12,
+          "roundTrip": {
+            "suiReturned": 667.249336979,
+            "spreadBps": -3327,
+            "estProfitUsd": -258.5139901010149,
+            "sellProvider": "TURBOS"
+          }
+        }
+      },
+      "depthSlippage": {
+        "microPrice": 0.00004369168954191567,
+        "whalePrice": 0.0000521305986274199,
+        "slippageBps": 1931.4677857463844
+      },
+      "skewImbalance": null,
+      "topProvider": null,
+      "crossVenueGapBps": 0,
+      "prePumpSignal": "⚠️ THIN_LIQUIDITY (High volatility / pump vulnerable)"
+    },
+    {
+      "symbol": "WAL",
+      "name": "Walrus Protocol",
+      "type": "0x356a26eb9e012a68958082340d4c4116e7f55615cf27affcff209cf0ae544f59::wal::WAL",
+      "decimals": 9,
+      "routes": {
+        "Micro ($8.30 USD)": {
+          "suiIn": 10,
+          "tokenOut": 303.39216994,
+          "effectivePriceInSui": 0.032960639696066114,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 9.992779788,
+            "spreadBps": -7,
+            "estProfitUsd": -0.005609382702799999,
+            "sellProvider": "CETUS"
+          }
+        },
+        "Medium ($83.00 USD)": {
+          "suiIn": 100,
+          "tokenOut": 3033.641458916,
+          "effectivePriceInSui": 0.0329636845204946,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 99.883697143,
+            "spreadBps": -11,
+            "estProfitUsd": -0.09035568960329998,
+            "sellProvider": "CETUS"
+          }
+        },
+        "Whale ($830.00 USD)": {
+          "suiIn": 1000,
+          "tokenOut": 30318.573251047,
+          "effectivePriceInSui": 0.03298308240693571,
+          "provider": "CETUS",
+          "hops": 5,
+          "roundTrip": {
+            "suiReturned": 998.182796745,
+            "spreadBps": -18,
+            "estProfitUsd": -1.4117852088094998,
+            "sellProvider": "CETUS"
+          }
+        }
+      },
+      "depthSlippage": {
+        "microPrice": 0.032960639696066114,
+        "whalePrice": 0.03298308240693571,
+        "slippageBps": 6.808942750063002
+      },
+      "skewImbalance": null,
+      "topProvider": null,
+      "crossVenueGapBps": 0,
+      "prePumpSignal": "⚡ ULTRA_DEEP_ACCUMULATION (Whale-ready concentrated LP)"
+    },
+    {
+      "symbol": "SCA",
+      "name": "Scallop Token",
+      "type": "0x7016aae72cfc67f2fadf55769c0a7dd54291a583b63051a5ed71081cce836ac6::sca::SCA",
+      "decimals": 9,
+      "routes": {
+        "Micro ($8.30 USD)": {
+          "suiIn": 10,
+          "tokenOut": 1703.872205233,
+          "effectivePriceInSui": 0.005868984756772018,
+          "provider": "CETUS",
+          "hops": 6,
+          "roundTrip": {
+            "suiReturned": 9.994155953,
+            "spreadBps": -5,
+            "estProfitUsd": -0.004540240114299999,
+            "sellProvider": "BLUEFIN"
+          }
+        },
+        "Medium ($83.00 USD)": {
+          "suiIn": 100,
+          "tokenOut": 17016.406025952,
+          "effectivePriceInSui": 0.005876681588784868,
+          "provider": "CETUS_TIDE",
+          "hops": 3,
+          "roundTrip": {
+            "suiReturned": 99.677114742,
+            "spreadBps": -32,
+            "estProfitUsd": -0.2508495569402,
+            "sellProvider": "BLUEFIN"
+          }
+        },
+        "Whale ($830.00 USD)": {
+          "suiIn": 1000,
+          "tokenOut": 168144.198193916,
+          "effectivePriceInSui": 0.005947276270851332,
+          "provider": "CETUS",
+          "hops": 5,
+          "roundTrip": {
+            "suiReturned": 974.120672115,
+            "spreadBps": -258,
+            "estProfitUsd": -20.105649833856496,
+            "sellProvider": "CETUS"
+          }
+        }
+      },
+      "depthSlippage": {
+        "microPrice": 0.005868984756772018,
+        "whalePrice": 0.005947276270851332,
+        "slippageBps": 133.39873474535145
+      },
+      "skewImbalance": null,
+      "topProvider": null,
+      "crossVenueGapBps": 0,
+      "prePumpSignal": "STABLE_TRADING"
+    },
+    {
+      "symbol": "haSUI",
+      "name": "Haedal Liquid Staked SUI",
+      "type": "0xbde4ba4c2e274a60ce15c1cfff9e5c42e41654ac8b6d906a57efa4bd3c29f47d::hasui::HASUI",
+      "decimals": 9,
+      "routes": {
+        "Micro ($8.30 USD)": {
+          "suiIn": 10,
+          "tokenOut": 9.226895979,
+          "effectivePriceInSui": 1.0837880932828927,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 9.99950661,
+            "spreadBps": 0,
+            "estProfitUsd": -0.000383314691,
+            "sellProvider": "HAEDAL"
+          }
+        },
+        "Medium ($83.00 USD)": {
+          "suiIn": 100,
+          "tokenOut": 92.268956169,
+          "effectivePriceInSui": 1.0837881358150385,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 99.995062176,
+            "spreadBps": 0,
+            "estProfitUsd": -0.0038361954656,
+            "sellProvider": "HAEDAL"
+          }
+        },
+        "Whale ($830.00 USD)": {
+          "suiIn": 1000,
+          "tokenOut": 922.689199205,
+          "effectivePriceInSui": 1.083788561588899,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 999.950228929,
+            "spreadBps": 0,
+            "estProfitUsd": -0.038667145059899995,
+            "sellProvider": "HAEDAL"
+          }
+        }
+      },
+      "depthSlippage": {
+        "microPrice": 1.0837880932828927,
+        "whalePrice": 1.083788561588899,
+        "slippageBps": 0.004321010805512096
+      },
+      "skewImbalance": null,
+      "topProvider": null,
+      "crossVenueGapBps": 0,
+      "prePumpSignal": "⚡ ULTRA_DEEP_ACCUMULATION (Whale-ready concentrated LP)"
+    },
+    {
+      "symbol": "afSUI",
+      "name": "Aftermath Liquid Staked SUI",
+      "type": "0xf325ce1300e8dac124071d3152c5c5ee6174914f8bc2161e88329cf579246efc::afsui::AFSUI",
+      "decimals": 9,
+      "routes": {
+        "Micro ($8.30 USD)": {
+          "suiIn": 10,
+          "tokenOut": 9.312713577,
+          "effectivePriceInSui": 1.0738008763307636,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 9.997938712,
+            "spreadBps": -2,
+            "estProfitUsd": -0.0016014146472,
+            "sellProvider": "CETUS"
+          }
+        },
+        "Medium ($83.00 USD)": {
+          "suiIn": 100,
+          "tokenOut": 93.124562689,
+          "effectivePriceInSui": 1.0738305460178246,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 99.973862751,
+            "spreadBps": -2,
+            "estProfitUsd": -0.0203060287481,
+            "sellProvider": "CETUS"
+          }
+        },
+        "Whale ($830.00 USD)": {
+          "suiIn": 1000,
+          "tokenOut": 930.988396064,
+          "effectivePriceInSui": 1.0741272439353324,
+          "provider": "CETUS",
+          "hops": 1,
+          "roundTrip": {
+            "suiReturned": 999.186524321,
+            "spreadBps": -8,
+            "estProfitUsd": -0.6319892550151,
+            "sellProvider": "CETUS"
+          }
+        }
+      },
+      "depthSlippage": {
+        "microPrice": 1.0738008763307636,
+        "whalePrice": 1.0741272439353324,
+        "slippageBps": 3.039368022161143
+      },
+      "skewImbalance": null,
+      "topProvider": null,
+      "crossVenueGapBps": 0,
+      "prePumpSignal": "⚡ ULTRA_DEEP_ACCUMULATION (Whale-ready concentrated LP)"
+    }
+  ]
+}

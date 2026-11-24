@@ -1,0 +1,144 @@
+{
+  "type": "recall-application",
+  "evaluated_before_save": true,
+  "checks": [
+    {
+      "predicate": "REQUIRES_EVIDENCE_KIND",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "Inventory not promoted to native simulation or receipt"
+    },
+    {
+      "predicate": "FORBID_POLICY_VALUE",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "No zero-profit or forced-weight policy"
+    },
+    {
+      "predicate": "PRINCIPAL_CONSERVED",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "Not applicable: no funded plan or loss claim"
+    },
+    {
+      "predicate": "RESULT_MUST_CHANGE_WITH_STATE",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "No copied economics or trigger sizes"
+    },
+    {
+      "predicate": "HASH_DIFFERS_FROM_PREVIOUS_ROUND",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "Fresh inventory differs from R23"
+    },
+    {
+      "predicate": "NONEMPTY_ARTIFACTS",
+      "result": "PASS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "reason": "Nonempty parsed inventory"
+    }
+  ],
+  "lesson_mapping": [
+    {
+      "ref": {
+        "id": "flashloan-daily-20261027-unused-principal-shortfall",
+        "versionHash": "bc332a3ce67176ae77d0bfe3e02e8ff819b4697f9cf42dfa80d8266acf11b7c0"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without a plan."
+    },
+    {
+      "ref": {
+        "id": "flashloan-daily-20261027-approval-unvalidated",
+        "versionHash": "6c5ac310b2e28a67b0c65ba11230d8f01da24d56a9450ba48239c9894ac22733"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without a plan."
+    },
+    {
+      "ref": {
+        "id": "flashloan-ops-hop-control-20261026",
+        "versionHash": "3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without a plan."
+    },
+    {
+      "ref": {
+        "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without a plan."
+    },
+    {
+      "ref": {
+        "id": "flashloan-lesson-experiment-20261020",
+        "versionHash": "2c5a4ab1bed0c737b6d4419b97a87af2c4925c8a6cc99ea8768aa6b3a702f748"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without a plan."
+    },
+    {
+      "ref": {
+        "id": "flashloan-trigger-prd-20261027-measure-survival-first",
+        "versionHash": "b656fef80889f744c87ac11211d0af50f574c45c8c820286c97c3e9e535d0eea"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without a plan."
+    },
+    {
+      "ref": {
+        "id": "lesson-sui-native-router-accounting-20261018",
+        "versionHash": "7b51269dce536dc9e992ce9ae8c008ee8ad691bfbf522b72ec88e0f041565d7b"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without a plan."
+    },
+    {
+      "ref": {
+        "id": "base-r53-next-round-20261022",
+        "versionHash": "7025eeda82da7109de70c6ae3db32c1f1ca70cb66085df325a481cb81f91a278"
+      },
+      "applied_predicates": [
+        "REQUIRES_EVIDENCE_KIND",
+        "FORBID_POLICY_VALUE"
+      ],
+      "unchecked": "Route mathematics and financial conservation not applicable without a plan."
+    }
+  ],
+  "unchecked": [
+    "Cross-quote executable conversion legs: no routes",
+    "Finite-size, split weight and unused-principal arithmetic: no plan",
+    "Approval attribution: no event sample"
+  ],
+  "procedures_loaded": false
+}

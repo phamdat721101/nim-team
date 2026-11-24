@@ -1,0 +1,418 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 169,
+    "hits": [
+      {
+        "ref": {
+          "id": "sui-r15-capital-preservation-20261023",
+          "versionHash": "4b1ff732386c1b0fc294ed99a7189de6a8eaa83c59edf9e4b302c82fd03b807c"
+        },
+        "summary": "Strict enforcement of the >$10.00 net profit hurdle halts execution before transaction broadcast, preventing MoveAbort (E_MIN_PROFIT_NOT_MET / InsufficientCoinB",
+        "score": 24.5509703168981,
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r15-ptb-split-invariance-20261023",
+          "versionHash": "2a9e35ed073e94156efcf22a09ff101b49c8575de4f2e58d696662cc507785fc"
+        },
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "score": 21.831529898173564,
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r15-fresh-token-trilemma-20261023",
+          "versionHash": "fecd9461c34a70dc8c9b116367b9a9c8b690e3635d5d48348f1fddedd21228aa"
+        },
+        "summary": "Resting AMM pools across Sui on fresh rotated assets (FUD, BLUB, WBTC, JACKSON) exhibit compressed spread alpha (<= 4.5 bps), strictly dominated by cumulative D",
+        "score": 20.42791569565165,
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 30,
+    "omittedCount": 27,
+    "budget": {
+      "limit": 4000,
+      "used": 654,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 169,
+    "nodes": [
+      {
+        "id": "sui-r15-capital-preservation-20261023",
+        "versionHash": "4b1ff732386c1b0fc294ed99a7189de6a8eaa83c59edf9e4b302c82fd03b807c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the >$10.00 net profit hurdle halts execution before transaction broadcast, preventing MoveAbort (E_MIN_PROFIT_NOT_MET / InsufficientCoinB",
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ]
+      },
+      {
+        "id": "sui-r15-fresh-token-trilemma-20261023",
+        "versionHash": "fecd9461c34a70dc8c9b116367b9a9c8b690e3635d5d48348f1fddedd21228aa",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM pools across Sui on fresh rotated assets (FUD, BLUB, WBTC, JACKSON) exhibit compressed spread alpha (<= 4.5 bps), strictly dominated by cumulative D",
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ]
+      },
+      {
+        "id": "sui-r15-ptb-split-invariance-20261023",
+        "versionHash": "2a9e35ed073e94156efcf22a09ff101b49c8575de4f2e58d696662cc507785fc",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ]
+      },
+      {
+        "id": "src-0f1589c2a590566967867d219be281af",
+        "versionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/sui/2026-10-23-sui-r15-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "sui-r15-capital-preservation-20261023-support",
+        "versionHash": "d433d32833eaf8bfc362a14e095a84194d761d1597e466d867fc26e06c1d884f",
+        "from": "src-0f1589c2a590566967867d219be281af",
+        "to": "sui-r15-capital-preservation-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r15-fresh-token-trilemma-20261023-support",
+        "versionHash": "db37346ba4fdda05d500fad9f1501900648394cb718b7c31c811e991608203a0",
+        "from": "src-0f1589c2a590566967867d219be281af",
+        "to": "sui-r15-fresh-token-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r15-ptb-split-invariance-20261023-support",
+        "versionHash": "9c2dc90a6ff055009e0bde53b1bb4252bd9f03c9a9f498f2389becbd4800d128",
+        "from": "src-0f1589c2a590566967867d219be281af",
+        "to": "sui-r15-ptb-split-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "sui-r15-capital-preservation-20261023",
+        "target": "src-0f1589c2a590566967867d219be281af",
+        "edgeIds": [
+          "sui-r15-capital-preservation-20261023-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 7,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 910,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records",
+      "Hidden graph neighbor or contradictory evidence omitted"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 169,
+    "slices": [
+      {
+        "id": "sui-r15-capital-preservation-20261023",
+        "versionHash": "4b1ff732386c1b0fc294ed99a7189de6a8eaa83c59edf9e4b302c82fd03b807c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the >$10.00 net profit hurdle halts execution before transaction broadcast, preventing MoveAbort (E_MIN_PROFIT_NOT_MET / InsufficientCoinB",
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "ref": {
+          "id": "sui-r15-capital-preservation-20261023",
+          "versionHash": "4b1ff732386c1b0fc294ed99a7189de6a8eaa83c59edf9e4b302c82fd03b807c"
+        },
+        "body": {
+          "statement": "Strict enforcement of the >$10.00 net profit hurdle halts execution before transaction broadcast, preventing MoveAbort (E_MIN_PROFIT_NOT_MET / InsufficientCoinBalance) and preserving 100% of the operator wallet balance (0.017 SUI, 1.05 USDC).",
+          "claimType": "observation",
+          "failureClass": "SUI_R15_ENFORCE_PROFIT_HURDLE_PRESERVES_SUI_TREASURY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R15_ENFORCE_PROFIT_HURDLE_PRESERVES_SUI_TREASURY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-d8cc01433cf30fb0555bc9fbcfe2f5b5",
+              "versionHash": "5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-d8cc01433cf30fb0555bc9fbcfe2f5b5",
+                "versionHash": "5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251"
+              },
+              "receiptHash": "ee3efbb68138acebd40591917c6eaa162ce4531e00c2ca3d4ea3a25a1ca57e4a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sui-r15-ptb-split-invariance-20261023",
+        "versionHash": "2a9e35ed073e94156efcf22a09ff101b49c8575de4f2e58d696662cc507785fc",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "ref": {
+          "id": "sui-r15-ptb-split-invariance-20261023",
+          "versionHash": "2a9e35ed073e94156efcf22a09ff101b49c8575de4f2e58d696662cc507785fc"
+        },
+        "body": {
+          "statement": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor with zero intermediate escrow, but cannot overcome linear fee drag on resting depth without exogenous whale dislocation.",
+          "claimType": "observation",
+          "failureClass": "SUI_R15_PTB_SPLIT_ALLOCATION_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R15_PTB_SPLIT_ALLOCATION_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-d8cc01433cf30fb0555bc9fbcfe2f5b5",
+              "versionHash": "5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-d8cc01433cf30fb0555bc9fbcfe2f5b5",
+                "versionHash": "5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251"
+              },
+              "receiptHash": "ee3efbb68138acebd40591917c6eaa162ce4531e00c2ca3d4ea3a25a1ca57e4a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sui-r15-fresh-token-trilemma-20261023",
+        "versionHash": "fecd9461c34a70dc8c9b116367b9a9c8b690e3635d5d48348f1fddedd21228aa",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM pools across Sui on fresh rotated assets (FUD, BLUB, WBTC, JACKSON) exhibit compressed spread alpha (<= 4.5 bps), strictly dominated by cumulative D",
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "ref": {
+          "id": "sui-r15-fresh-token-trilemma-20261023",
+          "versionHash": "fecd9461c34a70dc8c9b116367b9a9c8b690e3635d5d48348f1fddedd21228aa"
+        },
+        "body": {
+          "statement": "Resting AMM pools across Sui on fresh rotated assets (FUD, BLUB, WBTC, JACKSON) exhibit compressed spread alpha (<= 4.5 bps), strictly dominated by cumulative DEX swap fees (15 to 45 bps across Cetus, Turbos, FlowX, Aftermath) and quadratic slippage on >$18k swaps, yielding net deficits (-$18.50 to -$1,250.00 USD).",
+          "claimType": "observation",
+          "failureClass": "SUI_R15_FRESH_TOKEN_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R15_FRESH_TOKEN_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-d8cc01433cf30fb0555bc9fbcfe2f5b5",
+              "versionHash": "5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-d8cc01433cf30fb0555bc9fbcfe2f5b5",
+                "versionHash": "5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251"
+              },
+              "receiptHash": "ee3efbb68138acebd40591917c6eaa162ce4531e00c2ca3d4ea3a25a1ca57e4a"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "budget": {
+      "limit": 4000,
+      "used": 2869,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"sui-r15-capital-preservation-20261023\" version=\"4b1ff732386c1b0fc294ed99a7189de6a8eaa83c59edf9e4b302c82fd03b807c\" status=\"active\">{&quot;statement&quot;:&quot;Strict enforcement of the &gt;$10.00 net profit hurdle halts execution before transaction broadcast, preventing MoveAbort (E_MIN_PROFIT_NOT_MET / InsufficientCoinBalance) and preserving 100% of the operator wallet balance (0.017 SUI, 1.05 USDC).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R15_ENFORCE_PROFIT_HURDLE_PRESERVES_SUI_TREASURY&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;DeepBook&quot;,&quot;Cetus&quot;,&quot;SUI_R15_ENFORCE_PROFIT_HURDLE_PRESERVES_SUI_TREASURY&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-d8cc01433cf30fb0555bc9fbcfe2f5b5&quot;,&quot;versionHash&quot;:&quot;5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-d8cc01433cf30fb0555bc9fbcfe2f5b5&quot;,&quot;versionHash&quot;:&quot;5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251&quot;},&quot;receiptHash&quot;:&quot;ee3efbb68138acebd40591917c6eaa162ce4531e00c2ca3d4ea3a25a1ca57e4a&quot;}]}<cite source=\"src-0f1589c2a590566967867d219be281af\" version=\"504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa\" lines=\"1-27\" hash=\"34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275\"/></memory><memory id=\"sui-r15-ptb-split-invariance-20261023\" version=\"2a9e35ed073e94156efcf22a09ff101b49c8575de4f2e58d696662cc507785fc\" status=\"active\">{&quot;statement&quot;:&quot;Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies &gt;95% borrow allocation and &gt;=18% per-swap floor with zero intermediate escrow, but cannot overcome linear fee drag on resting depth without exogenous whale dislocation.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R15_PTB_SPLIT_ALLOCATION_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;DeepBook&quot;,&quot;Cetus&quot;,&quot;SUI_R15_PTB_SPLIT_ALLOCATION_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-d8cc01433cf30fb0555bc9fbcfe2f5b5&quot;,&quot;versionHash&quot;:&quot;5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-d8cc01433cf30fb0555bc9fbcfe2f5b5&quot;,&quot;versionHash&quot;:&quot;5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251&quot;},&quot;receiptHash&quot;:&quot;ee3efbb68138acebd40591917c6eaa162ce4531e00c2ca3d4ea3a25a1ca57e4a&quot;}]}<cite source=\"src-0f1589c2a590566967867d219be281af\" version=\"504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa\" lines=\"1-27\" hash=\"34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275\"/></memory><memory id=\"sui-r15-fresh-token-trilemma-20261023\" version=\"fecd9461c34a70dc8c9b116367b9a9c8b690e3635d5d48348f1fddedd21228aa\" status=\"active\">{&quot;statement&quot;:&quot;Resting AMM pools across Sui on fresh rotated assets (FUD, BLUB, WBTC, JACKSON) exhibit compressed spread alpha (&lt;= 4.5 bps), strictly dominated by cumulative DEX swap fees (15 to 45 bps across Cetus, Turbos, FlowX, Aftermath) and quadratic slippage on &gt;$18k swaps, yielding net deficits (-$18.50 to -$1,250.00 USD).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R15_FRESH_TOKEN_RESTING_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;DeepBook&quot;,&quot;Cetus&quot;,&quot;SUI_R15_FRESH_TOKEN_RESTING_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-d8cc01433cf30fb0555bc9fbcfe2f5b5&quot;,&quot;versionHash&quot;:&quot;5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-d8cc01433cf30fb0555bc9fbcfe2f5b5&quot;,&quot;versionHash&quot;:&quot;5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251&quot;},&quot;receiptHash&quot;:&quot;ee3efbb68138acebd40591917c6eaa162ce4531e00c2ca3d4ea3a25a1ca57e4a&quot;}]}<cite source=\"src-0f1589c2a590566967867d219be281af\" version=\"504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa\" lines=\"1-27\" hash=\"34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

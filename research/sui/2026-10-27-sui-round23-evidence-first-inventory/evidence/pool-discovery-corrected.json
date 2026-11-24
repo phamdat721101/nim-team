@@ -1,0 +1,2732 @@
+{
+  "schema_version": "flashloan.public.v2",
+  "request_id": "736680b1-e7a1-413d-a720-2042e53c6ffe",
+  "operation": "flashloan_discover_arbitrage_pools",
+  "ok": true,
+  "data": {
+    "schema_version": "flashloan.inventory.v2",
+    "network": "sui",
+    "observed_at": "2026-10-27T14:47:29.921Z",
+    "outcome": "SUCCESS",
+    "pools": [
+      {
+        "id": "02d48cd0d16897847bb9769ddbb61f1e8b5ca90db4881d283e4de3934e05686a",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x419d7d4983ee9be38c117304b2ae63136b8770aaa7774edec03ccf2558c7d66a"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "2624.35",
+        "price_usd": "0.9174",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x419d7d4983ee9be38c117304b2ae63136b8770aaa7774edec03ccf2558c7d66a",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "02e2141857f32f7dade0637c7b26c04f763c06ec3ece4297802199b4df258217",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x48bc62273736fabaf79f530875bd67064325420baff9fb43f00a316a41e50c20"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "aftermath",
+        "labels": [],
+        "liquidity_usd": "3.89",
+        "price_usd": "0.9272",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x48bc62273736fabaf79f530875bd67064325420baff9fb43f00a316a41e50c20",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "08749b23b246eadac68e39bd0c676e291f4c6fa00cf8645eb133c1af3900ee37",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x3b585786b13af1d8ea067ab37101b6513a05d2f90cfe60e8b1d9e1b46a63c4fa"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "bluefin",
+        "labels": [],
+        "liquidity_usd": "143368.43",
+        "price_usd": "0.9181",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x3b585786b13af1d8ea067ab37101b6513a05d2f90cfe60e8b1d9e1b46a63c4fa",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "098579c19a6d59bc0a0f95cef7ce204a7bbbbc6f91f2d096efaf72afcf4c725c",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x4eed0ec3402f2e728eec4d7f6c6649084f2aa243e13d585ac67e3bf81c34039b"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xc060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "31.1",
+        "price_usd": "0.9208",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x4eed0ec3402f2e728eec4d7f6c6649084f2aa243e13d585ac67e3bf81c34039b",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "0b5974cc3e658bbdddc0faa14e3e7f9fc817f1b95cef5b65d44fc9cf23614306",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x7e57d36f7b3ef3521a84fac1f631b49b0101e858928fc91c9083cdc7242c876f"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "5.68",
+        "price_usd": "0.9115",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x7e57d36f7b3ef3521a84fac1f631b49b0101e858928fc91c9083cdc7242c876f",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "0c6fc9064bb616e4363d9a909404c7564d32c8c68de384b030ae48c316afb865",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xa8479545ff8a71659a7a3b5a2149cab68c5468a67aab8b18f62e4b42623e341e"
+        },
+        "asset_ids": [
+          "0x356a26eb9e012a68958082340d4c4116e7f55615cf27affcff209cf0ae544f59::wal::WAL",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "bluefin",
+        "labels": [],
+        "liquidity_usd": "126131.34",
+        "price_usd": "0.03421",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xa8479545ff8a71659a7a3b5a2149cab68c5468a67aab8b18f62e4b42623e341e",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "0cc673d6c5910955a115167bbf9ee0bd9436ab761e74356bf4c54e772f9ecdbc",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xb8d7d9e66a60c239e7a60110efcf8de6c705580ed924d0dde141f4a0e2c90105"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "3776158.34",
+        "price_usd": "0.9218",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xb8d7d9e66a60c239e7a60110efcf8de6c705580ed924d0dde141f4a0e2c90105",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "0f52ebf9fe9546229504f2d916c08d7ac4d9831b028af270a2da27b36eac6ea0",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x51e883ba7c0b566a26cbc8a94cd33eb0abd418a77cc1e60ad22fd9b1f29cd2ab"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "852285.74",
+        "price_usd": "0.9184",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x51e883ba7c0b566a26cbc8a94cd33eb0abd418a77cc1e60ad22fd9b1f29cd2ab",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "16beef7bef828f947e8264be778d212109e4eea5222a32f428954379f786249c",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xa288810f820498f7c2bca41cfadea3e99bd152b3dbeb2c282bb4b9c909f71c6d"
+        },
+        "asset_ids": [
+          "0x4c981f3ff786cdb9e514da897ab8a953647dae2ace9679e8358eec1e3e8871ac::dmc::DMC",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "23622.65",
+        "price_usd": "0.0002913",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xa288810f820498f7c2bca41cfadea3e99bd152b3dbeb2c282bb4b9c909f71c6d",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "1815f64c87618ca8dbcd87833537235ab5dfdd5702576d7df265e43dc212b24b",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x6dc4048ae8eb73f24b6bc2381c0e6de9e7b06b01d96cee1eac2decd2400ffa46"
+        },
+        "asset_ids": [
+          "0xe14726c336e81b32328e92afc37345d159f5b550b09fa92bd43640cfdd0a0cfd::usdb::USDB",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "853870.22",
+        "price_usd": "0.9985",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x6dc4048ae8eb73f24b6bc2381c0e6de9e7b06b01d96cee1eac2decd2400ffa46",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "18bbe294564be871ad4f7e93d75978a7437df5c662e153db0f0a97c616bb314d",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x413ddc5745aa6398e9da66c4843947e479f4bf63bade39ffc94c9197b433b332"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "54.44",
+        "price_usd": "0.9187",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x413ddc5745aa6398e9da66c4843947e479f4bf63bade39ffc94c9197b433b332",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "22f33a44744afa6ccf274fac7eafbc9e67890125a0c9edbddd88f16a65960973",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x1efc96c99c9d91ac0f54f0ca78d2d9a6ba11377d29354c0a192c86f0495ddec7"
+        },
+        "asset_ids": [
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "0x5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "34895.81",
+        "price_usd": "1.00048",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x1efc96c99c9d91ac0f54f0ca78d2d9a6ba11377d29354c0a192c86f0495ddec7",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "2e4a1efe79ced652d8a952b716b66a353531bf9f78b34e61898342a5215fecde",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x556d4a393ce033ba4ee77980b70b63ca7b824752583e51103c15e4038cc96e44"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "1849.02",
+        "price_usd": "0.9198",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x556d4a393ce033ba4ee77980b70b63ca7b824752583e51103c15e4038cc96e44",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "3308f01f6c12f0299e12e521b9fa8cbcb46b3258eee1dede2fb30f3c45ddd177",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x6fdef479da176aa7564b541ac7b4e501c4912d1cacd944942f0dd505137e95c1"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0x375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "49.32",
+        "price_usd": "0.9122",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x6fdef479da176aa7564b541ac7b4e501c4912d1cacd944942f0dd505137e95c1",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "34346efd6e08aaf91e41c8cd41944502e758e8774ea68cfdb90f76744273dce1",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xdcd762ad374686fa890fc4f3b9bbfe2a244e713d7bffbfbd1b9221cb290da2ed"
+        },
+        "asset_ids": [
+          "0x960b531667636f39e85867775f52f6b1f220a058c4de786905bdf761e06a56bb::usdy::USDY",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "2049680.27",
+        "price_usd": "1.14",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xdcd762ad374686fa890fc4f3b9bbfe2a244e713d7bffbfbd1b9221cb290da2ed",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "37a545b0248d9c17db756c5597c094686facf047c553989e730c32daf5ecaf1b",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x3419f5bff41522d945dbe9b73e6dd9aa85a78b9249f000d6483511f8d277ea85"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "18.07",
+        "price_usd": "0.9062",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x3419f5bff41522d945dbe9b73e6dd9aa85a78b9249f000d6483511f8d277ea85",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "41b2aa17089ca4efd28fba33e9baa8a0c9504092cb48fb3e4d40ed1781c33ba0",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xb62e60fa7dc5b32f069532ff8182a6aee264dd7ae658c863db186e68b4e06229"
+        },
+        "asset_ids": [
+          "0x7016aae72cfc67f2fadf55769c0a7dd54291a583b63051a5ed71081cce836ac6::sca::SCA",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "bluefin",
+        "labels": [],
+        "liquidity_usd": "101671.55",
+        "price_usd": "0.005915",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xb62e60fa7dc5b32f069532ff8182a6aee264dd7ae658c863db186e68b4e06229",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "44fc9f54d37ed45dec71f74880ea23f27c94adb7975dfbb26ccaeff8583e1f2d",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xe92ee9996c49057cf2449c8c9f8d7fe52040db8229f6eb01be7d7f6bbc4fc2f3"
+        },
+        "asset_ids": [
+          "0x0041f9f9344cac094454cd574e333c4fdb132d7bcc9379bcd4aab485b2a63942::wbtc::WBTC",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "182590.72",
+        "price_usd": "80227.87",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xe92ee9996c49057cf2449c8c9f8d7fe52040db8229f6eb01be7d7f6bbc4fc2f3",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "4ac11f732b289690cf670d6141f69a4762b16a0ccfc02992796522b7e45405ef",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x6bd72983b0b5a77774af8c77567bb593b418ae3cd750a5926814fcd236409aaa"
+        },
+        "asset_ids": [
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "0xc060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "8826.7",
+        "price_usd": "1.00083",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x6bd72983b0b5a77774af8c77567bb593b418ae3cd750a5926814fcd236409aaa",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "543a0e4e1d2aa81dfe3418e5248343d6df580fa7bab5d1b43b32d599cfc8f99f",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x6edf3a716f5cd68bb1ffbb3520bc7c4b4fbfef26671e234e410a4d9ce72355ca"
+        },
+        "asset_ids": [
+          "0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "steamm",
+        "labels": [],
+        "liquidity_usd": "453.64",
+        "price_usd": "0.01670",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x6edf3a716f5cd68bb1ffbb3520bc7c4b4fbfef26671e234e410a4d9ce72355ca",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "551682cf04d0326c09df2ce01b1c9aaf2f3eb6645c6c0d1dbbb37d8ceba969c8",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x4f665396e49a6a9f233580eed6dfdeff9b5e1054094f27dbb2bd568bdc4e75d5"
+        },
+        "asset_ids": [
+          "0x356a26eb9e012a68958082340d4c4116e7f55615cf27affcff209cf0ae544f59::wal::WAL",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "7499.68",
+        "price_usd": "0.03423",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x4f665396e49a6a9f233580eed6dfdeff9b5e1054094f27dbb2bd568bdc4e75d5",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "5a567ec77140d0c038f752e61e55f11d18cc148196b1e74361d0aa353cde3ce1",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x3b13ac70030d587624e407bbe791160b459c48f1049e04269eb8ee731f5442b4"
+        },
+        "asset_ids": [
+          "0x06864a6f921804860930db6ddbe2e16acdf8504495ea7481637a1c8b9a8fe54b::cetus::CETUS",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "482945.49",
+        "price_usd": "0.02140",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x3b13ac70030d587624e407bbe791160b459c48f1049e04269eb8ee731f5442b4",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "5b665082a35426410df88e43765f0b26e6d54e4fd76b5fbc6bd1ad4716840a3d",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xca0037224bc74b92d8a6ef1c6118a33232e65df22cb06809025f275f265b3d55"
+        },
+        "asset_ids": [
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "0x375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "11.01",
+        "price_usd": "1.0015",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xca0037224bc74b92d8a6ef1c6118a33232e65df22cb06809025f275f265b3d55",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "5cea5bb451c7da164c289323290037de85821f9047ac4c47a50f876b7e4e1514",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x5f7113564e5532f47c33eaab120faf1d17b5aeed768f647d5eba23c497640373"
+        },
+        "asset_ids": [
+          "0x06864a6f921804860930db6ddbe2e16acdf8504495ea7481637a1c8b9a8fe54b::cetus::CETUS",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "30092.31",
+        "price_usd": "0.02132",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x5f7113564e5532f47c33eaab120faf1d17b5aeed768f647d5eba23c497640373",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "5d6d3f962fbd0b3c9808041c52ff4908b598c579db203da36af91b9f15780eda",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xbcc6909d2e85c06cf9cbfe5b292da36f5bfa0f314806474bbf6a0bf9744d37ce"
+        },
+        "asset_ids": [
+          "0x356a26eb9e012a68958082340d4c4116e7f55615cf27affcff209cf0ae544f59::wal::WAL",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "bluefin",
+        "labels": [],
+        "liquidity_usd": "20440.54",
+        "price_usd": "0.03426",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xbcc6909d2e85c06cf9cbfe5b292da36f5bfa0f314806474bbf6a0bf9744d37ce",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "6d8bdc2478f09ab59835ff4244133ef88f4859bbdae9eb532ce44348f731340d",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x7b0385d8184a7db50f29171ae8637255a38bc2033229a9c5f8f28b757c5b1dc6"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "aftermath",
+        "labels": [],
+        "liquidity_usd": "11.51",
+        "price_usd": "0.9131",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x7b0385d8184a7db50f29171ae8637255a38bc2033229a9c5f8f28b757c5b1dc6",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "6fa9a54974ac721ae4ea9138bdb7bed23432a79093d4f5f307a817f993c59a35",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x8fd240c6488d7e4f29481fbe6e498f37add3bf7c46d3022d81eb4f4f8e51269b"
+        },
+        "asset_ids": [
+          "0x3a304c7feba2d819ea57c3542d68439ca2c386ba02159c740f7b406e592c62ea::haedal::HAEDAL",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "36693.37",
+        "price_usd": "0.03066",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x8fd240c6488d7e4f29481fbe6e498f37add3bf7c46d3022d81eb4f4f8e51269b",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "7a005867c453b45ab30bb60e2ea8db94d5cdb817725edfc1df4dceb930b28b1c",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x74b12e365ee9de8de4ab8006fe1092c546a2196bca5cbba12214b65aa91ed72b"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xc060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "4.85",
+        "price_usd": "0.9157",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x74b12e365ee9de8de4ab8006fe1092c546a2196bca5cbba12214b65aa91ed72b",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "83b2bd37753fda57c380c4b0d11a87ab49770bd54915668d0ba4f20bf3a54e5f",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xac95e032b628230b63b3927d1b265497ccbf4f10118791632ec26104716bb28d"
+        },
+        "asset_ids": [
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "0x5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "10.57",
+        "price_usd": "1.052",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xac95e032b628230b63b3927d1b265497ccbf4f10118791632ec26104716bb28d",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "8f71f047d267cad698a6ac15725b3d2bb6c20360e37b21e4cbf11dc7e0c44007",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x711f5d37e3b09b026b182d9e0973d05e9a837d11066ff48f4a55a426d8913359"
+        },
+        "asset_ids": [
+          "0x3a304c7feba2d819ea57c3542d68439ca2c386ba02159c740f7b406e592c62ea::haedal::HAEDAL",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "787750.94",
+        "price_usd": "0.03064",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x711f5d37e3b09b026b182d9e0973d05e9a837d11066ff48f4a55a426d8913359",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "9430900ceee80823411ce524785064248ceedd4fd5448796820ac29d4894626e",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x968f1f73b8e766e2ce0198c807d0c956aa384bfe64c98a18e56bfb970a13e7bb"
+        },
+        "asset_ids": [
+          "0xee962a61432231c2ede6946515beb02290cb516ad087bb06a731e922b2a5f57a::us::US",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "455934.12",
+        "price_usd": "0.004999",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x968f1f73b8e766e2ce0198c807d0c956aa384bfe64c98a18e56bfb970a13e7bb",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "95abec5502156de9f568c7a6942e470cd15c8f1ac1dda06d039d6fb190582ebe",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x2a98773f44d34c16c8c9213e56050fdfc04ee210d5b7b7b26b14555ff5643b7f"
+        },
+        "asset_ids": [
+          "0x0041f9f9344cac094454cd574e333c4fdb132d7bcc9379bcd4aab485b2a63942::wbtc::WBTC",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "bluefin",
+        "labels": [],
+        "liquidity_usd": "51359.96",
+        "price_usd": "80062.22",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x2a98773f44d34c16c8c9213e56050fdfc04ee210d5b7b7b26b14555ff5643b7f",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "968f8eb041558d95b38f756151f4d52557ef5b0a237b59efe1ef436c0d614515",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xd5e3a3c7396702d8f358a63ef921cc7c1951f52c6dfc2051cc8772cf7cb9900c"
+        },
+        "asset_ids": [
+          "0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "bluefin",
+        "labels": [],
+        "liquidity_usd": "35540.29",
+        "price_usd": "0.01672",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xd5e3a3c7396702d8f358a63ef921cc7c1951f52c6dfc2051cc8772cf7cb9900c",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "994ff3afe2290628d51377c532912a607e924a13f6f15597d2ba2cb27fa4657e",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xfe25614a57b5979cfa37fc4f9d269b0aae16ba25718b82f72dcfe7b123e45607"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0x5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN"
+        ],
+        "protocol": "aftermath",
+        "labels": [],
+        "liquidity_usd": "19920.96",
+        "price_usd": "0.9186",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xfe25614a57b5979cfa37fc4f9d269b0aae16ba25718b82f72dcfe7b123e45607",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "9bd55d596e3d3dd2c4265f14308b52a9f3896da1482b60d3720685d573e6a17f",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xa2f4e24dc234cf024bae1bd5b1275ab5bdc7c28dd1ec84dd98c2d012bbd315f0"
+        },
+        "asset_ids": [
+          "0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "20452.5",
+        "price_usd": "0.01669",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xa2f4e24dc234cf024bae1bd5b1275ab5bdc7c28dd1ec84dd98c2d012bbd315f0",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "9c1ff91794086c1eab3d7e5e39ad2bb8e6761fccac5169948e67b492f4e879e0",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xb0cc4ce941a6c6ac0ca6d8e6875ae5d86edbec392c3333d008ca88f377e5e181"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "aftermath",
+        "labels": [],
+        "liquidity_usd": "17166274.13",
+        "price_usd": "0.9201",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xb0cc4ce941a6c6ac0ca6d8e6875ae5d86edbec392c3333d008ca88f377e5e181",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "9c531a96cfb50b63bae92f33fe281f2115fce23f4fa574e33d61cda13aab05b8",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xe63cedb411544f435221df201157db8666c910b7c7dd58c385cbc6a7a26f218b"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0x909cba62ce96d54de25bec9502de5ca7b4f28901747bbf96b76c2e63ec5f1cba::coin::COIN"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "56.02",
+        "price_usd": "0.9145",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xe63cedb411544f435221df201157db8666c910b7c7dd58c385cbc6a7a26f218b",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "9f071a3651325e50438cca7d5ed1299a97a9d0ea292bd8226b88eff8d365afa8",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "sui",
+          "provider": "dexscreener",
+          "providerPoolId": "0xbd5de2e3e0648fa166fe07efb43763aa06e72a8ef8e79b1ae2d68cea62e8737b-0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI-0x375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0x375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+        ],
+        "protocol": "aftermath",
+        "labels": [],
+        "liquidity_usd": "4645.28",
+        "price_usd": "0.9077",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xbd5de2e3e0648fa166fe07efb43763aa06e72a8ef8e79b1ae2d68cea62e8737b-0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI-0x375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "ab6dafb3437342bc1185842449b568d477d9519b1627dfa05dec515c43d7dd55",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "sui",
+          "provider": "dexscreener",
+          "providerPoolId": "0x70b0c24d018d33a01ecae6e57540be8f88e63950af1544eea01477e21760e317-0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI-0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "aftermath",
+        "labels": [],
+        "liquidity_usd": "1175.32",
+        "price_usd": "0.9129",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x70b0c24d018d33a01ecae6e57540be8f88e63950af1544eea01477e21760e317-0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI-0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "b3876990128bf50c48ff254510abe1ff068df40fc7ee2ff98656828d38f1654d",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x900facb547d66642b79d55e99383e8e77b102e3f9012b50acff99f2e143062f4"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "0.35",
+        "price_usd": "0.9128",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x900facb547d66642b79d55e99383e8e77b102e3f9012b50acff99f2e143062f4",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "bacf299252964d314281f375427324721196ba46ed8cb7be9bfa6517c0e76c7e",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x64e590b0e4d4f7dfc7ae9fae8e9983cd80ad83b658d8499bf550a9d4f6667076"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "270615.68",
+        "price_usd": "0.9178",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x64e590b0e4d4f7dfc7ae9fae8e9983cd80ad83b658d8499bf550a9d4f6667076",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "baf9b81675270fd48fd3ee0c14ef825baf9399674abd4919d38bc4f7a97ebf3f",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x805c36229eeb03a6bf3f7df79fe1cb8082d1c36bb0359f5a388c85c2e475cc62"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0x5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN"
+        ],
+        "protocol": "aftermath",
+        "labels": [],
+        "liquidity_usd": "13661.07",
+        "price_usd": "0.9151",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x805c36229eeb03a6bf3f7df79fe1cb8082d1c36bb0359f5a388c85c2e475cc62",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "be9688d460bf4150399fab66dc118249de70c1211e2fbbc5534005e1dbeea3ea",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xa96b0178e9d66635ce3576561429acfa925eb388683992288207dbfffde94b65"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xc060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "10.3",
+        "price_usd": "0.9036",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xa96b0178e9d66635ce3576561429acfa925eb388683992288207dbfffde94b65",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "c4a2da19dfd6319fd5be18a56cbd79714633b4376b4beead44320a6b5f885e6c",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xb41cf6d7b9dfdf21279571a1128292b56b70ad5e0106243db102a8e4aea842c7"
+        },
+        "asset_ids": [
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "0x375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+        ],
+        "protocol": "fullsail",
+        "labels": [],
+        "liquidity_usd": "2526.66",
+        "price_usd": "1.0017",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xb41cf6d7b9dfdf21279571a1128292b56b70ad5e0106243db102a8e4aea842c7",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "c4e803c208f0fe3c3cc108b2a4923599b5174c78f5b3c8535a927181da41f8fa",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xcf994611fd4c48e277ce3ffd4d4364c914af2c3cbb05f7bf6facd371de688630"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0x5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "178815.34",
+        "price_usd": "0.9212",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xcf994611fd4c48e277ce3ffd4d4364c914af2c3cbb05f7bf6facd371de688630",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "c52b195c59ee6a437047faf35014fcffdcbc392f7b0b1885a5bf709c183add09",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xc29be5c19c35be7af76c89e85e6deb076789d70019b9f8d22a80e77e720bdec0"
+        },
+        "asset_ids": [
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "0x5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "480.46",
+        "price_usd": "1.0031",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xc29be5c19c35be7af76c89e85e6deb076789d70019b9f8d22a80e77e720bdec0",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "c7334e6068c4818e42c1f858fa6dca5739377aada1bb5d839cc6ac4c27fe7ac0",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xceb542ae6c21433dfd61fd9cf06a7edc0ea4cee699cf5de3388ff91571fda1e6"
+        },
+        "asset_ids": [
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "0xc060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "10.34",
+        "price_usd": "1.00098",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xceb542ae6c21433dfd61fd9cf06a7edc0ea4cee699cf5de3388ff91571fda1e6",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "cc06541f8f35997f3d017728cb143a504e72693f15b61b772bbd03042f8a97e8",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xe9185f53192dbda344b5535028722802063d43a9a01a2981d509d2e689351688"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "3.56",
+        "price_usd": "0.9146",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xe9185f53192dbda344b5535028722802063d43a9a01a2981d509d2e689351688",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "ccb670f4c9b83b56a4ba46571fb5ce3af489edc59480e3ba9097abe8ec8300f4",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x1b0cc1c66185ceb8eccbc807c73243ce957f0053dfa1026149265bb2ff704a07"
+        },
+        "asset_ids": [
+          "0x876a4b7bce8aeaef60464c11f4026903e9afacab79b9b142686158aa86560b50::xbtc::XBTC",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "bluefin",
+        "labels": [],
+        "liquidity_usd": "141896.13",
+        "price_usd": "80158.97",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x1b0cc1c66185ceb8eccbc807c73243ce957f0053dfa1026149265bb2ff704a07",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "cf49472eeed02e92fca70c2c615cc6b618934906637652af737e95e135c4eca8",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xa701a909673dbc597e63b4586ace6643c02ac0e118382a78b9a21262a4a2e35d"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "bluefin",
+        "labels": [],
+        "liquidity_usd": "527.64",
+        "price_usd": "0.9117",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xa701a909673dbc597e63b4586ace6643c02ac0e118382a78b9a21262a4a2e35d",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "cf786b963889d63a05646e0dd037cf57c2e947c5ddb4f522f63eec1c4a83de8b",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x3fe620cd2b94ed7bc333f46e984cdea6cf42cfd9ddd54f15016d61c2f8149a90"
+        },
+        "asset_ids": [
+          "0x44f838219cf67b058f3b37907b655f226153c18e33dfcd0da559a844fea9b1c1::usdsui::USDSUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "bluefin",
+        "labels": [],
+        "liquidity_usd": "1691219.59",
+        "price_usd": "0.9999",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x3fe620cd2b94ed7bc333f46e984cdea6cf42cfd9ddd54f15016d61c2f8149a90",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "daa0bc876c4517ea4ed228bf848877b682696616694c19d1ff08d0537aa276e7",
+        "reference": {
+          "kind": "provider_opaque",
+          "network": "sui",
+          "provider": "dexscreener",
+          "providerPoolId": "0x30ddd58a67dd3a0bf2f948d60e67cdf9e93022cc26288e6d7a0b1830c46255c7-0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI-0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "aftermath",
+        "labels": [],
+        "liquidity_usd": "8.29",
+        "price_usd": "0.9086",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x30ddd58a67dd3a0bf2f948d60e67cdf9e93022cc26288e6d7a0b1830c46255c7-0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI-0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "e02255068cbfcf5129925d91d4b5b7d227388ccd49d7c3c833c4cc39b080b893",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x7df346f8ef98ad20869ff6d2fc7c43c00403a524987509091b39ce61dde00957"
+        },
+        "asset_ids": [
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "0x375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "1562.03",
+        "price_usd": "1.0017",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x7df346f8ef98ad20869ff6d2fc7c43c00403a524987509091b39ce61dde00957",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "e3e97896ea57acba0e15e66f58dc0f856f78565d14a2eea88cb2fcd5c63c9eb9",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xb8a67c149fd1bc7f9aca1541c61e51ba13bdded64c273c278e50850ae3bff073"
+        },
+        "asset_ids": [
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "0x375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "63803.04",
+        "price_usd": "1.0017",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xb8a67c149fd1bc7f9aca1541c61e51ba13bdded64c273c278e50850ae3bff073",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "e4872a3d523daba6ec5bf1ef2d0cc1c5041e3d3bcb56136aa1f9b97e0fc33cf0",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x06d8af9e6afd27262db436f0d37b304a041f710c3ea1fa4c3a9bab36b3569ad3"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xc060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "1942.64",
+        "price_usd": "0.9210",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x06d8af9e6afd27262db436f0d37b304a041f710c3ea1fa4c3a9bab36b3569ad3",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "e876c586b24dab241b7db4fce3c992a5d7b66c332d0d6d7b0294a57a0a51d41b",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x84fc1515fd3d2395b2d67b301dc2b60040e31af7e295f8731c84bd528733252f"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0x375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "13159.19",
+        "price_usd": "0.9223",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x84fc1515fd3d2395b2d67b301dc2b60040e31af7e295f8731c84bd528733252f",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "ea307cdf73951dddc98b8ca18d5b41a553d2a6ef89f0142db0e2c98adfc73a07",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x15dbcac854b1fc68fc9467dbd9ab34270447aabd8cc0e04a5864d95ccb86b74a"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "bluefin",
+        "labels": [],
+        "liquidity_usd": "984708.32",
+        "price_usd": "0.9192",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x15dbcac854b1fc68fc9467dbd9ab34270447aabd8cc0e04a5864d95ccb86b74a",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "ef31bde754a3d6b683768235600319015bc4826bd1d7c65de3566137274e2f39",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x7fc2f2f3807c6e19f0d418d1aaad89e6f0e866b5e4ea10b295ca0b686b6c4980"
+        },
+        "asset_ids": [
+          "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "fullsail",
+        "labels": [],
+        "liquidity_usd": "11027.31",
+        "price_usd": "0.9172",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x7fc2f2f3807c6e19f0d418d1aaad89e6f0e866b5e4ea10b295ca0b686b6c4980",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "f2f21607b88af23b8b8025a759157ac4ff42a52f56d326e6d2da797d406c793d",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0x8ecce8442ce5c3fb95960011ad47e0813fdae755db7e5f3ba37f5143578e5a5a"
+        },
+        "asset_ids": [
+          "0x0a48f85a3905cfa49a652bdb074d9e9fabad27892d54afaa5c9e0adeb7ac3cdf::swarm_network_token::SWARM_NETWORK_TOKEN",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "bluefin",
+        "labels": [],
+        "liquidity_usd": "1490385.4",
+        "price_usd": "0.02097",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0x8ecce8442ce5c3fb95960011ad47e0813fdae755db7e5f3ba37f5143578e5a5a",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      },
+      {
+        "id": "fe0b9126265e96d1bf82c1c33b17b959617a559bd931e05521a2bd5fafd8edc5",
+        "reference": {
+          "kind": "sui_object",
+          "network": "mainnet",
+          "objectId": "0xa7417fb5f59e23b0a7826d78f025653823c49265be07bbf6dd9e553ba4249a56"
+        },
+        "asset_ids": [
+          "0x44f838219cf67b058f3b37907b655f226153c18e33dfcd0da559a844fea9b1c1::usdsui::USDSUI",
+          "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "protocol": "cetus",
+        "labels": [],
+        "liquidity_usd": "1247519.59",
+        "price_usd": "1.00040",
+        "liquidity_eligible": true,
+        "eligibility_reasons": [],
+        "capabilities": {
+          "state": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "quote": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "funding": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          },
+          "simulation": {
+            "status": "unverified",
+            "reason": "NATIVE_STATE_NOT_VERIFIED"
+          }
+        },
+        "provenance": [
+          {
+            "source": "dexscreener:token-pairs/v1",
+            "provider_pool_id": "0xa7417fb5f59e23b0a7826d78f025653823c49265be07bbf6dd9e553ba4249a56",
+            "observed_at": "2026-10-27T14:47:29.921Z"
+          }
+        ]
+      }
+    ],
+    "token_results": [
+      {
+        "token": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "disposition": "INCLUDED",
+        "pool_ids": [
+          "02d48cd0d16897847bb9769ddbb61f1e8b5ca90db4881d283e4de3934e05686a",
+          "02e2141857f32f7dade0637c7b26c04f763c06ec3ece4297802199b4df258217",
+          "08749b23b246eadac68e39bd0c676e291f4c6fa00cf8645eb133c1af3900ee37",
+          "098579c19a6d59bc0a0f95cef7ce204a7bbbbc6f91f2d096efaf72afcf4c725c",
+          "0b5974cc3e658bbdddc0faa14e3e7f9fc817f1b95cef5b65d44fc9cf23614306",
+          "0cc673d6c5910955a115167bbf9ee0bd9436ab761e74356bf4c54e772f9ecdbc",
+          "0f52ebf9fe9546229504f2d916c08d7ac4d9831b028af270a2da27b36eac6ea0",
+          "18bbe294564be871ad4f7e93d75978a7437df5c662e153db0f0a97c616bb314d",
+          "2e4a1efe79ced652d8a952b716b66a353531bf9f78b34e61898342a5215fecde",
+          "3308f01f6c12f0299e12e521b9fa8cbcb46b3258eee1dede2fb30f3c45ddd177",
+          "37a545b0248d9c17db756c5597c094686facf047c553989e730c32daf5ecaf1b",
+          "6d8bdc2478f09ab59835ff4244133ef88f4859bbdae9eb532ce44348f731340d",
+          "7a005867c453b45ab30bb60e2ea8db94d5cdb817725edfc1df4dceb930b28b1c",
+          "994ff3afe2290628d51377c532912a607e924a13f6f15597d2ba2cb27fa4657e",
+          "9c1ff91794086c1eab3d7e5e39ad2bb8e6761fccac5169948e67b492f4e879e0",
+          "9c531a96cfb50b63bae92f33fe281f2115fce23f4fa574e33d61cda13aab05b8",
+          "9f071a3651325e50438cca7d5ed1299a97a9d0ea292bd8226b88eff8d365afa8",
+          "ab6dafb3437342bc1185842449b568d477d9519b1627dfa05dec515c43d7dd55",
+          "b3876990128bf50c48ff254510abe1ff068df40fc7ee2ff98656828d38f1654d",
+          "bacf299252964d314281f375427324721196ba46ed8cb7be9bfa6517c0e76c7e",
+          "baf9b81675270fd48fd3ee0c14ef825baf9399674abd4919d38bc4f7a97ebf3f",
+          "be9688d460bf4150399fab66dc118249de70c1211e2fbbc5534005e1dbeea3ea",
+          "c4e803c208f0fe3c3cc108b2a4923599b5174c78f5b3c8535a927181da41f8fa",
+          "cc06541f8f35997f3d017728cb143a504e72693f15b61b772bbd03042f8a97e8",
+          "cf49472eeed02e92fca70c2c615cc6b618934906637652af737e95e135c4eca8",
+          "daa0bc876c4517ea4ed228bf848877b682696616694c19d1ff08d0537aa276e7",
+          "e4872a3d523daba6ec5bf1ef2d0cc1c5041e3d3bcb56136aa1f9b97e0fc33cf0",
+          "e876c586b24dab241b7db4fce3c992a5d7b66c332d0d6d7b0294a57a0a51d41b",
+          "ea307cdf73951dddc98b8ca18d5b41a553d2a6ef89f0142db0e2c98adfc73a07",
+          "ef31bde754a3d6b683768235600319015bc4826bd1d7c65de3566137274e2f39"
+        ],
+        "discovered_count": 30,
+        "liquidity_eligible_count": 30,
+        "route_status": "NOT_EVALUATED"
+      },
+      {
+        "token": "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+        "disposition": "INCLUDED",
+        "pool_ids": [
+          "02d48cd0d16897847bb9769ddbb61f1e8b5ca90db4881d283e4de3934e05686a",
+          "02e2141857f32f7dade0637c7b26c04f763c06ec3ece4297802199b4df258217",
+          "08749b23b246eadac68e39bd0c676e291f4c6fa00cf8645eb133c1af3900ee37",
+          "0b5974cc3e658bbdddc0faa14e3e7f9fc817f1b95cef5b65d44fc9cf23614306",
+          "0c6fc9064bb616e4363d9a909404c7564d32c8c68de384b030ae48c316afb865",
+          "0cc673d6c5910955a115167bbf9ee0bd9436ab761e74356bf4c54e772f9ecdbc",
+          "0f52ebf9fe9546229504f2d916c08d7ac4d9831b028af270a2da27b36eac6ea0",
+          "16beef7bef828f947e8264be778d212109e4eea5222a32f428954379f786249c",
+          "1815f64c87618ca8dbcd87833537235ab5dfdd5702576d7df265e43dc212b24b",
+          "18bbe294564be871ad4f7e93d75978a7437df5c662e153db0f0a97c616bb314d",
+          "22f33a44744afa6ccf274fac7eafbc9e67890125a0c9edbddd88f16a65960973",
+          "2e4a1efe79ced652d8a952b716b66a353531bf9f78b34e61898342a5215fecde",
+          "34346efd6e08aaf91e41c8cd41944502e758e8774ea68cfdb90f76744273dce1",
+          "37a545b0248d9c17db756c5597c094686facf047c553989e730c32daf5ecaf1b",
+          "41b2aa17089ca4efd28fba33e9baa8a0c9504092cb48fb3e4d40ed1781c33ba0",
+          "44fc9f54d37ed45dec71f74880ea23f27c94adb7975dfbb26ccaeff8583e1f2d",
+          "4ac11f732b289690cf670d6141f69a4762b16a0ccfc02992796522b7e45405ef",
+          "543a0e4e1d2aa81dfe3418e5248343d6df580fa7bab5d1b43b32d599cfc8f99f",
+          "551682cf04d0326c09df2ce01b1c9aaf2f3eb6645c6c0d1dbbb37d8ceba969c8",
+          "5a567ec77140d0c038f752e61e55f11d18cc148196b1e74361d0aa353cde3ce1",
+          "5b665082a35426410df88e43765f0b26e6d54e4fd76b5fbc6bd1ad4716840a3d",
+          "5cea5bb451c7da164c289323290037de85821f9047ac4c47a50f876b7e4e1514",
+          "5d6d3f962fbd0b3c9808041c52ff4908b598c579db203da36af91b9f15780eda",
+          "6d8bdc2478f09ab59835ff4244133ef88f4859bbdae9eb532ce44348f731340d",
+          "6fa9a54974ac721ae4ea9138bdb7bed23432a79093d4f5f307a817f993c59a35",
+          "83b2bd37753fda57c380c4b0d11a87ab49770bd54915668d0ba4f20bf3a54e5f",
+          "8f71f047d267cad698a6ac15725b3d2bb6c20360e37b21e4cbf11dc7e0c44007",
+          "9430900ceee80823411ce524785064248ceedd4fd5448796820ac29d4894626e",
+          "95abec5502156de9f568c7a6942e470cd15c8f1ac1dda06d039d6fb190582ebe",
+          "968f8eb041558d95b38f756151f4d52557ef5b0a237b59efe1ef436c0d614515",
+          "9bd55d596e3d3dd2c4265f14308b52a9f3896da1482b60d3720685d573e6a17f",
+          "9c1ff91794086c1eab3d7e5e39ad2bb8e6761fccac5169948e67b492f4e879e0",
+          "ab6dafb3437342bc1185842449b568d477d9519b1627dfa05dec515c43d7dd55",
+          "b3876990128bf50c48ff254510abe1ff068df40fc7ee2ff98656828d38f1654d",
+          "bacf299252964d314281f375427324721196ba46ed8cb7be9bfa6517c0e76c7e",
+          "c4a2da19dfd6319fd5be18a56cbd79714633b4376b4beead44320a6b5f885e6c",
+          "c52b195c59ee6a437047faf35014fcffdcbc392f7b0b1885a5bf709c183add09",
+          "c7334e6068c4818e42c1f858fa6dca5739377aada1bb5d839cc6ac4c27fe7ac0",
+          "cc06541f8f35997f3d017728cb143a504e72693f15b61b772bbd03042f8a97e8",
+          "ccb670f4c9b83b56a4ba46571fb5ce3af489edc59480e3ba9097abe8ec8300f4",
+          "cf49472eeed02e92fca70c2c615cc6b618934906637652af737e95e135c4eca8",
+          "cf786b963889d63a05646e0dd037cf57c2e947c5ddb4f522f63eec1c4a83de8b",
+          "daa0bc876c4517ea4ed228bf848877b682696616694c19d1ff08d0537aa276e7",
+          "e02255068cbfcf5129925d91d4b5b7d227388ccd49d7c3c833c4cc39b080b893",
+          "e3e97896ea57acba0e15e66f58dc0f856f78565d14a2eea88cb2fcd5c63c9eb9",
+          "ea307cdf73951dddc98b8ca18d5b41a553d2a6ef89f0142db0e2c98adfc73a07",
+          "ef31bde754a3d6b683768235600319015bc4826bd1d7c65de3566137274e2f39",
+          "f2f21607b88af23b8b8025a759157ac4ff42a52f56d326e6d2da797d406c793d",
+          "fe0b9126265e96d1bf82c1c33b17b959617a559bd931e05521a2bd5fafd8edc5"
+        ],
+        "discovered_count": 49,
+        "liquidity_eligible_count": 49,
+        "route_status": "NOT_EVALUATED"
+      }
+    ],
+    "coverage": [
+      {
+        "source": "dexscreener:token-pairs/v1",
+        "token": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "scope": "provider_response",
+        "status": "SUCCESS",
+        "raw_count": 30,
+        "valid_count": 30,
+        "retrieval_complete": true,
+        "exhaustive": false,
+        "next_cursor": null,
+        "observed_at": "2026-10-27T14:47:29.921Z"
+      },
+      {
+        "source": "dexscreener:token-pairs/v1",
+        "token": "0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+        "scope": "provider_response",
+        "status": "SUCCESS",
+        "raw_count": 30,
+        "valid_count": 30,
+        "retrieval_complete": true,
+        "exhaustive": false,
+        "next_cursor": null,
+        "observed_at": "2026-10-27T14:47:29.921Z"
+      }
+    ],
+    "diagnostics": [],
+    "warnings": [
+      "Provider responses are not an exhaustive chain inventory.",
+      "Liquidity eligibility does not establish a connected route or available flash funding."
+    ]
+  },
+  "warnings": [
+    "Provider responses are not an exhaustive chain inventory.",
+    "Liquidity eligibility does not establish a connected route or available flash funding."
+  ],
+  "execution": false
+}

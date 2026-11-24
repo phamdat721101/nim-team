@@ -1,0 +1,254 @@
+{
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 397,
+    "hits": [
+      {
+        "id": "sui-r24-inventory-refresh-20261027:chunk:0",
+        "recordId": "sui-r24-inventory-refresh-20261027",
+        "kind": "fact",
+        "status": "provisional",
+        "summary": "Sui R24 completed pre-acquisition recall, reused the corrected USDC identity with explicit lineage, and acquired a fresh provider inventory. The connected servi",
+        "score": 18.353348203259227,
+        "citations": [
+          {
+            "sourceId": "src-0ddab18009c8033b5c409782cbaf6625",
+            "sourceVersionHash": "5991faa1b12633a08ba175107f8627ad90eaea04cbaa46457c010c4281331510",
+            "contentHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-c10521f4dfb1fd8a7328f5a5f4664c8f:chunk:2",
+        "recordId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+        "kind": "source",
+        "status": "active",
+        "summary": "Selection rationales come from the dated round findings and execution source, not a demonstrated causal advantage. Freshness restricts the candidate universe; i",
+        "score": 15.652665207511202,
+        "citations": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 31,
+            "endLine": 46,
+            "quoteHash": "6878603c490d3b6cbd286058ed6956de39b013ad9af8374bfa0009d05049f6b7"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-0ddab18009c8033b5c409782cbaf6625:chunk:0",
+        "recordId": "src-0ddab18009c8033b5c409782cbaf6625",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Changed-state handoff — Sui New evidence: R24 capabilities and one fresh provider inventory response with 60 pool identities at 2026-10-27T14:55:51.951Z. Reus",
+        "score": 14.50840868655494,
+        "citations": [
+          {
+            "sourceId": "src-0ddab18009c8033b5c409782cbaf6625",
+            "sourceVersionHash": "5991faa1b12633a08ba175107f8627ad90eaea04cbaa46457c010c4281331510",
+            "contentHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-23f6fb069beccb3f31b58367963045c7:chunk:0",
+        "recordId": "src-23f6fb069beccb3f31b58367963045c7",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Changed-state handoff — Sui New evidence: two fresh inventory responses; corrected request returned 60 pool identities. The legacy requested USDC type was 0xd",
+        "score": 13.932260125982747,
+        "citations": [
+          {
+            "sourceId": "src-23f6fb069beccb3f31b58367963045c7",
+            "sourceVersionHash": "b9cc49610144f31e90b7d33cedab98160b3015dea72a430a6abedbacecefd432",
+            "contentHash": "136856932b6206bf72371f864548b2d5a4493b65d3fcc003f4b67113ddc829ad",
+            "startLine": 1,
+            "endLine": 10,
+            "quoteHash": "5a2b4e7f548c3827612dfdba172a2d63d2e6a40e1a95a071739bbc11add7fd75"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 473,
+    "budget": {
+      "limit": 1200,
+      "used": 697,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": [
+    {
+      "snapshotSequence": 397,
+      "slices": [
+        {
+          "id": "sui-r24-inventory-refresh-20261027:chunk:0",
+          "recordId": "sui-r24-inventory-refresh-20261027",
+          "kind": "fact",
+          "status": "provisional",
+          "summary": "Sui R24 completed pre-acquisition recall, reused the corrected USDC identity with explicit lineage, and acquired a fresh provider inventory. The connected servi",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-0ddab18009c8033b5c409782cbaf6625",
+              "sourceVersionHash": "5991faa1b12633a08ba175107f8627ad90eaea04cbaa46457c010c4281331510",
+              "contentHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Sui R24 completed pre-acquisition recall, reused the corrected USDC identity with explicit lineage, and acquired a fresh provider inventory. The connected service still requires native deployment verification. No native state, simulation or send occurred."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 236
+    },
+    {
+      "snapshotSequence": 397,
+      "slices": [
+        {
+          "id": "src-c10521f4dfb1fd8a7328f5a5f4664c8f:chunk:2",
+          "recordId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+          "kind": "source",
+          "status": "active",
+          "summary": "Selection rationales come from the dated round findings and execution source, not a demonstrated causal advantage. Freshness restricts the candidate universe; i",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+              "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+              "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+              "startLine": 31,
+              "endLine": 46,
+              "quoteHash": "6878603c490d3b6cbd286058ed6956de39b013ad9af8374bfa0009d05049f6b7"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Selection rationales come from the dated round findings and execution source, not a demonstrated causal advantage. Freshness restricts the candidate universe; it does not establish spread, depth or net profitability. Borrow size does not measure traded exposure. None of these executed allocations meets 95% deployment.\n\n## Exact executed routes\n\nArbitrum R22: WETH → USDT0 through Uniswap `0x42161084…`, then USDT0 → WETH through Pancake `0x389938cf…`. The intermediate **242335 raw units = 0.242335 USDT0**, not 242335 USDT. R23 adds WETH → rETH via Uni `0x4ceb1974…` → WETH via Uni `0x09ba302a…`, then WETH → USDT0 via Pancake → WETH via Camelot `0x7cccba38…`. The rETH branch returns 4999662259201 wei for 5000000000000 wei input: **−337740799 wei** before gas. The stable corridor subsidizes this loss. [Receipt-derived route records](./evidence/arb-r22-r23-verified.jsonl).\n\n| Round / cycle | Assets in actual order | Hops | Surplus MIST |\n|---|---|---:|---:|\n| SUI-R24 / 1 | SUI → USDC → DEEP → COIN@5d4b3025 → USDC → DEEP → SUI | 6 | 347622 |\n| SUI-R24 / 2 | SUI → USDC → DEEP → COIN@c0600061 → USDC → DEEP → SUI | 6 | 106984 |\n| SUI-R24 / 3 | SUI → COIN@027792d9 → USDC → DEEP → SUI | 4 | -229424 |\n| SUI-R25 / 1 | SUI → OCEAN → CETUS → USDC → WAL → ALKIMI → SUI | 6 | 367964 |\n| SUI-R25 / 2 | SUI → COIN@0ee60b25 → MUSD → SUI | 3 | 430478 |\n| SUI-R25 / 3 | SUI → USDC → CERT → SPRING_SUI → STSUI → USDC → SUI | 6 | 120903 |\n| SUI-R26 / 1 | SUI → BLUB → BEASTIES → FLX → USDC → DMC → SUI | 6 | 260807 |\n| SUI-R26 / 2 | SUI → COIN@c0600061 → USDC → CERT → DEEP → SUI | 5 | 137522 |"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 574
+    },
+    {
+      "snapshotSequence": 397,
+      "slices": [
+        {
+          "id": "src-0ddab18009c8033b5c409782cbaf6625:chunk:0",
+          "recordId": "src-0ddab18009c8033b5c409782cbaf6625",
+          "kind": "source",
+          "status": "active",
+          "summary": "# Changed-state handoff — Sui New evidence: R24 capabilities and one fresh provider inventory response with 60 pool identities at 2026-10-27T14:55:51.951Z. Reus",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-0ddab18009c8033b5c409782cbaf6625",
+              "sourceVersionHash": "5991faa1b12633a08ba175107f8627ad90eaea04cbaa46457c010c4281331510",
+              "contentHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "# Changed-state handoff — Sui\n\nNew evidence: R24 capabilities and one fresh provider inventory response with 60 pool identities at 2026-10-27T14:55:51.951Z. Reused evidence: Circle mainnet USDC identity from R23, with original bytes and source hash declared in reuse-manifest.json. Prior request error was not repeated.\n\nNative admission remains unchanged: the connected registry requires Sui deployment verification and lists no reviewed Sui deployments. Outcome COVERAGE_BLOCKED, plus INPUT_BLOCKED approved economics. Checkpoint, executable gaps, depth, plans, PTB, profit and transaction remain null/not attempted.\n\nNext action: resolve verified native pool/lender adapter admission and provide approved risk profile, cap, borrow asset, valuation, network costs and sender; then acquire coherent new state. No monitoring requested.\n\nProvisional reusable learning: recurring unchanged admission blocks should remain explicit changed-state handoffs; repeated inventory does not establish native capability or an executable opportunity. Procedures and rules require owner approval and successful verification evidence.\n\nDurable query, per-ID hydration and identifier-aware BM25 ran before acquisition. AS-SCP graph/hydrate outcome and any bounded local-file fallback are retained in memory-recall.json.\n"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 501
+    },
+    {
+      "snapshotSequence": 397,
+      "slices": [
+        {
+          "id": "src-23f6fb069beccb3f31b58367963045c7:chunk:0",
+          "recordId": "src-23f6fb069beccb3f31b58367963045c7",
+          "kind": "source",
+          "status": "active",
+          "summary": "# Changed-state handoff — Sui New evidence: two fresh inventory responses; corrected request returned 60 pool identities. The legacy requested USDC type was 0xd",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-23f6fb069beccb3f31b58367963045c7",
+              "sourceVersionHash": "b9cc49610144f31e90b7d33cedab98160b3015dea72a430a6abedbacecefd432",
+              "contentHash": "136856932b6206bf72371f864548b2d5a4493b65d3fcc003f4b67113ddc829ad",
+              "startLine": 1,
+              "endLine": 10,
+              "quoteHash": "5a2b4e7f548c3827612dfdba172a2d63d2e6a40e1a95a071739bbc11add7fd75"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "# Changed-state handoff — Sui\n\nNew evidence: two fresh inventory responses; corrected request returned 60 pool identities. The legacy requested USDC type was 0xdba34672e30cb065b1f93e3ab5522878407331aef58d9051922f8dda5a241e04::usdc::USDC; Circle mainnet uses 0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC. Circle source: https://developers.circle.com/stablecoins/usdc-contract-addresses. Legacy requested-type result was zero; corrected requested-type provider result was 30. This demonstrates an identity mismatch in the prior input, not absence of Sui USDC liquidity.\n\nCurrent registry: discovery enabled; native research disabled pending deployment verification; no reviewed Sui pool/lender deployments listed. Outcome COVERAGE_BLOCKED, plus missing approved economic inputs. Checkpoint, executable gap, depth, plans, PTB, net profit and transaction remain null/not attempted. Historical claimed balances and reverts were not adopted as current evidence.\n\nUnresolved gates: verified native deployments/adapter, coherent state and identity/decimals, approved risk profile/cap, borrow asset, valuation/costs and sender. Next action: resolve native admission and capture new state before sizing. Watch duration remains zero.\n\nProvisional reusable learning: historical token symbols and near-matching package strings are insufficient identity evidence; exact current primary-source type validation should precede future Sui inventory requests. Any procedure or rule adoption requires owner approval and successful verification evidence.\n"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 567
+    }
+  ],
+  "success": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "d87646c863aea5e89dac4c15a3e0def43c5e03be7aba462b586a5f9511e3e803",
+      "sequence": 396,
+      "previousReceiptHash": "098d88e70887ee34a5d9335d3e819f60affa00110bdee5ce3a98103c7a02e420",
+      "proposalHash": "c3985fc8518a6c1a8e2e9183969784126585a3c628c799addd5ea5364d2370c9",
+      "idempotencyKey": "ep-484eed7d9dd3815b9482b9f97c39133e",
+      "recordsHash": "30ecebae352bb62b75f37769876fd40fc7125b0fcf3fe51c745024486da2f599",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-27T14:57:06.818Z",
+      "receiptHash": "cef2fbebe72a785ce052701181695ad8b5faa1c883d0c1552c28aa964db5d338",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "failure": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "c34deb7b7fc3ffcf8f8411b4d14851c6977978f9c3fe19adc6b5af69fe028aab",
+      "sequence": 397,
+      "previousReceiptHash": "cef2fbebe72a785ce052701181695ad8b5faa1c883d0c1552c28aa964db5d338",
+      "proposalHash": "5c3e13fc19b67c23d9105b27e590787ee0e8b113dc5f882a6057eaf8f5c2db7f",
+      "idempotencyKey": "ep-e7c17e741cdc386cc6e4734e8d35c3aa",
+      "recordsHash": "9245f6767908f7f0c77abaf6af64e39577e48abc5701e76d13d24d5cc407274f",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-27T14:57:07.319Z",
+      "receiptHash": "17e704c02960c3421432e90e613a13b7b5b7a6e7e43b38a1bac7929e85760def",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "procedure_approved": false
+}

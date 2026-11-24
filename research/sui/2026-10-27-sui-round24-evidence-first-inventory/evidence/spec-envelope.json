@@ -1,0 +1,50 @@
+{
+  "spec_id": "SPEC-2026-784524",
+  "feature_name": "Sui R24 inventory and admission report contract",
+  "dependencies": [
+    {
+      "package_or_module": "nim-skill/knowledge/index.js",
+      "symbol": "createKnowledgeHelper",
+      "file_location": "/Users/phamdat/.nvm/versions/node/v23.6.0/lib/node_modules/nim-skill/dist/knowledge/index.js"
+    },
+    {
+      "package_or_module": "nim-skill/harness/runtime.js",
+      "symbol": "runHarnessed",
+      "file_location": "/Users/phamdat/.nvm/versions/node/v23.6.0/lib/node_modules/nim-skill/dist/harness/runtime.js"
+    }
+  ],
+  "architecture": {
+    "pattern": "Explicit MCP discovery, browser source identity validation and local evidence workflow",
+    "isolation_boundaries": "No signing, broadcast, execution admission or economic policy changes; no native trading implementation claimed",
+    "execution_flow": [
+      "Read readiness and capabilities",
+      "Acquire bounded inventories",
+      "Validate exact asset package against Circle",
+      "Recall and hydrate evidence",
+      "Check typed artifact claims",
+      "Commit cited observations"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "capabilities": "capabilities.json",
+      "inventory": "pool-discovery.json"
+    },
+    "outputs": {
+      "report": "round-records.json"
+    },
+    "error_states": [
+      "COVERAGE_BLOCKED",
+      "INPUT_BLOCKED",
+      "IDENTITY_MISMATCH",
+      "TOOL_ERROR"
+    ]
+  },
+  "test_criteria": [
+    "Native research remains blocked by live registry",
+    "No provider price promoted to executable gap",
+    "Circle asset type matches corrected request",
+    "No plan PTB receipt or profit fabricated",
+    "Fresh inventory hash differs from previous round"
+  ]
+}

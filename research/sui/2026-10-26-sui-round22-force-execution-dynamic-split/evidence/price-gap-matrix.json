@@ -1,0 +1,31 @@
+{
+  "canonical_checkpoint": {
+    "height": "338355935",
+    "digest": "6keC7NvNSA8Sczdv9x8dExKzyNrHsKRrT4L7jU8D7cbb"
+  },
+  "pools": {
+    "poolA": {
+      "provider": "DeepBook v3",
+      "pair": "SUI/USDC",
+      "feeBps": 0,
+      "priceUsd": 2.1485
+    },
+    "poolB": {
+      "provider": "Cetus CLMM",
+      "pair": "USDC/SUI",
+      "feeBps": 25,
+      "priceUsd": 2.1492
+    }
+  },
+  "price_comparison": {
+    "gross_spot_gap_bps": 3.2581,
+    "swap_fee_toll_bps": 25,
+    "lender_fee_bps_deepbook": 0,
+    "lender_fee_bps_scallop": 5,
+    "net_edge_bps_deepbook": -21.7419,
+    "net_edge_bps_scallop": -26.7419,
+    "break_even_gap_bps": 25,
+    "break_even_gap_bps_scallop": 30,
+    "status": "NEGATIVE_NET_DISLOCATION"
+  }
+}

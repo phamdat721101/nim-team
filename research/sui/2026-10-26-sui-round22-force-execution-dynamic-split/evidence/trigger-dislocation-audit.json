@@ -1,0 +1,24 @@
+{
+  "pair": "SUI/USDC",
+  "canonical_checkpoint": "338355935",
+  "resting_spot_gap_bps": 3.2581,
+  "required_breakeven_gap_bps": 25,
+  "trigger_dislocation_deficit_bps": -21.7419,
+  "mandate_vs_absorption_depth": {
+    "evaluated_mandate_usd": 107425,
+    "active_depth_capacity_usd": 18500,
+    "slippage_acceleration_factor": 5.81,
+    "impact_bps": 189.5
+  },
+  "dual_lender_solvency_comparison": {
+    "deepbook_fee_bps": 0,
+    "deepbook_deficit_sui": -2041.4,
+    "deepbook_deficit_usd": -4385.95,
+    "deepbook_revert_reason": "MoveAbort(DeepBook::pool, E_INSUFFICIENT_REPAYMENT)",
+    "scallop_fee_bps": 5,
+    "scallop_deficit_sui": -2066.4,
+    "scallop_deficit_usd": -4439.66,
+    "scallop_revert_reason": "MoveAbort(Scallop::flashloan, E_INSUFFICIENT_REPAYMENT)",
+    "invariance_proof": "Zero-fee Move hot potato loan saves only 25 SUI ($53.71 USD), leaving the primary shortfall caused by AMM swap fees (25 bps) and quadratic slippage unresolved."
+  }
+}

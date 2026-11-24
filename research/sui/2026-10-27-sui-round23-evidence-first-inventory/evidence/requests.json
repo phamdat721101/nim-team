@@ -1,0 +1,15 @@
+{
+  "discovery": {
+    "network": "sui",
+    "tokens": [
+      "0x2::sui::SUI",
+      "0xdba34672e30cb065b1f93e3ab5522878407331aef58d9051922f8dda5a241e04::usdc::USDC"
+    ],
+    "min_liquidity_usd": 0,
+    "native_max_pages": 1,
+    "native_page_size": 25
+  },
+  "acquisition_ms": 2352,
+  "bounded_attempts": 1,
+  "retry_policy": "No retry required; unsupported/verification failures are permanent, transient reads capped at 2 retries and 30-second per-operation limit."
+}

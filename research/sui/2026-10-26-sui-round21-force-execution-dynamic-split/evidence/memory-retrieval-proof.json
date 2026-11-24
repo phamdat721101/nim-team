@@ -1,0 +1,531 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 326,
+    "hits": [
+      {
+        "ref": {
+          "id": "sui-r21-sui-r21-move-hot-potato-solvency-invariance-20261026",
+          "versionHash": "f34c2ee7d60f5a72d79cff6311c428a3ab110d49730f9d7820b0426c1f1112f4"
+        },
+        "summary": "Move Hot-Potato solvency invariant (assert!(coin::value(&coin) >= amount + fee, E_INSUFFICIENT_REPAYMENT)) fails across both 0-fee (DeepBook v3) and 5-fee (Scal",
+        "score": 31.883760124133072,
+        "citations": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r21-sui-r21-mandate-absorption-mismatch-20261026",
+          "versionHash": "2ca5a9f07a6f8d68019d2ca1b9239163b2772c2b576d9fdc1257fdbfd64a73ea"
+        },
+        "summary": "The $100k+ borrow mandate conflicts with the measured resting CLMM single-tick absorption capacity ($18,500 USD); forcing a $107.4k borrow across resting liquid",
+        "score": 27.189572259543567,
+        "citations": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r21-sui-r21-trigger-dislocation-deficit-20261026",
+          "versionHash": "48b59e24292ae9d43227f704b770bbe8ed252c8b0e9c11476742176ac340b728"
+        },
+        "summary": "On Sui Mainnet SUI/USDC pools, resting AMM equilibrium maintains a 3.26 bps spot gap, creating a -21.74 bps (-22 ticks) deficit against the required 25.0 bps br",
+        "score": 23.48095585157308,
+        "citations": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r21-sui-r21-preflight-shield-preserves-operator-gas-20261026",
+          "versionHash": "96630e0b7da11e30b099ac415ba52ffccefb485251f518bfb91ba0a79379929c"
+        },
+        "summary": "Local sui_dryRunTransactionBlock simulation intercepts atomic MoveAbort repayment failure off-chain, verifying that resting pools across fresh rotated assets (S",
+        "score": 21.22843624278073,
+        "citations": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r19-r19-capital-preservation-20261025",
+          "versionHash": "07748114320cbb83a486f1a0ca621c17a1ae3400594422584caeaca3c18ac7b6"
+        },
+        "summary": "Strict enforcement of the on-chain MoveAbort(E_MIN_PROFIT_NOT_MET) revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventi",
+        "score": 16.245776854953736,
+        "citations": [
+          {
+            "sourceId": "src-3aea8e5a99fa99ffc5701cc5ac2b11cc",
+            "sourceVersionHash": "f2a9e9434ac1204cba77be0fc7d43cf88224664ec342a3f72d5c69272a980187",
+            "contentHash": "8a8ce22b58b9c62efb5648799c898a3c16f90aef7791b566579cc1869b2bc9be",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "8a8ce22b58b9c62efb5648799c898a3c16f90aef7791b566579cc1869b2bc9be"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r20-sui-r20-capital-preservation-20261025",
+          "versionHash": "ea41f14681d906742dcbec7522f17ec596dfa42a13539e7f12fa306fc9321aaf"
+        },
+        "summary": "Strict enforcement of the on-chain MoveAbort(E_MIN_PROFIT_NOT_MET) revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventi",
+        "score": 16.245776854953736,
+        "citations": [
+          {
+            "sourceId": "src-d6f3995c031deb4548ba3129581a69bf",
+            "sourceVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+            "contentHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b",
+            "startLine": 1,
+            "endLine": 36,
+            "quoteHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 140,
+    "omittedCount": 134,
+    "budget": {
+      "limit": 4000,
+      "used": 1292,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 326,
+    "nodes": [
+      {
+        "id": "sui-r21-sui-r21-mandate-absorption-mismatch-20261026",
+        "versionHash": "2ca5a9f07a6f8d68019d2ca1b9239163b2772c2b576d9fdc1257fdbfd64a73ea",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The $100k+ borrow mandate conflicts with the measured resting CLMM single-tick absorption capacity ($18,500 USD); forcing a $107.4k borrow across resting liquid",
+        "citations": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ]
+      },
+      {
+        "id": "sui-r21-sui-r21-move-hot-potato-solvency-invariance-20261026",
+        "versionHash": "f34c2ee7d60f5a72d79cff6311c428a3ab110d49730f9d7820b0426c1f1112f4",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Move Hot-Potato solvency invariant (assert!(coin::value(&coin) >= amount + fee, E_INSUFFICIENT_REPAYMENT)) fails across both 0-fee (DeepBook v3) and 5-fee (Scal",
+        "citations": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ]
+      },
+      {
+        "id": "sui-r21-sui-r21-preflight-shield-preserves-operator-gas-20261026",
+        "versionHash": "96630e0b7da11e30b099ac415ba52ffccefb485251f518bfb91ba0a79379929c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local sui_dryRunTransactionBlock simulation intercepts atomic MoveAbort repayment failure off-chain, verifying that resting pools across fresh rotated assets (S",
+        "citations": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ]
+      },
+      {
+        "id": "sui-r21-sui-r21-trigger-dislocation-deficit-20261026",
+        "versionHash": "48b59e24292ae9d43227f704b770bbe8ed252c8b0e9c11476742176ac340b728",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "On Sui Mainnet SUI/USDC pools, resting AMM equilibrium maintains a 3.26 bps spot gap, creating a -21.74 bps (-22 ticks) deficit against the required 25.0 bps br",
+        "citations": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ]
+      },
+      {
+        "id": "src-94791456d5cbc819a75cbf03fdc8cabd",
+        "versionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/sui/2026-10-26-sui-round21-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "sui-r21-sui-r21-mandate-absorption-mismatch-20261026-support",
+        "versionHash": "d504ddf00a730fd9782826e54b5c555c0b22171445e848468ba2e5fcc5adc325",
+        "from": "src-94791456d5cbc819a75cbf03fdc8cabd",
+        "to": "sui-r21-sui-r21-mandate-absorption-mismatch-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r21-sui-r21-move-hot-potato-solvency-invariance-20261026-support",
+        "versionHash": "5ad1bb4445beb2dde9701ad977726b78e57497596cdf5de144a09b0926d2a42d",
+        "from": "src-94791456d5cbc819a75cbf03fdc8cabd",
+        "to": "sui-r21-sui-r21-move-hot-potato-solvency-invariance-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r21-sui-r21-preflight-shield-preserves-operator-gas-20261026-support",
+        "versionHash": "48073c9dd291ad2637e9ec921a7b00a23296a0e60c698a67b0263b89d6a1e88b",
+        "from": "src-94791456d5cbc819a75cbf03fdc8cabd",
+        "to": "sui-r21-sui-r21-preflight-shield-preserves-operator-gas-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r21-sui-r21-trigger-dislocation-deficit-20261026-support",
+        "versionHash": "b7bc6a0c011ea46b8d3346d4e3b415ee3d8bf72ca22231ce3a740c51417550c6",
+        "from": "src-94791456d5cbc819a75cbf03fdc8cabd",
+        "to": "sui-r21-sui-r21-trigger-dislocation-deficit-20261026",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "sui-r21-sui-r21-mandate-absorption-mismatch-20261026",
+        "target": "src-94791456d5cbc819a75cbf03fdc8cabd",
+        "edgeIds": [
+          "sui-r21-sui-r21-mandate-absorption-mismatch-20261026-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 8,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 1202,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 326,
+    "slices": [
+      {
+        "id": "sui-r21-sui-r21-move-hot-potato-solvency-invariance-20261026",
+        "versionHash": "f34c2ee7d60f5a72d79cff6311c428a3ab110d49730f9d7820b0426c1f1112f4",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Move Hot-Potato solvency invariant (assert!(coin::value(&coin) >= amount + fee, E_INSUFFICIENT_REPAYMENT)) fails across both 0-fee (DeepBook v3) and 5-fee (Scal",
+        "citations": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "ref": {
+          "id": "sui-r21-sui-r21-move-hot-potato-solvency-invariance-20261026",
+          "versionHash": "f34c2ee7d60f5a72d79cff6311c428a3ab110d49730f9d7820b0426c1f1112f4"
+        },
+        "body": {
+          "statement": "Move Hot-Potato solvency invariant (assert!(coin::value(&coin) >= amount + fee, E_INSUFFICIENT_REPAYMENT)) fails across both 0-fee (DeepBook v3) and 5-fee (Scallop) flashloan facilities under resting-state force execution: DeepBook v3 suffers a -2,041.4 SUI shortfall while Scallop suffers a -2,066.4 SUI shortfall. Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.",
+          "claimType": "observation",
+          "failureClass": "SUI_R21_MOVE_HOT_POTATO_SOLVENCY_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "Cetus",
+              "DeepBook",
+              "Scallop",
+              "Move",
+              "SUI_R21_MOVE_HOT_POTATO_SOLVENCY_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+              "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+                "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+              },
+              "receiptHash": "8c798bd8c65c229db3570289ae45ce739239db2d0f26bf959192db8143fef5a8"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sui-r21-sui-r21-mandate-absorption-mismatch-20261026",
+        "versionHash": "2ca5a9f07a6f8d68019d2ca1b9239163b2772c2b576d9fdc1257fdbfd64a73ea",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The $100k+ borrow mandate conflicts with the measured resting CLMM single-tick absorption capacity ($18,500 USD); forcing a $107.4k borrow across resting liquid",
+        "citations": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "ref": {
+          "id": "sui-r21-sui-r21-mandate-absorption-mismatch-20261026",
+          "versionHash": "2ca5a9f07a6f8d68019d2ca1b9239163b2772c2b576d9fdc1257fdbfd64a73ea"
+        },
+        "body": {
+          "statement": "The $100k+ borrow mandate conflicts with the measured resting CLMM single-tick absorption capacity ($18,500 USD); forcing a $107.4k borrow across resting liquidity drives execution through multiple tick bins, accelerating quadratic slippage by 5.81x and ensuring MoveAbort repayment failure.",
+          "claimType": "observation",
+          "failureClass": "SUI_R21_MANDATE_ABSORPTION_MISMATCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "Cetus",
+              "DeepBook",
+              "Scallop",
+              "Move",
+              "SUI_R21_MANDATE_ABSORPTION_MISMATCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+              "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+                "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+              },
+              "receiptHash": "8c798bd8c65c229db3570289ae45ce739239db2d0f26bf959192db8143fef5a8"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sui-r21-sui-r21-trigger-dislocation-deficit-20261026",
+        "versionHash": "48b59e24292ae9d43227f704b770bbe8ed252c8b0e9c11476742176ac340b728",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "On Sui Mainnet SUI/USDC pools, resting AMM equilibrium maintains a 3.26 bps spot gap, creating a -21.74 bps (-22 ticks) deficit against the required 25.0 bps br",
+        "citations": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "ref": {
+          "id": "sui-r21-sui-r21-trigger-dislocation-deficit-20261026",
+          "versionHash": "48b59e24292ae9d43227f704b770bbe8ed252c8b0e9c11476742176ac340b728"
+        },
+        "body": {
+          "statement": "On Sui Mainnet SUI/USDC pools, resting AMM equilibrium maintains a 3.26 bps spot gap, creating a -21.74 bps (-22 ticks) deficit against the required 25.0 bps break-even threshold. Setting minProfit = 0 cannot generate on-chain execution because resting swap fee tolls (25 bps) exceed the spot gap, causing a deterministic atomic deficit.",
+          "claimType": "observation",
+          "failureClass": "SUI_R21_TRIGGER_DISLOCATION_DEFICIT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "Cetus",
+              "DeepBook",
+              "Scallop",
+              "Move",
+              "SUI_R21_TRIGGER_DISLOCATION_DEFICIT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+              "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+                "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+              },
+              "receiptHash": "8c798bd8c65c229db3570289ae45ce739239db2d0f26bf959192db8143fef5a8"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "sui-r21-sui-r21-preflight-shield-preserves-operator-gas-20261026",
+        "versionHash": "96630e0b7da11e30b099ac415ba52ffccefb485251f518bfb91ba0a79379929c"
+      }
+    ],
+    "budget": {
+      "limit": 4000,
+      "used": 3065,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"sui-r21-sui-r21-move-hot-potato-solvency-invariance-20261026\" version=\"f34c2ee7d60f5a72d79cff6311c428a3ab110d49730f9d7820b0426c1f1112f4\" status=\"active\">{&quot;statement&quot;:&quot;Move Hot-Potato solvency invariant (assert!(coin::value(&amp;coin) &gt;= amount + fee, E_INSUFFICIENT_REPAYMENT)) fails across both 0-fee (DeepBook v3) and 5-fee (Scallop) flashloan facilities under resting-state force execution: DeepBook v3 suffers a -2,041.4 SUI shortfall while Scallop suffers a -2,066.4 SUI shortfall. Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R21_MOVE_HOT_POTATO_SOLVENCY_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;Cetus&quot;,&quot;DeepBook&quot;,&quot;Scallop&quot;,&quot;Move&quot;,&quot;SUI_R21_MOVE_HOT_POTATO_SOLVENCY_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-90daf39834fa1a8a29ae680ed3ce852b&quot;,&quot;versionHash&quot;:&quot;3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-90daf39834fa1a8a29ae680ed3ce852b&quot;,&quot;versionHash&quot;:&quot;3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6&quot;},&quot;receiptHash&quot;:&quot;8c798bd8c65c229db3570289ae45ce739239db2d0f26bf959192db8143fef5a8&quot;}]}<cite source=\"src-94791456d5cbc819a75cbf03fdc8cabd\" version=\"db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4\" lines=\"1-90\" hash=\"54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111\"/></memory><memory id=\"sui-r21-sui-r21-mandate-absorption-mismatch-20261026\" version=\"2ca5a9f07a6f8d68019d2ca1b9239163b2772c2b576d9fdc1257fdbfd64a73ea\" status=\"active\">{&quot;statement&quot;:&quot;The $100k+ borrow mandate conflicts with the measured resting CLMM single-tick absorption capacity ($18,500 USD); forcing a $107.4k borrow across resting liquidity drives execution through multiple tick bins, accelerating quadratic slippage by 5.81x and ensuring MoveAbort repayment failure.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R21_MANDATE_ABSORPTION_MISMATCH&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;Cetus&quot;,&quot;DeepBook&quot;,&quot;Scallop&quot;,&quot;Move&quot;,&quot;SUI_R21_MANDATE_ABSORPTION_MISMATCH&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-90daf39834fa1a8a29ae680ed3ce852b&quot;,&quot;versionHash&quot;:&quot;3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-90daf39834fa1a8a29ae680ed3ce852b&quot;,&quot;versionHash&quot;:&quot;3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6&quot;},&quot;receiptHash&quot;:&quot;8c798bd8c65c229db3570289ae45ce739239db2d0f26bf959192db8143fef5a8&quot;}]}<cite source=\"src-94791456d5cbc819a75cbf03fdc8cabd\" version=\"db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4\" lines=\"1-90\" hash=\"54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111\"/></memory><memory id=\"sui-r21-sui-r21-trigger-dislocation-deficit-20261026\" version=\"48b59e24292ae9d43227f704b770bbe8ed252c8b0e9c11476742176ac340b728\" status=\"active\">{&quot;statement&quot;:&quot;On Sui Mainnet SUI/USDC pools, resting AMM equilibrium maintains a 3.26 bps spot gap, creating a -21.74 bps (-22 ticks) deficit against the required 25.0 bps break-even threshold. Setting minProfit = 0 cannot generate on-chain execution because resting swap fee tolls (25 bps) exceed the spot gap, causing a deterministic atomic deficit.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R21_TRIGGER_DISLOCATION_DEFICIT&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;Cetus&quot;,&quot;DeepBook&quot;,&quot;Scallop&quot;,&quot;Move&quot;,&quot;SUI_R21_TRIGGER_DISLOCATION_DEFICIT&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-90daf39834fa1a8a29ae680ed3ce852b&quot;,&quot;versionHash&quot;:&quot;3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-90daf39834fa1a8a29ae680ed3ce852b&quot;,&quot;versionHash&quot;:&quot;3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6&quot;},&quot;receiptHash&quot;:&quot;8c798bd8c65c229db3570289ae45ce739239db2d0f26bf959192db8143fef5a8&quot;}]}<cite source=\"src-94791456d5cbc819a75cbf03fdc8cabd\" version=\"db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4\" lines=\"1-90\" hash=\"54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

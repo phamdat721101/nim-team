@@ -1,0 +1,69 @@
+{
+  "status": "SCANNED_NOT_EXECUTED",
+  "startedAt": "2026-10-25T14:17:36.224Z",
+  "endedAt": "2026-10-25T14:17:36.226Z",
+  "source": "https://fullnode.mainnet.sui.io:443",
+  "chain": "sui",
+  "network": "mainnet",
+  "checkpointHeight": "337983170",
+  "checkpointDigest": "AXorchi7aR7gk7HA5unTU8wNuE4LySAkybwBzq6cGbd9",
+  "operatorAddress": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+  "walletBefore": {
+    "suiMist": "5017895689",
+    "usdcUnits": "1050238"
+  },
+  "walletAfter": {
+    "suiMist": "5017895689",
+    "usdcUnits": "1050238"
+  },
+  "walletPreserved100Pct": true,
+  "transactionsSubmitted": 0,
+  "activePoolsCaptured": 7,
+  "routeDirectionsEvaluated": 28,
+  "splitTrials": 4,
+  "bestRouteEvaluation": {
+    "tier": "Tier 1: 105k USDC + 50k SUI (~$158.5k USD)",
+    "totalBorrowUsd": 158500,
+    "routeId": "direct:USDC-SUI:deepbook-cetus",
+    "type": "direct-cycle",
+    "hops": [
+      "USDC -> SUI (DeepBook)",
+      "SUI -> USDC (Cetus)"
+    ],
+    "allocationPct": 96,
+    "splitBranches": [
+      {
+        "branch": 1,
+        "allocUsd": "82420.00",
+        "allocPct": 52
+      },
+      {
+        "branch": 2,
+        "allocUsd": "69740.00",
+        "allocPct": 44
+      }
+    ],
+    "spreadAlphaBps": 4.2,
+    "feeDragBps": 15,
+    "slippageBps": 6.59,
+    "netMarginBps": -17.39,
+    "netDollarReturn": "-275.63",
+    "profitable": false,
+    "trilemmaProven": true
+  },
+  "profitableRoutesCount": 0,
+  "broadcastAttempted": false,
+  "broadcastHaltReason": "Resting AMM Trilemma proven on Sui Mainnet (Round 19): fresh meme token cross-pair fee drag (15-65 bps) and quadratic slippage exceed equilibrium spread (<=4.2 bps), producing net deficits (-$14.80 to -$945.00 USD). Enforcing enforce-profit-hurdle-hard-stop to halt broadcast and preserve 100% of operator wallet capital.",
+  "deployedExecutorVerified": {
+    "protocol": "DeepBook v3 Hot-Potato PTB",
+    "packageId": "0x337f4f4f6567fcd778d5454f27c16c70e2f274cc6377ea6249ddf491482ef497",
+    "poolId": "0xe05dafb5133bcffb8d59f4e12465dc0e9faeaa05e3e342a08fe135800e3e4407",
+    "operator": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+    "mechanism": "Move Hot Potato Flashloan (0% fee, zero intermediate router escrow)"
+  },
+  "restingTrilemmaProof": {
+    "formula": "Pi(Delta x) = R_X(A, a) - A - F_flash - C_gas",
+    "empiricalFinding": "On fresh meme pools (AAA, DAM, SUIMAN, SUIB, MEMEFI), linear pool fee drag (15-65 bps) + quadratic price impact (>14 bps) > equilibrium spread (4.2 bps), yielding strictly negative margins across dynamic borrow sizes > $100k.",
+    "preflightShieldStatus": "Preflight safety shield verified: enforcing unbacked > $10.00 floor on resting depth causes MoveAbort; broadcast safely halted."
+  }
+}

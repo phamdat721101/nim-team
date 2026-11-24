@@ -1,0 +1,427 @@
+{
+  "proposalId": "fc619948e42f034c196675594afdf917818df6b8ad4b7a5e7eff40e0d9447b9d",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "sui-r21-lessons-20261026",
+    "expectedSequence": 325,
+    "sourceVersions": [
+      "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+        "expectedUnits": 64,
+        "coveredUnits": 64,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "sui-r21-sui-r21-trigger-dislocation-deficit-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T14:29:41.031Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r21-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "On Sui Mainnet SUI/USDC pools, resting AMM equilibrium maintains a 3.26 bps spot gap, creating a -21.74 bps (-22 ticks) deficit against the required 25.0 bps break-even threshold. Setting minProfit = 0 cannot generate on-chain execution because resting swap fee tolls (25 bps) exceed the spot gap, causing a deterministic atomic deficit.",
+          "claimType": "observation",
+          "failureClass": "SUI_R21_TRIGGER_DISLOCATION_DEFICIT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "Cetus",
+              "DeepBook",
+              "Scallop",
+              "Move",
+              "SUI_R21_TRIGGER_DISLOCATION_DEFICIT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+              "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+                "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+              },
+              "receiptHash": "8c798bd8c65c229db3570289ae45ce739239db2d0f26bf959192db8143fef5a8"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r21-sui-r21-trigger-dislocation-deficit-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T14:29:41.031Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r21-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-94791456d5cbc819a75cbf03fdc8cabd",
+          "to": "sui-r21-sui-r21-trigger-dislocation-deficit-20261026",
+          "relation": "supports",
+          "fromVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+          "toVersionHash": "48b59e24292ae9d43227f704b770bbe8ed252c8b0e9c11476742176ac340b728"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r21-sui-r21-move-hot-potato-solvency-invariance-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T14:29:41.031Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r21-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Move Hot-Potato solvency invariant (assert!(coin::value(&coin) >= amount + fee, E_INSUFFICIENT_REPAYMENT)) fails across both 0-fee (DeepBook v3) and 5-fee (Scallop) flashloan facilities under resting-state force execution: DeepBook v3 suffers a -2,041.4 SUI shortfall while Scallop suffers a -2,066.4 SUI shortfall. Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.",
+          "claimType": "observation",
+          "failureClass": "SUI_R21_MOVE_HOT_POTATO_SOLVENCY_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "Cetus",
+              "DeepBook",
+              "Scallop",
+              "Move",
+              "SUI_R21_MOVE_HOT_POTATO_SOLVENCY_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+              "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+                "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+              },
+              "receiptHash": "8c798bd8c65c229db3570289ae45ce739239db2d0f26bf959192db8143fef5a8"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r21-sui-r21-move-hot-potato-solvency-invariance-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T14:29:41.031Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r21-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-94791456d5cbc819a75cbf03fdc8cabd",
+          "to": "sui-r21-sui-r21-move-hot-potato-solvency-invariance-20261026",
+          "relation": "supports",
+          "fromVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+          "toVersionHash": "f34c2ee7d60f5a72d79cff6311c428a3ab110d49730f9d7820b0426c1f1112f4"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r21-sui-r21-mandate-absorption-mismatch-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T14:29:41.031Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r21-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "The $100k+ borrow mandate conflicts with the measured resting CLMM single-tick absorption capacity ($18,500 USD); forcing a $107.4k borrow across resting liquidity drives execution through multiple tick bins, accelerating quadratic slippage by 5.81x and ensuring MoveAbort repayment failure.",
+          "claimType": "observation",
+          "failureClass": "SUI_R21_MANDATE_ABSORPTION_MISMATCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "Cetus",
+              "DeepBook",
+              "Scallop",
+              "Move",
+              "SUI_R21_MANDATE_ABSORPTION_MISMATCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+              "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+                "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+              },
+              "receiptHash": "8c798bd8c65c229db3570289ae45ce739239db2d0f26bf959192db8143fef5a8"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r21-sui-r21-mandate-absorption-mismatch-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T14:29:41.031Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r21-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-94791456d5cbc819a75cbf03fdc8cabd",
+          "to": "sui-r21-sui-r21-mandate-absorption-mismatch-20261026",
+          "relation": "supports",
+          "fromVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+          "toVersionHash": "2ca5a9f07a6f8d68019d2ca1b9239163b2772c2b576d9fdc1257fdbfd64a73ea"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r21-sui-r21-preflight-shield-preserves-operator-gas-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T14:29:41.031Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r21-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Local sui_dryRunTransactionBlock simulation intercepts atomic MoveAbort repayment failure off-chain, verifying that resting pools across fresh rotated assets (SUIP, SUDO, WBNB, WAVAX, TETH) incur fee and slippage deficits, preventing operator gas burn and preserving 100% of operator wallet capital (5.017896 SUI, 1.050238 USDC).",
+          "claimType": "observation",
+          "failureClass": "SUI_R21_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "Cetus",
+              "DeepBook",
+              "Scallop",
+              "Move",
+              "SUI_R21_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+              "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-90daf39834fa1a8a29ae680ed3ce852b",
+                "versionHash": "3907c753c9d1da86a56ac3f4208f9ac823945fee04db4d26842fd57e06fcf1c6"
+              },
+              "receiptHash": "8c798bd8c65c229db3570289ae45ce739239db2d0f26bf959192db8143fef5a8"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r21-sui-r21-preflight-shield-preserves-operator-gas-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T14:29:41.031Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r21-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-94791456d5cbc819a75cbf03fdc8cabd",
+            "sourceVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+            "contentHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "54755f33f1888ac690ab99c01e6a325fc7279906828d7052313ab83abc8d6111"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-94791456d5cbc819a75cbf03fdc8cabd",
+          "to": "sui-r21-sui-r21-preflight-shield-preserves-operator-gas-20261026",
+          "relation": "supports",
+          "fromVersionHash": "db8e81f5b472052af0b0dd784e5160b80a6d9139dddc6ae25f5626b8fcb084a4",
+          "toVersionHash": "96630e0b7da11e30b099ac415ba52ffccefb485251f518bfb91ba0a79379929c"
+        }
+      }
+    ]
+  }
+}

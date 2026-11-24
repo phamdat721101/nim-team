@@ -1,0 +1,421 @@
+{
+  "proposalId": "cc1d98d1c9a53b46aadda14772c9463cb486e6fe9806d214e4107ad4b42b9fa1",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "sui-r16-lessons-20261023",
+    "expectedSequence": 173,
+    "sourceVersions": [
+      "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+        "expectedUnits": 15,
+        "coveredUnits": 15,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "sui-r16-fresh-token-trilemma-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:53:18.406Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r16-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Resting AMM pools across Sui on fresh rotated assets (IKA, MIU, FDUSD, LOFI) exhibit compressed spread alpha (<= 4.2 bps), strictly dominated by cumulative DEX swap fees (15 to 55 bps across Cetus, Turbos, FlowX, Aftermath) and quadratic slippage on >$50k swaps, yielding net deficits (-$16.20 to -$980.00 USD).",
+          "claimType": "observation",
+          "failureClass": "SUI_R16_FRESH_TOKEN_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R16_FRESH_TOKEN_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+              "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+                "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+              },
+              "receiptHash": "ea353fb24300a9b0a86afa2d25d24af59c694e3ec6c79941ef0c17eb2da8c294"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r16-fresh-token-trilemma-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:53:18.406Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r16-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+          "to": "sui-r16-fresh-token-trilemma-20261023",
+          "relation": "supports",
+          "fromVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+          "toVersionHash": "b15144c46d69e122f5642d94b0f9aec778a6423c9eb5e718293f5be0f61e2999"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r16-ptb-split-invariance-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:53:18.406Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r16-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor with zero intermediate escrow, but cannot overcome linear fee drag on resting depth without exogenous whale dislocation.",
+          "claimType": "observation",
+          "failureClass": "SUI_R16_PTB_SPLIT_ALLOCATION_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R16_PTB_SPLIT_ALLOCATION_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+              "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+                "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+              },
+              "receiptHash": "ea353fb24300a9b0a86afa2d25d24af59c694e3ec6c79941ef0c17eb2da8c294"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r16-ptb-split-invariance-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:53:18.406Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r16-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+          "to": "sui-r16-ptb-split-invariance-20261023",
+          "relation": "supports",
+          "fromVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+          "toVersionHash": "7ae0bbfc93a85158966bf2d402ba029abae4802332ea3dfced779f735bedd108"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r16-capital-preservation-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:53:18.406Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r16-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Strict enforcement of the >$10.00 net profit hurdle halts execution before transaction broadcast, preventing MoveAbort (E_MIN_PROFIT_NOT_MET / InsufficientCoinBalance) and preserving 100% of the operator wallet balance (0.017 SUI, 1.05 USDC).",
+          "claimType": "observation",
+          "failureClass": "SUI_R16_ENFORCE_PROFIT_HURDLE_PRESERVES_SUI_TREASURY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R16_ENFORCE_PROFIT_HURDLE_PRESERVES_SUI_TREASURY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+              "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+                "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+              },
+              "receiptHash": "ea353fb24300a9b0a86afa2d25d24af59c694e3ec6c79941ef0c17eb2da8c294"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r16-capital-preservation-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:53:18.406Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r16-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+          "to": "sui-r16-capital-preservation-20261023",
+          "relation": "supports",
+          "fromVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+          "toVersionHash": "9f85706b56f751ce221b05d35c67b7cdc4c996cda04ec82386ade071ef481168"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r16-mysticeti-fast-path-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-23T03:53:18.406Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r16-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: Achieving >$10.00 pure profit on Sui requires streaming unconfirmed Mysticeti DAG transaction events to detect whale swaps before liquidity rebalancing, rather than passive resting AMM polling.",
+          "claimType": "inference",
+          "failureClass": "SUI_R16_MYSTICETI_FAST_PATH_DISLOCATION_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R16_MYSTICETI_FAST_PATH_DISLOCATION_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+              "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+                "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+              },
+              "receiptHash": "ea353fb24300a9b0a86afa2d25d24af59c694e3ec6c79941ef0c17eb2da8c294"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r16-mysticeti-fast-path-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:53:18.406Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r16-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+          "to": "sui-r16-mysticeti-fast-path-20261023",
+          "relation": "supports",
+          "fromVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+          "toVersionHash": "0d64723939bf560228618b75c49a8ff7f9330fe2794b1484de2ab226c131cd9a"
+        }
+      }
+    ]
+  }
+}

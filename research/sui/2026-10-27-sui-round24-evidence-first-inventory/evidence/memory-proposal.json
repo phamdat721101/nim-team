@@ -1,0 +1,83 @@
+{
+  "proposalId": "3f2515fd3df28e93ba179a5e95ce13912324b602761ea567d00233803d954e01",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "sui-r24-research-v1",
+    "expectedSequence": 394,
+    "sourceVersions": [
+      "5991faa1b12633a08ba175107f8627ad90eaea04cbaa46457c010c4281331510"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-0ddab18009c8033b5c409782cbaf6625",
+        "expectedUnits": 6,
+        "coveredUnits": 6,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "sui-r24-inventory-refresh-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T14:57:04.068Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0ddab18009c8033b5c409782cbaf6625",
+            "sourceVersionHash": "5991faa1b12633a08ba175107f8627ad90eaea04cbaa46457c010c4281331510",
+            "contentHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Sui R24 completed pre-acquisition recall, reused the corrected USDC identity with explicit lineage, and acquired a fresh provider inventory. The connected service still requires native deployment verification. No native state, simulation or send occurred.",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "sui-r24-unchanged-admission-learning-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T14:57:04.068Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0ddab18009c8033b5c409782cbaf6625",
+            "sourceVersionHash": "5991faa1b12633a08ba175107f8627ad90eaea04cbaa46457c010c4281331510",
+            "contentHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "85e8ea9ee74ce997deebf50d2f91cbcfe849580196b9589081fa0c7fefd07885"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning: repeated provider inventory does not establish native admission. Preserve unchanged blockers and require owner approval and successful evidence before adopting procedures.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

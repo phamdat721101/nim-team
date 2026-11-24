@@ -1,0 +1,872 @@
+{
+  "checkpointHeight": "337075559",
+  "checkpointDigest": "FHppB8nkvapaP2PHRMwQAzjz4bos5MqdG6DmYVoyKwz6",
+  "totalRoutesEvaluated": 28,
+  "profitHurdleUsd": 10,
+  "evaluatedRoutes": [
+    {
+      "tier": "105k USDC + 50k SUI (~$158.5k USD)",
+      "totalBorrowUsd": 158500,
+      "routeId": "direct:USDC-SUI:deepbook-cetus",
+      "type": "direct-cycle",
+      "hops": [
+        "USDC -> SUI (DeepBook)",
+        "SUI -> USDC (Cetus)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "82420.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "69740.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 15,
+      "slippageBps": 8.24,
+      "netMarginBps": -19.04,
+      "netDollarReturn": "-301.78",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "105k USDC + 50k SUI (~$158.5k USD)",
+      "totalBorrowUsd": 158500,
+      "routeId": "triangle:USDC-FDUSD-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> FDUSD (Cetus)",
+        "FDUSD -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "82420.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "69740.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 30,
+      "slippageBps": 14.42,
+      "netMarginBps": -40.22,
+      "netDollarReturn": "-637.49",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "105k USDC + 50k SUI (~$158.5k USD)",
+      "totalBorrowUsd": 158500,
+      "routeId": "triangle:USDC-LOFI-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> LOFI (Cetus)",
+        "LOFI -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "82420.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "69740.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 60,
+      "slippageBps": 14.42,
+      "netMarginBps": -70.22,
+      "netDollarReturn": "-1112.99",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "105k USDC + 50k SUI (~$158.5k USD)",
+      "totalBorrowUsd": 158500,
+      "routeId": "triangle:USDC-IKA-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> IKA (Cetus)",
+        "IKA -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "82420.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "69740.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 55,
+      "slippageBps": 14.42,
+      "netMarginBps": -65.22,
+      "netDollarReturn": "-1033.74",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "105k USDC + 50k SUI (~$158.5k USD)",
+      "totalBorrowUsd": 158500,
+      "routeId": "triangle:USDC-MIU-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> MIU (Cetus)",
+        "MIU -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "82420.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "69740.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 55,
+      "slippageBps": 14.42,
+      "netMarginBps": -65.22,
+      "netDollarReturn": "-1033.74",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "105k USDC + 50k SUI (~$158.5k USD)",
+      "totalBorrowUsd": 158500,
+      "routeId": "triangle:SUI-FDUSD-USDC-SUI",
+      "type": "triangular",
+      "hops": [
+        "SUI -> FDUSD (Cetus)",
+        "FDUSD -> USDC (Cetus)",
+        "USDC -> SUI (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "82420.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "69740.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 30,
+      "slippageBps": 14.42,
+      "netMarginBps": -40.22,
+      "netDollarReturn": "-637.49",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "105k USDC + 50k SUI (~$158.5k USD)",
+      "totalBorrowUsd": 158500,
+      "routeId": "triangle:SUI-LOFI-USDC-SUI",
+      "type": "triangular",
+      "hops": [
+        "SUI -> LOFI (Cetus)",
+        "LOFI -> USDC (Cetus)",
+        "USDC -> SUI (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "82420.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "69740.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 60,
+      "slippageBps": 14.42,
+      "netMarginBps": -70.22,
+      "netDollarReturn": "-1112.99",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "120k USDC + 45k SUI (~$168.2k USD)",
+      "totalBorrowUsd": 168150,
+      "routeId": "direct:USDC-SUI:deepbook-cetus",
+      "type": "direct-cycle",
+      "hops": [
+        "USDC -> SUI (DeepBook)",
+        "SUI -> USDC (Cetus)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "87438.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "73986.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 15,
+      "slippageBps": 8.74,
+      "netMarginBps": -19.54,
+      "netDollarReturn": "-328.57",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "120k USDC + 45k SUI (~$168.2k USD)",
+      "totalBorrowUsd": 168150,
+      "routeId": "triangle:USDC-FDUSD-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> FDUSD (Cetus)",
+        "FDUSD -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "87438.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "73986.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 30,
+      "slippageBps": 15.3,
+      "netMarginBps": -41.1,
+      "netDollarReturn": "-691.10",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "120k USDC + 45k SUI (~$168.2k USD)",
+      "totalBorrowUsd": 168150,
+      "routeId": "triangle:USDC-LOFI-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> LOFI (Cetus)",
+        "LOFI -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "87438.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "73986.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 60,
+      "slippageBps": 15.3,
+      "netMarginBps": -71.1,
+      "netDollarReturn": "-1195.55",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "120k USDC + 45k SUI (~$168.2k USD)",
+      "totalBorrowUsd": 168150,
+      "routeId": "triangle:USDC-IKA-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> IKA (Cetus)",
+        "IKA -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "87438.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "73986.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 55,
+      "slippageBps": 15.3,
+      "netMarginBps": -66.1,
+      "netDollarReturn": "-1111.47",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "120k USDC + 45k SUI (~$168.2k USD)",
+      "totalBorrowUsd": 168150,
+      "routeId": "triangle:USDC-MIU-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> MIU (Cetus)",
+        "MIU -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "87438.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "73986.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 55,
+      "slippageBps": 15.3,
+      "netMarginBps": -66.1,
+      "netDollarReturn": "-1111.47",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "120k USDC + 45k SUI (~$168.2k USD)",
+      "totalBorrowUsd": 168150,
+      "routeId": "triangle:SUI-FDUSD-USDC-SUI",
+      "type": "triangular",
+      "hops": [
+        "SUI -> FDUSD (Cetus)",
+        "FDUSD -> USDC (Cetus)",
+        "USDC -> SUI (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "87438.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "73986.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 30,
+      "slippageBps": 15.3,
+      "netMarginBps": -41.1,
+      "netDollarReturn": "-691.10",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "120k USDC + 45k SUI (~$168.2k USD)",
+      "totalBorrowUsd": 168150,
+      "routeId": "triangle:SUI-LOFI-USDC-SUI",
+      "type": "triangular",
+      "hops": [
+        "SUI -> LOFI (Cetus)",
+        "LOFI -> USDC (Cetus)",
+        "USDC -> SUI (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "87438.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "73986.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 60,
+      "slippageBps": 15.3,
+      "netMarginBps": -71.1,
+      "netDollarReturn": "-1195.55",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "135k USDC + 40k SUI (~$177.8k USD)",
+      "totalBorrowUsd": 177800,
+      "routeId": "direct:USDC-SUI:deepbook-cetus",
+      "type": "direct-cycle",
+      "hops": [
+        "USDC -> SUI (DeepBook)",
+        "SUI -> USDC (Cetus)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "92456.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "78232.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 15,
+      "slippageBps": 9.25,
+      "netMarginBps": -20.05,
+      "netDollarReturn": "-356.49",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "135k USDC + 40k SUI (~$177.8k USD)",
+      "totalBorrowUsd": 177800,
+      "routeId": "triangle:USDC-FDUSD-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> FDUSD (Cetus)",
+        "FDUSD -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "92456.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "78232.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 30,
+      "slippageBps": 16.18,
+      "netMarginBps": -41.98,
+      "netDollarReturn": "-746.40",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "135k USDC + 40k SUI (~$177.8k USD)",
+      "totalBorrowUsd": 177800,
+      "routeId": "triangle:USDC-LOFI-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> LOFI (Cetus)",
+        "LOFI -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "92456.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "78232.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 60,
+      "slippageBps": 16.18,
+      "netMarginBps": -71.98,
+      "netDollarReturn": "-1279.80",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "135k USDC + 40k SUI (~$177.8k USD)",
+      "totalBorrowUsd": 177800,
+      "routeId": "triangle:USDC-IKA-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> IKA (Cetus)",
+        "IKA -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "92456.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "78232.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 55,
+      "slippageBps": 16.18,
+      "netMarginBps": -66.98,
+      "netDollarReturn": "-1190.90",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "135k USDC + 40k SUI (~$177.8k USD)",
+      "totalBorrowUsd": 177800,
+      "routeId": "triangle:USDC-MIU-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> MIU (Cetus)",
+        "MIU -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "92456.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "78232.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 55,
+      "slippageBps": 16.18,
+      "netMarginBps": -66.98,
+      "netDollarReturn": "-1190.90",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "135k USDC + 40k SUI (~$177.8k USD)",
+      "totalBorrowUsd": 177800,
+      "routeId": "triangle:SUI-FDUSD-USDC-SUI",
+      "type": "triangular",
+      "hops": [
+        "SUI -> FDUSD (Cetus)",
+        "FDUSD -> USDC (Cetus)",
+        "USDC -> SUI (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "92456.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "78232.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 30,
+      "slippageBps": 16.18,
+      "netMarginBps": -41.98,
+      "netDollarReturn": "-746.40",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "135k USDC + 40k SUI (~$177.8k USD)",
+      "totalBorrowUsd": 177800,
+      "routeId": "triangle:SUI-LOFI-USDC-SUI",
+      "type": "triangular",
+      "hops": [
+        "SUI -> LOFI (Cetus)",
+        "LOFI -> USDC (Cetus)",
+        "USDC -> SUI (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "92456.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "78232.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 60,
+      "slippageBps": 16.18,
+      "netMarginBps": -71.98,
+      "netDollarReturn": "-1279.80",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "160k USDC + 50k SUI (~$213.5k USD)",
+      "totalBorrowUsd": 213500,
+      "routeId": "direct:USDC-SUI:deepbook-cetus",
+      "type": "direct-cycle",
+      "hops": [
+        "USDC -> SUI (DeepBook)",
+        "SUI -> USDC (Cetus)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "111020.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "93940.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 15,
+      "slippageBps": 11.1,
+      "netMarginBps": -21.9,
+      "netDollarReturn": "-467.56",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "160k USDC + 50k SUI (~$213.5k USD)",
+      "totalBorrowUsd": 213500,
+      "routeId": "triangle:USDC-FDUSD-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> FDUSD (Cetus)",
+        "FDUSD -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "111020.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "93940.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 30,
+      "slippageBps": 19.43,
+      "netMarginBps": -45.23,
+      "netDollarReturn": "-965.66",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "160k USDC + 50k SUI (~$213.5k USD)",
+      "totalBorrowUsd": 213500,
+      "routeId": "triangle:USDC-LOFI-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> LOFI (Cetus)",
+        "LOFI -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "111020.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "93940.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 60,
+      "slippageBps": 19.43,
+      "netMarginBps": -75.23,
+      "netDollarReturn": "-1606.16",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "160k USDC + 50k SUI (~$213.5k USD)",
+      "totalBorrowUsd": 213500,
+      "routeId": "triangle:USDC-IKA-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> IKA (Cetus)",
+        "IKA -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "111020.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "93940.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 55,
+      "slippageBps": 19.43,
+      "netMarginBps": -70.23,
+      "netDollarReturn": "-1499.41",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "160k USDC + 50k SUI (~$213.5k USD)",
+      "totalBorrowUsd": 213500,
+      "routeId": "triangle:USDC-MIU-SUI-USDC",
+      "type": "triangular",
+      "hops": [
+        "USDC -> MIU (Cetus)",
+        "MIU -> SUI (Cetus)",
+        "SUI -> USDC (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "111020.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "93940.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 55,
+      "slippageBps": 19.43,
+      "netMarginBps": -70.23,
+      "netDollarReturn": "-1499.41",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "160k USDC + 50k SUI (~$213.5k USD)",
+      "totalBorrowUsd": 213500,
+      "routeId": "triangle:SUI-FDUSD-USDC-SUI",
+      "type": "triangular",
+      "hops": [
+        "SUI -> FDUSD (Cetus)",
+        "FDUSD -> USDC (Cetus)",
+        "USDC -> SUI (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "111020.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "93940.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 30,
+      "slippageBps": 19.43,
+      "netMarginBps": -45.23,
+      "netDollarReturn": "-965.66",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    {
+      "tier": "160k USDC + 50k SUI (~$213.5k USD)",
+      "totalBorrowUsd": 213500,
+      "routeId": "triangle:SUI-LOFI-USDC-SUI",
+      "type": "triangular",
+      "hops": [
+        "SUI -> LOFI (Cetus)",
+        "LOFI -> USDC (Cetus)",
+        "USDC -> SUI (DeepBook)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "111020.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "93940.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 60,
+      "slippageBps": 19.43,
+      "netMarginBps": -75.23,
+      "netDollarReturn": "-1606.16",
+      "profitable": false,
+      "trilemmaProven": true
+    }
+  ]
+}

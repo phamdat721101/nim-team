@@ -1,0 +1,28 @@
+{
+  "type": "changed-state-handoff",
+  "name": "Sui",
+  "round_id": "sui-r24",
+  "previous_round_ref": "research/sui/2026-10-27-sui-round23-evidence-first-inventory/evidence",
+  "observed_at": "2026-10-27T14:55:51.951Z",
+  "inventory_count_before": 60,
+  "inventory_count_after": 60,
+  "pool_ids_added": [
+    "5b67fff8060e2210ca143c44abd3c72acd9c7ed90d7ada9d49aba10f7301f0c7",
+    "f3625bd389d92c8eca246d1b65851e6703cca0b59ed8a04bb953047104aaacb0"
+  ],
+  "pool_ids_removed": [
+    "6d8bdc2478f09ab59835ff4244133ef88f4859bbdae9eb532ce44348f731340d",
+    "daa0bc876c4517ea4ed228bf848877b682696616694c19d1ff08d0537aa276e7"
+  ],
+  "previous_inventory_sha256": "2f4bab5880bb9e4070e74f20384ce41f3e986d5ff738ff4b5e6ecbaa52c3e4d4",
+  "new_inventory_sha256": "fac67f7f2c914f6ba68820d50abf0d4658978602d5be2bca1f56afeb494e3e9a",
+  "native_admission_changed": false,
+  "outcome": "COVERAGE_BLOCKED",
+  "secondary_status": "INPUT_BLOCKED",
+  "identity_source_reused": true,
+  "canonical_state": null,
+  "native_simulation_attempted": false,
+  "transactions_submitted": 0,
+  "next_action": "Resolve verified native pool/lender adapter admission and approved economics before state acquisition and sizing.",
+  "provisional_learning": "A fresh inventory response with unchanged pool set does not establish an executable state change or remove admission gates."
+}

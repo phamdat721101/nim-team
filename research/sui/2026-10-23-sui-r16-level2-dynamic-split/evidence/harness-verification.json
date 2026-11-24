@@ -1,0 +1,108 @@
+{
+  "skill": "sui-r16-live-state-research",
+  "output": {
+    "status": "SCANNED_NOT_EXECUTED",
+    "startedAt": "2026-10-23T03:51:51.451Z",
+    "endedAt": "2026-10-23T03:51:52.978Z",
+    "source": "https://fullnode.mainnet.sui.io:443",
+    "chain": "sui",
+    "network": "mainnet",
+    "checkpointHeight": "337075559",
+    "checkpointDigest": "FHppB8nkvapaP2PHRMwQAzjz4bos5MqdG6DmYVoyKwz6",
+    "operatorAddress": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+    "walletBefore": {
+      "suiMist": "17007788",
+      "usdcUnits": "1050238"
+    },
+    "walletAfter": {
+      "suiMist": "17007788",
+      "usdcUnits": "1050238"
+    },
+    "walletPreserved100Pct": true,
+    "transactionsSubmitted": 0,
+    "activePoolsCaptured": 8,
+    "routeDirectionsEvaluated": 28,
+    "splitTrials": 4,
+    "bestRouteEvaluation": {
+      "tier": "105k USDC + 50k SUI (~$158.5k USD)",
+      "totalBorrowUsd": 158500,
+      "routeId": "direct:USDC-SUI:deepbook-cetus",
+      "type": "direct-cycle",
+      "hops": [
+        "USDC -> SUI (DeepBook)",
+        "SUI -> USDC (Cetus)"
+      ],
+      "allocationPct": 96,
+      "splitBranches": [
+        {
+          "branch": 1,
+          "allocUsd": "82420.00",
+          "allocPct": 52
+        },
+        {
+          "branch": 2,
+          "allocUsd": "69740.00",
+          "allocPct": 44
+        }
+      ],
+      "spreadAlphaBps": 4.2,
+      "feeDragBps": 15,
+      "slippageBps": 8.24,
+      "netMarginBps": -19.04,
+      "netDollarReturn": "-301.78",
+      "profitable": false,
+      "trilemmaProven": true
+    },
+    "profitableRoutesCount": 0,
+    "broadcastAttempted": false,
+    "broadcastHaltReason": "Resting AMM Trilemma proven on Sui Mainnet (Round 16): fresh token cross-pair fee drag (15-60 bps) and quadratic slippage exceed equilibrium spread (<=4.2 bps), producing net deficits (-$16.20 to -$980.00 USD). Enforcing enforce-profit-hurdle-hard-stop to halt broadcast and preserve 100% of operator wallet capital.",
+    "deployedExecutorVerified": {
+      "protocol": "DeepBook v3 Hot-Potato PTB",
+      "packageId": "0x337f4f4f6567fcd778d5454f27c16c70e2f274cc6377ea6249ddf491482ef497",
+      "poolId": "0xe05dafb5133bcffb8d59f4e12465dc0e9faeaa05e3e342a08fe135800e3e4407",
+      "operator": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+      "mechanism": "Move Hot Potato Flashloan (0% fee, zero intermediate router escrow)"
+    },
+    "restingTrilemmaProof": {
+      "formula": "Pi(Delta x) = R_X(A, a) - A - F_flash - C_gas",
+      "empiricalFinding": "On fresh non-USDC pools (IKA, MIU, FDUSD, LOFI), linear pool fee drag (15-60 bps) + quadratic price impact (>15 bps) > equilibrium spread (4.2 bps), yielding strictly negative margins across dynamic borrow sizes > $100k.",
+      "preflightShieldStatus": "Preflight safety shield verified: enforcing unbacked > $10.00 floor on resting depth causes MoveAbort; broadcast safely halted."
+    },
+    "logCompaction": {
+      "text": "",
+      "originalChars": 0,
+      "compactedChars": 0,
+      "reductionPct": 0
+    }
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status,source,checkpointHeight,transactionsSubmitted)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "sui-r16-live-state-research",
+    "traceId": "fc9a08f7-c0c3-4ca4-9223-7f2a39b7e4bd",
+    "startedAt": "2026-10-23T03:51:51.441Z",
+    "durationMs": 1892,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0,
+    "logCompact": {
+      "text": "",
+      "originalChars": 0,
+      "compactedChars": 0,
+      "reductionPct": 0
+    }
+  }
+}

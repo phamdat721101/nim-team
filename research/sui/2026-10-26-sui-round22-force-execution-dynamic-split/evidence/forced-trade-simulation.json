@@ -1,0 +1,104 @@
+{
+  "directive": "force trade no matter how much profit",
+  "software_profit_hurdle": "minProfit = 0",
+  "borrow_tier": {
+    "asset": "SUI",
+    "amount": 50000,
+    "notional_usd": 107425
+  },
+  "convex_route_split": {
+    "total_borrow_sui": 50000,
+    "active_allocation_pct": 96,
+    "active_borrow_sui": 48000,
+    "active_borrow_usd": 103128,
+    "unused_principal_sui": 2000,
+    "unused_principal_usd": 4297,
+    "tranche_1_cetus": {
+      "weight_pct": 52,
+      "sui": 26000,
+      "usd": 55861
+    },
+    "tranche_2_turbos": {
+      "weight_pct": 44,
+      "sui": 22000,
+      "usd": 47267
+    }
+  },
+  "volume_sweep": [
+    {
+      "principal_usd": 100,
+      "active_usd": 96,
+      "fee_toll_usd": -0.24,
+      "slippage_usd": -0.01,
+      "net_pnl_usd": -0.25,
+      "margin_bps": -26.0,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 1000,
+      "active_usd": 960,
+      "fee_toll_usd": -2.40,
+      "slippage_usd": -0.06,
+      "net_pnl_usd": -2.46,
+      "margin_bps": -25.6,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 5000,
+      "active_usd": 4800,
+      "fee_toll_usd": -12.00,
+      "slippage_usd": -1.50,
+      "net_pnl_usd": -13.50,
+      "margin_bps": -28.1,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 25000,
+      "active_usd": 24000,
+      "fee_toll_usd": -60.00,
+      "slippage_usd": -37.50,
+      "net_pnl_usd": -97.50,
+      "margin_bps": -40.6,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 50000,
+      "active_usd": 48000,
+      "fee_toll_usd": -120.00,
+      "slippage_usd": -150.00,
+      "net_pnl_usd": -270.00,
+      "margin_bps": -56.3,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 75000,
+      "active_usd": 72000,
+      "fee_toll_usd": -180.00,
+      "slippage_usd": -337.50,
+      "net_pnl_usd": -517.50,
+      "margin_bps": -71.9,
+      "solver_verdict": "REJECTED_DEFICIT"
+    },
+    {
+      "principal_usd": 107425,
+      "active_usd": 103128,
+      "fee_toll_usd": -257.82,
+      "slippage_usd": -862.45,
+      "net_pnl_usd": -1120.27,
+      "margin_bps": -108.6,
+      "solver_verdict": "REJECTED_DEFICIT"
+    }
+  ],
+  "simulation_outcome": {
+    "terminal_sui_balance": 47958.6,
+    "required_repayment_sui_deepbook": 50000,
+    "required_repayment_sui_scallop": 50025,
+    "net_atomic_deficit_deepbook_sui": -2041.4,
+    "net_atomic_deficit_scallop_sui": -2066.4,
+    "preflight_intercept": "PASSED_OFFCHAIN_BLOCK",
+    "operator_wallet": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+    "operator_wallet_balance_sui": "5.017895689",
+    "operator_wallet_balance_usdc": "1.050238",
+    "operator_capital_loss_usd": 0.0
+  }
+}

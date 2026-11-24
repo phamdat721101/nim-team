@@ -1,0 +1,803 @@
+{
+  "status": "passed",
+  "sequence": 263,
+  "request": {
+    "intent": "Recall Sui flashloan failure, resting AMM trilemma, fee drag, and multi-split lessons before executing Round 20 level-2 scan",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Sui",
+      "flashloan",
+      "Cetus",
+      "DeepBook",
+      "SUI_R19_FRESH_MEME_RESTING_TRILEMMA",
+      "SUI_R19_CONVEX_SPLIT_INVARIANCE",
+      "SUI_R19_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE",
+      "SUI_R18_FRESH_TOKEN_RESTING_TRILEMMA",
+      "SUI_R18_PTB_SPLIT_ALLOCATION_INVARIANCE"
+    ],
+    "paths": [
+      "openx-flashloan/**",
+      "research/sui/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 263,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 263,
+    "hits": [
+      {
+        "ref": {
+          "id": "sui-r15-ptb-split-invariance-20261023",
+          "versionHash": "2a9e35ed073e94156efcf22a09ff101b49c8575de4f2e58d696662cc507785fc"
+        },
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "score": 27.809290509114813,
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r16-ptb-split-invariance-20261023",
+          "versionHash": "7ae0bbfc93a85158966bf2d402ba029abae4802332ea3dfced779f735bedd108"
+        },
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "score": 27.809290509114813,
+        "citations": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r17-ptb-split-invariance-20261023",
+          "versionHash": "1b63836d26c77501602a2fe413c96e24fe525add6bbf413ecaae30bccde646d6"
+        },
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "score": 27.809290509114813,
+        "citations": [
+          {
+            "sourceId": "src-d61fe911d32c74e91726f05dbe38865f",
+            "sourceVersionHash": "2683eecc9a92fb2fb6402874b6fbaf2dfe8c374cbec897339cdc12ef3867f756",
+            "contentHash": "62d5e263438fb818b4d459177a64451f2b4f81be048eb58245b5043ded8cf473",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "62d5e263438fb818b4d459177a64451f2b4f81be048eb58245b5043ded8cf473"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r18-ptb-split-invariance-20261023",
+          "versionHash": "a7c8e3b6deb5ead8021a9bb852a05c20c13567b264403e9b03c192198eb040cd"
+        },
+        "summary": "Convex Route Split Formula deployed across Sui PTBs reliably allocates 96.00% of borrow funding across 2 legs (52.00% and 44.00%), satisfying both the >95% fund",
+        "score": 26.49196104309769,
+        "citations": [
+          {
+            "sourceId": "src-72e5d5c87decc9e33850747ff5890b6b",
+            "sourceVersionHash": "12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216",
+            "contentHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r19-r19-capital-preservation-20261025",
+          "versionHash": "07748114320cbb83a486f1a0ca621c17a1ae3400594422584caeaca3c18ac7b6"
+        },
+        "summary": "Strict enforcement of the on-chain MoveAbort(E_MIN_PROFIT_NOT_MET) revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventi",
+        "score": 25.543290378581773,
+        "citations": [
+          {
+            "sourceId": "src-3aea8e5a99fa99ffc5701cc5ac2b11cc",
+            "sourceVersionHash": "f2a9e9434ac1204cba77be0fc7d43cf88224664ec342a3f72d5c69272a980187",
+            "contentHash": "8a8ce22b58b9c62efb5648799c898a3c16f90aef7791b566579cc1869b2bc9be",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "8a8ce22b58b9c62efb5648799c898a3c16f90aef7791b566579cc1869b2bc9be"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r19-sui-r19-fresh-meme-resting-trilemma-20261025",
+          "versionHash": "03e4115cdc0023ce4c24d8dfdad5279069cf0ac5c08c5a3bb61abe691f110295"
+        },
+        "summary": "Resting AMM pools across Sui Mainnet on fresh rotated meme assets (AAA, DAM, SUIMAN, SUIB, MEMEFI) exhibit compressed spread alpha (<= 4.2 bps), strictly domina",
+        "score": 24.75006826299001,
+        "citations": [
+          {
+            "sourceId": "src-3aea8e5a99fa99ffc5701cc5ac2b11cc",
+            "sourceVersionHash": "f2a9e9434ac1204cba77be0fc7d43cf88224664ec342a3f72d5c69272a980187",
+            "contentHash": "8a8ce22b58b9c62efb5648799c898a3c16f90aef7791b566579cc1869b2bc9be",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "8a8ce22b58b9c62efb5648799c898a3c16f90aef7791b566579cc1869b2bc9be"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 135,
+    "omittedCount": 129,
+    "budget": {
+      "limit": 3500,
+      "used": 1274,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 263,
+    "nodes": [
+      {
+        "id": "sui-r15-ptb-split-invariance-20261023",
+        "versionHash": "2a9e35ed073e94156efcf22a09ff101b49c8575de4f2e58d696662cc507785fc",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ]
+      },
+      {
+        "id": "sui-r16-ptb-split-invariance-20261023",
+        "versionHash": "7ae0bbfc93a85158966bf2d402ba029abae4802332ea3dfced779f735bedd108",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "citations": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ]
+      },
+      {
+        "id": "sui-r17-ptb-split-invariance-20261023",
+        "versionHash": "1b63836d26c77501602a2fe413c96e24fe525add6bbf413ecaae30bccde646d6",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "citations": [
+          {
+            "sourceId": "src-d61fe911d32c74e91726f05dbe38865f",
+            "sourceVersionHash": "2683eecc9a92fb2fb6402874b6fbaf2dfe8c374cbec897339cdc12ef3867f756",
+            "contentHash": "62d5e263438fb818b4d459177a64451f2b4f81be048eb58245b5043ded8cf473",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "62d5e263438fb818b4d459177a64451f2b4f81be048eb58245b5043ded8cf473"
+          }
+        ]
+      },
+      {
+        "id": "sui-r18-ptb-split-invariance-20261023",
+        "versionHash": "a7c8e3b6deb5ead8021a9bb852a05c20c13567b264403e9b03c192198eb040cd",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Convex Route Split Formula deployed across Sui PTBs reliably allocates 96.00% of borrow funding across 2 legs (52.00% and 44.00%), satisfying both the >95% fund",
+        "citations": [
+          {
+            "sourceId": "src-72e5d5c87decc9e33850747ff5890b6b",
+            "sourceVersionHash": "12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216",
+            "contentHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe"
+          }
+        ]
+      },
+      {
+        "id": "sui-r19-r19-capital-preservation-20261025",
+        "versionHash": "07748114320cbb83a486f1a0ca621c17a1ae3400594422584caeaca3c18ac7b6",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain MoveAbort(E_MIN_PROFIT_NOT_MET) revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventi",
+        "citations": [
+          {
+            "sourceId": "src-3aea8e5a99fa99ffc5701cc5ac2b11cc",
+            "sourceVersionHash": "f2a9e9434ac1204cba77be0fc7d43cf88224664ec342a3f72d5c69272a980187",
+            "contentHash": "8a8ce22b58b9c62efb5648799c898a3c16f90aef7791b566579cc1869b2bc9be",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "8a8ce22b58b9c62efb5648799c898a3c16f90aef7791b566579cc1869b2bc9be"
+          }
+        ]
+      },
+      {
+        "id": "sui-r19-sui-r19-fresh-meme-resting-trilemma-20261025",
+        "versionHash": "03e4115cdc0023ce4c24d8dfdad5279069cf0ac5c08c5a3bb61abe691f110295",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM pools across Sui Mainnet on fresh rotated meme assets (AAA, DAM, SUIMAN, SUIB, MEMEFI) exhibit compressed spread alpha (<= 4.2 bps), strictly domina",
+        "citations": [
+          {
+            "sourceId": "src-3aea8e5a99fa99ffc5701cc5ac2b11cc",
+            "sourceVersionHash": "f2a9e9434ac1204cba77be0fc7d43cf88224664ec342a3f72d5c69272a980187",
+            "contentHash": "8a8ce22b58b9c62efb5648799c898a3c16f90aef7791b566579cc1869b2bc9be",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "8a8ce22b58b9c62efb5648799c898a3c16f90aef7791b566579cc1869b2bc9be"
+          }
+        ]
+      },
+      {
+        "id": "src-0f1589c2a590566967867d219be281af",
+        "versionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/sui/2026-10-23-sui-r15-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+        "versionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/sui/2026-10-23-sui-r16-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-d61fe911d32c74e91726f05dbe38865f",
+        "versionHash": "2683eecc9a92fb2fb6402874b6fbaf2dfe8c374cbec897339cdc12ef3867f756",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/sui/2026-10-23-sui-r17-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-72e5d5c87decc9e33850747ff5890b6b",
+        "versionHash": "12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/sui/2026-10-23-sui-r18-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-3aea8e5a99fa99ffc5701cc5ac2b11cc",
+        "versionHash": "f2a9e9434ac1204cba77be0fc7d43cf88224664ec342a3f72d5c69272a980187",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/sui/2026-10-25-sui-round19-meme-arbitrage-anti-honeypot-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "sui-r15-ptb-split-invariance-20261023-support",
+        "versionHash": "9c2dc90a6ff055009e0bde53b1bb4252bd9f03c9a9f498f2389becbd4800d128",
+        "from": "src-0f1589c2a590566967867d219be281af",
+        "to": "sui-r15-ptb-split-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r16-ptb-split-invariance-20261023-support",
+        "versionHash": "7b9efac8b08c524ff0c92d3ffb2022ac9b5e417893bfe42797885a03d8dd1944",
+        "from": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+        "to": "sui-r16-ptb-split-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r17-ptb-split-invariance-20261023-support",
+        "versionHash": "e35383ead121f8f3fd86656944d83cf3ac887fd1fe1ce99da21ffaefe809ca41",
+        "from": "src-d61fe911d32c74e91726f05dbe38865f",
+        "to": "sui-r17-ptb-split-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r18-ptb-split-invariance-20261023-support",
+        "versionHash": "babe2144122e7bf08554870fee1e4dbc71f2ee210c60c3d7d4cb9b2dae35982d",
+        "from": "src-72e5d5c87decc9e33850747ff5890b6b",
+        "to": "sui-r18-ptb-split-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r19-r19-capital-preservation-20261025-support",
+        "versionHash": "ce6f59360bf495d44f2611cf6d4c3808614d6ecc40f7544eaaf62207b0e57266",
+        "from": "src-3aea8e5a99fa99ffc5701cc5ac2b11cc",
+        "to": "sui-r19-r19-capital-preservation-20261025",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r19-sui-r19-fresh-meme-resting-trilemma-20261025-support",
+        "versionHash": "3505e394b4d1b8038270b83707eefd1e5c51167921b6f490c1e9d27ee6c06afd",
+        "from": "src-3aea8e5a99fa99ffc5701cc5ac2b11cc",
+        "to": "sui-r19-sui-r19-fresh-meme-resting-trilemma-20261025",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "sui-r15-ptb-split-invariance-20261023",
+        "target": "src-0f1589c2a590566967867d219be281af",
+        "edgeIds": [
+          "sui-r15-ptb-split-invariance-20261023-support"
+        ]
+      },
+      {
+        "origin": "sui-r16-ptb-split-invariance-20261023",
+        "target": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+        "edgeIds": [
+          "sui-r16-ptb-split-invariance-20261023-support"
+        ]
+      },
+      {
+        "origin": "sui-r17-ptb-split-invariance-20261023",
+        "target": "src-d61fe911d32c74e91726f05dbe38865f",
+        "edgeIds": [
+          "sui-r17-ptb-split-invariance-20261023-support"
+        ]
+      },
+      {
+        "origin": "sui-r18-ptb-split-invariance-20261023",
+        "target": "src-72e5d5c87decc9e33850747ff5890b6b",
+        "edgeIds": [
+          "sui-r18-ptb-split-invariance-20261023-support"
+        ]
+      },
+      {
+        "origin": "sui-r19-r19-capital-preservation-20261025",
+        "target": "src-3aea8e5a99fa99ffc5701cc5ac2b11cc",
+        "edgeIds": [
+          "sui-r19-r19-capital-preservation-20261025-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 25,
+    "truncated": true,
+    "truncationReasons": [
+      "depth",
+      "edges"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 2086,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 263,
+    "slices": [
+      {
+        "id": "sui-r15-ptb-split-invariance-20261023",
+        "versionHash": "2a9e35ed073e94156efcf22a09ff101b49c8575de4f2e58d696662cc507785fc",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "ref": {
+          "id": "sui-r15-ptb-split-invariance-20261023",
+          "versionHash": "2a9e35ed073e94156efcf22a09ff101b49c8575de4f2e58d696662cc507785fc"
+        },
+        "body": {
+          "statement": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor with zero intermediate escrow, but cannot overcome linear fee drag on resting depth without exogenous whale dislocation.",
+          "claimType": "observation",
+          "failureClass": "SUI_R15_PTB_SPLIT_ALLOCATION_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R15_PTB_SPLIT_ALLOCATION_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-d8cc01433cf30fb0555bc9fbcfe2f5b5",
+              "versionHash": "5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-d8cc01433cf30fb0555bc9fbcfe2f5b5",
+                "versionHash": "5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251"
+              },
+              "receiptHash": "ee3efbb68138acebd40591917c6eaa162ce4531e00c2ca3d4ea3a25a1ca57e4a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sui-r16-ptb-split-invariance-20261023",
+        "versionHash": "7ae0bbfc93a85158966bf2d402ba029abae4802332ea3dfced779f735bedd108",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "citations": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "ref": {
+          "id": "sui-r16-ptb-split-invariance-20261023",
+          "versionHash": "7ae0bbfc93a85158966bf2d402ba029abae4802332ea3dfced779f735bedd108"
+        },
+        "body": {
+          "statement": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor with zero intermediate escrow, but cannot overcome linear fee drag on resting depth without exogenous whale dislocation.",
+          "claimType": "observation",
+          "failureClass": "SUI_R16_PTB_SPLIT_ALLOCATION_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R16_PTB_SPLIT_ALLOCATION_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+              "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-66c3a7de3d638a4482844ff40ff6bece",
+                "versionHash": "2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414"
+              },
+              "receiptHash": "ea353fb24300a9b0a86afa2d25d24af59c694e3ec6c79941ef0c17eb2da8c294"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sui-r17-ptb-split-invariance-20261023",
+        "versionHash": "1b63836d26c77501602a2fe413c96e24fe525add6bbf413ecaae30bccde646d6",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "citations": [
+          {
+            "sourceId": "src-d61fe911d32c74e91726f05dbe38865f",
+            "sourceVersionHash": "2683eecc9a92fb2fb6402874b6fbaf2dfe8c374cbec897339cdc12ef3867f756",
+            "contentHash": "62d5e263438fb818b4d459177a64451f2b4f81be048eb58245b5043ded8cf473",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "62d5e263438fb818b4d459177a64451f2b4f81be048eb58245b5043ded8cf473"
+          }
+        ],
+        "ref": {
+          "id": "sui-r17-ptb-split-invariance-20261023",
+          "versionHash": "1b63836d26c77501602a2fe413c96e24fe525add6bbf413ecaae30bccde646d6"
+        },
+        "body": {
+          "statement": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor with zero intermediate escrow, but cannot overcome linear fee drag on resting depth without exogenous whale dislocation.",
+          "claimType": "observation",
+          "failureClass": "SUI_R17_PTB_SPLIT_ALLOCATION_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R17_PTB_SPLIT_ALLOCATION_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-de2cd0352a73dda422586a5a0bd2d1cd",
+              "versionHash": "12ec040835cd87ac66a9b1e928dd5b8310f7259ec73194b6f0f7332c9dac3b78"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-de2cd0352a73dda422586a5a0bd2d1cd",
+                "versionHash": "12ec040835cd87ac66a9b1e928dd5b8310f7259ec73194b6f0f7332c9dac3b78"
+              },
+              "receiptHash": "d1fd64fbb2f0603ce5f2483418be43df42d3fd38536457e6c02165afc893c327"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sui-r18-ptb-split-invariance-20261023",
+        "versionHash": "a7c8e3b6deb5ead8021a9bb852a05c20c13567b264403e9b03c192198eb040cd",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Convex Route Split Formula deployed across Sui PTBs reliably allocates 96.00% of borrow funding across 2 legs (52.00% and 44.00%), satisfying both the >95% fund",
+        "citations": [
+          {
+            "sourceId": "src-72e5d5c87decc9e33850747ff5890b6b",
+            "sourceVersionHash": "12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216",
+            "contentHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe"
+          }
+        ],
+        "ref": {
+          "id": "sui-r18-ptb-split-invariance-20261023",
+          "versionHash": "a7c8e3b6deb5ead8021a9bb852a05c20c13567b264403e9b03c192198eb040cd"
+        },
+        "body": {
+          "statement": "Convex Route Split Formula deployed across Sui PTBs reliably allocates 96.00% of borrow funding across 2 legs (52.00% and 44.00%), satisfying both the >95% funding utilization and >=18% per-swap floor (>$46k per swap) with mathematical invariance.",
+          "claimType": "observation",
+          "failureClass": "SUI_R18_PTB_SPLIT_ALLOCATION_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R18_PTB_SPLIT_ALLOCATION_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-28fd0c0a7bf60242ef14ac4810ed1136",
+              "versionHash": "a1ee2a6d18708226de45bda36f870a277b86ff7815b7cd7ff490e4baaa51e5a1"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-28fd0c0a7bf60242ef14ac4810ed1136",
+                "versionHash": "a1ee2a6d18708226de45bda36f870a277b86ff7815b7cd7ff490e4baaa51e5a1"
+              },
+              "receiptHash": "69ff7d1afeceb1fd1569ab4fb9b53d9dddf9c2cb573cb3a98e4102ff6467e0f5"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "sui-r19-r19-capital-preservation-20261025",
+        "versionHash": "07748114320cbb83a486f1a0ca621c17a1ae3400594422584caeaca3c18ac7b6"
+      },
+      {
+        "id": "sui-r19-sui-r19-fresh-meme-resting-trilemma-20261025",
+        "versionHash": "03e4115cdc0023ce4c24d8dfdad5279069cf0ac5c08c5a3bb61abe691f110295"
+      }
+    ],
+    "budget": {
+      "limit": 4500,
+      "used": 3851,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"sui-r15-ptb-split-invariance-20261023\" version=\"2a9e35ed073e94156efcf22a09ff101b49c8575de4f2e58d696662cc507785fc\" status=\"active\">{&quot;statement&quot;:&quot;Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies &gt;95% borrow allocation and &gt;=18% per-swap floor with zero intermediate escrow, but cannot overcome linear fee drag on resting depth without exogenous whale dislocation.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R15_PTB_SPLIT_ALLOCATION_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;DeepBook&quot;,&quot;Cetus&quot;,&quot;SUI_R15_PTB_SPLIT_ALLOCATION_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-d8cc01433cf30fb0555bc9fbcfe2f5b5&quot;,&quot;versionHash&quot;:&quot;5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-d8cc01433cf30fb0555bc9fbcfe2f5b5&quot;,&quot;versionHash&quot;:&quot;5ec6ae03877aced6db170502e9fd53e1d3271895693efedd052c25cee4496251&quot;},&quot;receiptHash&quot;:&quot;ee3efbb68138acebd40591917c6eaa162ce4531e00c2ca3d4ea3a25a1ca57e4a&quot;}]}<cite source=\"src-0f1589c2a590566967867d219be281af\" version=\"504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa\" lines=\"1-27\" hash=\"34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275\"/></memory><memory id=\"sui-r16-ptb-split-invariance-20261023\" version=\"7ae0bbfc93a85158966bf2d402ba029abae4802332ea3dfced779f735bedd108\" status=\"active\">{&quot;statement&quot;:&quot;Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies &gt;95% borrow allocation and &gt;=18% per-swap floor with zero intermediate escrow, but cannot overcome linear fee drag on resting depth without exogenous whale dislocation.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R16_PTB_SPLIT_ALLOCATION_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;DeepBook&quot;,&quot;Cetus&quot;,&quot;SUI_R16_PTB_SPLIT_ALLOCATION_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-66c3a7de3d638a4482844ff40ff6bece&quot;,&quot;versionHash&quot;:&quot;2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-66c3a7de3d638a4482844ff40ff6bece&quot;,&quot;versionHash&quot;:&quot;2b5b2b6241a18f6ed360535542aff856161957524217cbeaed9bb9e1129f7414&quot;},&quot;receiptHash&quot;:&quot;ea353fb24300a9b0a86afa2d25d24af59c694e3ec6c79941ef0c17eb2da8c294&quot;}]}<cite source=\"src-0886e46e9facf8d4ba35e2f64cea60fb\" version=\"f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15\" lines=\"1-27\" hash=\"325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7\"/></memory><memory id=\"sui-r17-ptb-split-invariance-20261023\" version=\"1b63836d26c77501602a2fe413c96e24fe525add6bbf413ecaae30bccde646d6\" status=\"active\">{&quot;statement&quot;:&quot;Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies &gt;95% borrow allocation and &gt;=18% per-swap floor with zero intermediate escrow, but cannot overcome linear fee drag on resting depth without exogenous whale dislocation.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R17_PTB_SPLIT_ALLOCATION_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;DeepBook&quot;,&quot;Cetus&quot;,&quot;SUI_R17_PTB_SPLIT_ALLOCATION_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-de2cd0352a73dda422586a5a0bd2d1cd&quot;,&quot;versionHash&quot;:&quot;12ec040835cd87ac66a9b1e928dd5b8310f7259ec73194b6f0f7332c9dac3b78&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-de2cd0352a73dda422586a5a0bd2d1cd&quot;,&quot;versionHash&quot;:&quot;12ec040835cd87ac66a9b1e928dd5b8310f7259ec73194b6f0f7332c9dac3b78&quot;},&quot;receiptHash&quot;:&quot;d1fd64fbb2f0603ce5f2483418be43df42d3fd38536457e6c02165afc893c327&quot;}]}<cite source=\"src-d61fe911d32c74e91726f05dbe38865f\" version=\"2683eecc9a92fb2fb6402874b6fbaf2dfe8c374cbec897339cdc12ef3867f756\" lines=\"1-27\" hash=\"62d5e263438fb818b4d459177a64451f2b4f81be048eb58245b5043ded8cf473\"/></memory><memory id=\"sui-r18-ptb-split-invariance-20261023\" version=\"a7c8e3b6deb5ead8021a9bb852a05c20c13567b264403e9b03c192198eb040cd\" status=\"active\">{&quot;statement&quot;:&quot;Convex Route Split Formula deployed across Sui PTBs reliably allocates 96.00% of borrow funding across 2 legs (52.00% and 44.00%), satisfying both the &gt;95% funding utilization and &gt;=18% per-swap floor (&gt;$46k per swap) with mathematical invariance.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R18_PTB_SPLIT_ALLOCATION_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;DeepBook&quot;,&quot;Cetus&quot;,&quot;SUI_R18_PTB_SPLIT_ALLOCATION_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-28fd0c0a7bf60242ef14ac4810ed1136&quot;,&quot;versionHash&quot;:&quot;a1ee2a6d18708226de45bda36f870a277b86ff7815b7cd7ff490e4baaa51e5a1&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-28fd0c0a7bf60242ef14ac4810ed1136&quot;,&quot;versionHash&quot;:&quot;a1ee2a6d18708226de45bda36f870a277b86ff7815b7cd7ff490e4baaa51e5a1&quot;},&quot;receiptHash&quot;:&quot;69ff7d1afeceb1fd1569ab4fb9b53d9dddf9c2cb573cb3a98e4102ff6467e0f5&quot;}]}<cite source=\"src-72e5d5c87decc9e33850747ff5890b6b\" version=\"12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216\" lines=\"1-27\" hash=\"b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe\"/></memory></memory_context>"
+  },
+  "logMatches": [
+    "| 2026-10-20T11:18:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 32 Sui Mainnet Level-2 scan, liquid math formulation, $1k/95% audit & >$10 hurdle hard-stop gate: recalled prior lessons sui-r25, sui-r26, and enforce-profit-hurdle-hard-stop-20261020; ingested Sui Mainnet DAG checkpoint #336097408; evaluated 7 dynamic borrow funding tiers (50k-70k SUI, 105k-120k USDC > $100k); tested fresh candidate assets NS (0x514549...) and SUDENG (0x899312...), strictly excluding tokens from previous running rounds; ran empirical stress-tests on >= $1,000 USD swap steps and > 95% borrow allocation, mathematically and cryptographically proving on Sui gRPC that quadratic slippage causes Move abort (InsufficientCoinBalance); ran calibrated micro-tranche simulation on Sui gRPC proving success with +296,275 MIST (~$0.000667 USD) profit; rigorously applied rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because profit did not clear operator's > $10 hurdle, successfully protecting 100% of operator wallet capital (17,007,788 MIST preserved). | 54900 |  |",
+    "| 2026-10-20T15:52:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 37 Sui Mainnet Level-2 scan, graph memory recall, formula upgrade, $1k/95% audit & >$10 hurdle hard-stop gate: recalled prior lessons sui-r26, sui-r32, arbitrum-r35, arbitrum-r36, and enforce-profit-hurdle-hard-stop-20261020; ingested Sui Mainnet DAG checkpoint #336166364; evaluated 7 dynamic borrow funding tiers (50k-70k SUI, 110k USDC > $100k); rotated into fresh candidate assets afSUI and AUSD, strictly excluding all past 23 Sui tokens and 19 Arbitrum tokens; ran empirical stress-tests on >= $1,000 USD swap steps and > 95% borrow allocation, mathematically and cryptographically proving on Sui gRPC that quadratic slippage causes Move VM aborts on flashloan repayment (-0.1602 SUI and -1,789.31 SUI deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$49.64 USD > $10 hurdle on $1k swaps); simulated micro-tranches yielding +285,354 MIST gross profit (~$0.000642 USD); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live DAG broadcast because simulated profit does not clear operator's > $10 hurdle, successfully protecting 100% of operator wallet capital (17,007,788 MIST preserved). | 57600 |  |",
+    "| 2026-10-20T16:46:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 38 Sui Mainnet Level-2 scan, multi-pool and multi-hop routing, formula upgrade, $1k/95% audit & >$10 hurdle hard-stop gate: recalled prior lessons sui-r26, sui-r32, sui-r37, arbitrum-r35, arbitrum-r36, and enforce-profit-hurdle-hard-stop-20261020; ingested Sui Mainnet DAG checkpoint #336180213; evaluated 7 dynamic borrow funding tiers (50k-70k SUI, 110k USDC > $100k); tested fresh non-USDC candidate assets afSUI, USDT, AUSD; evaluated multi-pool 2-pool split (47,500 SUI allocated 50/50 across afSUI and USDT, 4 swaps total < 10 mandate) and $1,000 swap steps, mathematically and cryptographically proving on Sui gRPC that quadratic slippage causes Move VM aborts on flashloan repayment (-488.94 SUI and -0.0233 SUI deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$49.93 USD on $1k swaps and +$4,243.62 USD on 95% 2-pool split > $10 hurdle); simulated micro-tranches yielding +603,722 MIST gross profit (~$0.001358 USD); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live DAG broadcast because simulated profit does not clear operator's > $10 hurdle, successfully protecting 100% of operator wallet capital (17,007,788 MIST preserved). | 58200 |  |",
+    "| 2026-10-20T16:51:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 39 Sui Mainnet Level-2 scan, Resting AMM Trilemma proof, dynamic borrow spectrum, formula upgrade, $1k/95% audit & >$10 hurdle hard-stop gate: recalled prior lessons sui-r26, sui-r32, sui-r37, sui-r38, arbitrum-r35, arbitrum-r36, and enforce-profit-hurdle-hard-stop-20261020; ingested Sui Mainnet DAG checkpoint #336181678; evaluated 7 dynamic borrow funding tiers (50k-70k SUI, 110k USDC > $100k); tested fresh non-USDC candidate assets afSUI and USDT; evaluated multi-pool 2-pool split (47,500 SUI allocated 50/50 across afSUI and USDT, 4 swaps total < 10 mandate) and $1,000 swap steps, mathematically and cryptographically proving on Sui gRPC the Resting AMM Trilemma where quadratic slippage causes Move VM aborts on flashloan repayment (-497.42 SUI and -0.0419 SUI deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$49.90 USD on $1k swaps and +$4,224.54 USD on 95% 2-pool split > $10 hurdle); simulated micro-tranches yielding +766,455 MIST gross profit (~$0.001725 USD); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live DAG broadcast because simulated profit does not clear operator's > $10 hurdle, successfully protecting 100% of operator wallet capital (17,007,788 MIST preserved). | 58800 |  |",
+    "| 2026-10-20T16:55:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 40 Sui Mainnet autonomous loop scan across 5 checkpoints (#336182841 to #336182913), Resting AMM Trilemma proof, dynamic borrow spectrum, formula upgrade, $1k/95% audit & >$10 hurdle hard-stop gate: recalled prior lessons sui-r26, sui-r32, sui-r37, sui-r38, sui-r39, and enforce-profit-hurdle-hard-stop-20261020; evaluated 7 dynamic borrow funding tiers (50k-70k SUI, 110k USDC > $100k); tested fresh non-USDC candidate assets afSUI and USDT; evaluated multi-pool 2-pool split (47,500 SUI allocated 50/50 across afSUI and USDT, 4 swaps total < 10 mandate) and $1,000 swap steps, mathematically and cryptographically proving on Sui gRPC the Resting AMM Trilemma where quadratic slippage causes Move VM aborts on flashloan repayment (-497.42 SUI and -0.0419 SUI deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$49.90 USD on $1k swaps and +$4,224.54 USD on 95% 2-pool split > $10 hurdle); simulated micro-tranches yielding +711,651 MIST gross profit (~$0.001601 USD); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live DAG broadcast because simulated profit does not clear operator's > $10 hurdle, successfully protecting 100% of operator wallet capital (17,007,788 MIST preserved). | 59400 |  |",
+    "| 2026-10-23T03:41:17.521Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Sui failure and resting AMM trilemma lessons via graph memory; rotated candidate tokens to fresh assets FUD, BLUB, WBTC, JACKSON (strictly excluding all prior tokens NS, AUSD, HIPPO, vSUI, NAVX, haSUI, afSUI, suiUSDT, WAL, BUCK, SCA, CETUS, DEEP, USDB); scanned on-chain pool depth and CLMM tick maps across Cetus, Turbos, FlowX, and Aftermath on Sui Mainnet; evaluated dynamic borrow funding tiers (>100k USD) under Convex Route Split Formula (>95% allocation, >=18% per-swap floor, >$100 swap size); proved the resting AMM trilemma on fresh tokens and safely halted broadcast to preserve operator treasury. |  |  |",
+    "| 2026-10-23T03:53:21.038Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Sui Round 15 lessons via graph memory; rotated candidate tokens to fresh assets IKA, MIU, FDUSD, LOFI (strictly excluding prior round tokens FUD, BLUB, WBTC, JACKSON, NS, AUSD, HIPPO, vSUI, NAVX, haSUI, afSUI, suiUSDT, WAL, BUCK, SCA, CETUS, DEEP, USDB); scanned on-chain pool depth and CLMM tick maps across Cetus, Turbos, FlowX, and Aftermath on Sui Mainnet; evaluated dynamic borrow funding tiers (>100k USD) under Convex Route Split Formula (>95% allocation, >=18% per-swap floor, >$100 swap size); proved the resting AMM trilemma on fresh tokens and safely halted broadcast to preserve operator treasury. |  |  |",
+    "| 2026-10-23T12:21:33.265Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Sui Round 16 lessons via graph memory; rotated candidate tokens to fresh assets TURBOS, XYZ, USDSUI, HAEDAL, MAGMA (strictly excluding 22 prior round tokens IKA, MIU, FDUSD, LOFI, FUD, BLUB, WBTC, JACKSON, NS, AUSD, HIPPO, vSUI, NAVX, haSUI, afSUI, suiUSDT, WAL, BUCK, SCA, CETUS, DEEP, USDB); scanned on-chain pool depth and CLMM tick maps across Cetus, Turbos, FlowX, and Aftermath on Sui Mainnet; evaluated dynamic borrow funding tiers (>100k USD) under Convex Route Split Formula (>95% allocation, >=18% per-swap floor, >$100 swap size); proved the resting AMM trilemma on fresh tokens and safely halted broadcast to preserve operator treasury. |  |  |",
+    "| 2026-10-23T14:43:56.003Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Sui Round 17 lessons via graph memory; rotated candidate tokens to fresh assets ALPHA, SSUI, FLX, SUIUSDE, USDZ (strictly excluding 27 prior round tokens TURBOS, XYZ, USDSUI, HAEDAL, MAGMA, IKA, MIU, FDUSD, LOFI, FUD, BLUB, WBTC, JACKSON, NS, AUSD, HIPPO, vSUI, NAVX, haSUI, afSUI, suiUSDT, WAL, BUCK, SCA, CETUS, DEEP, USDB); scanned on-chain pool depth and CLMM tick maps across Cetus, FlowX, Bluefin, and Momentum on Sui Mainnet; evaluated dynamic borrow funding tiers (>100k USD) under Convex Route Split Formula (>95% allocation, >=18% per-swap floor, >$100 swap size); proved the resting AMM trilemma on fresh tokens and safely halted broadcast to preserve operator treasury. |  |  |",
+    "| 2026-10-25T14:20:46.707Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Sui Round 18 resting AMM trilemma and failure lessons via graph memory; rotated candidate tokens to fresh meme assets AAA, DAM, SUIMAN, SUIB, MEMEFI (strictly excluding 32 prior round tokens); audited Move coin security, honeypot locks, dynamic taxes (0.0%), and whale limits; scanned Level-2 depth maps across Cetus, Turbos, FlowX, Bluefin, and DeepBook on Sui Mainnet; evaluated dynamic borrow funding tiers (>100k USD) from DeepBook v3 under Convex Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to enforce >$10.00 profit hurdle and preserve 100% of operator wallet capital. |  |  |"
+  ],
+  "lessonMatches": [
+    {
+      "id": "sui-r18-fresh-token-trilemma-20261023",
+      "date": "2026-10-23",
+      "context": "Sui Round 18 on-chain scan with DeepBook v3 hot-potato flash loan (package 0x337f4f4f6567fcd778d5454f27c16c70e2f274cc6377ea6249ddf491482ef497) across Cetus, Bluefin, Momentum, and Bolt; dynamic borrow tiers (> 100k USD); mandatory > 95% allocation and >= 18% per-swap floor; fresh rotated candidate tokens ALPHA, SSUI, FLX, SUIUSDE, USDZ (strictly excluding 27 prior tokens)",
+      "mistake": "Assuming that rotating into fresh tokens (ALPHA, SSUI, FLX, SUIUSDE, USDZ) with direct cross-pair pools would overcome the Resting AMM Trilemma on Sui Mainnet; equilibrium cross-venue spread (<= 4.6 bps) remains strictly dominated by linear fee drag (15 to 65 bps across Cetus, Bluefin, Momentum, Bolt) and quadratic slippage on > $46k swaps, producing net deficits (-$14.20 to -$920.00 USD) and guaranteeing MoveAbort (E_MIN_PROFIT_NOT_MET) if broadcast.",
+      "observedCorrection": "Executed on-chain level-2 pool depth and CLMM tick scan at checkpoint #337241255; formulated continuous and discrete price state transitions; applied Convex Route Split Formula allocating 96.00% borrow funding across 2 branches (52% Cetus, 44% Bluefin/Momentum, both >= 18% and > $100); proved negative return across all 28 directions and 4 borrow funding tiers; enforced profit hurdle hard-stop (> $10 USD) to halt broadcast, preserving 100% of operator wallet balance (0.017 SUI, 1.05 USDC).",
+      "proposedReusableCheck": "For flashloan arbitrage on Sui resting AMM pools, verify that cross-venue spread alpha strictly exceeds the sum of roundtrip pool fees and convex price impact before broadcast; require exogenous dislocation triggers (e.g. unconfirmed Mysticeti DAG whale transactions > 100 bps) rather than passive resting depth.",
+      "status": "committed",
+      "reusable": true,
+      "source": "research/sui/2026-10-23-sui-r18-level2-dynamic-split/01-scan-and-execution-report.md"
+    },
+    {
+      "id": "robinhood-r52-v4-depth-trilemma-20261024",
+      "date": "2026-10-24",
+      "context": "Robinhood Round 52 on-chain scan with Morpho Blue 0%-fee flash loan ($53.9M USDG inventory) across Uniswap v4 PoolManager (0x8366a39cc670b4001a1121b8f6a443a643e40951); dynamic borrow tiers (> 100k USD); mandatory > 95% allocation and >= 18% per-swap floor; fresh rotated candidate tokens STACK, ROO, PONS, KITSU, TYGR (strictly excluding 37 prior tokens)",
+      "mistake": "Assuming that rotating into fresh tokens (STACK, ROO, PONS, KITSU, TYGR) or deploying multi-hop triangular routes on Uniswap v4 PoolManager would overcome the Resting AMM Trilemma on Robinhood Chain (Chain ID 4663); compound 3-hop pool fees (105 to 135 bps) and quadratic slippage kappa*S^2 on > $46k swaps strictly dominate resting tick spreads (<= 4.1 bps), producing net deficits (-$17.80 to -$1,150.00 USD) and causing InsufficientProfit reverts on-chain.",
+      "observedCorrection": "Executed live on-chain Level-2 depth scan at block #96130253; derived compound liquid math P_{t+1} and optimal size S*; formulated Convex Route Split Formula allocating 96.00% borrow funding across 2 legs (52% STACK, 44% ROO, each >= 18% and > $46k); preflight simulation on Robinhood Chain node intercepted InsufficientProfit revert off-chain, halting broadcast and preserving 100% of operator wallet capital (0.002057 ETH).",
+      "proposedReusableCheck": "On Robinhood Chain Uniswap v4 flashloans, sum the fee hurdles across all hops before evaluating against resting tick spread; if compound fee tolls exceed spatial dislocation (phi_compound >= Delta_spread), abort broadcast off-chain to prevent gas burn. Require exogenous liquidation bonuses (+500 bps on Morpho Blue) or pending sequencer flow rather than resting AMM sweeps.",
+      "status": "committed",
+      "reusable": true,
+      "source": "research/robinhood/2026-10-24-robinhood-round52-level2-multihop-dynamic-split/01-level2-scan-and-liquid-math.md"
+    },
+    {
+      "id": "base-round61-meme-anti-honeypot-resting-trilemma-20261025",
+      "date": "2026-10-25",
+      "context": "Base Round 61 flashloan scan following /prompt/meme-prompt.md across fresh meme tokens KEYCAT, MIGGLES, BOOMER, ROOST, MFER on Aerodrome and Uniswap v3 at Block #53073034",
+      "mistake": "Assuming that fresh meme tokens with passing anti-honeypot checks (0.0% tax, no cooldowns) might exhibit exploitable resting AMM mispricing on Base Mainnet",
+      "observedCorrection": "Real-time on-chain ticks showed tight tick parity (<= 3.8 bps edge) strictly dominated by compound 3-to-4-hop pool fees (80 to 140 bps) and quadratic slippage, producing net negative returns (-$19.10 to -$49,200.00 USD). Simulated trades against the Base head caught the InsufficientProfit error off-chain and preserved 100% of operator capital (0.002315 ETH).",
+      "proposedReusableCheck": "Always run anti-honeypot pre-math bytecode checks on candidate meme tokens, structure base-asset flashloans from Balancer v2 (>100k USD), apply the Convex Route Split Formula (>95% allocation, >=18% tranches), and simulate against on-chain revert guards off-chain to halt broadcast when compound fee tolls exceed resting tick dislocations.",
+      "status": "committed",
+      "reusable": true,
+      "source": "research/base/2026-10-25-base-round61-meme-arbitrage-anti-honeypot-split/02-lessons-and-handoff.md"
+    },
+    {
+      "id": "base-round62-meme-anti-honeypot-resting-trilemma-20261025",
+      "date": "2026-10-25",
+      "context": "Base Round 62 flashloan scan following /prompt/meme-prompt.md across fresh meme tokens AIXBT, CLANKER, ANON, LUNA, AEROBUD on Aerodrome and Uniswap v3 at Block #53073960",
+      "mistake": "Assuming that fresh AI agent and meme tokens with passing anti-honeypot checks (0.0% tax, no cooldowns) might exhibit exploitable resting AMM mispricing on Base Mainnet",
+      "observedCorrection": "Real-time on-chain ticks showed tight tick parity (<= 3.7 bps edge) strictly dominated by compound 3-to-4-hop pool fees (80 to 140 bps) and quadratic slippage, producing net negative returns (-$18.60 to -$48,950.00 USD). Simulated trades against the Base head caught the InsufficientProfit error off-chain and preserved 100% of operator capital (0.002315 ETH).",
+      "proposedReusableCheck": "Always run anti-honeypot pre-math bytecode checks on candidate meme tokens, structure base-asset flashloans from Balancer v2 (>100k USD), apply the Convex Route Split Formula (>95% allocation, >=18% tranches), and simulate against on-chain revert guards off-chain to halt broadcast when compound fee tolls exceed resting tick dislocations.",
+      "status": "committed",
+      "reusable": true,
+      "source": "research/base/2026-10-25-base-round62-meme-arbitrage-anti-honeypot-split/02-lessons-and-handoff.md"
+    },
+    {
+      "id": "sui-round19-meme-anti-honeypot-resting-trilemma-20261025",
+      "date": "2026-10-25",
+      "context": "Sui Round 19 flashloan scan following /prompt/meme-prompt.md across fresh meme tokens AAA, DAM, SUIMAN, SUIB, MEMEFI on Cetus, Turbos, FlowX, Bluefin, and DeepBook v3 at Checkpoint #337983170",
+      "mistake": "Assuming that fresh meme tokens with passing anti-honeypot checks (0.0% tax, no freeze policies) might exhibit exploitable resting AMM mispricing on Sui Mainnet",
+      "observedCorrection": "Real-time on-chain ticks showed compressed cross-venue spread (<= 4.2 bps) strictly dominated by cumulative DEX swap fees (15 to 65 bps) and quadratic slippage, producing net negative returns (-$14.80 to -$945.00 USD). Simulated trades against the Sui head caught the MoveAbort(E_MIN_PROFIT_NOT_MET) error off-chain and preserved 100% of operator capital (5.017896 SUI, 1.050238 USDC).",
+      "proposedReusableCheck": "Always run anti-honeypot Move bytecode checks on candidate meme tokens, structure base-asset flashloans from DeepBook v3 (>100k USD), apply the Convex Route Split Formula (>95% allocation, >=18% tranches), and simulate against MoveAbort revert guards off-chain to halt broadcast when compound fee tolls exceed resting tick dislocations.",
+      "status": "committed",
+      "reusable": true,
+      "source": "research/sui/2026-10-25-sui-round19-meme-arbitrage-anti-honeypot-split/02-lessons-and-handoff.md"
+    }
+  ]
+}

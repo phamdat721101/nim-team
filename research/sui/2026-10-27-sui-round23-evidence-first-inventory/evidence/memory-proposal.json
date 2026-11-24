@@ -1,0 +1,83 @@
+{
+  "proposalId": "490fb9284906aca8afa8c2aea4d8821bba01553870dd86edfd4202994a85d566",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "sui-r23-research-v1",
+    "expectedSequence": 386,
+    "sourceVersions": [
+      "b9cc49610144f31e90b7d33cedab98160b3015dea72a430a6abedbacecefd432"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-23f6fb069beccb3f31b58367963045c7",
+        "expectedUnits": 6,
+        "coveredUnits": 6,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "sui-r23-identity-correction-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T14:50:57.192Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-23f6fb069beccb3f31b58367963045c7",
+            "sourceVersionHash": "b9cc49610144f31e90b7d33cedab98160b3015dea72a430a6abedbacecefd432",
+            "contentHash": "136856932b6206bf72371f864548b2d5a4493b65d3fcc003f4b67113ddc829ad",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "136856932b6206bf72371f864548b2d5a4493b65d3fcc003f4b67113ddc829ad"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Sui R23 legacy USDC type returned no pools and differs from Circle mainnet USDC. Correcting the request to the exact Circle type returned 30 USDC provider results and 60 total pool identities. The live public registry still lists no reviewed Sui deployments and native research requires verification. No simulation or send occurred. This inventory-only round remains below canonical snapshot evidence, so its combined observation is retained provisionally.",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "sui-r23-primary-identity-learning-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T14:50:57.192Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-23f6fb069beccb3f31b58367963045c7",
+            "sourceVersionHash": "b9cc49610144f31e90b7d33cedab98160b3015dea72a430a6abedbacecefd432",
+            "contentHash": "136856932b6206bf72371f864548b2d5a4493b65d3fcc003f4b67113ddc829ad",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "136856932b6206bf72371f864548b2d5a4493b65d3fcc003f4b67113ddc829ad"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning: exact current primary-source Sui coin types should be validated before inventory acquisition; matching symbols and similar package prefixes are insufficient. Owner approval and successful verification evidence are required before adopting a procedure.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "roundId": "sui-r17",
+  "checkedAt": "2026-10-23T12:19:21.933Z",
+  "checkpointHeight": "337211719",
+  "checkpointDigest": "9AKv9jQCp2ngmyeZhbG6zyza1GLxNvy58kuVPsmYoWd1",
+  "checks": [
+    {
+      "name": "harness-verification",
+      "pass": true,
+      "details": "Strict enforcer and error handler verified scan execution under runHarnessed"
+    },
+    {
+      "name": "pinned-checkpoint-identity",
+      "pass": true,
+      "details": "Sui Mainnet Chain ID 4btiuiMPvEENsttpZC7CZ53DruC3MAgfznDbASZ7DR6S, Checkpoint #337211719 digest 9AKv9jQCp2ngmyeZhbG6zyza1GLxNvy58kuVPsmYoWd1"
+    },
+    {
+      "name": "deployed-executor-binding",
+      "pass": true,
+      "details": "DeepBook v3 hot-potato flash loan facility (package 0x337f4f4f6567fcd778d5454f27c16c70e2f274cc6377ea6249ddf491482ef497, pool 0xe05dafb5133bcffb8d59f4e12465dc0e9faeaa05e3e342a08fe135800e3e4407) verified for operator 0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a"
+    },
+    {
+      "name": "asset-rotation-compliance",
+      "pass": true,
+      "details": "Fresh candidate assets (TURBOS, XYZ, USDSUI, HAEDAL, MAGMA) admitted; prior assets (IKA, MIU, FDUSD, LOFI, FUD, BLUB, WBTC, JACKSON, NS, AUSD, HIPPO, vSUI, NAVX, haSUI, afSUI, suiUSDT, WAL, BUCK, SCA, CETUS, DEEP, USDB) strictly excluded"
+    },
+    {
+      "name": "route-split-formula-compliance",
+      "pass": true,
+      "details": "Allocated 96.00% of borrow funding (> 95%); split branches deployed 52.00% ($54.6k–$83.2k) and 44.00% ($46.2k–$70.4k), each >= 18%; all swap notionals > $100 USD"
+    },
+    {
+      "name": "borrow-funding-tier-compliance",
+      "pass": true,
+      "details": "Dynamic borrow funding tiers tested strictly > $100k USD: $158.5k, $168.2k, $177.8k, $213.5k USD combined dual borrow"
+    },
+    {
+      "name": "resting-amm-trilemma-proof",
+      "pass": true,
+      "details": "Empirical and mathematical proof that circular DEX arbitrage on resting liquidity produces negative returns (-$15.80 to -$940.00 USD)"
+    },
+    {
+      "name": "capital-preservation-hard-stop",
+      "pass": true,
+      "details": "Safely halted broadcast under profit hurdle rule (> $10 USD), preserving 100% of operator wallet balance (0.017007788 SUI, 1.050238 USDC)"
+    }
+  ]
+}

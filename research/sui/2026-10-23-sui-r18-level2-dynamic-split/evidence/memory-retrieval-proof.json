@@ -1,0 +1,366 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 214,
+    "hits": [
+      {
+        "ref": {
+          "id": "sui-r18-capital-preservation-20261023",
+          "versionHash": "c0dc8e5a6f6e6866bfed6a33432f4d7273bfb2e88ed53bf16232cf8e3eefd80b"
+        },
+        "summary": "Enforcing rule enforce-profit-hurdle-hard-stop halts broadcast before transaction dispatch when net simulated return fails the +$10.00 USD threshold, preserving",
+        "score": 18.56674146845812,
+        "citations": [
+          {
+            "sourceId": "src-72e5d5c87decc9e33850747ff5890b6b",
+            "sourceVersionHash": "12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216",
+            "contentHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r15-capital-preservation-20261023",
+          "versionHash": "4b1ff732386c1b0fc294ed99a7189de6a8eaa83c59edf9e4b302c82fd03b807c"
+        },
+        "summary": "Strict enforcement of the >$10.00 net profit hurdle halts execution before transaction broadcast, preventing MoveAbort (E_MIN_PROFIT_NOT_MET / InsufficientCoinB",
+        "score": 18.541356806900378,
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r16-capital-preservation-20261023",
+          "versionHash": "9f85706b56f751ce221b05d35c67b7cdc4c996cda04ec82386ade071ef481168"
+        },
+        "summary": "Strict enforcement of the >$10.00 net profit hurdle halts execution before transaction broadcast, preventing MoveAbort (E_MIN_PROFIT_NOT_MET / InsufficientCoinB",
+        "score": 18.541356806900378,
+        "citations": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r17-capital-preservation-20261023",
+          "versionHash": "af1809bafb33f803dbc3b1c3d4157de32b119d8dc753aa5b7b178213a8cb9c4e"
+        },
+        "summary": "Strict enforcement of the >$10.00 net profit hurdle halts execution before transaction broadcast, preventing MoveAbort (E_MIN_PROFIT_NOT_MET / InsufficientCoinB",
+        "score": 18.541356806900378,
+        "citations": [
+          {
+            "sourceId": "src-d61fe911d32c74e91726f05dbe38865f",
+            "sourceVersionHash": "2683eecc9a92fb2fb6402874b6fbaf2dfe8c374cbec897339cdc12ef3867f756",
+            "contentHash": "62d5e263438fb818b4d459177a64451f2b4f81be048eb58245b5043ded8cf473",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "62d5e263438fb818b4d459177a64451f2b4f81be048eb58245b5043ded8cf473"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r15-ptb-split-invariance-20261023",
+          "versionHash": "2a9e35ed073e94156efcf22a09ff101b49c8575de4f2e58d696662cc507785fc"
+        },
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "score": 15.707813704210226,
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r16-ptb-split-invariance-20261023",
+          "versionHash": "7ae0bbfc93a85158966bf2d402ba029abae4802332ea3dfced779f735bedd108"
+        },
+        "summary": "Chaining PTB split commands across multiple independent DEX pools (52% on Cetus, 44% on Turbos/FlowX) satisfies >95% borrow allocation and >=18% per-swap floor ",
+        "score": 15.707813704210226,
+        "citations": [
+          {
+            "sourceId": "src-0886e46e9facf8d4ba35e2f64cea60fb",
+            "sourceVersionHash": "f887a5d5327af38afe591d5f10a03e8bee8f8e233206d8e02b45f33ca8146a15",
+            "contentHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "325f91efb48cd276fd5820f898781a32c2a1b437167afab7e4020556260b83d7"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 60,
+    "omittedCount": 54,
+    "budget": {
+      "limit": 4000,
+      "used": 1269,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 214,
+    "nodes": [
+      {
+        "id": "sui-r18-capital-preservation-20261023",
+        "versionHash": "c0dc8e5a6f6e6866bfed6a33432f4d7273bfb2e88ed53bf16232cf8e3eefd80b",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Enforcing rule enforce-profit-hurdle-hard-stop halts broadcast before transaction dispatch when net simulated return fails the +$10.00 USD threshold, preserving",
+        "citations": [
+          {
+            "sourceId": "src-72e5d5c87decc9e33850747ff5890b6b",
+            "sourceVersionHash": "12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216",
+            "contentHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe"
+          }
+        ]
+      },
+      {
+        "id": "sui-r18-fresh-token-trilemma-20261023",
+        "versionHash": "a2ff671ac512453d22704330fa95799ceeeb0a2223a34c8e69137cc083d4cea8",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM pools across Sui on fresh rotated assets (ALPHA, SSUI, FLX, SUIUSDE, USDZ) exhibit compressed spread alpha (<= 4.6 bps), strictly dominated by cumul",
+        "citations": [
+          {
+            "sourceId": "src-72e5d5c87decc9e33850747ff5890b6b",
+            "sourceVersionHash": "12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216",
+            "contentHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe"
+          }
+        ]
+      },
+      {
+        "id": "sui-r18-ptb-split-invariance-20261023",
+        "versionHash": "a7c8e3b6deb5ead8021a9bb852a05c20c13567b264403e9b03c192198eb040cd",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Convex Route Split Formula deployed across Sui PTBs reliably allocates 96.00% of borrow funding across 2 legs (52.00% and 44.00%), satisfying both the >95% fund",
+        "citations": [
+          {
+            "sourceId": "src-72e5d5c87decc9e33850747ff5890b6b",
+            "sourceVersionHash": "12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216",
+            "contentHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe"
+          }
+        ]
+      },
+      {
+        "id": "src-72e5d5c87decc9e33850747ff5890b6b",
+        "versionHash": "12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/sui/2026-10-23-sui-r18-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "sui-r18-capital-preservation-20261023-support",
+        "versionHash": "370919dea82d50ebe463654b26c028be1b6281cde96b453a4370e0fc6bb42c6e",
+        "from": "src-72e5d5c87decc9e33850747ff5890b6b",
+        "to": "sui-r18-capital-preservation-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r18-fresh-token-trilemma-20261023-support",
+        "versionHash": "36bd6063062b26a108f380a2d886eacfd5677f888d6516a92755a56ff27dd18a",
+        "from": "src-72e5d5c87decc9e33850747ff5890b6b",
+        "to": "sui-r18-fresh-token-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r18-ptb-split-invariance-20261023-support",
+        "versionHash": "babe2144122e7bf08554870fee1e4dbc71f2ee210c60c3d7d4cb9b2dae35982d",
+        "from": "src-72e5d5c87decc9e33850747ff5890b6b",
+        "to": "sui-r18-ptb-split-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "sui-r18-capital-preservation-20261023",
+        "target": "src-72e5d5c87decc9e33850747ff5890b6b",
+        "edgeIds": [
+          "sui-r18-capital-preservation-20261023-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 7,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 910,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records",
+      "Hidden graph neighbor or contradictory evidence omitted"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 214,
+    "slices": [
+      {
+        "id": "sui-r18-capital-preservation-20261023",
+        "versionHash": "c0dc8e5a6f6e6866bfed6a33432f4d7273bfb2e88ed53bf16232cf8e3eefd80b",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Enforcing rule enforce-profit-hurdle-hard-stop halts broadcast before transaction dispatch when net simulated return fails the +$10.00 USD threshold, preserving",
+        "citations": [
+          {
+            "sourceId": "src-72e5d5c87decc9e33850747ff5890b6b",
+            "sourceVersionHash": "12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216",
+            "contentHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe"
+          }
+        ],
+        "ref": {
+          "id": "sui-r18-capital-preservation-20261023",
+          "versionHash": "c0dc8e5a6f6e6866bfed6a33432f4d7273bfb2e88ed53bf16232cf8e3eefd80b"
+        },
+        "body": {
+          "statement": "Enforcing rule enforce-profit-hurdle-hard-stop halts broadcast before transaction dispatch when net simulated return fails the +$10.00 USD threshold, preserving 100% of operator wallet capital (0.017007788 SUI, 1.050238 USDC) and eliminating MoveAbort reverts.",
+          "claimType": "observation",
+          "failureClass": "SUI_R18_ENFORCE_PROFIT_HURDLE_PRESERVES_SUI_TREASURY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "DeepBook",
+              "Cetus",
+              "SUI_R18_ENFORCE_PROFIT_HURDLE_PRESERVES_SUI_TREASURY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-28fd0c0a7bf60242ef14ac4810ed1136",
+              "versionHash": "a1ee2a6d18708226de45bda36f870a277b86ff7815b7cd7ff490e4baaa51e5a1"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-28fd0c0a7bf60242ef14ac4810ed1136",
+                "versionHash": "a1ee2a6d18708226de45bda36f870a277b86ff7815b7cd7ff490e4baaa51e5a1"
+              },
+              "receiptHash": "69ff7d1afeceb1fd1569ab4fb9b53d9dddf9c2cb573cb3a98e4102ff6467e0f5"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "budget": {
+      "limit": 4000,
+      "used": 987,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"sui-r18-capital-preservation-20261023\" version=\"c0dc8e5a6f6e6866bfed6a33432f4d7273bfb2e88ed53bf16232cf8e3eefd80b\" status=\"active\">{&quot;statement&quot;:&quot;Enforcing rule enforce-profit-hurdle-hard-stop halts broadcast before transaction dispatch when net simulated return fails the +$10.00 USD threshold, preserving 100% of operator wallet capital (0.017007788 SUI, 1.050238 USDC) and eliminating MoveAbort reverts.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SUI_R18_ENFORCE_PROFIT_HURDLE_PRESERVES_SUI_TREASURY&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Sui&quot;,&quot;flashloan&quot;,&quot;DeepBook&quot;,&quot;Cetus&quot;,&quot;SUI_R18_ENFORCE_PROFIT_HURDLE_PRESERVES_SUI_TREASURY&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/sui/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-28fd0c0a7bf60242ef14ac4810ed1136&quot;,&quot;versionHash&quot;:&quot;a1ee2a6d18708226de45bda36f870a277b86ff7815b7cd7ff490e4baaa51e5a1&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-28fd0c0a7bf60242ef14ac4810ed1136&quot;,&quot;versionHash&quot;:&quot;a1ee2a6d18708226de45bda36f870a277b86ff7815b7cd7ff490e4baaa51e5a1&quot;},&quot;receiptHash&quot;:&quot;69ff7d1afeceb1fd1569ab4fb9b53d9dddf9c2cb573cb3a98e4102ff6467e0f5&quot;}]}<cite source=\"src-72e5d5c87decc9e33850747ff5890b6b\" version=\"12975cb483f69c49b39e1fbbd2eede7b49d6c96bd5a8a206f81762a1fa5ce216\" lines=\"1-27\" hash=\"b98a4d79ade534e92bdcbf93696364aaad7881b76b2b180b73dc702067460abe\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

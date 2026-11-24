@@ -1,0 +1,425 @@
+{
+  "proposalId": "630b25080ba9a78b8cf46fab2e3560f1b1d972bf8cd95a7fb4f6a4b32a82907e",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "sui-r20-lessons-20261025",
+    "expectedSequence": 265,
+    "sourceVersions": [
+      "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-d6f3995c031deb4548ba3129581a69bf",
+        "expectedUnits": 23,
+        "coveredUnits": 23,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "sui-r20-sui-r20-fresh-token-trilemma-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T14:34:58.292Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r20-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-d6f3995c031deb4548ba3129581a69bf",
+            "sourceVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+            "contentHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b",
+            "startLine": 1,
+            "endLine": 36,
+            "quoteHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Resting AMM pools across Sui Mainnet on fresh rotated assets (SBTC, LBTC, WUSDT, WETH, SOL) exhibit compressed spread alpha (<= 4.1 bps), strictly dominated by cumulative DEX swap fees (15 to 65 bps across Cetus, Turbos, FlowX, Bluefin, Momentum, DeepBook) and quadratic slippage on >$50k swaps, yielding net deficits (-$13.80 to -$915.00 USD).",
+          "claimType": "observation",
+          "failureClass": "SUI_R20_FRESH_TOKEN_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "Cetus",
+              "DeepBook",
+              "Move",
+              "SUI_R20_FRESH_TOKEN_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-be5cc0651c2a3f1cc562420e9d1bcd9d",
+              "versionHash": "7705cf6cb3ee7f4d3778cee3aa752638c98008d62645eae855c616dd1f28aa4c"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-be5cc0651c2a3f1cc562420e9d1bcd9d",
+                "versionHash": "7705cf6cb3ee7f4d3778cee3aa752638c98008d62645eae855c616dd1f28aa4c"
+              },
+              "receiptHash": "64183cd57ba69b4c807a09adacbb4785406272752e1b032fe4c11f89a7c65aa5"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r20-sui-r20-fresh-token-trilemma-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T14:34:58.292Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r20-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-d6f3995c031deb4548ba3129581a69bf",
+            "sourceVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+            "contentHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b",
+            "startLine": 1,
+            "endLine": 36,
+            "quoteHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-d6f3995c031deb4548ba3129581a69bf",
+          "to": "sui-r20-sui-r20-fresh-token-trilemma-20261025",
+          "relation": "supports",
+          "fromVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+          "toVersionHash": "8e02831b638deb7f8141a51d71f027d63caf21fd38cb9ec9309e2579ac80053a"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r20-sui-r20-ptb-split-invariance-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T14:34:58.292Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r20-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-d6f3995c031deb4548ba3129581a69bf",
+            "sourceVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+            "contentHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b",
+            "startLine": 1,
+            "endLine": 36,
+            "quoteHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Convex Route Split Formula deployed across Sui PTBs reliably allocates 96.00% of borrow funding across 2 legs (52.00% and 44.00%), satisfying both the >95% funding utilization and >=18% per-swap floor (>$46k per swap) with mathematical invariance.",
+          "claimType": "observation",
+          "failureClass": "SUI_R20_PTB_SPLIT_ALLOCATION_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "Cetus",
+              "DeepBook",
+              "Move",
+              "SUI_R20_PTB_SPLIT_ALLOCATION_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-be5cc0651c2a3f1cc562420e9d1bcd9d",
+              "versionHash": "7705cf6cb3ee7f4d3778cee3aa752638c98008d62645eae855c616dd1f28aa4c"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-be5cc0651c2a3f1cc562420e9d1bcd9d",
+                "versionHash": "7705cf6cb3ee7f4d3778cee3aa752638c98008d62645eae855c616dd1f28aa4c"
+              },
+              "receiptHash": "64183cd57ba69b4c807a09adacbb4785406272752e1b032fe4c11f89a7c65aa5"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r20-sui-r20-ptb-split-invariance-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T14:34:58.292Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r20-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-d6f3995c031deb4548ba3129581a69bf",
+            "sourceVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+            "contentHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b",
+            "startLine": 1,
+            "endLine": 36,
+            "quoteHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-d6f3995c031deb4548ba3129581a69bf",
+          "to": "sui-r20-sui-r20-ptb-split-invariance-20261025",
+          "relation": "supports",
+          "fromVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+          "toVersionHash": "38e630cdff0845b954868660fa1002a4cd675188d7cf3273965d7f1d8347fb64"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r20-sui-r20-capital-preservation-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T14:34:58.292Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r20-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-d6f3995c031deb4548ba3129581a69bf",
+            "sourceVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+            "contentHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b",
+            "startLine": 1,
+            "endLine": 36,
+            "quoteHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Strict enforcement of the on-chain MoveAbort(E_MIN_PROFIT_NOT_MET) revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (5.017896 SUI, 1.050238 USDC).",
+          "claimType": "observation",
+          "failureClass": "SUI_R20_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "Cetus",
+              "DeepBook",
+              "Move",
+              "SUI_R20_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-be5cc0651c2a3f1cc562420e9d1bcd9d",
+              "versionHash": "7705cf6cb3ee7f4d3778cee3aa752638c98008d62645eae855c616dd1f28aa4c"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-be5cc0651c2a3f1cc562420e9d1bcd9d",
+                "versionHash": "7705cf6cb3ee7f4d3778cee3aa752638c98008d62645eae855c616dd1f28aa4c"
+              },
+              "receiptHash": "64183cd57ba69b4c807a09adacbb4785406272752e1b032fe4c11f89a7c65aa5"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r20-sui-r20-capital-preservation-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T14:34:58.292Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r20-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-d6f3995c031deb4548ba3129581a69bf",
+            "sourceVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+            "contentHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b",
+            "startLine": 1,
+            "endLine": 36,
+            "quoteHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-d6f3995c031deb4548ba3129581a69bf",
+          "to": "sui-r20-sui-r20-capital-preservation-20261025",
+          "relation": "supports",
+          "fromVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+          "toVersionHash": "ea41f14681d906742dcbec7522f17ec596dfa42a13539e7f12fa306fc9321aaf"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r20-sui-r20-mysticeti-fast-path-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-25T14:34:58.292Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r20-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-d6f3995c031deb4548ba3129581a69bf",
+            "sourceVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+            "contentHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b",
+            "startLine": 1,
+            "endLine": 36,
+            "quoteHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: Achieving >$10.00 pure profit on Sui requires streaming unconfirmed Mysticeti DAG transaction events to detect whale swaps before liquidity rebalancing, rather than passive resting AMM polling.",
+          "claimType": "inference",
+          "failureClass": "SUI_R20_MYSTICETI_FAST_PATH_DISLOCATION_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Sui",
+              "flashloan",
+              "Cetus",
+              "DeepBook",
+              "Move",
+              "SUI_R20_MYSTICETI_FAST_PATH_DISLOCATION_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/sui/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-be5cc0651c2a3f1cc562420e9d1bcd9d",
+              "versionHash": "7705cf6cb3ee7f4d3778cee3aa752638c98008d62645eae855c616dd1f28aa4c"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-be5cc0651c2a3f1cc562420e9d1bcd9d",
+                "versionHash": "7705cf6cb3ee7f4d3778cee3aa752638c98008d62645eae855c616dd1f28aa4c"
+              },
+              "receiptHash": "64183cd57ba69b4c807a09adacbb4785406272752e1b032fe4c11f89a7c65aa5"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "sui-r20-sui-r20-mysticeti-fast-path-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T14:34:58.292Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "sui-r20-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-d6f3995c031deb4548ba3129581a69bf",
+            "sourceVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+            "contentHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b",
+            "startLine": 1,
+            "endLine": 36,
+            "quoteHash": "2a703ec0ea3171a6ce9e6b9efbe50c105e044eef17fbea6c5f8bdf7beb7d648b"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-d6f3995c031deb4548ba3129581a69bf",
+          "to": "sui-r20-sui-r20-mysticeti-fast-path-20261025",
+          "relation": "supports",
+          "fromVersionHash": "52e14454d37fb98583a16c49b9a05e49abf975338765a9b39e2c84e73e82c329",
+          "toVersionHash": "e8f3ab935d58c473608ed716b333146e684511c1ca5aeef9cfcca3eed534565a"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "verified": true,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status,passed,prefix_stable)",
+      "pass": true
+    },
+    {
+      "strategy": "result(passed)",
+      "pass": true
+    }
+  ],
+  "output": {
+    "status": "passed",
+    "passed": true,
+    "checks": 52,
+    "prefix_stable": true,
+    "provider_cache_savings": null,
+    "log_compaction": {
+      "text": "{\"status\":\"passed\",\"passed\":true,\"checks\":52}\n",
+      "originalChars": 46,
+      "compactedChars": 46,
+      "reductionPct": 0
+    }
+  }
+}

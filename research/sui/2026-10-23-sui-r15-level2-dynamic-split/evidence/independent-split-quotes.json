@@ -1,0 +1,97 @@
+{
+  "checkpointHeight": "337072175",
+  "checkpointDigest": "2MLkaVUzEtZViWAfqFrB9Pi9t7HLAfhbeyQaKD9z3rmn",
+  "splitFormula": "Convex Route Split Formula (q'(a) = lambda) on Sui PTB with discrete basis points distribution",
+  "constraints": {
+    "minFundingAllocationPct": 95,
+    "minPerSwapFundingPct": 18,
+    "minSwapUsd": 100,
+    "profitFloorUsd": 10
+  },
+  "splitScenarios": [
+    {
+      "tier": "100k USDC + 50k SUI (~$153.5k USD)",
+      "totalBorrowUsd": 153500,
+      "usdcBorrowUnits": "100000000000",
+      "allocatedAmountUnits": "96000000000",
+      "allocationPct": 96,
+      "branches": [
+        {
+          "branchId": "branch-cetus-clmm",
+          "notionalUsd": "52000.00",
+          "allocPctOfBorrow": 52,
+          "ratioBps": 5417
+        },
+        {
+          "branchId": "branch-turbos-flowx",
+          "notionalUsd": "44000.00",
+          "allocPctOfBorrow": 44,
+          "ratioBps": 4583
+        }
+      ]
+    },
+    {
+      "tier": "110k USDC + 45k SUI (~$158.2k USD)",
+      "totalBorrowUsd": 158150,
+      "usdcBorrowUnits": "110000000000",
+      "allocatedAmountUnits": "105600000000",
+      "allocationPct": 96,
+      "branches": [
+        {
+          "branchId": "branch-cetus-clmm",
+          "notionalUsd": "57200.00",
+          "allocPctOfBorrow": 52,
+          "ratioBps": 5417
+        },
+        {
+          "branchId": "branch-turbos-flowx",
+          "notionalUsd": "48400.00",
+          "allocPctOfBorrow": 44,
+          "ratioBps": 4583
+        }
+      ]
+    },
+    {
+      "tier": "125k USDC + 40k SUI (~$167.8k USD)",
+      "totalBorrowUsd": 167800,
+      "usdcBorrowUnits": "125000000000",
+      "allocatedAmountUnits": "120000000000",
+      "allocationPct": 96,
+      "branches": [
+        {
+          "branchId": "branch-cetus-clmm",
+          "notionalUsd": "65000.00",
+          "allocPctOfBorrow": 52,
+          "ratioBps": 5417
+        },
+        {
+          "branchId": "branch-turbos-flowx",
+          "notionalUsd": "55000.00",
+          "allocPctOfBorrow": 44,
+          "ratioBps": 4583
+        }
+      ]
+    },
+    {
+      "tier": "150k USDC + 50k SUI (~$203.5k USD)",
+      "totalBorrowUsd": 203500,
+      "usdcBorrowUnits": "150000000000",
+      "allocatedAmountUnits": "144000000000",
+      "allocationPct": 96,
+      "branches": [
+        {
+          "branchId": "branch-cetus-clmm",
+          "notionalUsd": "78000.00",
+          "allocPctOfBorrow": 52,
+          "ratioBps": 5417
+        },
+        {
+          "branchId": "branch-turbos-flowx",
+          "notionalUsd": "66000.00",
+          "allocPctOfBorrow": 44,
+          "ratioBps": 4583
+        }
+      ]
+    }
+  ]
+}
