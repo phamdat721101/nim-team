@@ -1,0 +1,14 @@
+node_modules/
+# runtime records (traces, ledgers, breaker state, HALT)
+state/*
+!state/README.md
+# your own policy, approval locks and machine paths: create them with `npm run ws:policy -- init`
+config/USER_POLICY.yaml
+config/USER_POLICY.live.yaml
+config/.policy-lock*.json
+config/local.json
+# secrets and local agent memory
+.env
+.env.*
+.nim/
+*.log

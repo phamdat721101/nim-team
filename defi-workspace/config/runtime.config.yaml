@@ -1,0 +1,13 @@
+# Runtime bindings. Secret-free: values are ${PLACEHOLDERS} resolved from the process
+# environment at start (never commit real values). Contract: .nim/deliver/defi-workspace-contract.json
+signers:
+  operator: ${OPERATOR_SIGNER}            # hardware wallet; onboard/kill only (INV-04)
+  session_key: ${SESSION_KEY}             # .nim/local-session-key.json, mode 0600, TTL <= 24h
+  xrpl_delegate_seed: ${XRPL_DELEGATE_SEED}
+rpc:
+  "eip155:8453": ${BASE_RPC_URL:-https://base-rpc.publicnode.com}
+  "eip155:42161": ${ARB_RPC_URL:-https://arb1.arbitrum.io/rpc}
+  "eip155:14": ${FLARE_RPC_URL:-https://flare-api.flare.network/ext/C/rpc}
+  "xrpl:0": wss://xrplcluster.com
+uniswapx_api: https://api.uniswap.org/v2/orders
+state_dir: ./state

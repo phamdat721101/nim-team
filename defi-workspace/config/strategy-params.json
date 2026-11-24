@@ -1,0 +1,67 @@
+{
+  "v": 1,
+  "lanes": {
+    "uniswapx": {
+      "enabled": true,
+      "chains": [
+        "eip155:8453"
+      ]
+    },
+    "across": {
+      "enabled": false,
+      "chains": [
+        "eip155:8453",
+        "eip155:42161"
+      ]
+    },
+    "liquidation": {
+      "enabled": false,
+      "chains": [
+        "eip155:8453"
+      ]
+    },
+    "xrpl-clob-amm": {
+      "enabled": false,
+      "chains": [
+        "xrpl:0"
+      ]
+    }
+  },
+  "gasUnits": {
+    "uniswapx": 420000,
+    "across": 250000,
+    "liquidation": 900000,
+    "xrpl-clob-amm": 0
+  },
+  "l1FeeMicroUsd": {
+    "eip155:8453": 3000,
+    "eip155:42161": 0
+  },
+  "maxQuoteAgeMs": 3000,
+  "simToleranceBps": 50,
+  "flashSourceOrder": [
+    "none",
+    "morpho",
+    "univ4",
+    "balancer",
+    "aave"
+  ],
+  "_bounds": {
+    "gasUnits": {
+      "min": 50000,
+      "max": 3000000,
+      "maxStepPct": 30
+    },
+    "simToleranceBps": {
+      "min": 5,
+      "max": 300,
+      "maxStepPct": 50
+    },
+    "maxQuoteAgeMs": {
+      "min": 500,
+      "max": 15000,
+      "maxStepPct": 50
+    }
+  },
+  "_note": "Changed only by approved LearningProposals (spec 05). uniswapx Arbitrum disabled per Nov census (spec 01-B1)."
+}

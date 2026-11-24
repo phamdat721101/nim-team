@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- macOS template. Replace /ABSOLUTE/PATH/TO/defi-workspace, then: cp to ~/Library/LaunchAgents && launchctl load -w <path>. Never auto-installed. -->
+<plist version="1.0"><dict>
+  <key>Label</key><string>local.defi-workspace.daemon</string>
+  <key>WorkingDirectory</key><string>/ABSOLUTE/PATH/TO/defi-workspace</string>
+  <key>ProgramArguments</key><array><string>/usr/bin/env</string><string>npm</string><string>run</string><string>-s</string><string>ws:daemon</string></array>
+  <key>KeepAlive</key><true/>
+  <key>RunAtLoad</key><true/>
+  <key>StandardOutPath</key><string>/ABSOLUTE/PATH/TO/defi-workspace/state/daemon.log</string>
+  <key>StandardErrorPath</key><string>/ABSOLUTE/PATH/TO/defi-workspace/state/daemon.err.log</string>
+</dict></plist>

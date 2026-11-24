@@ -1,0 +1,38 @@
+{
+  "name": "defi-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "AI-native DeFi workspace: the model proposes, a deterministic 5-stage pipeline decides, scoped keys limit what can happen, and only mined receipts count as profit. Simulate-only by default.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test-env.mjs node --import tsx --test --test-concurrency=1 'mcp-server/test/**/*.test.ts'",
+    "ws:daemon": "tsx scripts/daemon.ts",
+    "ws:explain": "tsx scripts/explain.ts",
+    "ws:kill": "tsx scripts/killswitch.ts",
+    "ws:policy": "tsx scripts/policy.ts",
+    "ws:reconcile": "tsx scripts/reconcile.ts",
+    "ws:clear-halt": "tsx scripts/clear-halt.ts",
+    "ws:replay": "tsx scripts/replay-orders.ts",
+    "ws:prove-kill": "tsx scripts/prove-killswitch.ts",
+    "ws:sim": "bash scripts/sim-run.sh",
+    "ws:sim-coverage": "tsx scripts/sim-coverage.ts",
+    "ws:sim-report": "tsx scripts/sim-report.ts",
+    "ws:prove-sim": "tsx scripts/prove-sim.ts"
+  },
+  "dependencies": {
+    "nim-skill": "github:phamdat721101/nim-skill#5f11f2ad9d866409313cc2870f766cac0527d25d",
+    "viem": "^2.57.17",
+    "xrpl": "^4.2.5",
+    "yaml": "^2.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
