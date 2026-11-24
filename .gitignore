@@ -84,6 +84,8 @@ tmp/
 # ============================================================
 # nim-skill harness runtime trace exporter
 .nim/
+# nim-skill nim-memory durable AS-SCP knowledge store (ingest/propose/commit transactions)
+.nim-memory/
 # Gitignored nim-skill effectiveness ledger (operator's private instrument)
 _nim-memory/
 
@@ -96,3 +98,18 @@ Thumbs.db
 *.swo
 .vscode/
 .idea/
+.gstack/
+
+# ============================================================
+# 2026-11-24 commit prep
+# Foundry build output (forge-std is a submodule; src/test are tracked)
+contracts/cache/
+contracts/out/
+# runtime state and backups
+.live-state.json
+*.bak
+# third-party repos cloned for reading (embedded .git; re-clone instead of vendoring)
+_ingest/arcadia-finance/accounts-v2/
+_ingest/arcadia-finance/lending-v2/
+# >5MB evidence blob (git-workflow: link large files externally)
+research/cross-product/2026-10-31-connected-project-working-performance/evidence/identifier-bm25-recall.json

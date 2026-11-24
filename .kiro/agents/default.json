@@ -4,12 +4,33 @@
   "tools": [
     "*"
   ],
-  "hooks": {
-    "preToolUse": [
-      {
-        "matcher": "write",
+  "hooks": [
+    {
+      "name": "preToolUse-0",
+      "trigger": "preToolUse",
+      "matcher": "write",
+      "action": {
+        "type": "command",
         "command": "npx nim-skill workspace hook --format kiro-cli --stdin"
+      },
+      "timeout": 10
+    }
+  ],
+  "allowedTools": [],
+  "permissions": {
+    "rules": [
+      {
+        "capability": "fs_read",
+        "match": [
+          "./**"
+        ],
+        "effect": "allow"
       }
     ]
+  },
+  "kiroUpgrade": {
+    "revision": 2,
+    "fingerprint": "sha256:9f8469adc5c06e61b717a74d49f5228e38f3f8127cf338887c520bf479b76934",
+    "source": "sha256:bf443089d0c54131232fdb3c317ac007b25eb6fb4163915150897acd6626b791"
   }
 }

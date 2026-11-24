@@ -9,12 +9,72 @@
     "existenceOverlapThresholds": { "extend": 50, "compose": 80, "iterate": 20 },
     "livenessFile": "_brain/product-state.md",
     "livenessCadence": "Mon,Wed,Fri,Sun",
-    "mode": "warn"
+    "mode": "warn",
+    "deliver": {
+      "mode": "warn",
+      "briefDir": "docs/features",
+      "profiles": { "defi-workspace": { "contract": ".nim/deliver/defi-workspace-contract.json", "configFiles": ["defi-workspace/config/runtime.config.yaml"] } },
+      "requireWorkrule": true
+    }
   },
   "harness": {
     "lessons": {
       "store": ".nim/lessons.jsonl",
       "ttlMs": 7776000000
+    },
+    "memory": {
+      "verifyCache": true,
+      "priors": true,
+      "ttlMs": 604800000,
+      "store": ".nim/dream-loop-memory.jsonl"
+    },
+    "knowledge": {
+      "root": ".nim-memory",
+      "projectId": "bd-team",
+      "captureEpisodes": true,
+      "graph": { "enabled": true, "maxDepth": 2, "maxNodes": 40, "maxEdges": 80, "budget": 2400 },
+      "learning": { "enabled": true, "mode": "advisory", "topK": 6, "budget": 2000 },
+      "maxSourceBytes": 5000000,
+      "timeoutMs": 30000,
+      "network": false,
+      "allowedHosts": []
+    },
+    "errorHandler": {
+      "retries": 2,
+      "backoff": "exp-jitter",
+      "baseDelayMs": 500,
+      "circuitBreaker": { "failN": 5, "cooldownMs": 60000, "windowSize": 10 }
+    },
+    "cache": {
+      "provider": "auto",
+      "strategy": "prefix",
+      "ttl": "5m",
+      "roi": true,
+      "breakEvenReads": 2
+    },
+    "logCompact": {
+      "maxLines": 100,
+      "strategy": "errors-only",
+      "escalateOnEmpty": true,
+      "artifactDir": ".nim/log-artifacts"
+    },
+    "search": {
+      "topK": 5,
+      "minScore": 0
+    },
+    "enforcer": {
+      "mode": "strict",
+      "strategies": ["json", { "kind": "schema", "required": ["status"] }],
+      "maxHeals": 1,
+      "healFeedback": "minimal"
+    },
+    "monitor": {
+      "exporters": ["file"],
+      "traceFile": ".nim/traces.jsonl",
+      "tokenAccounting": true
     }
+  },
+  "workrule": {
+    "logFile": ".nim/agent-support-log.md"
   }
 }

@@ -50,11 +50,12 @@ Access per repo is enforced by the local filesystem — if a repo isn't cloned a
 | **payment-skill** | `../../payment/payment-skill` | Anthropic Skill · npx installable · MCP stdio + HTTP · Web3 Secret Storage v3 | One-line install web3 payment skill for AI agents (Claude Code / Kiro / Gemini CLI / Cursor / Windsurf / Continue / GitHub Copilot / MCP). Wraps `n-payment` SDK with a Gstack-style skill + MCP server + OpenAI / LangChain / LlamaIndex exports + zero-config testnet wallet. Analog: StoreKit for agents. | **v2.1.0** on npm as `n-payment-skill` (encrypted-at-rest wallet · policy-gated dispatcher · audit log · bearer-token MCP HTTP · npm provenance); branch `fix/security-audit-round1` |
 | **agent-payment** | `../../payment/agent-payment` | Anthropic Skill · MCP server · GOAT Network x402 · ERC-8004 · ClawUp | Web3 payment skill + MCP server for AI agents. **13 tools** — pay APIs, accept payments, service discovery, escrow, delegation, QR codes, off-ramp, and BTC lending on GOAT Network. Sister to `payment-skill` but oriented to GOAT / ERC-8004 identity / multi-agent coordination via ClawUp Connect. | **v3.0.0** on `main`; production; see repo for CLI + docker-compose. |
 
-### LIGHTHOUSE (1) — marquee dApp proving Core at scale
+### LIGHTHOUSE (2) — marquee dApps proving Core at scale
 
 | Product | Path | Stack | Purpose | Status |
 |---|---|---|---|---|
 | **Kinetic (signal)** | `../../initia/signal` | Python + Solidity + Somnia validator-consensus AI | Prediction-card AI on Somnia. Sample dApp built on HyperMove connectivity primitives + Anthropic Skills convention + n-payment settlement. Analog: Instagram on iOS. Verb: **swipe**. | v2 Somnia-native + v3 cross-chain LiFi (XRPL bridge via Prophecy.social composability) |
+| **openx-rollover** | `../../openx/openx-rollover` | Next.js 15 + TypeScript + Zod + PostgreSQL + Vitest + Playwright | **Roll-Over Sentinel UI.** Read-only DeFi position intelligence & deterministic rollover simulation for Arbitrum leveraged borrowers (Dolomite Margin + Pendle PT + USDC debt) via `n-payment`. Verb: **simulate**. | **v0.1.0** on `main` (commit `e7c248e`); unit + E2E suites passing; fail-closed read-only eligibility engine |
 
 ### VARIANT (1) — regional / chain variant of Core marketplaces
 
@@ -107,6 +108,7 @@ Different products have different **magic verbs** that anchor their user story. 
 | **payment-skill** (SDK) | *install* | 40+ agent hosts install via `npx skills add payment-skill` |
 | **agent-payment** (SDK) | *pay* | Agent uses 13-tool payment skill (GOAT x402 / ERC-8004 / ClawUp / escrow / off-ramp / BTC lending) |
 | **Kinetic** (LIGHTHOUSE) | *swipe* | User swipes prediction card; verdict resolves on-chain |
+| **openx-rollover** (LIGHTHOUSE) | *simulate* | Borrower scans position & simulates deterministic rollover scenarios |
 | **OpenX-S** (VARIANT) | *hire* (Stellar) | Same as OpenX with MoneyGram MGUSD cash-out |
 | **test-payment** (EXAMPLE) | *demo* | Reference dApp — dual-protocol paying-buyer flow (Base Sepolia + Tempo) |
 | **bd-team** (this workspace) | *write* | Research session → briefing → action list → cash |
@@ -156,7 +158,7 @@ This is the single filter that keeps the workspace coherent across 20 topics + 9
 
 ## See also
 
-- `.claude/rules/` — research hygiene, git workflow, communications write-approval, effort-sizing
+- `.claude/rules/` — research hygiene, git workflow, communications write-approval
 - `.claude/skills/research-skill/SKILL.md` — **canonical entry point** for all research tasks (`/research <task-type> <topic>`: daily / deep-dive / upgrade prompt / build-with-products / new-topic / sync-dashboard). Routes `daily` to `daily-research` below.
 - `.claude/skills/daily-research/SKILL.md` — the flagship daily-briefing implementation (`/daily-research <topic>`); invoked directly as a shortcut or via `research-skill`'s `daily` task type
 - `.claude/skills/gstack-review/SKILL.md` — single source of truth for Gstack 15-frame scoring + pre-mortem 5 Tigers

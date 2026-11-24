@@ -9,11 +9,13 @@
 ```
 _brain/
 ├── README.md                            ← you are here
+├── nim-memory-harness.md                ← nim-skill primitives wired in nim.json + recall discipline
 ├── product-state.md                     ← live product monorepo state (auto-regen; read every session)
 ├── cadence/
 │   ├── daily-routine.md                 ← the hour-by-hour weekly routine (read every Mon)
 │   ├── mon-ship-day.md                  ← every Friday locks one Mon ship commit
-│   └── cash-arrival-log.md              ← weekly cash + MRR
+│   ├── cash-arrival-log.md              ← weekly cash + MRR
+│   └── tech-pulse-cadence.md            ← weekly web3+AI research check (read every Mon)
 ├── sales/
 │   └── lighthouse-pipeline.md           ← 5 named lighthouse sellers + status
 ├── product/                             ← (Week 5+) agent personas + skill chains
@@ -23,7 +25,7 @@ _brain/
 ## What goes here
 
 - **Persistent context an agent (or Pham) reads to do its job.** Not research notes, not session deliverables — those live in `bd-team/research/`.
-- Six categories: `product-state.md` (product ↔ workspace mirror; auto-regen by `/product-sync`), `cadence/` (the rhythm), `sales/` (the pipeline), `product/` (agent personas, Week 5+), `federation/` (cross-product brain ingest, Week 5+), `prompts/` (canonical prompts, ad-hoc as needed).
+- Seven categories: `nim-memory-harness.md` (which nim-skill primitives are wired + recall discipline), `product-state.md` (product ↔ workspace mirror; auto-regen by `/product-sync`), `cadence/` (the rhythm), `sales/` (the pipeline), `product/` (agent personas, Week 5+), `federation/` (cross-product brain ingest, Week 5+), `prompts/` (canonical prompts, ad-hoc as needed).
 
 ## What does NOT go here
 
@@ -39,6 +41,7 @@ _brain/
 3. `cadence/mon-ship-day.md` — what locked last Friday for today
 4. `sales/lighthouse-pipeline.md` — what to follow up on
 5. `cadence/cash-arrival-log.md` — last week's actuals
+6. `cadence/tech-pulse-cadence.md` — weekly check: is this the week to run Tech Pulse (web3 + AI frontier research)?
 
 ## Read-order on Friday afternoon (cash-gate retro)
 

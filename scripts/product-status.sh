@@ -20,18 +20,21 @@ OUTPUT_FILE="${WORKSPACE_DIR}/_brain/product-state.md"
 NOW_UTC="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 NOW_LOCAL="$(date '+%Y-%m-%d %H:%M %Z')"
 
-# 10 workspace products: role | slug | relative-path-under-/Users/phamdat/ | blurb
+# 13 workspace products: role | slug | relative-path-under-/Users/phamdat/ | blurb
 declare -a PRODUCTS=(
   "CORE|n-payment|payment/n-payment|Chain-agnostic SDK for agentic payments — one fetchWithPayment(url) call across 27 chains × 14 protocols × 5 stablecoin rails"
   "CORE|HyperMove|hypermove/hypermove-app|iOS-for-agents: any web3 dApp becomes agent-callable via WebMCP + x402"
   "CORE|OpenX|openx/fhe-ai-context|App-Store-for-agents: per-task marketplace on Arbitrum + Fhenix + Phala TEE"
   "VARIANT|OpenX-S|openx/stellar-openx|Stellar-native fork · MoneyGram MGUSD + BudgetVault + ZK Groth16"
   "LIGHTHOUSE|Kinetic (signal)|initia/signal|Prediction-card AI on Somnia (marquee dApp)"
+  "LIGHTHOUSE|openx-rollover|openx/openx-rollover|Roll-Over Sentinel UI — read-only DeFi position intelligence & deterministic rollover simulation on Arbitrum"
   "SDK|brain-skill|openx/brain-skill|URL/PDF/YouTube/file ingest primitive · Anthropic Skill · npx installable"
   "SDK|openx-builder-skill|openx/openx-builder-skill|AutoAgent loop wrapper + one-command OpenX publish"
   "SDK|payment-skill|payment/payment-skill|One-line install web3 payment skill wrapping n-payment SDK (npm: n-payment-skill; MCP stdio + HTTP for 40+ agent hosts)"
   "SDK|agent-payment|payment/agent-payment|Web3 payment skill + MCP server for AI agents — 13 tools · GOAT Network x402 · ERC-8004 identity · ClawUp multi-agent coordination"
   "EXAMPLE|test-payment|payment/test-payment|Reference dApp using n-payment SDK — dual-protocol demo (Base Sepolia x402 + Tempo Testnet MPP); canonical hello-world for fetchWithPayment(url)"
+  "LIGHTHOUSE|openx-deep-research-analyst|openx/openx-deep-research-analyst|Google 'All Things Agentic' Hackathon wrapper app — Gemini 3.5 ADK orchestrator that composes HyperMove MCP + nim-skill + n-payment (XRPL RLUSD x402) for autonomous paywalled DeFi research"
+  "COMMUNITY|OverGuild Page|overguild/overguild_page|Web3 quest board & builder community portal for OverGuild HCMC (Retro RPG aesthetic + technical deep-dives on x402, EIP-3009, OWS, CDP)"
 )
 
 parse_entry() {
@@ -68,7 +71,7 @@ emit_header() {
 > **Purpose**: live mirror of workspace product monorepos so \`/daily-research\`, PRD sessions, and \`/cash-gate\` retros read real-time shipping state instead of stale \`CLAUDE.md\` claims
 > **Regen cadence**: Mon-Wed-Fri primary + Sun weekly + ad-hoc via [\`/product-sync\` skill](../.claude/skills/product-sync/SKILL.md)
 
-## Summary — 10 products
+## Summary — ${#PRODUCTS[@]} products
 
 | Role | Product | Version | Branch | Last commit date | Last commit subject |
 |---|---|---|---|---|---|

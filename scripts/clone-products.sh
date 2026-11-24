@@ -23,11 +23,14 @@ declare -a PRODUCTS=(
   "OpenX (fhe-ai-context):openx/fhe-ai-context"
   "OpenX-S (Stellar fork):openx/stellar-openx"
   "Kinetic (signal):initia/signal"
+  "openx-rollover:openx/openx-rollover"
   "brain-skill:openx/brain-skill"
   "openx-builder-skill:openx/openx-builder-skill"
   "payment-skill:payment/payment-skill"
   "agent-payment:payment/agent-payment"
   "test-payment (example):payment/test-payment"
+  "openx-deep-research-analyst:openx/openx-deep-research-analyst"
+  "OverGuild Page:overguild/overguild_page"
 )
 
 verify_one() {
@@ -71,6 +74,7 @@ print_map() {
   echo "  - payment-skill:        github.com/phamdat721701/payment-skill"
   echo "  - agent-payment:        github.com/phamdat721701/agent-payment"
   echo "  - test-payment:         github.com/phamdat721701/test-payment"
+  echo "  - openx-deep-research-analyst: (local-only scaffold, no GitHub remote yet)"
 }
 
 if [ $# -eq 0 ] || [ "${1:-}" = "--all" ]; then
