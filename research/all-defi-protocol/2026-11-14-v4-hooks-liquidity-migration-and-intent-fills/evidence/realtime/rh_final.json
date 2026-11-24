@@ -1,0 +1,1222 @@
+{
+ "chain": "robinhood",
+ "blocks": [
+  113943044,
+  113974687
+ ],
+ "posm": "0x0000000000000000000000000000000000000000",
+ "flow": {
+  "Uniswap v3": {
+   "add_n": 652,
+   "rem_n": 555,
+   "col_n": 280,
+   "add_usd": 13241537.519426916,
+   "rem_usd": 13266142.919622669,
+   "pools": 137
+  },
+  "Aero Slipstream (Robinhood)": {
+   "add_n": 466,
+   "rem_n": 406,
+   "col_n": 857,
+   "add_usd": 9891403.929288343,
+   "rem_usd": 9630255.671393115,
+   "pools": 28
+  },
+  "Up v3": {
+   "add_n": 103,
+   "rem_n": 83,
+   "col_n": 177,
+   "add_usd": 25198.64595358035,
+   "rem_usd": 16494.051888403472,
+   "pools": 20
+  },
+  "0x649fee51": {
+   "add_n": 2,
+   "rem_n": 0,
+   "col_n": 0,
+   "add_usd": 0.0,
+   "rem_usd": 0.0,
+   "pools": 2
+  },
+  "Nami (Algebra)": {
+   "add_n": 16,
+   "rem_n": 19,
+   "col_n": 0,
+   "add_usd": 7266.960317787823,
+   "rem_usd": 6537.215245999999,
+   "pools": 7
+  },
+  "0x16494a80": {
+   "add_n": 11,
+   "rem_n": 13,
+   "col_n": 0,
+   "add_usd": 4756.38550005299,
+   "rem_usd": 5047.3324809999995,
+   "pools": 6
+  },
+  "0x5481864d": {
+   "add_n": 3,
+   "rem_n": 2,
+   "col_n": 5,
+   "add_usd": 984.0028304845347,
+   "rem_usd": 931.928024,
+   "pools": 3
+  },
+  "0xece6ecd6": {
+   "add_n": 6,
+   "rem_n": 4,
+   "col_n": 0,
+   "add_usd": 1165.471954,
+   "rem_usd": 1578.086159,
+   "pools": 2
+  },
+  "0x0ec554f0": {
+   "add_n": 1,
+   "rem_n": 1,
+   "col_n": 0,
+   "add_usd": 426.1542036642188,
+   "rem_usd": 428.221408,
+   "pools": 1
+  },
+  "Ramses v3": {
+   "add_n": 0,
+   "rem_n": 35,
+   "col_n": 22,
+   "add_usd": 0.0,
+   "rem_usd": 44851.56211502396,
+   "pools": 14
+  },
+  "0xe7fef2bc": {
+   "add_n": 0,
+   "rem_n": 0,
+   "col_n": 2,
+   "add_usd": 0.0,
+   "rem_usd": 0.0,
+   "pools": 2
+  },
+  "0x8f419898": {
+   "add_n": 0,
+   "rem_n": 1,
+   "col_n": 0,
+   "add_usd": 0.0,
+   "rem_usd": 1.9813799930165805,
+   "pools": 1
+  },
+  "0xe51960f1": {
+   "add_n": 0,
+   "rem_n": 0,
+   "col_n": 3,
+   "add_usd": 0.0,
+   "rem_usd": 0.0,
+   "pools": 1
+  },
+  "v4-hookless": {
+   "add_n": 239,
+   "rem_n": 184,
+   "col_n": 814,
+   "add_usd": 555404.022450634,
+   "rem_usd": 572865.4432534516,
+   "pools": 154
+  },
+  "v4-hooked": {
+   "add_n": 1889,
+   "rem_n": 622,
+   "col_n": 2199,
+   "add_usd": 38683187.800746545,
+   "rem_usd": 38724356.69275994,
+   "pools": 140
+  },
+  "v4-unresolved": {
+   "add_n": 19,
+   "rem_n": 14,
+   "col_n": 110,
+   "add_usd": 0.0,
+   "rem_usd": 0.0,
+   "pools": 17
+  }
+ },
+ "patterns": {
+  "add only": {
+   "n": 667,
+   "usd": 1904974.6815802811
+  },
+  "collect + add (compound/top-up)": {
+   "n": 681,
+   "usd": 9284589.939119633
+  },
+  "rebalance (remove+add same tx)": {
+   "n": 721,
+   "usd": 102499385.68027426
+  },
+  "remove only": {
+   "n": 993,
+   "usd": 10991871.697428767
+  },
+  "collect fees only": {
+   "n": 795,
+   "usd": 0.0
+  }
+ },
+ "adds": {
+  "n": 2288,
+  "one_sided": 1317,
+  "one_sided_usd": 34245097.81199632,
+  "width_pct_median": 0.7527817646717061,
+  "width_p25": 0.6017734268817465,
+  "width_p75": 3.0452988375909262
+ },
+ "rebalances": [
+  {
+   "tx": "0x465c7de70c42c412100a00782b461556eab939285a396ce415c6ee66bd92c74c",
+   "venue": "Uniswap v3",
+   "pair": "WETH/PONS",
+   "old": [
+    95400,
+    95600
+   ],
+   "new": [
+    95400,
+    95600
+   ],
+   "shift": 0,
+   "oldW": 200,
+   "newW": 200,
+   "cur": 95645,
+   "usd": 2954868.515943487,
+   "owner": "0x57fbcd218d0bcbc15fcb658c5ae8aa1f7001891d"
+  },
+  {
+   "tx": "0x317073c6041c5f35d535368b2f92344ffe8cfcab4324387675dde52a6edc3230",
+   "venue": "Uniswap v3",
+   "pair": "WETH/PONS",
+   "old": [
+    95400,
+    95600
+   ],
+   "new": [
+    95400,
+    95600
+   ],
+   "shift": 0,
+   "oldW": 200,
+   "newW": 200,
+   "cur": 95645,
+   "usd": 2953828.7673484623,
+   "owner": "0x57fbcd218d0bcbc15fcb658c5ae8aa1f7001891d"
+  },
+  {
+   "tx": "0x5cf6557ee6b2edcd5e1b561c80b31c02c9bb0324a84776d315643b74b83d16d2",
+   "venue": "v4-hooked",
+   "pair": "ETH/HBTC",
+   "old": [
+    87240,
+    87420
+   ],
+   "new": [
+    87240,
+    87420
+   ],
+   "shift": 0,
+   "oldW": 180,
+   "newW": 180,
+   "cur": 87408,
+   "usd": 2896692.6100029484,
+   "owner": "0xcf870700330eb593354162b536e7892a4c95718f"
+  },
+  {
+   "tx": "0xcc88d86b98954d2de2222126502cc1ebcf8634442f80f81a46c547e0a5fc08fa",
+   "venue": "v4-hooked",
+   "pair": "ETH/HBTC",
+   "old": [
+    87240,
+    87420
+   ],
+   "new": [
+    87240,
+    87420
+   ],
+   "shift": 0,
+   "oldW": 180,
+   "newW": 180,
+   "cur": 87408,
+   "usd": 2896692.6100029484,
+   "owner": "0xcf870700330eb593354162b536e7892a4c95718f"
+  },
+  {
+   "tx": "0x7c11304192c8072c06967c7bce4712c86109c4feef7b9b8bdfe2062cdecba67d",
+   "venue": "v4-hooked",
+   "pair": "ETH/HBTC",
+   "old": [
+    87240,
+    87420
+   ],
+   "new": [
+    87240,
+    87420
+   ],
+   "shift": 0,
+   "oldW": 180,
+   "newW": 180,
+   "cur": 87408,
+   "usd": 2896692.6100029484,
+   "owner": "0xcf870700330eb593354162b536e7892a4c95718f"
+  },
+  {
+   "tx": "0xa654c6c1880a59042511d1396de7a99a18d7990ffb804500bed39be28b7024dc",
+   "venue": "v4-hooked",
+   "pair": "ETH/HBTC",
+   "old": [
+    87240,
+    87420
+   ],
+   "new": [
+    87240,
+    87420
+   ],
+   "shift": 0,
+   "oldW": 180,
+   "newW": 180,
+   "cur": 87408,
+   "usd": 2896692.6100029484,
+   "owner": "0xcf870700330eb593354162b536e7892a4c95718f"
+  },
+  {
+   "tx": "0xe2935bf4a7d94da554075d1c55fb56f646fdfafff2e0feba40c3c5603eae7a24",
+   "venue": "v4-hooked",
+   "pair": "ETH/HBTC",
+   "old": [
+    87240,
+    87420
+   ],
+   "new": [
+    87240,
+    87420
+   ],
+   "shift": 0,
+   "oldW": 180,
+   "newW": 180,
+   "cur": 87408,
+   "usd": 2896692.6100029484,
+   "owner": "0xcf870700330eb593354162b536e7892a4c95718f"
+  },
+  {
+   "tx": "0x39cb8e6aa8e97372feb1ca248e13632760edfa836c5ff2685039b4b211531337",
+   "venue": "v4-hooked",
+   "pair": "ETH/HBTC",
+   "old": [
+    87240,
+    87420
+   ],
+   "new": [
+    87240,
+    87420
+   ],
+   "shift": 0,
+   "oldW": 180,
+   "newW": 180,
+   "cur": 87408,
+   "usd": 2896692.6100029484,
+   "owner": "0xcf870700330eb593354162b536e7892a4c95718f"
+  },
+  {
+   "tx": "0xc52b77fad24ab1cacc63586ab3162f09619883176374eeefc1a30d5e40648c43",
+   "venue": "Uniswap v3",
+   "pair": "WETH/PONS",
+   "old": [
+    95400,
+    95600
+   ],
+   "new": [
+    95400,
+    95600
+   ],
+   "shift": 0,
+   "oldW": 200,
+   "newW": 200,
+   "cur": 95645,
+   "usd": 1897809.0664118552,
+   "owner": "0x57fbcd218d0bcbc15fcb658c5ae8aa1f7001891d"
+  },
+  {
+   "tx": "0x3ce062971851116d13cc20a264519fc0d26a2c680daa0f5a2c23824733e8fa1b",
+   "venue": "Uniswap v3",
+   "pair": "WETH/PONS",
+   "old": [
+    95400,
+    95600
+   ],
+   "new": [
+    95400,
+    95600
+   ],
+   "shift": 0,
+   "oldW": 200,
+   "newW": 200,
+   "cur": 95645,
+   "usd": 1877936.7510181263,
+   "owner": "0x57fbcd218d0bcbc15fcb658c5ae8aa1f7001891d"
+  },
+  {
+   "tx": "0xe3279ae4df96f8d0cf8f6ef0c0a70940a1368c864b9d8e0f0a9df26f192e6f37",
+   "venue": "Uniswap v3",
+   "pair": "WETH/PONS",
+   "old": [
+    95400,
+    95600
+   ],
+   "new": [
+    95400,
+    95600
+   ],
+   "shift": 0,
+   "oldW": 200,
+   "newW": 200,
+   "cur": 95645,
+   "usd": 1030232.4642546184,
+   "owner": "0x57fbcd218d0bcbc15fcb658c5ae8aa1f7001891d"
+  },
+  {
+   "tx": "0x181a07b93f565372b32032ebcc89ebe661baeaa695f29198ea5fcd418eaaeed2",
+   "venue": "v4-hooked",
+   "pair": "ETH/HETH",
+   "old": [
+    160680,
+    160980
+   ],
+   "new": [
+    160680,
+    160980
+   ],
+   "shift": 0,
+   "oldW": 300,
+   "newW": 300,
+   "cur": 160947,
+   "usd": 535814.2854200007,
+   "owner": "0x19f006eb8b8766ce7151149ab1ee23e892af52db"
+  },
+  {
+   "tx": "0x576e4de510aecd66430d80e766c9bb0f16096ab1aa16319964f8c90d302c9553",
+   "venue": "v4-hooked",
+   "pair": "ETH/HETH",
+   "old": [
+    160680,
+    160980
+   ],
+   "new": [
+    160680,
+    160980
+   ],
+   "shift": 0,
+   "oldW": 300,
+   "newW": 300,
+   "cur": 160947,
+   "usd": 535814.2854200007,
+   "owner": "0x19f006eb8b8766ce7151149ab1ee23e892af52db"
+  },
+  {
+   "tx": "0x4d1d2870678ccd0d97a327167d65be8acdd63165efae36b74eb3d857942f1d41",
+   "venue": "Uniswap v3",
+   "pair": "WETH/PONS",
+   "old": [
+    95400,
+    95600
+   ],
+   "new": [
+    95400,
+    95600
+   ],
+   "shift": 0,
+   "oldW": 200,
+   "newW": 200,
+   "cur": 95645,
+   "usd": 483271.4561154873,
+   "owner": "0xe636a64d29c6ddd13574e3c9f0ee5758b298a718"
+  },
+  {
+   "tx": "0xf072de96ddecec741383fb1df1a6b4c38a8ffdf78d6fdeffc5d05f7e18384823",
+   "venue": "Uniswap v3",
+   "pair": "WETH/PONS",
+   "old": [
+    95400,
+    95600
+   ],
+   "new": [
+    95400,
+    95600
+   ],
+   "shift": 0,
+   "oldW": 200,
+   "newW": 200,
+   "cur": 95645,
+   "usd": 483201.36188857583,
+   "owner": "0xe636a64d29c6ddd13574e3c9f0ee5758b298a718"
+  },
+  {
+   "tx": "0xcad17c4c5ad07e2a1c3b9cf75f9cb42c181586c03671a39625a5648403e97a88",
+   "venue": "Uniswap v3",
+   "pair": "WETH/PONS",
+   "old": [
+    95400,
+    95600
+   ],
+   "new": [
+    95400,
+    95600
+   ],
+   "shift": 0,
+   "oldW": 200,
+   "newW": 200,
+   "cur": 95645,
+   "usd": 477748.42694984167,
+   "owner": "0x56733d8e790e560a9d460382d35ec5663798b2e2"
+  },
+  {
+   "tx": "0xba873bfa5d001be1ce60af19c4fa6609250614cb7106ad13f3c2c0405a99f443",
+   "venue": "Uniswap v3",
+   "pair": "WETH/PONS",
+   "old": [
+    95400,
+    95600
+   ],
+   "new": [
+    95400,
+    95600
+   ],
+   "shift": 0,
+   "oldW": 200,
+   "newW": 200,
+   "cur": 95645,
+   "usd": 143642.91041390842,
+   "owner": "0xe636a64d29c6ddd13574e3c9f0ee5758b298a718"
+  },
+  {
+   "tx": "0x2383f8f025f4cd18c03af00e4d36f468d0f90d29cc72b01f82a88c8cafb4d5fa",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x3d549672e5920b19f95ab1d3bba79cd4546fc05f9529b97b930a12b47ca21fd1",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x76eb3e59d6ff37e3748aa6101b8325a061920a8022d2bda4f50f5386a4f41894",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x93abe2f856cd976d848c119a79fe76aba03abbcba2689c2b1a8391ef440420d1",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x75460932835c749acc3fe0d699d2e1c91b02144206151630777c9386c61ce186",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xd9b9c3c43ca68b143f7b9f4525bc40a9dda24ab5cd183cb09cd3b664ad12e656",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xd3c182de7209a766f80aea43604b4f21d68e56b9364b101347efdfb27e0ccf74",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x86c3d5683b7958809ba4af2f78aa409da038204d7426cb1299f3045a4d13f7bf",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xb5b1480159d75bff58bc8d32ad9b1f99c47cd4b65425ca57023acc59f70638f3",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x126af4e49fc5bbcccc679e7c7df667f87288c24e1d04eb64abb41b25e2d4f7ed",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x0367a61aa6e806bd8cde42b26e031f15b4a925fd1bbbf31633bd49916231f276",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xbc8af059652631b8ebba6c6dd224a4269632db4bce3d3526d6df098094ebfaec",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x3f906b65069f6af4a97bd55c42f875d950b7595955230bfc55629ba4abd53693",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xda58597db46522178a6830e972e92f40ff52f2ccc92fb86c1bc3a83b8ddc43f4",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x4ff8c8aabbd87b97eb5138a207d7f4356b9ce4bac303e539afe62548d8a2221e",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xc97f4ce493eb0e06ae0d5aec5c925eaa9d30ed53c550c52cfaf5bbf44744e2bc",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x6fe92e98ee6594da75e40316a1bc7bc9c7404ada87b6e005012780ebeee5a837",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x35e46d5ac5d65809446291c0d72322e8d3ac0330325019900e0934b7a2544046",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x8ef4216cd26fc1aa4d48ee1ece46a98fce8e160d5fecb724b0f78c45423be1bf",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x59b9134b4c69ed67b5e7e457433a46e4cbcbc456482d4fe4a36bad1e4d885de3",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xa127b95dc4b6854c23f1928d181f49340e6f012275ed9408c1cf261c13f814eb",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xa6667f2025a637822975b113fd472a1023e2783a0f8374e6b740afb82f3a89f7",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x2c2f82d9dd088e75ffdb145e0949f6514540c52ac0c0148a8890308c77961c29",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x351e2187bab5679ced02486dc1ea9e7cdee1e1c0c4ebe514f51f7753cfdbb28f",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xd5f370c10cd371e6a1c1b54560727d55d5b4c9f01200dc79f4e90f04f734a598",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xd01adbcbc916ae02db8b600df707b9aa7553e95e19ac69e9d193baf00dfdacdc",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x66afcfcd87ac7b7d6a2f008d60c82f681e4cbe8d0090bd61ed0ff706194b4ea4",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xa286dc0a84ee9715d7b21ce5d87e5c1fd26d44e2edd03366a08c546ca3231383",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x66678ffb927258a0f0f66ce010359d9dbc630f01e1c10b224d3ef8b6897d9cec",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x09d811d4c27e41e7b5402187213131bd6a824372b65508b51704d619c81f3dc9",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0x69930a0649e668f2b007d77af186495d5c8cfd61b950ee79cefc15976c25ac61",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xd759c2f9a6b58190ca6c365e0bb2e184055f87ab800d428437fe5d1b803615e8",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  },
+  {
+   "tx": "0xa0ff91c81c806109dd05ca8d83452552888320b5994f1d52fdedc64b00f4c2bf",
+   "venue": "v4-hooked",
+   "pair": "ETH/UNIWALL",
+   "old": [
+    136200,
+    136260
+   ],
+   "new": [
+    137100,
+    137160
+   ],
+   "shift": 900,
+   "oldW": 60,
+   "newW": 60,
+   "cur": 135118,
+   "usd": 130159.0911691512,
+   "owner": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0"
+  }
+ ],
+ "actors": [
+  {
+   "addr": "0xbef9c77ec3c1a0d92c4cb6264f8923b37a63eae0",
+   "n": 480,
+   "usd": 38338619.77660142
+  },
+  {
+   "addr": "0xcf870700330eb593354162b536e7892a4c95718f",
+   "n": 12,
+   "usd": 34760311.32003539
+  },
+  {
+   "addr": "0x57fbcd218d0bcbc15fcb658c5ae8aa1f7001891d",
+   "n": 10,
+   "usd": 21430179.17036352
+  },
+  {
+   "addr": "0x4857db576ee0e45f10525ec59527bfd10beec60b",
+   "n": 872,
+   "usd": 19521659.60068147
+  },
+  {
+   "addr": "0xe636a64d29c6ddd13574e3c9f0ee5758b298a718",
+   "n": 6,
+   "usd": 2220548.207603468
+  },
+  {
+   "addr": "0x19f006eb8b8766ce7151149ab1ee23e892af52db",
+   "n": 18,
+   "usd": 2143257.1416800027
+  },
+  {
+   "addr": "0x06a889870c8f83640d6816319f72e2aa579b6080",
+   "n": 277,
+   "usd": 1655602.8048794598
+  },
+  {
+   "addr": "0x58daec3116aae6d93017baaea7749052e8a04fa7",
+   "n": 513,
+   "usd": 1445275.1145753798
+  },
+  {
+   "addr": "0x56733d8e790e560a9d460382d35ec5663798b2e2",
+   "n": 2,
+   "usd": 955532.9457498991
+  },
+  {
+   "addr": "0x1562b1d7bdfa6904b18a8fc1a9d8757feba61ba3",
+   "n": 148,
+   "usd": 425722.9141703779
+  },
+  {
+   "addr": "0xb538bb64149ef1bac6752e408858dfb8607f3c45",
+   "n": 100,
+   "usd": 386301.77701132646
+  },
+  {
+   "addr": "0x76c5c2b1bbf77d70dad9e7352ca68f4559709f97",
+   "n": 136,
+   "usd": 366631.546875986
+  },
+  {
+   "addr": "0x28eb8256965a72db93779af2db8ae2673170da91",
+   "n": 62,
+   "usd": 197549.23759429823
+  },
+  {
+   "addr": "0x73991a25c818bf1f1128deaab1492d45638de0d3",
+   "n": 341,
+   "usd": 118403.658627773
+  },
+  {
+   "addr": "0x837049e6cf9c96495acb0cb003bc49b8db24b448",
+   "n": 122,
+   "usd": 111604.3988727274
+  },
+  {
+   "addr": "0x2aa0dfdbe4ab0351b59f152d5f6bbe31aa2f673e",
+   "n": 44,
+   "usd": 106171.2917214859
+  },
+  {
+   "addr": "0x08e52564bad99e05a694b4809f397edca417a080",
+   "n": 267,
+   "usd": 100961.57674999998
+  },
+  {
+   "addr": "0x44fd48f3a9e4680b564f6e7002a7a71c04696b8c",
+   "n": 38,
+   "usd": 49305.49612344539
+  },
+  {
+   "addr": "0x2ebd7b85a4e08d5b508b04ba147976c94afe6590",
+   "n": 35,
+   "usd": 44851.56211502396
+  },
+  {
+   "addr": "0x07f44c47743a2f36414a82b9f558ecfcf0eedcef",
+   "n": 186,
+   "usd": 41692.69784198382
+  }
+ ]
+}

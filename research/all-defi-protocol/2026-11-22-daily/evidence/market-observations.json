@@ -1,0 +1,588 @@
+{
+  "window": [
+    "2026-11-22T12:17:59.110Z",
+    "2026-11-22T12:18:03.816Z"
+  ],
+  "xrpl": {
+    "version": "3.4.1",
+    "ledger": 108496666,
+    "hash": "BF3C00A5AD8C8112F99A6F6AA3F074AA165BAE0BF2C50E5D7719D0E24DEF3873",
+    "validated": true,
+    "flags": {
+      "PermissionDelegationV1_1": true,
+      "fixAMMOverflowOffer": true,
+      "fixBatchV1_2": true,
+      "ConfidentialTransfer": false,
+      "LendingProtocol": false,
+      "PermissionedDEX": true,
+      "SingleAssetVault": false,
+      "fixCleanup3_4_0": true,
+      "BatchV1_1": true,
+      "LendingProtocolV1_1": false
+    },
+    "voteTime": "2026-11-22T02:00:04Z",
+    "votes": {
+      "BatchV1_1": {
+        "enable_close_iso": null,
+        "enable_ledger_index": null,
+        "enabled": true,
+        "hash": "9F287AED3CDB50A7BD1ACEC24296A30C9B5230CCD136219317AC790E3B884377",
+        "majority_reached_iso": "2026-09-25T15:02:40Z",
+        "majority_reached_ledger": 107228416,
+        "network_votes": null,
+        "observed_enabled_in_leaf": {
+          "as_of_unix": 1794362405,
+          "date": "2026-11-11"
+        }
+      },
+      "ConfidentialTransfer": {
+        "enabled": false,
+        "hash": "2110E4A19966E2EF517C0A8C56A5F35099D7665B0BB89D7B126B30D50B86AAD5",
+        "network_votes": {
+          "as_of_iso": "2026-11-22T02:00:07Z",
+          "count": 22,
+          "source_url": "https://data.xrpl.org/v1/network/amendments/vote/main",
+          "threshold": 28,
+          "validations": 35,
+          "votes_needed": 29
+        }
+      },
+      "LendingProtocol": {
+        "enabled": false,
+        "hash": "565B90CA1AB2B9D42208ED10884188C64F9E19083DECB9634AAF06EB03299509",
+        "network_votes": {
+          "as_of_iso": "2026-11-22T02:00:07Z",
+          "count": 24,
+          "source_url": "https://data.xrpl.org/v1/network/amendments/vote/main",
+          "threshold": 28,
+          "validations": 35,
+          "votes_needed": 29
+        }
+      },
+      "LendingProtocolV1_1": {
+        "enabled": false,
+        "hash": "A360E2BFD775A5B0DCE1C36C16DF31B72735A57584FD163655D2F9564F8E7AC8",
+        "network_votes": {
+          "as_of_iso": "2026-11-22T02:00:07Z",
+          "count": 24,
+          "source_url": "https://data.xrpl.org/v1/network/amendments/vote/main",
+          "threshold": 28,
+          "validations": 35,
+          "votes_needed": 29
+        }
+      },
+      "PermissionDelegationV1_1": {
+        "enable_close_iso": null,
+        "enable_ledger_index": null,
+        "enabled": true,
+        "hash": "0F48FF561C709540328F31F1C97FD512ACC8B4E42138A161CB0E21ECA292540B",
+        "majority_reached_iso": "2026-09-24T21:25:10Z",
+        "majority_reached_ledger": 107212033,
+        "network_votes": null,
+        "observed_enabled_in_leaf": {
+          "as_of_unix": 1794276005,
+          "date": "2026-11-10"
+        }
+      },
+      "SingleAssetVault": {
+        "enabled": false,
+        "hash": "81BD2619B6B3C8625AC5D0BC01DE17F06C3F0AB95C7C87C93715B87A4FD240D8",
+        "network_votes": {
+          "as_of_iso": "2026-11-22T02:00:07Z",
+          "count": 25,
+          "source_url": "https://data.xrpl.org/v1/network/amendments/vote/main",
+          "threshold": 28,
+          "validations": 35,
+          "votes_needed": 29
+        }
+      },
+      "fixBatchV1_2": {
+        "enable_close_iso": null,
+        "enable_ledger_index": null,
+        "enabled": true,
+        "hash": "14A2B45E48A4A124D1BBA657AC7B0DC3D5EA8C256C89E8F0D8142D32960A7944",
+        "majority_reached_iso": "2026-09-25T14:13:10Z",
+        "majority_reached_ledger": 107227652,
+        "network_votes": null,
+        "observed_enabled_in_leaf": {
+          "as_of_unix": 1794362405,
+          "date": "2026-11-11"
+        }
+      },
+      "fixCleanup3_4_0": {
+        "enable_close_iso": null,
+        "enable_ledger_index": null,
+        "enabled": true,
+        "hash": "98433DD001A5737F773D74F8CA2A25A065089C73B2E611C760BAF369E4FECA76",
+        "majority_reached_iso": "2026-10-21T14:55:20Z",
+        "majority_reached_ledger": 107807623,
+        "network_votes": null,
+        "observed_enabled_in_leaf": {
+          "as_of_unix": 1793844005,
+          "date": "2026-11-05"
+        }
+      }
+    },
+    "rlusd": "768222453.8215158",
+    "previous": "768557088.4515168"
+  },
+  "catalog": {
+    "global": 9088,
+    "ids": 1816,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "tagCount": {
+      "Base": 933,
+      "Arbitrum": 1057,
+      "Robinhood Chain": 326,
+      "Ripple": 54,
+      "XRPL EVM": 7
+    },
+    "top": {
+      "Base": [
+        [
+          "Morpho Blue",
+          "Lending",
+          3463549989.3650455
+        ],
+        [
+          "Steakhouse Financial",
+          "Risk Curators",
+          1235227561.8363287
+        ],
+        [
+          "Binance CEX",
+          "CEX",
+          699072727.4305866
+        ],
+        [
+          "Gauntlet",
+          "Risk Curators",
+          688134992.7912456
+        ],
+        [
+          "Aave V3",
+          "Lending",
+          434305653.09819543
+        ],
+        [
+          "Uniswap V4",
+          "Dexs",
+          431795739.0394128
+        ],
+        [
+          "Grove Finance",
+          "Onchain Capital Allocator",
+          400452621.2327548
+        ]
+      ],
+      "Arbitrum": [
+        [
+          "Binance CEX",
+          "CEX",
+          1412217609.0992386
+        ],
+        [
+          "Aave V3",
+          "Lending",
+          403566356.0002668
+        ],
+        [
+          "Spark Savings",
+          "Yield",
+          324703688.07155794
+        ],
+        [
+          "Morpho Blue",
+          "Lending",
+          177604564.8652202
+        ],
+        [
+          "GMX EVM",
+          "Derivatives",
+          164713264.9435849
+        ],
+        [
+          "USD AI",
+          "RWA",
+          159201079.00129187
+        ],
+        [
+          "Fluid Lending",
+          "Lending",
+          129478737.38284816
+        ]
+      ],
+      "Robinhood Chain": [
+        [
+          "Morpho Blue",
+          "Lending",
+          593020142.3518964
+        ],
+        [
+          "Steakhouse Financial",
+          "Risk Curators",
+          530999426.09276164
+        ],
+        [
+          "Uniswap V4",
+          "Dexs",
+          104058536.54844572
+        ],
+        [
+          "Lighter Robinhood Perps",
+          "Derivatives",
+          97065315.77155897
+        ],
+        [
+          "Arcus Perps",
+          "Derivatives",
+          56593779.37416506
+        ],
+        [
+          "Uniswap V3",
+          "Dexs",
+          55605155.33150807
+        ],
+        [
+          "Bitget",
+          "CEX",
+          32673956.959650546
+        ]
+      ],
+      "Ripple": [
+        [
+          "Binance CEX",
+          "CEX",
+          2128958747.6786277
+        ],
+        [
+          "Bybit",
+          "CEX",
+          435783535.6675785
+        ],
+        [
+          "Bitstamp",
+          "CEX",
+          319782714.5811213
+        ],
+        [
+          "OKX",
+          "CEX",
+          253246987.89387307
+        ],
+        [
+          "Maple",
+          "Lending",
+          238994093.22309822
+        ],
+        [
+          "Coinbase Bridge",
+          "Bridge",
+          148777574.7280958
+        ],
+        [
+          "FAssets",
+          "Bridge",
+          135347115.26719266
+        ]
+      ],
+      "XRPL EVM": [
+        [
+          "XRiSE33 Network",
+          "Dexs",
+          9603.552732115504
+        ],
+        [
+          "Riddle",
+          "Launchpad",
+          7381.324694792179
+        ],
+        [
+          "SurgeDefi",
+          "Dexs",
+          3546.5779678552617
+        ],
+        [
+          "Moai V3",
+          "Dexs",
+          830.9547100671206
+        ],
+        [
+          "Moai V2",
+          "Dexs",
+          28.120016891656075
+        ],
+        [
+          "Hyperithm",
+          "Risk Curators",
+          0
+        ],
+        [
+          "Axelar",
+          "Bridge",
+          0
+        ]
+      ]
+    }
+  },
+  "metrics": {
+    "Base": {
+      "tvl": 5106792830.522174,
+      "usdStable": 4869770701.286005,
+      "dex24h": 1287320966.15,
+      "topDex": [
+        [
+          "Aero Slipstream",
+          538956816
+        ],
+        [
+          "Uniswap V3",
+          173962427
+        ],
+        [
+          "Aerodrome Slipstream",
+          124520662
+        ],
+        [
+          "PancakeSwap AMM V3",
+          123395051
+        ],
+        [
+          "Hanji Protocol",
+          22798601
+        ]
+      ]
+    },
+    "Arbitrum": {
+      "tvl": 1232248593.5177248,
+      "usdStable": 4212200775.861005,
+      "dex24h": 201158017.82,
+      "topDex": [
+        [
+          "Uniswap V3",
+          57966320
+        ],
+        [
+          "Aero Slipstream",
+          27753065
+        ],
+        [
+          "Uniswap V4",
+          17732212
+        ],
+        [
+          "Metric V1",
+          8370201
+        ],
+        [
+          "PancakeSwap AMM V3",
+          7155044
+        ]
+      ]
+    },
+    "Robinhood Chain": {
+      "tvl": 951763380.6073292,
+      "usdStable": 970438267.8242555,
+      "dex24h": 477985900.3800001,
+      "topDex": [
+        [
+          "Uniswap V3",
+          150520898
+        ],
+        [
+          "Uniswap V4",
+          132239909
+        ],
+        [
+          "Aero Slipstream",
+          69379558
+        ],
+        [
+          "Metric V1",
+          52103418
+        ],
+        [
+          "Ramses CL V2",
+          7290780
+        ]
+      ]
+    },
+    "XRPL": {
+      "tvl": 29931827.69018963,
+      "usdStable": 844055179.2670037,
+      "dex24h": 7258406,
+      "topDex": [
+        [
+          "XRPL DEX",
+          7257304
+        ],
+        [
+          "Yellow Onchain",
+          6115
+        ],
+        [
+          "Sologenic",
+          585
+        ]
+      ]
+    },
+    "XRPL EVM": {
+      "tvl": 21390.53012172172,
+      "usdStable": 52688255.139908895,
+      "dex24h": null,
+      "topDex": []
+    }
+  },
+  "evm": {
+    "base": {
+      "latest": 60797520,
+      "safe": 60797342,
+      "finalized": 60792124,
+      "chain": 8453,
+      "marketId": "0x9103c3b4e834476c9a62ea009ba2c884ee42e94e6e314a26f04d312434191836",
+      "lltv": "860000000000000000",
+      "liquidity": "300707870676666",
+      "reallocatable": "41498673637945",
+      "indexed": "60797504",
+      "prevLiquidity": "237076056592082",
+      "proof": {
+        "key": "base",
+        "url": "https://mainnet.base.org",
+        "requestedBlock": "0x39fb240",
+        "loanToken": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "chain": 8453,
+        "block": "0x39fb240",
+        "hash": "0x12cd854b538ee0e332ee3e9419c22e0c9a651f334b7389aac43ad39dc8a01056",
+        "timestamp": "0x6b02dd74",
+        "decimals": 6,
+        "errors": []
+      }
+    },
+    "arbitrum": {
+      "latest": 526512677,
+      "safe": 526510103,
+      "finalized": 526508534,
+      "chain": 42161,
+      "marketId": "0xfc2a80cb390c45e7e79ad24792123fbf5a96d4653db44e29646fa7af159dda7c",
+      "lltv": "915000000000000000",
+      "liquidity": "12054469070002",
+      "reallocatable": "0",
+      "indexed": "526512679",
+      "prevLiquidity": "12402649184539",
+      "proof": {
+        "key": "arbitrum",
+        "url": "https://arb1.arbitrum.io/rpc",
+        "requestedBlock": "0x1f61f227",
+        "loanToken": "0x004B506865409877C9fA29bfb1ebA929984B9bbC",
+        "chain": 42161,
+        "block": "0x1f61f227",
+        "hash": "0xf5b9bf4e1a400006f3b15659457aa3f3d68e02271450a28a36adb61b690a4ad0",
+        "timestamp": "0x6b02dd77",
+        "decimals": 6,
+        "errors": []
+      }
+    },
+    "robinhood": {
+      "latest": 120621898,
+      "safe": 120615250,
+      "finalized": 120611445,
+      "chain": 4663,
+      "marketId": "0xdd578ca54b4ef6a7827c6e9fc06905699a577f6e2f00712853d8aab13383bc38",
+      "lltv": "625000000000000000",
+      "liquidity": "19289944",
+      "reallocatable": "0",
+      "indexed": "120621895",
+      "prevLiquidity": "19289944",
+      "proof": {
+        "key": "robinhood",
+        "url": "https://rpc.mainnet.chain.robinhood.com",
+        "requestedBlock": "0x7308b47",
+        "loanToken": "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168",
+        "chain": 4663,
+        "block": "0x7308b47",
+        "hash": "0x50ed96249dd4c87b6b1f622cdbb11f522fa3d6529a405f28fc2371e07ab1e9fb",
+        "timestamp": "0x6b02dd77",
+        "decimals": 6,
+        "errors": []
+      }
+    }
+  },
+  "midnight": {
+    "baseMid": {
+      "count": 330,
+      "cursor": null,
+      "positiveLend": 148,
+      "positiveBorrow": 6
+    },
+    "rhMid": {
+      "count": 0,
+      "cursor": null,
+      "positiveLend": 0,
+      "positiveBorrow": 0
+    },
+    "rhMidAll": {
+      "count": 25,
+      "cursor": null,
+      "positiveLend": 0,
+      "positiveBorrow": 0
+    },
+    "exact": {
+      "id": "0x9593c3a6dba45b6106af8dc8b45ba8c505d90d3d68a3d33f7c278dd921b637da",
+      "maturity": 1798210800,
+      "lend": "21694391774132",
+      "borrow": "152858660984"
+    }
+  },
+  "releases": {
+    "baseRelease": [
+      "v1.5.6",
+      "2026-11-18T23:31:54Z",
+      "https://github.com/base/base/releases/tag/v1.5.6"
+    ],
+    "nitroRelease": [
+      "v3.12.4",
+      "2026-11-19T22:21:44Z",
+      "https://github.com/OffchainLabs/nitro/releases/tag/v3.12.4"
+    ]
+  },
+  "squid": [
+    "open",
+    false,
+    "2026-11-19T16:52:14Z",
+    "https://github.com/0xsquid/examples/pull/42"
+  ],
+  "prices": {
+    "coingecko:ripple": {
+      "price": 0.9347192525,
+      "symbol": "XRP",
+      "timestamp": 1795349863,
+      "confidence": 0.999
+    },
+    "coingecko:arbitrum": {
+      "price": 0.1158,
+      "symbol": "ARB",
+      "timestamp": 1795349863,
+      "confidence": 0.999
+    },
+    "coingecko:ethereum": {
+      "price": 1724.34283725,
+      "symbol": "ETH",
+      "timestamp": 1795349863,
+      "confidence": 0.999
+    },
+    "coingecko:ripple-usd": {
+      "price": 1.0000227875,
+      "symbol": "RLUSD",
+      "timestamp": 1795349863,
+      "confidence": 0.999
+    },
+    "coingecko:global-dollar": {
+      "price": 1.0000227875,
+      "symbol": "USDG",
+      "timestamp": 1795349863,
+      "confidence": 0.999
+    }
+  }
+}

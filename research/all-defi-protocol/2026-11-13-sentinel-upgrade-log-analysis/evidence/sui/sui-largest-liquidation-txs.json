@@ -1,0 +1,862 @@
+[
+ {
+  "digest": "gV8sgafrAnQtJcTvjV3qLwewf8UGjJ7TR6LD5u22HGM",
+  "sender": {
+   "address": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b"
+  },
+  "gasInput": {
+   "gasPrice": "109200000",
+   "gasBudget": "800000000000"
+  },
+  "effects": {
+   "timestamp": "2026-11-12T13:05:44.452Z",
+   "checkpoint": {
+    "sequenceNumber": 344437256
+   },
+   "status": "SUCCESS"
+  },
+  "kind": {
+   "commands": {
+    "nodes": [
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x279f16f9d34010ba48a21aa89568374d1c11c3742471fb15ce67702c9f101c73::nc::nc"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x279f16f9d34010ba48a21aa89568374d1c11c3742471fb15ce67702c9f101c73::pu::bp"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x279f16f9d34010ba48a21aa89568374d1c11c3742471fb15ce67702c9f101c73::npu::nbp"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x279f16f9d34010ba48a21aa89568374d1c11c3742471fb15ce67702c9f101c73::npu::nap"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x279f16f9d34010ba48a21aa89568374d1c11c3742471fb15ce67702c9f101c73::nl::capped_repay_amount"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x279f16f9d34010ba48a21aa89568374d1c11c3742471fb15ce67702c9f101c73::nfl::a"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "digest": "2oW8HH36THGEhHc6T1NA99t3n85PvoRbPYWPSJnGZBUB",
+  "sender": {
+   "address": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc"
+  },
+  "gasInput": {
+   "gasPrice": "6676554",
+   "gasBudget": "467358780000"
+  },
+  "effects": {
+   "timestamp": "2026-11-12T13:09:49.730Z",
+   "checkpoint": {
+    "sequenceNumber": 344438258
+   },
+   "status": "SUCCESS"
+  },
+  "kind": {
+   "commands": {
+    "nodes": [
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x77cee7d8d6d97f2a3e966ca5b1d532a5ce2a9e436128c713f6e9cd59ce42be16::guard::assert_suilend_debt"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::needs_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::needs_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::maybe_verify"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::zero"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::maybe_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::maybe_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::destroy_opt"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::destroy_zero"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xd0e7fbce3aa9c38ec4372c82c4ad41c0c0679457f865bb295fe7bfff76d46d78::dex_cetus::flash_borrow_a"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_obligation"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x77cee7d8d6d97f2a3e966ca5b1d532a5ce2a9e436128c713f6e9cd59ce42be16::lend_suilend::liquidate_sui"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xd0e7fbce3aa9c38ec4372c82c4ad41c0c0679457f865bb295fe7bfff76d46d78::dex_cetus::flash_repay_owe_b"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xd0e7fbce3aa9c38ec4372c82c4ad41c0c0679457f865bb295fe7bfff76d46d78::sweep::to_bank"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "digest": "DxKjQQmMbt5dtJyYTz75kvWGAeFG1cDAZmpTkc4RVqkL",
+  "sender": {
+   "address": "0xc0aaae68f17ba647aa7efda21cc6f5aa5b6d815efac11bde66b72fb46111d097"
+  },
+  "gasInput": {
+   "gasPrice": "108570857",
+   "gasBudget": "1900000000000"
+  },
+  "effects": {
+   "timestamp": "2026-11-12T13:09:48.500Z",
+   "checkpoint": {
+    "sequenceNumber": 344438254
+   },
+   "status": "SUCCESS"
+  },
+  "kind": {
+   "commands": {
+    "nodes": [
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x260693ec785a6e6c9d81d58c7d2ff72f1288ae0fa6a9725abe05a6478b11f084::config::checked_package_version"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xde2c707a7489fd9665d7c0daae69494634a87646f97c41cb0a8f9cf98b016425::c4::ferdabe"
+      }
+     },
+     {
+      "__typename": "SplitCoinsCommand"
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x99de5c967d8206ef4b75c0afab3df2a59eb02b05c282821db803831008ac25b4::vaa::parse_and_verify"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x55300367a2d40813727ccac4ecee977a39fb9cdb46f2e6b2c354b9798f5de2c0::pyth::create_authenticated_price_infos_using_accumulator"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x55300367a2d40813727ccac4ecee977a39fb9cdb46f2e6b2c354b9798f5de2c0::pyth::update_single_price_feed"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x55300367a2d40813727ccac4ecee977a39fb9cdb46f2e6b2c354b9798f5de2c0::pyth::update_single_price_feed"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x55300367a2d40813727ccac4ecee977a39fb9cdb46f2e6b2c354b9798f5de2c0::hot_potato_vector::destroy"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x4837ae94425107554c8847721cf9954c1ad8e10520433b9e37dc11c507148bea::oracle_pro::update_single_price_v3"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x4837ae94425107554c8847721cf9954c1ad8e10520433b9e37dc11c507148bea::oracle_pro::update_single_price_v3"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xde2c707a7489fd9665d7c0daae69494634a87646f97c41cb0a8f9cf98b016425::c4::s0fli_u"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "digest": "FHiaep1nAFNNk4jc6jHka8rFzpr7KK4xBwMEsZvHNQvC",
+  "sender": {
+   "address": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc"
+  },
+  "gasInput": {
+   "gasPrice": "4831842",
+   "gasBudget": "338228940000"
+  },
+  "effects": {
+   "timestamp": "2026-11-12T13:09:52.653Z",
+   "checkpoint": {
+    "sequenceNumber": 344438270
+   },
+   "status": "SUCCESS"
+  },
+  "kind": {
+   "commands": {
+    "nodes": [
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x77cee7d8d6d97f2a3e966ca5b1d532a5ce2a9e436128c713f6e9cd59ce42be16::guard::assert_suilend_debt"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::needs_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::needs_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::maybe_verify"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::zero"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::maybe_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::maybe_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::destroy_opt"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::destroy_zero"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xd0e7fbce3aa9c38ec4372c82c4ad41c0c0679457f865bb295fe7bfff76d46d78::dex_cetus::flash_borrow_a"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_obligation"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x77cee7d8d6d97f2a3e966ca5b1d532a5ce2a9e436128c713f6e9cd59ce42be16::lend_suilend::liquidate_sui"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xd0e7fbce3aa9c38ec4372c82c4ad41c0c0679457f865bb295fe7bfff76d46d78::dex_cetus::flash_repay_owe_b"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xd0e7fbce3aa9c38ec4372c82c4ad41c0c0679457f865bb295fe7bfff76d46d78::sweep::to_bank"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "digest": "5UromuCNK4kTRomTvAaPDFyZRk1qqm5cL95SErXVXgYy",
+  "sender": {
+   "address": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc"
+  },
+  "gasInput": {
+   "gasPrice": "7077148",
+   "gasBudget": "495400360000"
+  },
+  "effects": {
+   "timestamp": "2026-11-13T03:22:07.106Z",
+   "checkpoint": {
+    "sequenceNumber": 344648368
+   },
+   "status": "SUCCESS"
+  },
+  "kind": {
+   "commands": {
+    "nodes": [
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x77cee7d8d6d97f2a3e966ca5b1d532a5ce2a9e436128c713f6e9cd59ce42be16::guard::assert_suilend_debt"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::needs_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::needs_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::maybe_verify"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::zero"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::maybe_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::maybe_update"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x7bd18056537de20c1059836e94cf976eb6244fcb9467be8b9ff6f73167781b38::gate_pro::destroy_opt"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::destroy_zero"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xd0e7fbce3aa9c38ec4372c82c4ad41c0c0679457f865bb295fe7bfff76d46d78::dex_cetus::flash_borrow_a"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_obligation"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x77cee7d8d6d97f2a3e966ca5b1d532a5ce2a9e436128c713f6e9cd59ce42be16::lend_suilend::liquidate_sui"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xd0e7fbce3aa9c38ec4372c82c4ad41c0c0679457f865bb295fe7bfff76d46d78::dex_cetus::flash_repay_owe_b"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xd0e7fbce3aa9c38ec4372c82c4ad41c0c0679457f865bb295fe7bfff76d46d78::sweep::to_bank"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "digest": "H4Y9jbKkog6u4HoUtRz5AUiQDHdyAPhvnyjDmVnjgT7v",
+  "sender": {
+   "address": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b"
+  },
+  "gasInput": {
+   "gasPrice": "9200742",
+   "gasBudget": "380000000000"
+  },
+  "effects": {
+   "timestamp": "2026-11-13T05:06:03.435Z",
+   "checkpoint": {
+    "sequenceNumber": 344673997
+   },
+   "status": "SUCCESS"
+  },
+  "kind": {
+   "commands": {
+    "nodes": [
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x054ba427d6f198a708476d26871ca7b22bbb980299a0c682c4bb7bd397aa3587::sc::sc"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x054ba427d6f198a708476d26871ca7b22bbb980299a0c682c4bb7bd397aa3587::pu::bp"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xcb4f73954ee5b1429af01cd19e4175e3a93c4df3a663a65d79912b92599eb729::lending_market::refresh_reserve_price_pro_compatible"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x260693ec785a6e6c9d81d58c7d2ff72f1288ae0fa6a9725abe05a6478b11f084::pool::flash_swap"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x260693ec785a6e6c9d81d58c7d2ff72f1288ae0fa6a9725abe05a6478b11f084::pool::swap_pay_amount"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::from_balance"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x054ba427d6f198a708476d26871ca7b22bbb980299a0c682c4bb7bd397aa3587::executor::liquidate_and_redeem_sui"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::into_balance"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::into_balance"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::join"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::split"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::zero"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x260693ec785a6e6c9d81d58c7d2ff72f1288ae0fa6a9725abe05a6478b11f084::pool::repay_flash_swap"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::from_balance"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::send_funds"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::from_balance"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::send_funds"
+      }
+     }
+    ]
+   }
+  }
+ },
+ {
+  "digest": "HVP5sjVZwQuNmhUpjk1sdGza4swLXrLt4GP9PKUeBukb",
+  "sender": {
+   "address": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3"
+  },
+  "gasInput": {
+   "gasPrice": "19566855",
+   "gasBudget": "396046139550"
+  },
+  "effects": {
+   "timestamp": "2026-11-12T13:10:08.285Z",
+   "checkpoint": {
+    "sequenceNumber": 344438329
+   },
+   "status": "SUCCESS"
+  },
+  "kind": {
+   "commands": {
+    "nodes": [
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::g"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::v"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::a"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::coin::zero"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::u"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::d"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::r"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::r"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::r"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::s"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::p"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::s"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::p"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::s"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::p"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::l"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::split"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::join"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::zero"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::y"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::join"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::zero"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::y"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::join"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::zero"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0xa68dcbdc8afa6b2b673b0b7bda7474e068d93bbd8bd40ea080ca10844f251e93::kettle::y"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::split"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::send_funds"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::send_funds"
+      }
+     },
+     {
+      "__typename": "MoveCallCommand",
+      "function": {
+       "fullyQualifiedName": "0x0000000000000000000000000000000000000000000000000000000000000002::balance::send_funds"
+      }
+     }
+    ]
+   }
+  }
+ }
+]

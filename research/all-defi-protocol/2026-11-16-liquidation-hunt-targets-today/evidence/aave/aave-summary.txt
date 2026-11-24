@@ -1,0 +1,78 @@
+== Aave 7d liquidations by chain/pair (sorted by gross bonus, current prices)
+chain    pair                       n      repaid$    bonus$  n48h     rep48h$ liqrs
+ethereum USDC/USDT                  1    1,551,531    55,556     1   1,551,531     1
+ethereum WETH/USDC                134    2,738,843    50,890    78   1,570,390    24
+ethereum wstETH/USDT               23    3,062,553    50,281    14   1,632,082    10
+ethereum weETH/USDT                 3      404,955    31,323     3     404,955     1
+ethereum WETH/DAI                   2      528,922    28,604     2     528,922     2
+arbitrum WETH/USDC                150      823,218    25,740    91     608,225    15
+base     WETH/USDC                144    1,345,486    19,624    81     618,120    23
+ethereum AAVE/USDC                 13      670,096    17,540     7      94,201     8
+ethereum USDT/USDT                  2      391,460    15,854     1       2,157     2
+base     cbBTC/USDC                64      664,149    13,680    25     331,885    12
+ethereum wstETH/RLUSD               1      151,985    11,032     1     151,985     1
+ethereum AAVE/GHO                   6       59,737     9,156     6      59,737     5
+ethereum AAVE/USDT                  6      183,736     7,711     3      89,483     6
+ethereum cbBTC/USDT                 7      104,776     7,029     5      90,982     7
+arbitrum WBTC/USDC                 75      289,809     4,442    38     118,536     9
+ethereum cbBTC/GHO                  4       57,592     3,364     2      54,388     4
+arbitrum WBTC/DAI                   1       43,513     3,336     1      43,513     1
+ethereum eBTC/USDe                  1       28,902     2,412     1      28,902     1
+arbitrum WBTC/USD₮0                15       49,538     2,069     8      39,276     6
+ethereum tBTC/USDT                  1        8,788       888     1       8,788     1
+ethereum weETH/USDC                 1        8,164       861     1       8,164     1
+arbitrum WETH/WETH                  5       17,083       769     2      17,022     5
+ethereum LINK/USDC                  5       13,516       767     5      13,516     4
+base     USDC/USDC                  5       12,526       564     5      12,526     4
+ethereum wstETH/GHO                 2        6,029       542     2       6,029     2
+base     WETH/WETH                  4       11,931       503     2       1,800     3
+base     LBTC/USDC                  2       18,687       378     1       5,825     2
+base     WETH/EURC                  5        5,098       303     4       5,097     3
+base     AAVE/USDC                  3        2,726       260     1         996     2
+arbitrum WETH/USD₮0                22       50,847       251    12      29,396     7
+  base: borrowers scanned 10100, 7d liq 248 $2,112,229; last48h $996,680; last34h $0; liquidators 29
+  arbitrum: borrowers scanned 5295, 7d liq 338 $1,335,326; last48h $878,256; last34h $29; liquidators 27
+  ethereum: borrowers scanned 7380, 7d liq 529 $36,074,245; last48h $15,751,529; last34h $304; liquidators 42
+
+== Aave live positions HF<=1.10 (debt>=$50) by dominant collateral/debt; drop = dominant-collateral price fall to HF 1.0
+chain    pair                              n       <1.00   1.00-1.01   1.01-1.03    1.03-1.10 bonus%  first-drop / cum$ by -3% / -5%
+base     cbETH/WETH (corr)                11           0           0   5,031,578   77,069,350 [7.5] 
+ethereum wstETH/WETH (corr)                1           0   1,864,761           0            0 [6.0] 
+base     cbBTC/USDC                       64           0           0           0    2,670,590 [6.0] -3.6% ($659) / $0 / $72,171
+ethereum weETH/WETH (corr)                 1           0     534,906           0            0 [7.0] 
+ethereum weETH/?                           1           0           0           0    1,238,785 [7.0] -3.7% ($1,238,785) / $0 / $1,238,785
+base     wstETH/WETH (corr)                4           0           0           0    1,063,280 [6.0] 
+arbitrum WETH/USDC                        41           0           0           0      782,728 [5.0] -4.1% ($3,170) / $0 / $18,828
+base     WETH/USDC                        37           0           0      15,376      428,794 [5.0] -1.9% ($2,769) / $15,376 / $21,941
+arbitrum WBTC/USD₮0                       15           0           0           0      456,106 [7.0] -3.2% ($2,821) / $0 / $2,821
+arbitrum WETH/WETH (corr)                 29           0           0      19,403      362,590 [5.0] 
+arbitrum WBTC/WBTC (corr)                 14           0           0           0      416,254 [7.0] 
+arbitrum WBTC/USDC                        37           0           0         222      395,750 [7.0] -3.1% ($222) / $0 / $15,534
+arbitrum WETH/WBTC                         6           0           0           0      390,921 [5.0] -5.1% ($662) / $0 / $0
+base     WETH/WETH (corr)                 17           0       3,086      10,401      335,820 [5.0] 
+base     cbBTC/cbBTC (corr)               12           0           0           0      235,018 [6.0] 
+base     USDC/USDC (corr)                 20           0           0       5,570      173,702 [5.0] 
+arbitrum weETH/WETH (corr)                 3           0           0           0      150,501 [7.5] 
+ethereum WBTC/USDC                         1           0           0           0      122,711 [5.0] -4.9% ($122,711) / $0 / $122,711
+base     cbBTC/WETH                        2           0           0           0      108,220 [6.0] -5.5% ($1,534) / $0 / $0
+arbitrum wstETH/USDC                       2           0           0           0       94,438 [7.2] -8.9% ($92,285) / $0 / $0
+base     weETH/WETH (corr)                 3           0           0           0       93,548 [7.5] 
+base     cbBTC/GHO                         2           0           0           0       79,439 [6.0] -8.1% ($201) / $0 / $0
+arbitrum WETH/USD₮0                       10           0           0           0       60,365 [5.0] -4.0% ($16,736) / $0 / $16,736
+base     cbETH/USDC                        2           0           0           0       40,286 [7.5] -5.4% ($38,501) / $0 / $0
+ethereum cbBTC/?                           1           0           0           0       36,768 [7.5] -17.8% ($36,768) / $0 / $0
+base     weETH/EURC                        1           0           0           0       35,466 [7.5] -7.7% ($35,466) / $0 / $0
+base     cbBTC/EURC                        5           0           0           0       33,626 [6.0] -5.7% ($280) / $0 / $0
+arbitrum wstETH/WETH (corr)                3           0           0           0       30,768 [7.2] 
+arbitrum USDC/USDC (corr)                  7           0           0       1,165       17,456 [5.0] 
+base     WETH/EURC                         3           0           0           0       17,722 [5.0] -5.3% ($5,093) / $0 / $0
+arbitrum USD₮0/USD₮0 (corr)                2           0           0           0       17,261 [5.0] 
+ethereum WETH/USDC                         1           0           0           0       10,787 [5.0] -4.5% ($10,787) / $0 / $10,787
+base     WETH/cbBTC                        2           0           0           0        6,748 [5.0] -7.8% ($5,411) / $0 / $0
+base     weETH/USDC                        1           0           0           0        5,842 [7.5] -15.9% ($5,842) / $0 / $0
+arbitrum WBTC/WETH                         1           0           0           0        4,766 [7.0] -11.5% ($4,766) / $0 / $0
+arbitrum weETH/USDC                        1           0           0           0        4,165 [7.5] -11.9% ($4,165) / $0 / $0
+arbitrum WETH/GHO                          1           0           0           0        3,749 [5.0] -5.0% ($3,749) / $0 / $3,749
+arbitrum USD₮0/LUSD (corr)                 1           0           0           0        1,910 [5.0] 
+base     LBTC/USDC                         1           0           0           0        1,679 [8.5] -4.6% ($1,679) / $0 / $1,679
+ethereum WETH/USDT                         1           0           0           0        1,503 [5.0] -7.6% ($1,503) / $0 / $0

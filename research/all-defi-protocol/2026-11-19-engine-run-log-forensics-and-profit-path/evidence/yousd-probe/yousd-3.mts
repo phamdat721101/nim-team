@@ -1,0 +1,10 @@
+// Read-only: borrow-rate / utilization history of the yoUSD/USDC market (archive eth_call) to see when the rate jumped.
+import { createPublicClient, http, parseAbi } from '../../../../../scripts/node_modules/viem/_esm/index.js';
+const c = createPublicClient({ transport: http('https://base-rpc.publicnode.com', { retryCount: 3, retryDelay: 600 }) });
+const MORPHO = '0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb', ID = '0x1a3e69d0109bb1be42b80e11034bb6ee98fc466721f26845dc83b2aa8d979137';
+const mAbi = parseAbi(['function market(bytes32) view returns (uint128, uint128, uint128, uint128, uint128, uint128)', 'function idToMarketParams(bytes32) view returns (address, address, address, address, uint256)']);
+const irmAbi = parseAbi(['struct MP { address loanToken; address collateralToken; address oracle; address irm; uint256 lltv; }', 'struct M { uint128 totalSupplyAssets; uint128 totalSupplyShares; uint128 totalBorrowAssets; uint128 totalBorrowShares; uint128 lastUpdate; uint128 fee; }', 'function borrowRateView(MP marketParams, M market) view returns (uint256)']);
+const mp: any = await c.readContract({ address: MORPHO, abi: mAbi, functionName: 'idToMarketParams', args: [ID] }); const head = await c.getBlockNumber();
+for (const h of [0, 1, 2, 4, 8, 16, 24, 48, 96, 168]) { const b = head - BigInt(h * 1800); const mk: any = await c.readContract({ address: MORPHO, abi: mAbi, functionName: 'market', args: [ID], blockNumber: b });
+  const r = await c.readContract({ address: mp[3], abi: irmAbi, functionName: 'borrowRateView', blockNumber: b, args: [{ loanToken: mp[0], collateralToken: mp[1], oracle: mp[2], irm: mp[3], lltv: mp[4] }, { totalSupplyAssets: mk[0], totalSupplyShares: mk[1], totalBorrowAssets: mk[2], totalBorrowShares: mk[3], lastUpdate: mk[4], fee: mk[5] }] }) as bigint;
+  console.log(`-${h}h supply=$${(Number(mk[0]) / 1e6).toFixed(0)} borrow=$${(Number(mk[2]) / 1e6).toFixed(0)} util=${(Number(mk[2]) / Number(mk[0]) * 100).toFixed(1)}% borrowAPR=${(Number(r) / 1e18 * 31536000 * 100).toFixed(2)}%`); }

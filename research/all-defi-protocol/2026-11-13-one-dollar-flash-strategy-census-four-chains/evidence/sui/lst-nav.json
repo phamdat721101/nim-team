@@ -1,0 +1,102 @@
+{
+ "queried_at": "2026-11-13T02:46:02Z",
+ "checkpoint": {
+  "sequenceNumber": 344639449,
+  "timestamp": "2026-11-13T02:45:59.449Z"
+ },
+ "haSUI": {
+  "nav_sui_approx": 1.0860276414484717,
+  "cetus_0.01pct_pool_price_sui": 1.0836687729466323,
+  "dex_vs_nav": -0.002172015160399887,
+  "instant_unstake_buffer_sui_vault_cache_pool": "1008765585",
+  "unstake_note": "normal unstake settles after epoch change (not atomic) when no instant buffer",
+  "fees": {
+   "deposit_fee": "0",
+   "reward_fee": "600000",
+   "validator_reward_fee": "0",
+   "service_fee": "2000",
+   "withdraw_time_limit": "72000000",
+   "validator_count": "4"
+  }
+ },
+ "sSUI": {
+  "nav_sui": 1.0383697805838987,
+  "fee_config": {
+   "sui_mint_fee_bps": "0",
+   "staked_sui_mint_fee_bps": "0",
+   "redeem_fee_bps": "2",
+   "staked_sui_redeem_fee_bps": "0",
+   "spread_fee_bps": "0",
+   "custom_redeem_fee_bps": "0",
+   "extra_fields": {
+    "id": "0x2bc4b6307631f1ab05311be04db7ea49397c65490edd9ab46902a1875f1268d4",
+    "size": "0"
+   }
+  },
+  "note": "SpringSui mint/redeem is in-PTB (atomic); aggregator routes via SPRINGSUI mint/redeem",
+  "cetus_pool": {
+   "pool": "0x5c5e87f0adf458b77cc48e17a7b81a0e7bc2e9c6c609b67c0851ef059a866f3a",
+   "fee": 0.0001,
+   "sui_per_ssui": 1.038121,
+   "dex_vs_nav_bps": -2.4,
+   "buy_dex_then_redeem_net_bps": -0.6
+  }
+ },
+ "aggregator_quotes": {
+  "haSUI->SUI_100": {
+   "amount_in": 100000000000,
+   "amount_out": 106584455241,
+   "providers": [
+    "FLOWX",
+    "AFTERMATH",
+    "AFTERMATH",
+    "AFTERMATH",
+    "KRIYA",
+    "AFTERMATH"
+   ],
+   "rate": 1.06584455241
+  },
+  "SUI->haSUI_100": {
+   "amount_in": 100000000000,
+   "amount_out": 90754088461,
+   "providers": [
+    "FLOWX",
+    "AFTERMATH",
+    "KRIYA",
+    "AFTERMATH",
+    "AFTERMATH",
+    "AFTERMATH"
+   ],
+   "rate": 0.90754088461
+  },
+  "sSUI->SUI_100": {
+   "amount_in": 100000000000,
+   "amount_out": 98960327890,
+   "providers": [
+    "AFTERMATH",
+    "AFTERMATH",
+    "AFTERMATH",
+    "AFTERMATH",
+    "KRIYA",
+    "AFTERMATH",
+    "FLOWX"
+   ],
+   "rate": 0.9896032789
+  },
+  "SUI->sSUI_100": {
+   "amount_in": 100000000000,
+   "amount_out": 92205668485,
+   "providers": [
+    "AFTERMATH",
+    "KRIYA",
+    "AFTERMATH",
+    "AFTERMATH",
+    "AFTERMATH",
+    "FLOWX",
+    "AFTERMATH"
+   ],
+   "rate": 0.92205668485
+  }
+ },
+ "aggregator_quotes_caveat": "Cetus router_v2 is deprecated (v3 returned 'version too low'); its routes omit Cetus/SpringSui and are NOT reliable price evidence"
+}

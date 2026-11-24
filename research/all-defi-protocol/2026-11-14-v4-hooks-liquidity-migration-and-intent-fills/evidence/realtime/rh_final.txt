@@ -1,0 +1,30 @@
+===== robinhood: blocks 113943044–113974687 (1h) | v4 swaps 16101 | v4 PositionManager 0x0000000000000000000000000000000000000000
+venue                      pools  adds       add $ removes    remove $       net $ collects
+v4-hooked                    140  1889  38,683,188     622  38,724,357     -41,169     2199
+Uniswap v3                   137   652  13,241,538     555  13,266,143     -24,605      280
+Aero Slipstream (Robinhood    28   466   9,891,404     406   9,630,256    +261,148      857
+v4-hookless                  154   239     555,404     184     572,865     -17,461      814
+Ramses v3                     14     0           0      35      44,852     -44,852       22
+Up v3                         20   103      25,199      83      16,494      +8,705      177
+Nami (Algebra)                 7    16       7,267      19       6,537        +730        0
+0x16494a80                     6    11       4,756      13       5,047        -291        0
+0xece6ecd6                     2     6       1,165       4       1,578        -413        0
+0x5481864d                     3     3         984       2         932         +52        5
+0x0ec554f0                     1     1         426       1         428          -2        0
+0x8f419898                     1     0           0       1           2          -2        0
+0x649fee51                     2     2           0       0           0          +0        0
+0xe7fef2bc                     2     0           0       0           0          +0        2
+0xe51960f1                     1     0           0       0           0          +0        3
+v4-unresolved                 17    19           0      14           0          +0      110
+-- management pattern (per tx×pool): remove only: 993 ($10,991,872) | collect fees only: 795 ($0) | rebalance (remove+add same tx): 721 ($102,499,386) | collect + add (compound/top-up): 681 ($9,284,590) | add only: 667 ($1,904,975)
+-- adds: 2288 | one-sided (out of range at add = limit-order style) 1317 (58%), $34,245,098 | range width % p25 0.60 median 0.75 p75 3.0 | full-range adds 174
+-- rebalances: 721; top by size:
+   Uniswap v3         WETH/PONS        old [95400, 95600] -> new [95400, 95600] shift +0 ticks width 200->200 cur 95645 $2,954,869 owner 0x57fbcd21 tx 0x465c7de7
+   Uniswap v3         WETH/PONS        old [95400, 95600] -> new [95400, 95600] shift +0 ticks width 200->200 cur 95645 $2,953,829 owner 0x57fbcd21 tx 0x317073c6
+   v4-hooked          ETH/HBTC         old [87240, 87420] -> new [87240, 87420] shift +0 ticks width 180->180 cur 87408 $2,896,693 owner 0xcf870700 tx 0x5cf6557e
+   v4-hooked          ETH/HBTC         old [87240, 87420] -> new [87240, 87420] shift +0 ticks width 180->180 cur 87408 $2,896,693 owner 0xcf870700 tx 0xcc88d86b
+   v4-hooked          ETH/HBTC         old [87240, 87420] -> new [87240, 87420] shift +0 ticks width 180->180 cur 87408 $2,896,693 owner 0xcf870700 tx 0x7c113041
+   v4-hooked          ETH/HBTC         old [87240, 87420] -> new [87240, 87420] shift +0 ticks width 180->180 cur 87408 $2,896,693 owner 0xcf870700 tx 0xa654c6c1
+   v4-hooked          ETH/HBTC         old [87240, 87420] -> new [87240, 87420] shift +0 ticks width 180->180 cur 87408 $2,896,693 owner 0xcf870700 tx 0xe2935bf4
+   v4-hooked          ETH/HBTC         old [87240, 87420] -> new [87240, 87420] shift +0 ticks width 180->180 cur 87408 $2,896,693 owner 0xcf870700 tx 0x39cb8e6a
+-- top liquidity actors (event owner/sender): 0xbef9c77e n=480 $38,338,620 | 0xcf870700 n=12 $34,760,311 | 0x57fbcd21 n=10 $21,430,179 | 0x4857db57 n=872 $19,521,660 | 0xe636a64d n=6 $2,220,548 | 0x19f006eb n=18 $2,143,257 | 0x06a88987 n=277 $1,655,603 | 0x58daec31 n=513 $1,445,275

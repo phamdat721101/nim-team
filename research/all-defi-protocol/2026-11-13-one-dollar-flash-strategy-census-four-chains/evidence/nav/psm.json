@@ -1,0 +1,318 @@
+{
+  "base": {
+    "psm": "0x1601843c5E9bC251A3272907010AFa41Fa18347E",
+    "wiring": {
+      "usdc": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "usds": "0x820C137fa70C8691f0e44Dc420a5e53c168921Dc",
+      "susds": "0x5875eEE11Cf8398102FdAd704C9E96607675467a",
+      "rateProvider": "0x65d946e533748A998B1f0E430803e39A6388f7a1",
+      "pocket": "0x1601843c5E9bC251A3272907010AFa41Fa18347E",
+      "totalAssets": "3574108732147152115965460"
+    },
+    "conversionRate1e27": "1116150286385613323209624397",
+    "liquidity": {
+      "usdcInPocket": "999963121549",
+      "usdsInPsm": "1195668362038531629906922",
+      "susdsInPsm": "1235028351803313607771237"
+    },
+    "legs": [
+      {
+        "usd": 1000,
+        "pair": "usdc->susds",
+        "amountIn": "1000000000",
+        "psmOut": "895936694000000000000",
+        "dexOut": "886176285676249447319",
+        "dexRoute": [
+          "pancakeswapv3(14.29%)",
+          "uniswapv4(85.71%)",
+          "uniswapv4(100%)",
+          "lunarbase(100%)",
+          "aerodrome(100%)"
+        ],
+        "dexGasUSD": 0.008984,
+        "dexVsPsmBps": -108.9
+      },
+      {
+        "usd": 1000,
+        "pair": "susds->usdc",
+        "amountIn": "895936696157881800882",
+        "psmOut": "1000000005",
+        "dexOut": "982830754",
+        "dexRoute": [
+          "uniswapv4(100%)",
+          "uniswapv4(38.78%)",
+          "pancakeswapv3(61.22%)",
+          "uniswapv3(100%)",
+          "aerodrome(100%)",
+          "pancakeswapv3(100%)"
+        ],
+        "dexGasUSD": 0.010168,
+        "dexVsPsmBps": -171.7
+      },
+      {
+        "usd": 1000,
+        "pair": "usdc->usds",
+        "amountIn": "1000000000",
+        "psmOut": "1000000000000000000000",
+        "dexOut": "999987537112647905737",
+        "dexRoute": [
+          "maverickv2(100%)"
+        ],
+        "dexGasUSD": 0.002442,
+        "dexVsPsmBps": -0.1
+      },
+      {
+        "usd": 1000,
+        "pair": "usds->usdc",
+        "amountIn": "1000000000000000000000",
+        "psmOut": "1000000000",
+        "dexOut": "999973120",
+        "dexRoute": [
+          "maverickv2(100%)"
+        ],
+        "dexGasUSD": 0.00223,
+        "dexVsPsmBps": -0.3
+      },
+      {
+        "usd": 10000,
+        "pair": "usdc->susds",
+        "amountIn": "10000000000",
+        "psmOut": "8959366876000000000000",
+        "dexOut": "1775135425147651223024",
+        "dexRoute": [
+          "kipseli(100%)",
+          "aerodrome(100%)",
+          "uniswapv4(83.33%)",
+          "pancakeswapv3(16.67%)",
+          "uniswapv4(100%)",
+          "uniswapv3(100%)"
+        ],
+        "dexGasUSD": 0.020877,
+        "dexVsPsmBps": -8018.7
+      },
+      {
+        "usd": 10000,
+        "pair": "susds->usdc",
+        "amountIn": "8959366961578818008824",
+        "psmOut": "10000000106",
+        "dexOut": "8412567040",
+        "dexRoute": [
+          "maverickv2(40%)",
+          "uniswapv3(60%)",
+          "uniswapv3(100%)",
+          "kipseli(100%)",
+          "aerodrome(100%)",
+          "kipseli(100%)",
+          "uniswapv4(100%)",
+          "uniswapv4(40%)",
+          "pancakeswapv3(60%)"
+        ],
+        "dexGasUSD": 0.034016,
+        "dexVsPsmBps": -1587.4
+      },
+      {
+        "usd": 10000,
+        "pair": "usdc->usds",
+        "amountIn": "10000000000",
+        "psmOut": "10000000000000000000000",
+        "dexOut": "9997445970174789531121",
+        "dexRoute": [
+          "maverickv2(64%)",
+          "uniswapv3(18%)",
+          "aerodromeslipstream(12%)",
+          "pancakeswapv3(6%)"
+        ],
+        "dexGasUSD": 0.009599,
+        "dexVsPsmBps": -2.6
+      },
+      {
+        "usd": 10000,
+        "pair": "usds->usdc",
+        "amountIn": "10000000000000000000000",
+        "psmOut": "10000000000",
+        "dexOut": "9997043687",
+        "dexRoute": [
+          "uniswapv3(30%)",
+          "maverickv2(58%)",
+          "aerodromeslipstream(6%)",
+          "pancakeswapv3(6%)"
+        ],
+        "dexGasUSD": 0.008302,
+        "dexVsPsmBps": -3
+      }
+    ]
+  },
+  "arb": {
+    "psm": "0x2B05F8e1cACC6974fD79A673a341Fe1f58d27266",
+    "wiring": {
+      "usdc": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "usds": "0x6491c05A82219b8D1479057361ff1654749b876b",
+      "susds": "0xdDb46999F8891663a8F2828d25298f70416d7610",
+      "rateProvider": "0xEE2816c1E1eed14d444552654Ed3027abC033A36",
+      "pocket": "0x2B05F8e1cACC6974fD79A673a341Fe1f58d27266",
+      "totalAssets": "79169437172598742786070414"
+    },
+    "conversionRate1e27": "1116150302225682241793101546",
+    "liquidity": {
+      "usdcInPocket": "9986835259993",
+      "usdsInPsm": "19346538441102193785324",
+      "susdsInPsm": "61965897709335009680778522"
+    },
+    "legs": [
+      {
+        "usd": 1000,
+        "pair": "usdc->susds",
+        "amountIn": "1000000000",
+        "psmOut": "895936682000000000000",
+        "dexOut": "297527837713688609564",
+        "dexRoute": [
+          "uniswapv4(100%)",
+          "uniswapv4(100%)",
+          "uniswapv4(75%)",
+          "uniswapv4(25%)"
+        ],
+        "dexGasUSD": 0.02041,
+        "dexVsPsmBps": -6679.1
+      },
+      {
+        "usd": 1000,
+        "pair": "susds->usdc",
+        "amountIn": "895936683443018054011",
+        "psmOut": "1000000001",
+        "dexOut": "211312124",
+        "dexRoute": [
+          "uniswapv4(70.27%)",
+          "uniswapv4(29.73%)",
+          "uniswapv4(100%)",
+          "uniswapv4(100%)",
+          "uniswapv4(100%)",
+          "uniswapv3(100%)"
+        ],
+        "dexGasUSD": 0.02909,
+        "dexVsPsmBps": -7886.9
+      },
+      {
+        "usd": 1000,
+        "pair": "usdc->usds",
+        "amountIn": "1000000000",
+        "psmOut": "1000000000000000000000",
+        "dexOut": "172228530718482681924",
+        "dexRoute": [
+          "Dexalot(100%)",
+          "sushiswapv3(9.52%)",
+          "uniswapv4(90.48%)",
+          "uniswapv3(100%)",
+          "sushiswapv3(100%)",
+          "Dexalot(100%)",
+          "sushiswapv3(100%)",
+          "sushiswapv3(100%)"
+        ],
+        "dexGasUSD": 0.044998,
+        "dexVsPsmBps": -8277.7
+      },
+      {
+        "usd": 1000,
+        "pair": "usds->usdc",
+        "amountIn": "1000000000000000000000",
+        "psmOut": "1000000000",
+        "dexOut": "101547796",
+        "dexRoute": [
+          "uniswapv4(86.49%)",
+          "sushiswapv3(13.51%)",
+          "Dexalot(100%)",
+          "sushiswapv3(100%)",
+          "uniswapv4(14.32%)",
+          "uniswapv4(21.48%)",
+          "uniswapv4(64.2%)",
+          "sushiswapv3(100%)",
+          "dodov2(100%)",
+          "sushiswapv3(100%)",
+          "sushiswapv3(97.03%)",
+          "uniswapv4(2.97%)",
+          "uniswapv4(100%)"
+        ],
+        "dexGasUSD": 0.061222,
+        "dexVsPsmBps": -8984.5
+      },
+      {
+        "usd": 10000,
+        "pair": "usdc->susds",
+        "amountIn": "10000000000",
+        "psmOut": "8959366781000000000000",
+        "dexOut": "986677222250737568523",
+        "dexRoute": [
+          "metric-v1(40.91%)",
+          "uniswapv4(59.09%)",
+          "uniswapv4(40.91%)",
+          "uniswapv4(59.09%)",
+          "uniswapv4(100%)",
+          "Dexalot(100%)",
+          "uniswapv4(100%)"
+        ],
+        "dexGasUSD": 0.037982,
+        "dexVsPsmBps": -8898.7
+      },
+      {
+        "usd": 10000,
+        "pair": "susds->usdc",
+        "amountIn": "8959366834430180540110",
+        "psmOut": "10000000070",
+        "dexOut": "757276155",
+        "dexRoute": [
+          "uniswapv4(23.81%)",
+          "uniswapv4(76.19%)",
+          "uniswapv4(100%)",
+          "uniswapv4(100%)",
+          "uniswapv4(100%)",
+          "Dexalot(100%)"
+        ],
+        "dexGasUSD": 0.030423,
+        "dexVsPsmBps": -9242.7
+      },
+      {
+        "usd": 10000,
+        "pair": "usdc->usds",
+        "amountIn": "10000000000",
+        "psmOut": "10000000000000000000000",
+        "dexOut": "274468587739322835265",
+        "dexRoute": [
+          "Dexalot(100%)",
+          "sushiswapv3(6.98%)",
+          "uniswapv4(93.02%)",
+          "uniswapv3(100%)",
+          "sushiswapv3(100%)",
+          "Dexalot(100%)",
+          "sushiswapv3(100%)",
+          "sushiswapv3(100%)",
+          "uniswapv4(100%)"
+        ],
+        "dexGasUSD": 0.052698,
+        "dexVsPsmBps": -9725.5
+      },
+      {
+        "usd": 10000,
+        "pair": "usds->usdc",
+        "amountIn": "10000000000000000000000",
+        "psmOut": "10000000000",
+        "dexOut": "172305345",
+        "dexRoute": [
+          "sushiswapv3(6.98%)",
+          "uniswapv4(93.02%)",
+          "Dexalot(100%)",
+          "sushiswapv3(100%)",
+          "uniswapv4(12.51%)",
+          "uniswapv4(18.76%)",
+          "uniswapv4(68.73%)",
+          "sushiswapv3(100%)",
+          "dodov2(100%)",
+          "sushiswapv3(100%)",
+          "uniswapv4(4.47%)",
+          "sushiswapv3(95.53%)",
+          "uniswapv4(100%)"
+        ],
+        "dexGasUSD": 0.065294,
+        "dexVsPsmBps": -9827.7
+      }
+    ]
+  }
+}

@@ -1,0 +1,2132 @@
+{
+  "source": "Connected Flashloan MCP public-v3 tool responses",
+  "schema": "flashloan.public.v3",
+  "capabilities": {
+    "request_id": "903f594b-b1be-49bb-97b5-ba3052a85e47",
+    "registry_version": "c9b046c8d7f1b431c04b05ef7efa8b62f495ceadeac65f48561108662853faa6",
+    "public_concurrency": 1,
+    "execution": false,
+    "operations": [
+      "flashloan_get_watchlist_v1",
+      "flashloan_get_arb_universe_v1",
+      "flashloan_quote_cycle_v1",
+      "flashloan_get_token_movers"
+    ]
+  },
+  "universe_input": {
+    "max_cycles": 30
+  },
+  "watchlist_input": {
+    "max_tokens": 12,
+    "max_pools": 24
+  },
+  "networks": {
+    "arbitrum": {
+      "universe": {
+        "request_id": "657cf424-d5db-4ef6-b86d-6afe49c942c8",
+        "issued_at": "2026-11-22T08:15:17.650Z",
+        "expires_at": "2026-11-22T08:25:17.650Z",
+        "content_hash": "1f9ea820506ce42943a2bd3df1f0f70075dc62b6e69c7086481b85e6a65a3752",
+        "proof_algorithm": "HS256",
+        "block": {
+          "number": "526463029",
+          "hash": "0x74f693afb16f8cfe2644e76283d66ccb9c9f828e0e134f69e79010db42826323",
+          "timestamp": "1795335262"
+        },
+        "outcome": "PARTIAL",
+        "coverage": {
+          "exhaustive": false,
+          "source_results": [
+            {
+              "source": "dexscreener:token-pairs/v1:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x5979d7b546e38e414f7e9822514be443a4800529",
+              "status": "SUCCESS",
+              "raw_count": 22,
+              "valid_count": 22,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x912ce59144191c1204e64559fe8253a0e49e6548",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            }
+          ],
+          "tokens_considered": 6,
+          "tokens_watched": 6,
+          "pools_considered": 172,
+          "pools_watched": 6,
+          "excluded_counts": {
+            "STATE_UNAVAILABLE": 25,
+            "MULTICALL_MEMBER_FAILED": 25,
+            "UNSUPPORTED_POOL_VERSION": 40,
+            "BELOW_VIRTUAL_DEPTH_THRESHOLD": 29,
+            "NOT_LIQUIDITY_ELIGIBLE": 94,
+            "HYDRATION_SNAPSHOT_BUDGET": 6,
+            "HYDRATION_RPC_REJECTED": 36,
+            "HYDRATION_TOP_K": 30,
+            "NOT_HYDRATED": 72,
+            "LENDER_RPC_REJECTED": 3
+          },
+          "deferred_counts": {},
+          "truncated": false,
+          "archive": "not_required",
+          "nodes_visited": 0,
+          "max_nodes_visited": 50000,
+          "pools_hydrated": 6,
+          "unauthenticated_emitters": 0,
+          "unsupported_emitters": 0,
+          "unpriced": 0,
+          "realized_value_share": null,
+          "ground_truth_window": null
+        },
+        "warnings": [
+          "No ground-truth artifact within 24 h: realized is null and ranking is structural only.",
+          "Discovery and ranking only; re-read state and quote each cycle before any decision. execution:false."
+        ],
+        "cycles": [],
+        "pools": [
+          {
+            "pool_ref": "0x0e4831319a50228b9e450861297ab92dee15b44f",
+            "tokens": [
+              "eip155:42161/erc20:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+              "eip155:42161/erc20:0xaf88d065e77c8cc2239327c5edb3a432268e5831"
+            ],
+            "venue_id": "uniswap-v3",
+            "quote_capability": "exact",
+            "canonicality": "create2",
+            "depth_coverage": "complete",
+            "depth_usd": {
+              "pm50bps": "83788.308285095",
+              "pm100bps": "169607.1763969173",
+              "pm200bps": "336230.749082635"
+            }
+          },
+          {
+            "pool_ref": "0x2f5e87c9312fa29aed5c179e456625d79015299c",
+            "tokens": [
+              "eip155:42161/erc20:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1"
+            ],
+            "venue_id": "uniswap-v3",
+            "quote_capability": "exact",
+            "canonicality": "create2",
+            "depth_coverage": "complete",
+            "depth_usd": {
+              "pm50bps": "1049819.658987083425748256",
+              "pm100bps": "2095101.333204179575429871",
+              "pm200bps": "4247438.623507042828583853"
+            }
+          },
+          {
+            "pool_ref": "0x412cf90dc0e435e9f68d2d810b24fe7d2904085b",
+            "tokens": [
+              "eip155:42161/erc20:0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+              "eip155:42161/erc20:0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9"
+            ],
+            "venue_id": "slipstream-arb",
+            "quote_capability": "estimate",
+            "canonicality": "create2",
+            "depth_coverage": "complete",
+            "depth_usd": {
+              "pm50bps": "1635548.5950643169",
+              "pm100bps": "1635549.4752486262",
+              "pm200bps": "1635551.2425458339"
+            }
+          },
+          {
+            "pool_ref": "0x73f671f8248af0efb48869b33edb72afd9124108",
+            "tokens": [
+              "eip155:42161/erc20:0x17d805a3f817e0e4e4d46c59d7c155bd907d8333",
+              "eip155:42161/erc20:0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9"
+            ],
+            "venue_id": "pancake-v3",
+            "quote_capability": "exact",
+            "canonicality": "create2",
+            "depth_coverage": "complete",
+            "depth_usd": {
+              "pm50bps": "4687060.758963637351933202",
+              "pm100bps": "4687060.758963637351933202",
+              "pm200bps": "4687060.758963637351933202"
+            }
+          },
+          {
+            "pool_ref": "0xbf333de67461901a3e24880365204d18b84657a2",
+            "tokens": [
+              "eip155:42161/erc20:0x3ef43ba66c182cd994b2aefa8e2aea11914c92f6",
+              "eip155:42161/erc20:0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9"
+            ],
+            "venue_id": "pancake-v3",
+            "quote_capability": "exact",
+            "canonicality": "create2",
+            "depth_coverage": "complete",
+            "depth_usd": {
+              "pm50bps": "3414626.523390156618274953",
+              "pm100bps": "3414626.523390156618274953",
+              "pm200bps": "3414626.523390156618274953"
+            }
+          },
+          {
+            "pool_ref": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+            "tokens": [
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+              "eip155:42161/erc20:0xaf88d065e77c8cc2239327c5edb3a432268e5831"
+            ],
+            "venue_id": "uniswap-v3",
+            "quote_capability": "exact",
+            "canonicality": null,
+            "depth_coverage": "complete",
+            "depth_usd": {
+              "pm50bps": "180969.584655328753292208",
+              "pm100bps": "358180.258433965091155071",
+              "pm200bps": "712122.469761588305819571"
+            }
+          }
+        ]
+      },
+      "watchlist": {
+        "request_id": "b8e5b7e4-9142-4d94-8cbf-b3eb2450604c",
+        "observed_at": "2026-11-22T08:16:26.348Z",
+        "block": {
+          "number": "526463463",
+          "hash": "0x030c74b992e478ca6ecc5ee6af8733448b535a2398c3e8d0c5fde4b8e4919d56",
+          "timestamp": "1795335381"
+        },
+        "outcome": "PARTIAL",
+        "ttl_seconds": 120,
+        "tokens": [
+          {
+            "token_id": "eip155:42161/erc20:0x912ce59144191c1204e64559fe8253a0e49e6548",
+            "score": 4.801882456536561,
+            "reasons": [
+              "dexscreener.search",
+              "geckoterminal.trending"
+            ]
+          },
+          {
+            "token_id": "eip155:42161/erc20:0xf97f4df75117a78c1a5a0dbb814af92458539fb4",
+            "score": 4.1390981923866486,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          },
+          {
+            "token_id": "eip155:42161/erc20:0x0c880f6761f1af8d9aa9c466984b80dab9a8c9e8",
+            "score": 3.9134989069305903,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          },
+          {
+            "token_id": "eip155:42161/erc20:0x6985884c4392d348587b19cb9eaaf157f13271cd",
+            "score": 3.438492868121786,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          },
+          {
+            "token_id": "eip155:42161/erc20:0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a",
+            "score": 3.428492868121786,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          },
+          {
+            "token_id": "eip155:42161/erc20:0xba5ddd1f9d7f570dc94a51479a000e3bce967196",
+            "score": 3.408492868121786,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          },
+          {
+            "token_id": "eip155:42161/erc20:0x004b506865409877c9fa29bfb1eba929984b9bbc",
+            "score": 2.8996676251634206,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          },
+          {
+            "token_id": "eip155:42161/erc20:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+            "score": 2.3237206065447342,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          },
+          {
+            "token_id": "eip155:42161/erc20:0x9623063377ad1b27544c965ccd7342f7ea7e88c7",
+            "score": 2.0901649250079015,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          },
+          {
+            "token_id": "eip155:42161/erc20:0x45d9831d8751b2325f3dbf48db748723726e1c8c",
+            "score": 2.0786649250079017,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          },
+          {
+            "token_id": "eip155:42161/erc20:0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e",
+            "score": 1.412584279846611,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          },
+          {
+            "token_id": "eip155:42161/erc20:0x11cdb42b0eb46d95f990bedd4695a6e3fa034978",
+            "score": 1.2636649250079015,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          }
+        ],
+        "pools": [
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+              "eip155:42161/erc20:0x912ce59144191c1204e64559fe8253a0e49e6548"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0xc6f780497a95e246eb9449f5e4770916dcd6396a"
+            },
+            "depth": {
+              "reported_liquidity_usd": "1154525.76",
+              "virtual_depth_usd": "8655623.320027195537887039"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+              "eip155:42161/erc20:0x912ce59144191c1204e64559fe8253a0e49e6548"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0xbdf6749254c8760b42f38b9985baaf1cecf17617"
+            },
+            "depth": {
+              "reported_liquidity_usd": "86158.27",
+              "virtual_depth_usd": "5457078.289930321911029024"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+              "eip155:42161/erc20:0xf97f4df75117a78c1a5a0dbb814af92458539fb4"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x468b88941e7cc0b88c1869d68ab6b570bcef62ff"
+            },
+            "depth": {
+              "reported_liquidity_usd": "763047.17",
+              "virtual_depth_usd": "7908465.182205043260384519"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+              "eip155:42161/erc20:0xf97f4df75117a78c1a5a0dbb814af92458539fb4"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x91308bc9ce8ca2db82aa30c65619856cc939d907"
+            },
+            "depth": {
+              "reported_liquidity_usd": "237513.25",
+              "virtual_depth_usd": "2766961.533076790749958162"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x0c880f6761f1af8d9aa9c466984b80dab9a8c9e8",
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0xdbaeb7f0dfe3a0aafd798ccecb5b22e708f7852c"
+            },
+            "depth": {
+              "reported_liquidity_usd": "662256.33",
+              "virtual_depth_usd": "2626253.482793887207371297"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x0c880f6761f1af8d9aa9c466984b80dab9a8c9e8",
+              "eip155:42161/erc20:0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x50e7b9293aef80c304234e86c84a01be8401c530"
+            },
+            "depth": {
+              "reported_liquidity_usd": "366969.58",
+              "virtual_depth_usd": "732696.602858652373347479"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x6985884c4392d348587b19cb9eaaf157f13271cd",
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x4cef551255ec96d89fec975446301b5c4e164c59"
+            },
+            "depth": {
+              "reported_liquidity_usd": "76905.91",
+              "virtual_depth_usd": "326330.834034071210968724"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x6985884c4392d348587b19cb9eaaf157f13271cd",
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x16503510c58da73486950b72a12ead3d1d8355dd"
+            },
+            "depth": {
+              "reported_liquidity_usd": "14516.86",
+              "virtual_depth_usd": "40737.934613454762647792"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+              "eip155:42161/erc20:0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x1aeedd3727a6431b8f070c0afaa81cc74f273882"
+            },
+            "depth": {
+              "reported_liquidity_usd": "163769.37",
+              "virtual_depth_usd": "2430675.775332803801860386"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+              "eip155:42161/erc20:0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x135e49cc315fed87f989e072ee11132686cf84f3"
+            },
+            "depth": {
+              "reported_liquidity_usd": "154224.48",
+              "virtual_depth_usd": "591955.135583194419239245"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+              "eip155:42161/erc20:0xba5ddd1f9d7f570dc94a51479a000e3bce967196"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0xdd672b3b768a16b9bcb4ee1060d3e8221435beaa"
+            },
+            "depth": {
+              "reported_liquidity_usd": "238139.73",
+              "virtual_depth_usd": "1237780.596222181698526768"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+              "eip155:42161/erc20:0xba5ddd1f9d7f570dc94a51479a000e3bce967196"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x3db70832f48f8c01ee041671f7bb1cfaa2677584"
+            },
+            "depth": {
+              "reported_liquidity_usd": "125318.34",
+              "virtual_depth_usd": "665630.298673147707031168"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x004b506865409877c9fa29bfb1eba929984b9bbc",
+              "eip155:42161/erc20:0xaf88d065e77c8cc2239327c5edb3a432268e5831"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x09328be718d89228a985471bb470988a34d0b162"
+            },
+            "depth": {
+              "reported_liquidity_usd": "1393820.45",
+              "virtual_depth_usd": "44006460289.161022312725508796"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x004b506865409877c9fa29bfb1eba929984b9bbc",
+              "eip155:42161/erc20:0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x81659867a8ce20bb57be82fd9184f2ff1f887605"
+            },
+            "depth": {
+              "reported_liquidity_usd": "585386.4",
+              "virtual_depth_usd": "9342540457.506526734580168214"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+              "eip155:42161/erc20:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x9b42809aaae8d088ee01fe637e948784730f0386"
+            },
+            "depth": {
+              "reported_liquidity_usd": "1469854.88",
+              "virtual_depth_usd": "78132115.462715012221167882"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+              "eip155:42161/erc20:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x70db444986a997eb74e520f19d367e13d75ef97f"
+            },
+            "depth": {
+              "reported_liquidity_usd": "67290.14",
+              "virtual_depth_usd": "2472010.243793792104756069"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+              "eip155:42161/erc20:0x9623063377ad1b27544c965ccd7342f7ea7e88c7"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x74d0ae8b8e1fca6039707564704a25ad2ee036b0"
+            },
+            "depth": {
+              "reported_liquidity_usd": "287233.2",
+              "virtual_depth_usd": "418850.526300261426268092"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+              "eip155:42161/erc20:0x9623063377ad1b27544c965ccd7342f7ea7e88c7"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0xf782cd5748bfc21d30b03174bb3e30fdd111a897"
+            },
+            "depth": {
+              "reported_liquidity_usd": "9764.22",
+              "virtual_depth_usd": "90689.841329811243769236"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+              "eip155:42161/erc20:0x45d9831d8751b2325f3dbf48db748723726e1c8c"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x42a4755709dd1bbfe959b3dea7200d4cb4f357d1"
+            },
+            "depth": {
+              "reported_liquidity_usd": "3571816.81",
+              "virtual_depth_usd": "18955432.038960002075194203"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+              "eip155:42161/erc20:0x45d9831d8751b2325f3dbf48db748723726e1c8c"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x076994463d511adbe0c113b93dcb084a839b0d80"
+            },
+            "depth": {
+              "reported_liquidity_usd": "155693.22",
+              "virtual_depth_usd": "3725287.960901429898276143"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e",
+              "eip155:42161/erc20:0xaf88d065e77c8cc2239327c5edb3a432268e5831"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x49340dbb8fb5ece2f9b594e77ab774e65725e9d8"
+            },
+            "depth": {
+              "reported_liquidity_usd": "1290813.8",
+              "virtual_depth_usd": "528004.001197890655235567"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e",
+              "eip155:42161/erc20:0xaf88d065e77c8cc2239327c5edb3a432268e5831"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0x560093b297e9c149e8566f329122c1790b4da306"
+            },
+            "depth": {
+              "reported_liquidity_usd": "78642.73",
+              "virtual_depth_usd": "202453.316451153663525971"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x11cdb42b0eb46d95f990bedd4695a6e3fa034978",
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0xa95b0f5a65a769d82ab4f3e82842e45b8bbaf101"
+            },
+            "depth": {
+              "reported_liquidity_usd": "278174.38",
+              "virtual_depth_usd": "954010.342930592581176705"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:42161/erc20:0x11cdb42b0eb46d95f990bedd4695a6e3fa034978",
+              "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 42161,
+              "address": "0xba80cede54bf09f8160f7d6ad4a9d6ae3a9852d9"
+            },
+            "depth": {
+              "reported_liquidity_usd": "4941.99",
+              "virtual_depth_usd": "20412.464147359785634201"
+            },
+            "liquidity_eligible": true
+          }
+        ],
+        "coverage": {
+          "exhaustive": false,
+          "source_results": [
+            {
+              "source": "dexscreener.search",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 21,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener.profile",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "geckoterminal.trending",
+              "status": "SUCCESS",
+              "raw_count": 20,
+              "valid_count": 20,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "onchain.pool_created.unsupported_families",
+              "status": "UNSUPPORTED",
+              "raw_count": 1,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": "CREATION_ADAPTER_UNSUPPORTED"
+            },
+            {
+              "source": "onchain.pool_created",
+              "status": "FAILED",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": true,
+              "reason": "RPC_REJECTED"
+            },
+            {
+              "source": "dexscreener.boost",
+              "status": "SUCCESS",
+              "raw_count": 20,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener.metrics",
+              "status": "SUCCESS",
+              "raw_count": 12,
+              "valid_count": 12,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x004b506865409877c9fa29bfb1eba929984b9bbc",
+              "status": "SUCCESS",
+              "raw_count": 7,
+              "valid_count": 7,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x0c1c1c109fe34733fca54b82d7b46b75cfb71f6e",
+              "status": "SUCCESS",
+              "raw_count": 3,
+              "valid_count": 3,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x0c880f6761f1af8d9aa9c466984b80dab9a8c9e8",
+              "status": "SUCCESS",
+              "raw_count": 25,
+              "valid_count": 25,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x11cdb42b0eb46d95f990bedd4695a6e3fa034978",
+              "status": "SUCCESS",
+              "raw_count": 9,
+              "valid_count": 9,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x45d9831d8751b2325f3dbf48db748723726e1c8c",
+              "status": "SUCCESS",
+              "raw_count": 3,
+              "valid_count": 3,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x6985884c4392d348587b19cb9eaaf157f13271cd",
+              "status": "SUCCESS",
+              "raw_count": 16,
+              "valid_count": 16,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x912ce59144191c1204e64559fe8253a0e49e6548",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x9623063377ad1b27544c965ccd7342f7ea7e88c7",
+              "status": "SUCCESS",
+              "raw_count": 3,
+              "valid_count": 3,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xba5ddd1f9d7f570dc94a51479a000e3bce967196",
+              "status": "SUCCESS",
+              "raw_count": 16,
+              "valid_count": 16,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+              "status": "SUCCESS",
+              "raw_count": 4,
+              "valid_count": 4,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xf97f4df75117a78c1a5a0dbb814af92458539fb4",
+              "status": "SUCCESS",
+              "raw_count": 25,
+              "valid_count": 25,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x5979d7b546e38e414f7e9822514be443a4800529",
+              "status": "SUCCESS",
+              "raw_count": 22,
+              "valid_count": 22,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            }
+          ],
+          "tokens_considered": 12,
+          "tokens_watched": 12,
+          "pools_considered": 305,
+          "pools_watched": 24,
+          "excluded_counts": {
+            "BELOW_VIRTUAL_DEPTH_THRESHOLD": 41,
+            "STATE_UNAVAILABLE": 65,
+            "MULTICALL_MEMBER_FAILED": 32,
+            "STATE_BUDGET": 31,
+            "UNSUPPORTED_POOL_VERSION": 61,
+            "DEPENDENCY_TIMEOUT": 2,
+            "ONCHAIN_UNSUPPORTED_FAMILY": 1
+          },
+          "deferred_counts": {
+            "STATE_BUDGET": 31,
+            "POOL_LIMIT": 114
+          },
+          "truncated": true
+        },
+        "warnings": [
+          "Virtual depth is a screening metric, not executable capacity. Consumers must re-read state at their own pinned block."
+        ]
+      }
+    },
+    "base": {
+      "universe": {
+        "request_id": "6ef993e5-a962-4351-b1b1-ad547e92b1ba",
+        "issued_at": "2026-11-22T08:16:59.665Z",
+        "expires_at": "2026-11-22T08:26:59.665Z",
+        "content_hash": "5386bcf97302342c240aa234e325937f6453d125b0a6ca9f104b43da9d3bf3be",
+        "proof_algorithm": "HS256",
+        "block": {
+          "number": "60724649",
+          "hash": "0x87538b32425a6e4f5893cd0ab7f690f5a8cf6b0f59452dcdc9221d645908d277",
+          "timestamp": "1795335305"
+        },
+        "outcome": "EMPTY",
+        "coverage": {
+          "exhaustive": false,
+          "source_results": [
+            {
+              "source": "dexscreener:token-pairs/v1:0x4200000000000000000000000000000000000006",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            }
+          ],
+          "tokens_considered": 2,
+          "tokens_watched": 0,
+          "pools_considered": 60,
+          "pools_watched": 0,
+          "excluded_counts": {
+            "UNSUPPORTED_POOL_VERSION": 45,
+            "STATE_UNAVAILABLE": 9,
+            "STATE_BUDGET": 4,
+            "UNRESOLVED_POOL_KEY": 8,
+            "MULTICALL_MEMBER_FAILED": 1,
+            "BELOW_VIRTUAL_DEPTH_THRESHOLD": 1,
+            "NOT_LIQUIDITY_ELIGIBLE": 55,
+            "HYDRATION_BUDGET": 5,
+            "NOT_HYDRATED": 5
+          },
+          "deferred_counts": {
+            "STATE_BUDGET": 4
+          },
+          "truncated": true,
+          "archive": "not_required",
+          "nodes_visited": 0,
+          "max_nodes_visited": 50000,
+          "pools_hydrated": 0,
+          "unauthenticated_emitters": 0,
+          "unsupported_emitters": 0,
+          "unpriced": 0,
+          "realized_value_share": null,
+          "ground_truth_window": null
+        },
+        "warnings": [
+          "No ground-truth artifact within 24 h: realized is null and ranking is structural only.",
+          "Discovery and ranking only; re-read state and quote each cycle before any decision. execution:false."
+        ],
+        "cycles": [],
+        "pools": []
+      },
+      "watchlist": {
+        "request_id": "e6ff012b-e447-48da-bfc4-84f66e33fbba",
+        "observed_at": "2026-11-22T08:17:29.256Z",
+        "block": {
+          "number": "60725317",
+          "hash": "0x629c3c58e2672ed44cffec96fe8363e730cba919ef6383e229ce631f7d3bb1ca",
+          "timestamp": "1795335439"
+        },
+        "outcome": "PARTIAL",
+        "ttl_seconds": 120,
+        "tokens": [
+          {
+            "token_id": "eip155:8453/erc20:0x4200000000000000000000000000000000000006",
+            "score": 2.924441541679836,
+            "reasons": [
+              "onchain.v4_initialize"
+            ]
+          }
+        ],
+        "pools": [
+          {
+            "asset_ids": [
+              "eip155:8453/erc20:0x4200000000000000000000000000000000000006",
+              "eip155:8453/erc20:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 8453,
+              "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372"
+            },
+            "depth": {
+              "reported_liquidity_usd": "81040748.89",
+              "virtual_depth_usd": "1368828734.966099591739878643"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:8453/erc20:0x4200000000000000000000000000000000000006",
+              "eip155:8453/erc20:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 8453,
+              "address": "0xd0b53d9277642d899df5c87a3966a349a798f224"
+            },
+            "depth": {
+              "reported_liquidity_usd": "10031183.79",
+              "virtual_depth_usd": "69934090.557103549885927027"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:8453/erc20:0x4200000000000000000000000000000000000006",
+              "eip155:8453/erc20:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 8453,
+              "address": "0xb4cb800910b228ed3d0834cf79d697127bbb00e5"
+            },
+            "depth": {
+              "reported_liquidity_usd": "566428.71",
+              "virtual_depth_usd": "7221254.920305026218540485"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:8453/erc20:0x4200000000000000000000000000000000000006",
+              "eip155:8453/erc20:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 8453,
+              "address": "0x0b1c2dcbbfa744ebd3fc17ff1a96a1e1eb4b2d69"
+            },
+            "depth": {
+              "reported_liquidity_usd": "462959",
+              "virtual_depth_usd": "5608573.128756247965238515"
+            },
+            "liquidity_eligible": true
+          }
+        ],
+        "coverage": {
+          "exhaustive": false,
+          "source_results": [
+            {
+              "source": "geckoterminal.trending",
+              "status": "SUCCESS",
+              "raw_count": 20,
+              "valid_count": 20,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener.search",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 20,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener.profile",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener.boost",
+              "status": "SUCCESS",
+              "raw_count": 20,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "onchain.pool_created",
+              "status": "SUCCESS",
+              "raw_count": 1695,
+              "valid_count": 4,
+              "truncated": false,
+              "reason": "RECENT_1000_BLOCK_WINDOW"
+            },
+            {
+              "source": "dexscreener.metrics",
+              "status": "SUCCESS",
+              "raw_count": 23,
+              "valid_count": 23,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x0678488ffcf367e8593708462c95c7e110875e34",
+              "status": "SUCCESS",
+              "raw_count": 1,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x07b3d902783c3c12b077508c3b5c00113d1291d0",
+              "status": "SUCCESS",
+              "raw_count": 10,
+              "valid_count": 10,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x08d64ef898d1f901a904a03a3b26d18a56140f3c",
+              "status": "SUCCESS",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x23a2847d772803f9efc64b4277b782b06296fe51",
+              "status": "SUCCESS",
+              "raw_count": 4,
+              "valid_count": 4,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x29cc30f9d113b356ce408667aa6433589cecbdca",
+              "status": "SUCCESS",
+              "raw_count": 13,
+              "valid_count": 13,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x2d0bcd5dfd1074d0a5216966484d6d66f92cfc01",
+              "status": "SUCCESS",
+              "raw_count": 1,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x3e12b9d6a4d12cd9b4a6d613872d0eb32f68b380",
+              "status": "SUCCESS",
+              "raw_count": 11,
+              "valid_count": 11,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x3ec2156d4c0a9cbdab4a016633b7bcf6a8d68ea2",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+              "status": "SUCCESS",
+              "raw_count": 19,
+              "valid_count": 19,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x4200000000000000000000000000000000000006",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x652b726e853639eadc10acc3215ce34bd86771d2",
+              "status": "SUCCESS",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x7bf5097dca7756e06df664bf709b4dbfdecea9c9",
+              "status": "SUCCESS",
+              "raw_count": 1,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x9b5e262cf9bb04869ab40b19af91d2dc85761722",
+              "status": "SUCCESS",
+              "raw_count": 14,
+              "valid_count": 14,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083",
+              "status": "SUCCESS",
+              "raw_count": 19,
+              "valid_count": 19,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xa025402a6d58b1a276ec92659e2a26f8a08898dd",
+              "status": "SUCCESS",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xa4a2e2ca3fbfe21aed83471d28b6f65a233c6e00",
+              "status": "SUCCESS",
+              "raw_count": 11,
+              "valid_count": 11,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xb20000000000000000000005b21d8272a739ea01",
+              "status": "SUCCESS",
+              "raw_count": 2,
+              "valid_count": 2,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xb2000000000000000000000ebe9c0c00ab42ef01",
+              "status": "SUCCESS",
+              "raw_count": 4,
+              "valid_count": 4,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xb20000000000000000000016e38fd364d271ba28",
+              "status": "SUCCESS",
+              "raw_count": 29,
+              "valid_count": 29,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xb20000000000000000000078ee7ce2fe4908108c",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xbd7ab7bbafddda3b9d84382f3b2bc1f4c2b6f26e",
+              "status": "SUCCESS",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xca12b3dc5b9a235f2ddf22b6f759c07d897f5d17",
+              "status": "SUCCESS",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xcab3a338ad008e6a8ba7bc35fbf203f3e2ee1ba3",
+              "status": "SUCCESS",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xd07379a755a8f11b57610154861d694b2a0f615a",
+              "status": "SUCCESS",
+              "raw_count": 21,
+              "valid_count": 21,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xe014d2a4da6e450f21b5050120d291e63c8940fd",
+              "status": "SUCCESS",
+              "raw_count": 1,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xed664536023d8e4b1640c394777d34abaff1df8f",
+              "status": "SUCCESS",
+              "raw_count": 9,
+              "valid_count": 9,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            }
+          ],
+          "tokens_considered": 29,
+          "tokens_watched": 1,
+          "pools_considered": 378,
+          "pools_watched": 4,
+          "excluded_counts": {
+            "STATE_UNAVAILABLE": 177,
+            "STATE_BUDGET": 172,
+            "UNRESOLVED_POOL_KEY": 115,
+            "UNSUPPORTED_POOL_VERSION": 196,
+            "MULTICALL_MEMBER_FAILED": 1,
+            "BELOW_VIRTUAL_DEPTH_THRESHOLD": 1,
+            "SINGLE_POOL": 28,
+            "NO_ELIGIBLE_POOLS": 28
+          },
+          "deferred_counts": {
+            "STATE_BUDGET": 172
+          },
+          "truncated": true
+        },
+        "warnings": [
+          "Virtual depth is a screening metric, not executable capacity. Consumers must re-read state at their own pinned block."
+        ]
+      }
+    },
+    "ethereum": {
+      "universe": {
+        "request_id": "3f0754e7-9648-4ce0-9019-34ada0e23015",
+        "issued_at": "2026-11-22T08:16:59.694Z",
+        "expires_at": "2026-11-22T08:26:59.694Z",
+        "content_hash": "c67eff4da6eeacbb4481d13aef72c8b6025d3b3c59ecc8aa149a3823cca7f46e",
+        "proof_algorithm": "HS256",
+        "block": {
+          "number": "26469390",
+          "hash": "0xfe8b5e2e6f828d2e1f44f8344fb620fe372172af691908ec908658f5722fe8c8",
+          "timestamp": "1795335263"
+        },
+        "outcome": "EMPTY",
+        "coverage": {
+          "exhaustive": false,
+          "source_results": [
+            {
+              "source": "dexscreener:token-pairs/v1:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            }
+          ],
+          "tokens_considered": 2,
+          "tokens_watched": 0,
+          "pools_considered": 60,
+          "pools_watched": 0,
+          "excluded_counts": {
+            "UNSUPPORTED_POOL_VERSION": 34,
+            "UNRESOLVED_POOL_KEY": 20,
+            "STATE_UNAVAILABLE": 20,
+            "STATE_BUDGET": 12,
+            "MULTICALL_MEMBER_FAILED": 4,
+            "NOT_LIQUIDITY_ELIGIBLE": 54,
+            "HYDRATION_BUDGET": 6,
+            "NOT_HYDRATED": 6
+          },
+          "deferred_counts": {
+            "STATE_BUDGET": 12
+          },
+          "truncated": true,
+          "archive": "not_required",
+          "nodes_visited": 0,
+          "max_nodes_visited": 50000,
+          "pools_hydrated": 0,
+          "unauthenticated_emitters": 0,
+          "unsupported_emitters": 0,
+          "unpriced": 0,
+          "realized_value_share": null,
+          "ground_truth_window": null
+        },
+        "warnings": [
+          "No ground-truth artifact within 24 h: realized is null and ranking is structural only.",
+          "Discovery and ranking only; re-read state and quote each cycle before any decision. execution:false."
+        ],
+        "cycles": [],
+        "pools": []
+      },
+      "watchlist": {
+        "request_id": "850aa2de-3b4a-47ae-bcfb-8670cd7ddd6a",
+        "observed_at": "2026-11-22T08:18:07.514Z",
+        "block": {
+          "number": "26469407",
+          "hash": "0x458f886801f94f4217ddce22947b3697acec4ac003aaddaaaf7b6708bf5419bc",
+          "timestamp": "1795335467"
+        },
+        "outcome": "PARTIAL",
+        "ttl_seconds": 120,
+        "tokens": [
+          {
+            "token_id": "eip155:1/erc20:0x45804880de22913dafe09f4980848ece6ecbaf78",
+            "score": 1.2476649250079015,
+            "reasons": [
+              "geckoterminal.trending"
+            ]
+          }
+        ],
+        "pools": [
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0x45804880de22913dafe09f4980848ece6ecbaf78",
+              "eip155:1/erc20:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0x5ae13baaef0620fdae1d355495dc51a17adb4082"
+            },
+            "depth": {
+              "reported_liquidity_usd": "1751492.89",
+              "virtual_depth_usd": "8296617.008130833498581407"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0x45804880de22913dafe09f4980848ece6ecbaf78",
+              "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0x8a7e585048bda875e64024118c506b14f78166dd"
+            },
+            "depth": {
+              "reported_liquidity_usd": "4482783.95",
+              "virtual_depth_usd": "342068.691112877917229945"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0x2162fdb116bc95d85b898bdae77e053ef0c36eaa",
+              "eip155:1/erc20:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0x56ae3561f6c62ace22aab1dfa78009ed8ba69222"
+            },
+            "depth": {
+              "reported_liquidity_usd": "4004859.35",
+              "virtual_depth_usd": "11463521514.616747534760490149"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+              "eip155:1/erc20:0xdac17f958d2ee523a2206206994597c13d831ec7"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0x3416cf6c708da44db2624d63ea0aaef7113527c6"
+            },
+            "depth": {
+              "reported_liquidity_usd": "33381561.63",
+              "virtual_depth_usd": "743461964.930734159931790221"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+              "eip155:1/erc20:0xdac17f958d2ee523a2206206994597c13d831ec7"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0x4e68ccd3e89f51c3074ca5072bbac773960dfa36"
+            },
+            "depth": {
+              "reported_liquidity_usd": "59892788.16",
+              "virtual_depth_usd": "188371401.209323334139257217"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+              "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8"
+            },
+            "depth": {
+              "reported_liquidity_usd": "45228841.46",
+              "virtual_depth_usd": "168712666.952444879610437975"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+              "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640"
+            },
+            "depth": {
+              "reported_liquidity_usd": "68834196.71",
+              "virtual_depth_usd": "91351109.158679399571685292"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+              "eip155:1/erc20:0xdac17f958d2ee523a2206206994597c13d831ec7"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0x11b815efb8f581194ae79006d24e0d814b7697f6"
+            },
+            "depth": {
+              "reported_liquidity_usd": "11858682.76",
+              "virtual_depth_usd": "61412231.532917427915849344"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+              "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0xe0554a476a092703abdb3ef35c80e0d76d32939f"
+            },
+            "depth": {
+              "reported_liquidity_usd": "4857155.54",
+              "virtual_depth_usd": "16950624.764795718899040778"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0x6b175474e89094c44da98b954eedeac495271d0f",
+              "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0xc2e9f25be6257c210d7adf0d4cd6e3e881ba25f8"
+            },
+            "depth": {
+              "reported_liquidity_usd": "2791161.26",
+              "virtual_depth_usd": "8407163.363827765629087126"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+              "eip155:1/erc20:0xdac17f958d2ee523a2206206994597c13d831ec7"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b"
+            },
+            "depth": {
+              "reported_liquidity_usd": "2235495.49",
+              "virtual_depth_usd": "2520408.478858391722036616"
+            },
+            "liquidity_eligible": true
+          },
+          {
+            "asset_ids": [
+              "eip155:1/erc20:0x6982508145454ce325ddbe47a25d4ec3d2311933",
+              "eip155:1/erc20:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+            ],
+            "reference": {
+              "kind": "evm_contract",
+              "chainId": 1,
+              "address": "0x11950d141ecb863f01007add7d1a342041227b58"
+            },
+            "depth": {
+              "reported_liquidity_usd": "2032904.18",
+              "virtual_depth_usd": "1005058.231364055199584962"
+            },
+            "liquidity_eligible": true
+          }
+        ],
+        "coverage": {
+          "exhaustive": false,
+          "source_results": [
+            {
+              "source": "dexscreener.profile",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener.search",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "geckoterminal.trending",
+              "status": "SUCCESS",
+              "raw_count": 20,
+              "valid_count": 20,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener.boost",
+              "status": "SUCCESS",
+              "raw_count": 20,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "onchain.pool_created",
+              "status": "FAILED",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": true,
+              "reason": "RPC_REJECTED"
+            },
+            {
+              "source": "dexscreener.metrics",
+              "status": "FAILED",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": true,
+              "reason": "SOURCE_DEADLINE"
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x0000000000000000000000000000000000000000",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x037546007e8db848b265ae1bb167146051cd0efb",
+              "status": "SUCCESS",
+              "raw_count": 1,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x071fe1027e1064390083019019e9182cb4fb43fb",
+              "status": "SUCCESS",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x0b57b7333c43fe900d17a81bddc67c88c825afd6",
+              "status": "SUCCESS",
+              "raw_count": 2,
+              "valid_count": 2,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x0f8f5e8c6579f8e183a1140868b70d67233eb213",
+              "status": "SUCCESS",
+              "raw_count": 15,
+              "valid_count": 15,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x1bab804803159ad84b8854581aa53ac72455614e",
+              "status": "SUCCESS",
+              "raw_count": 3,
+              "valid_count": 3,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x1d71ffe68520ea660bf7ef453d02345dffd9775a",
+              "status": "SUCCESS",
+              "raw_count": 8,
+              "valid_count": 8,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x2162fdb116bc95d85b898bdae77e053ef0c36eaa",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x24249b5a869a445c9b0ce269a08d73c618df9d21",
+              "status": "SUCCESS",
+              "raw_count": 1,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x2798b1cc5a993085e8a9d46e80499f1b63f42204",
+              "status": "SUCCESS",
+              "raw_count": 5,
+              "valid_count": 5,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x27c1ba4f85b8dc1c150157816623a6ce80b7f187",
+              "status": "SUCCESS",
+              "raw_count": 1,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x2887cfab266e5cf992fbef331f7ae1d019e8a29f",
+              "status": "SUCCESS",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x2b591e99afe9f32eaa6214f7b7629768c40eeb39",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x2e44f3f609ff5aa4819b323fd74690f07c3607c4",
+              "status": "SUCCESS",
+              "raw_count": 2,
+              "valid_count": 2,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x3d54b81fa287be91557d366859591a2bc6a818ed",
+              "status": "SUCCESS",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x43b31245dc64e26951d2712f623eda973d71e865",
+              "status": "SUCCESS",
+              "raw_count": 1,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x43dfc4159d86f3a37a5a4b3d4580b888ad7d4ddd",
+              "status": "SUCCESS",
+              "raw_count": 3,
+              "valid_count": 3,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x45804880de22913dafe09f4980848ece6ecbaf78",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x4d7078ddd6ccfed2f85db5b7d3ff16828d378d48",
+              "status": "SUCCESS",
+              "raw_count": 2,
+              "valid_count": 2,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x54ce4b27caabba24926865f035d432dbde2901f7",
+              "status": "SUCCESS",
+              "raw_count": 23,
+              "valid_count": 23,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x5659250b7aac8f66701c7655da16070ecad6355e",
+              "status": "SUCCESS",
+              "raw_count": 17,
+              "valid_count": 17,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x56a85c5acd90fddb774e6beaefebc22a4e914517",
+              "status": "SUCCESS",
+              "raw_count": 2,
+              "valid_count": 2,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x58d7fa7356d68c494c2de09f95d55c2ff2d38bd3",
+              "status": "SUCCESS",
+              "raw_count": 10,
+              "valid_count": 10,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x5caa8f4bd8dec26601e1e22dfa4af612210de586",
+              "status": "SUCCESS",
+              "raw_count": 1,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x677eff63dab4f7810ade77c81e0ec48bacc26931",
+              "status": "SUCCESS",
+              "raw_count": 1,
+              "valid_count": 1,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x6982508145454ce325ddbe47a25d4ec3d2311933",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x6c22b815904165f3599f0a4a092d458966bd8024",
+              "status": "SUCCESS",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x6c3ea9036406852006290770bedfcaba0e23a0e8",
+              "status": "SUCCESS",
+              "raw_count": 20,
+              "valid_count": 20,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+              "status": "SUCCESS",
+              "raw_count": 3,
+              "valid_count": 3,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0x756b5afa54c825212c1dbd54e59ea97df6f9eec6",
+              "status": "SUCCESS",
+              "raw_count": 0,
+              "valid_count": 0,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            },
+            {
+              "source": "dexscreener:token-pairs/v1:0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+              "status": "SUCCESS",
+              "raw_count": 30,
+              "valid_count": 30,
+              "truncated": false,
+              "reason": null
+            }
+          ],
+          "tokens_considered": 56,
+          "tokens_watched": 1,
+          "pools_considered": 366,
+          "pools_watched": 12,
+          "excluded_counts": {
+            "UNSUPPORTED_POOL_VERSION": 72,
+            "UNRESOLVED_POOL_KEY": 204,
+            "STATE_UNAVAILABLE": 281,
+            "STATE_BUDGET": 262,
+            "MULTICALL_MEMBER_FAILED": 6,
+            "SINGLE_POOL": 29,
+            "NO_ELIGIBLE_POOLS": 26
+          },
+          "deferred_counts": {
+            "STATE_BUDGET": 262,
+            "TOKEN_LIMIT": 26
+          },
+          "truncated": true
+        },
+        "warnings": [
+          "Virtual depth is a screening metric, not executable capacity. Consumers must re-read state at their own pinned block."
+        ]
+      }
+    }
+  },
+  "retry_observations": {
+    "arbitrum": [
+      {
+        "request_id": "3a73b276-4ece-4885-a9c6-e3bb4a949ae2",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 814086e9-d3ef-4bcc-9add-e89b5af30c82); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      },
+      {
+        "request_id": "d61503ec-b34b-4d82-bd0f-5b055a234b44",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 814086e9-d3ef-4bcc-9add-e89b5af30c82); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      }
+    ],
+    "base": [
+      {
+        "request_id": "277bee60-c27a-446c-a73b-fd0641d61e9f",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 6af192b6-0613-4882-8eca-3e8ead3d0bad); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      },
+      {
+        "request_id": "588e3e59-c773-4a21-8505-a93774d4112e",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 6af192b6-0613-4882-8eca-3e8ead3d0bad); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      },
+      {
+        "request_id": "50269900-e3ff-4ebf-ab27-727717b2a863",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 6af192b6-0613-4882-8eca-3e8ead3d0bad); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      },
+      {
+        "request_id": "2625174f-303b-496f-b283-779d97667bf9",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 6af192b6-0613-4882-8eca-3e8ead3d0bad); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      },
+      {
+        "request_id": "11a6061b-190b-479e-8559-c5e608830c44",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 6af192b6-0613-4882-8eca-3e8ead3d0bad); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      }
+    ],
+    "ethereum": [
+      {
+        "request_id": "6125b007-533a-4bfa-8f5b-abd26c62dd82",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 0906399d-8b28-4206-8bbb-ebf9a8e02ae4); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      },
+      {
+        "request_id": "caaba818-c1e5-40e6-909f-d32d89abcf26",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 0906399d-8b28-4206-8bbb-ebf9a8e02ae4); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      },
+      {
+        "request_id": "df710871-be5c-454c-99b4-830e20da91b7",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 0906399d-8b28-4206-8bbb-ebf9a8e02ae4); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      },
+      {
+        "request_id": "8fe64883-576f-45c3-9415-39c2fa9945ad",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 0906399d-8b28-4206-8bbb-ebf9a8e02ae4); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      },
+      {
+        "request_id": "8ec4f7c7-852d-4fec-aa11-7674e0fc231d",
+        "error": {
+          "code": "UNIVERSE_WARMING",
+          "message": "The arb universe for this input is being built (job 0906399d-8b28-4206-8bbb-ebf9a8e02ae4); retry shortly.",
+          "retryable": true,
+          "retry_after_ms": 5000
+        }
+      }
+    ],
+    "watchlist_arbitrum": [
+      {
+        "code": "CAPACITY_EXCEEDED",
+        "message": "Research capacity is busy; retry after 5 seconds.",
+        "retryable": true,
+        "retry_after_ms": 5000
+      }
+    ]
+  }
+}

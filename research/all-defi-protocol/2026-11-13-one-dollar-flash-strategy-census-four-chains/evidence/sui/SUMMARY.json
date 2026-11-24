@@ -1,0 +1,368 @@
+{
+ "generated_utc": "2026-11-13",
+ "endpoint_note": "Public JSON-RPC on fullnode.mainnet.sui.io returns -32601 'JSON-RPC on public fullnodes has been deprecated'; all reads via https://graphql.mainnet.sui.io/graphql",
+ "reference_gas_price_mist": 100,
+ "epoch": 1310,
+ "sui_usd": 0.795,
+ "sui_usd_source": "coins.llama.fi",
+ "one_usd_in_sui": 1.2579,
+ "effective_bonus": {
+  "Suilend_bonus_over_net_withdraw_median": 0.03,
+  "Scallop_collateral_minus_repay_over_repay_median": null,
+  "Scallop_n": 29,
+  "AlphaLend_bonus_over_withdraw_value_median": null,
+  "NAVI_api_bonus_range": [
+   "0.05",
+   "0.08",
+   "0.1",
+   "0.15"
+  ],
+  "note": "Scallop/AlphaLend event field units not decoded reliably; use liquidator net balance change instead"
+ },
+ "liquidations": {
+  "NAVI": {
+   "event_type": "0x1e4a13a0494d5facdbe8473e74127b838c2d446ecec0ce262e2eddafa77259cb::event::LiquidationEvent",
+   "events": 100,
+   "txs": 96,
+   "window_utc": [
+    "2026-11-12T14:24:01.814Z",
+    "2026-11-13T02:15:30.397Z"
+   ],
+   "window_days": 0.49,
+   "events_per_day": 202.4,
+   "distinct_liquidators": 5,
+   "top_liquidators": [
+    [
+     "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     37,
+     0.385
+    ],
+    [
+     "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     33,
+     0.344
+    ],
+    [
+     "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     19,
+     0.198
+    ]
+   ],
+   "gas_sui_median": 0.00294,
+   "gas_sui_p90": 0.0035,
+   "gas_usd_median": 0.0023,
+   "repay_usd_median": 0.01,
+   "repay_usd_sum": 6.0,
+   "repay_usd_max": 2.0,
+   "repay_lt_100usd_share": 1.0,
+   "liquidator_net_usd_median": -0.002,
+   "liquidator_net_usd_sum": -0.0,
+   "liquidator_net_usd_max": 0.1,
+   "priced_profit_txs": 94,
+   "flash_loan_txs": 57,
+   "obfuscated_bot_txs": 6,
+   "flash_sources": [
+    [
+     "0x0e735f8c::pool::borrow_flashloan_quote",
+     41
+    ],
+    [
+     "0x0e735f8c::pool::return_flashloan_quote",
+     41
+    ],
+    [
+     "0x260693ec::pool::flash_swap",
+     37
+    ],
+    [
+     "0x260693ec::pool::repay_flash_swap",
+     37
+    ],
+    [
+     "0x0e735f8c::pool::borrow_flashloan_base",
+     14
+    ],
+    [
+     "0x0e735f8c::pool::return_flashloan_base",
+     14
+    ]
+   ],
+   "sample_digests": [
+    "Cst5rrB8E6aXLUfxwrxg4BWkNbVPSwEabfVJkabMNgDT",
+    "GpgkHfkyw8Jgw5s8BwyskAQtH7SnhtquxyfWiomUDa5Z",
+    "9fB8aCFuPXPaNj5KtMprF27RHrAJJLHo1MCWr54UH9YC",
+    "7FyJkNTsMegYkbnv1onNQm1DZMfuowtDh2pSmiQkoCeX",
+    "GHKwsKieoRE6etqfEaPpfsURb8Ji22uuyDWwN6jFVUFb"
+   ]
+  },
+  "Suilend": {
+   "event_type": "0xf95b06141ed4a174f239417323bde3f209b972f5930d8521ea38a52aff3a6ddf::lending_market::LiquidateEvent",
+   "events": 100,
+   "txs": 90,
+   "window_utc": [
+    "2026-10-30T00:22:02.285Z",
+    "2026-11-12T14:57:05.210Z"
+   ],
+   "window_days": 13.61,
+   "events_per_day": 7.3,
+   "distinct_liquidators": 18,
+   "top_liquidators": [
+    [
+     "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     27,
+     0.3
+    ],
+    [
+     "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     12,
+     0.133
+    ],
+    [
+     "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     9,
+     0.1
+    ]
+   ],
+   "gas_sui_median": 0.49303,
+   "gas_sui_p90": 8.55739,
+   "gas_usd_median": 0.392,
+   "repay_usd_median": 62.34,
+   "repay_usd_sum": 133583.0,
+   "repay_usd_max": 89283.0,
+   "repay_lt_100usd_share": 0.61,
+   "liquidator_net_usd_median": 0.022,
+   "liquidator_net_usd_sum": 317.1,
+   "liquidator_net_usd_max": 152.5,
+   "priced_profit_txs": 86,
+   "flash_loan_txs": 65,
+   "obfuscated_bot_txs": 2,
+   "flash_sources": [
+    [
+     "0x260693ec::pool::flash_swap",
+     46
+    ],
+    [
+     "0x260693ec::pool::repay_flash_swap",
+     46
+    ],
+    [
+     "0xd0e7fbce::dex_cetus::flash_borrow_a",
+     9
+    ],
+    [
+     "0xd0e7fbce::dex_cetus::flash_repay_owe_b",
+     9
+    ],
+    [
+     "0x0e735f8c::pool::borrow_flashloan_quote",
+     3
+    ],
+    [
+     "0x0e735f8c::pool::return_flashloan_quote",
+     3
+    ]
+   ],
+   "sample_digests": [
+    "7UH2EhDfa1tGvL4SD2w6wJMitdoAAt1PH7j3ETXfb6q3",
+    "6sqyQrk7WhbiqGs7Mh1sA7e3aVsYNwtTzs8pBKCogifF",
+    "5pPURhD5L4hyhLQfwVp9VH5seDSzANi1cftrDTpYPbjk",
+    "5pPURhD5L4hyhLQfwVp9VH5seDSzANi1cftrDTpYPbjk",
+    "5yd8hzWt2x6izJwWVKgFktEUWQpRaTmc5iHN6xV3qHQF"
+   ]
+  },
+  "Scallop": {
+   "event_type": "0x6e641f0dca8aedab3101d047e96439178f16301bf0b57fe8745086ff1195eb3e::liquidate::LiquidateEventV2",
+   "events": 100,
+   "txs": 99,
+   "window_utc": [
+    "2026-11-07T14:30:28.606Z",
+    "2026-11-13T01:38:52.435Z"
+   ],
+   "window_days": 5.46,
+   "events_per_day": 18.3,
+   "distinct_liquidators": 12,
+   "top_liquidators": [
+    [
+     "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     34,
+     0.343
+    ],
+    [
+     "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     22,
+     0.222
+    ],
+    [
+     "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     15,
+     0.152
+    ]
+   ],
+   "gas_sui_median": 0.00267,
+   "gas_sui_p90": 0.01676,
+   "gas_usd_median": 0.0021,
+   "repay_usd_median": 0.1,
+   "repay_usd_sum": 20252.0,
+   "repay_usd_max": 17745.0,
+   "repay_lt_100usd_share": 0.92,
+   "liquidator_net_usd_median": 0.001,
+   "liquidator_net_usd_sum": 8.4,
+   "liquidator_net_usd_max": 21.8,
+   "priced_profit_txs": 99,
+   "flash_loan_txs": 57,
+   "obfuscated_bot_txs": 34,
+   "flash_sources": [
+    [
+     "0x260693ec::pool::flash_swap",
+     33
+    ],
+    [
+     "0x260693ec::pool::repay_flash_swap",
+     33
+    ],
+    [
+     "0x0e735f8c::pool::borrow_flashloan_quote",
+     22
+    ],
+    [
+     "0x0e735f8c::pool::return_flashloan_quote",
+     21
+    ],
+    [
+     "0xde5c09ad::flash_loan::borrow_flash_loan",
+     11
+    ],
+    [
+     "0xde5c09ad::flash_loan::repay_flash_loan",
+     11
+    ]
+   ],
+   "sample_digests": [
+    "FfgNVev68y6Co1j5L3Mq6kcfv6QhooSHWZ3TQ1QNDpAK",
+    "DC6FrqVGo6p5uwe5VyJDCaY6oWgt5YTqudhTsMjEAo8G",
+    "3b5WcN89yacntiWCyp5cz1hKttdGxDb8e7gPLoS6HpXU",
+    "CF51dmpK3qRfcRP3PUrnhbesH9hH26kDVDTLuNxEZbQh",
+    "FtbZsvFCBod1YaZxhySpd5MAGc8QSCLqjatL1rvvRu25"
+   ]
+  },
+  "AlphaLend": {
+   "event_type": "0xd631cd66138909636fc3f73ed75820d0c5b76332d1644608ed1c85ea2b8219b4::events::Event<0xd631cd66138909636fc3f73ed75820d0c5b76332d1644608ed1c85ea2b8219b4::alpha_lending::LiquidationEvent>",
+   "events": 100,
+   "txs": 100,
+   "window_utc": [
+    "2026-10-30T00:05:49.244Z",
+    "2026-11-13T00:36:35.196Z"
+   ],
+   "window_days": 14.02,
+   "events_per_day": 7.1,
+   "distinct_liquidators": 14,
+   "top_liquidators": [
+    [
+     "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     17,
+     0.17
+    ],
+    [
+     "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     15,
+     0.15
+    ],
+    [
+     "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     12,
+     0.12
+    ]
+   ],
+   "gas_sui_median": 0.02423,
+   "gas_sui_p90": 0.22611,
+   "gas_usd_median": 0.0193,
+   "repay_usd_median": 0.0,
+   "repay_usd_sum": 1.0,
+   "repay_usd_max": 0.0,
+   "repay_lt_100usd_share": 1.0,
+   "liquidator_net_usd_median": 0.07,
+   "liquidator_net_usd_sum": 43.1,
+   "liquidator_net_usd_max": 8.7,
+   "priced_profit_txs": 98,
+   "flash_loan_txs": 74,
+   "obfuscated_bot_txs": 15,
+   "flash_sources": [
+    [
+     "0xde5c09ad::flash_loan::borrow_flash_loan",
+     30
+    ],
+    [
+     "0xde5c09ad::flash_loan::repay_flash_loan",
+     30
+    ],
+    [
+     "0x512f2826::lending::flash_loan_with_ctx_v2",
+     16
+    ],
+    [
+     "0x512f2826::lending::flash_repay_with_ctx",
+     16
+    ],
+    [
+     "0x260693ec::pool::flash_swap",
+     10
+    ],
+    [
+     "0x260693ec::pool::repay_flash_swap",
+     10
+    ]
+   ],
+   "sample_digests": [
+    "8zsGwbscVw8c6wit5VamrDa3W6foTxJ1cKA5Zxrh63nQ",
+    "GnVi8fyck76M9zHspvHrxeSTMcR7MZgkwkNajggc5Wp8",
+    "G4TQATZAedUJo2YPTjfXjtuVcW6dkUhMvdgHod9xf9HB",
+    "DwuD3YsYasMcvY3vBBn71iT36hPaVAhokkgwkgnq5mGD",
+    "AbrjKRVm3nUK67haJwMAP4BoR8zVzadYLo46cYP86qfk"
+   ]
+  }
+ },
+ "liquidation_gasprice": {
+  "NAVI": {
+   "n": 96,
+   "gasPrice_min": 100,
+   "gasPrice_median": 100.0,
+   "gasPrice_max": 1900,
+   "share_gasPrice_gt_1000": 0.02,
+   "comp_sui_median": 0.0003916,
+   "net_storage_sui_median": 0.002686471
+  },
+  "Suilend": {
+   "n": 90,
+   "gasPrice_min": 100,
+   "gasPrice_median": 62518.5,
+   "gasPrice_max": 6676554,
+   "share_gasPrice_gt_1000": 0.87,
+   "comp_sui_median": 0.49292581,
+   "net_storage_sui_median": 0.001427421
+  },
+  "Scallop": {
+   "n": 99,
+   "gasPrice_min": 100,
+   "gasPrice_median": 102,
+   "gasPrice_max": 750000,
+   "share_gasPrice_gt_1000": 0.1,
+   "comp_sui_median": 0.0008007,
+   "net_storage_sui_median": 0.001359881
+  },
+  "AlphaLend": {
+   "n": 100,
+   "gasPrice_min": 100,
+   "gasPrice_median": 1950.0,
+   "gasPrice_max": 110081,
+   "share_gasPrice_gt_1000": 0.52,
+   "comp_sui_median": 0.022796965,
+   "net_storage_sui_median": 0.0026664425
+  }
+ },
+ "attempts_per_usd": {
+  "NAVI": 427.8,
+  "Suilend": 2.6,
+  "Scallop": 471.1,
+  "AlphaLend": 51.9
+ }
+}

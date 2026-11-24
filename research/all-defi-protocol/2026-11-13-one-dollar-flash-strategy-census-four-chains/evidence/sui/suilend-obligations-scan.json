@@ -1,0 +1,37 @@
+{
+ "queried_at": "2026-11-13T02:45:19Z",
+ "type": "0xf95b06141ed4a174f239417323bde3f209b972f5930d8521ea38a52aff3a6ddf::obligation::Obligation<0xf95b06141ed4a174f239417323bde3f209b972f5930d8521ea38a52aff3a6ddf::suilend::MAIN_POOL>",
+ "scanned": 1700,
+ "complete": false,
+ "with_debt_gt_1c": 67,
+ "cached_liquidatable": 1,
+ "cached_hf_1_to_1.05": 1,
+ "liquidatable_detail": [
+  {
+   "id": "0x00aa23706dab6ff68f6edb003f458eb1b17de90b4246488fd6f93efc9c282c90",
+   "dep": 27.666721473725396,
+   "wborrow": 3229.2040071952624,
+   "unhealthy": 22.1318270819225,
+   "allowed": 21.301174005331404,
+   "nb": 0,
+   "lastrefresh": null,
+   "hf_cached": 0.006853647844053427
+  }
+ ],
+ "near_detail": [
+  {
+   "id": "0x006843f93e32ad0e557aaea0eb43fc7894e09e0b61c7f6b26ebb9937252d32dc",
+   "dep": 49.735502870968375,
+   "wborrow": 37.98784887650449,
+   "unhealthy": 39.76608459707512,
+   "allowed": 38.26334441100108,
+   "nb": 1,
+   "lastrefresh": null,
+   "hf_cached": 1.0468106453290242
+  }
+ ],
+ "debt_usd_sum_scanned": 122575.0,
+ "errors": [],
+ "elapsed_s": 46.1,
+ "caveat": "usd values are cached at the obligation's last refresh; live HF requires refresh_reserve_price + simulation"
+}

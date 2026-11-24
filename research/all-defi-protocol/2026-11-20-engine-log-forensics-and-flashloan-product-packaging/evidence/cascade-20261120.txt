@@ -1,0 +1,15 @@
+# Nov 20 cascade ground truth (queried 15:28-15:31Z). Sources: blue-api.morpho.org marketTransactions(type_in:[Liquidation]); Aave Pool LiquidationCall logs; eth_getTransactionByHash.
+Morpho Base+Arb since 12:59Z: n=517 gross=$318,820
+  (8453 cbBTC/USDC) 250 $280,110 | WETH/USDC 98 $26,879 | cbDOGE 42 $4,186 | cbETH 66 $3,527 | cbADA 10 $2,269 | cbZEC 13 $913 | AERO 2 $762 | cbLTC 12 $122
+  liquidators: 0x9cBb82b9 211 $267,944 | 0xeD989EE2 25 $22,449 | 0x58f03bc0 9 $21,556 | 0xD12810B1 18 $1,892 | 0x463AbeC5 3 $1,442
+  10-min buckets: 15:00 $3,242 | 15:10 $275,918 | 15:20 $39,115 (earlier buckets < $500)
+Tx position, 169 Base Morpho liq txs: to=0x583dcfef idx2 37 txs 264 liqs $314,189 (all 15 gwei prio); everything else idx>2 ~ $4.6k
+  per collateral idx<=2 vs later: cbBTC 280,046/65 | WETH 26,858/20 | cbDOGE 4,168/18 | cbETH 2/3,525 | cbADA 2,268/1 | cbZEC 735/178 | AERO 0/762
+Engine restart 15:21:07Z: pre-restart 412 liqs $280,578 | post 88 liqs $37,707 (15:09:49Z..15:26:58Z)
+Aave ~30 min to 15:30Z: Base 35 liqs/22 txs, USDC debt covered $103,698 (0x583dcfef idx<=2: 12 txs) | Arb 36 liqs/23 txs, USDC debt $53,601, 0x8ad1ae9d 20/23 txs
+Arb Aave winner txs (6 sampled): idx 3-11, priority 0.038-0.040 gwei, 0 oracle-update logs in tx
+Arb victims seen by engine: 5 of 36 (registry 722 borrowers); 0x2c7e5d0b liquidated 15:17:59, engine first saw 15:22:33
+cbETH 0x6FD03A20: engine detect 15:22:33 (sim healthy) -> winner 0x463AbeC5 tx 0xe6b67d62 idx 48 prio 1372.57 gwei at 15:23:48
+Aave revert 0x930bb771 = HealthFactorNotBelowThreshold()
+Feeds 15:28Z: ETH/USD 1675.99, BTC/USD 60,298.60 (Base latestAnswer)
+Lane 6 filler 0x2e01e34e2f3aecc179cc9f6c1dd06d6bd67a53dd owner 0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a; engine passes swapRouter=0x0 swapData=0x

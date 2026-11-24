@@ -1,0 +1,556 @@
+{
+ "queried_at": "2026-11-13T02:43:48Z",
+ "sources": {
+  "NAVI_FlashRepay": {
+   "event_type": "0x1e4a13a0494d5facdbe8473e74127b838c2d446ecec0ce262e2eddafa77259cb::event::FlashRepay",
+   "n": 50,
+   "window": [
+    "2026-11-12T16:11:00.994Z",
+    "2026-11-13T02:41:16.466Z"
+   ],
+   "fee_ratio_max": 0.0,
+   "fee_ratio_median": 0.0,
+   "nonzero_fee_events": 0,
+   "sample": [
+    {
+     "ts": "2026-11-13T02:14:30.499Z",
+     "digest": "7TAYuAZ7fzttAvg2HAxHSu6umzAFmz9zyw9LiQs8Sya2",
+     "amount_raw": 100663068,
+     "fee_raw": 0,
+     "asset": "0xc3e0d89194cf347d57718c9e1f044ee30a56a6e48fbfe0b4a36739fc71b0136f"
+    },
+    {
+     "ts": "2026-11-13T02:19:07.468Z",
+     "digest": "ETVWY1r1SbXjUpc4cVwYJk23kuSXeSX6LrgM9Uyz9SsV",
+     "amount_raw": 33986536,
+     "fee_raw": 0,
+     "asset": "0xc3e0d89194cf347d57718c9e1f044ee30a56a6e48fbfe0b4a36739fc71b0136f"
+    },
+    {
+     "ts": "2026-11-13T02:26:49.668Z",
+     "digest": "FRamHb6KV8af2m6J7hRmEf1VU3xKeoA8k6VHogM4xwso",
+     "amount_raw": 74723573,
+     "fee_raw": 0,
+     "asset": "0xc3e0d89194cf347d57718c9e1f044ee30a56a6e48fbfe0b4a36739fc71b0136f"
+    },
+    {
+     "ts": "2026-11-13T02:36:58.285Z",
+     "digest": "EKLUYgKfKGUVe6dgQSBdqEG584J47yYzqKQS9DULRawh",
+     "amount_raw": 79599607,
+     "fee_raw": 0,
+     "asset": "0xc3e0d89194cf347d57718c9e1f044ee30a56a6e48fbfe0b4a36739fc71b0136f"
+    },
+    {
+     "ts": "2026-11-13T02:41:16.466Z",
+     "digest": "CKrxhJm4eNNCCJFBqntAuB9rEejrsTKYTZwWXdph9UzW",
+     "amount_raw": 33713277,
+     "fee_raw": 0,
+     "asset": "0xc3e0d89194cf347d57718c9e1f044ee30a56a6e48fbfe0b4a36739fc71b0136f"
+    }
+   ]
+  },
+  "Scallop_RepayFlashLoanV2": {
+   "event_type": "0x6e641f0dca8aedab3101d047e96439178f16301bf0b57fe8745086ff1195eb3e::flash_loan::RepayFlashLoanV2Event",
+   "n": 50,
+   "window": [
+    "2026-11-08T21:55:28.095Z",
+    "2026-11-13T00:20:08.631Z"
+   ],
+   "fee_ratio_max": 0.0,
+   "fee_ratio_median": 0.0,
+   "nonzero_fee_events": 0,
+   "sample": [
+    {
+     "ts": "2026-11-12T17:08:52.925Z",
+     "digest": "GfLFypXe5paPq7N6Y9FvsnaPZfHiqHaoigrYEC2g9tBZ",
+     "amount_raw": 4037778,
+     "fee_raw": 0,
+     "asset": "375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+    },
+    {
+     "ts": "2026-11-12T17:33:34.659Z",
+     "digest": "3r9Az9hwJCvLsgugt8tnM4GsSD5FPhesvHaR7XknmsoL",
+     "amount_raw": 5749279,
+     "fee_raw": 0,
+     "asset": "375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+    },
+    {
+     "ts": "2026-11-12T17:34:11.728Z",
+     "digest": "3MNhuTMsaGpBQ6nhLpU9b6BRRt7Mwv8c9b2pBAJLQmAQ",
+     "amount_raw": 8219657,
+     "fee_raw": 0,
+     "asset": "375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+    },
+    {
+     "ts": "2026-11-12T17:36:48.770Z",
+     "digest": "AAYZZyjE3CKgZg7gq3bUyxvN1j2GN9dW8k2MEcgMCjBQ",
+     "amount_raw": 3314320,
+     "fee_raw": 0,
+     "asset": "375f70cf2ae4c00bf37117d0c85a2c71545e6ee05c4a5c7d282cd66a4504b068::usdt::USDT"
+    },
+    {
+     "ts": "2026-11-13T00:20:08.631Z",
+     "digest": "3b5WcN89yacntiWCyp5cz1hKttdGxDb8e7gPLoS6HpXU",
+     "amount_raw": 220125,
+     "fee_raw": 0,
+     "asset": "7016aae72cfc67f2fadf55769c0a7dd54291a583b63051a5ed71081cce836ac6::sca::SCA"
+    }
+   ]
+  },
+  "DeepBook_FlashLoanBorrowed": {
+   "event_type": "0x2c8d603bc51326b8c13cef9dd07031a408a48dddb541963357661df5d3204809::vault::FlashLoanBorrowed",
+   "n": 50,
+   "window": [
+    "2026-11-13T02:42:22.603Z",
+    "2026-11-13T02:43:49.632Z"
+   ],
+   "fee_ratio_max": null,
+   "fee_ratio_median": null,
+   "nonzero_fee_events": 0,
+   "sample": [
+    {
+     "ts": "2026-11-13T02:43:11.100Z",
+     "digest": "7vQTgH4iTiKnzEbgocZriKjVkPkDFNSayQe5VUHygvZq",
+     "amount_raw": 12700000000,
+     "fee_raw": null,
+     "asset": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+    },
+    {
+     "ts": "2026-11-13T02:43:28.847Z",
+     "digest": "HystXDMQGnr7xQWRos8YvUnQKaDmgfiX7doY28bXoxUh",
+     "amount_raw": 22396763282,
+     "fee_raw": null,
+     "asset": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+    },
+    {
+     "ts": "2026-11-13T02:43:49.430Z",
+     "digest": "BxuVDNzh9ho7YwEYmRrgjyoFapT9iPMfNEVz2RvDxM4G",
+     "amount_raw": 11897014898,
+     "fee_raw": null,
+     "asset": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+    },
+    {
+     "ts": "2026-11-13T02:43:49.430Z",
+     "digest": "7JoNsiphMdYD7NLcAX5ZGmfcLd1CWEmfMT82ZFcrsiAR",
+     "amount_raw": 39689501942,
+     "fee_raw": null,
+     "asset": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+    },
+    {
+     "ts": "2026-11-13T02:43:49.632Z",
+     "digest": "CKpDcVsfDojKEvfkv41i47fUvRxFyCTXcz46trr8pUz4",
+     "amount_raw": 50589440,
+     "fee_raw": null,
+     "asset": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+    }
+   ]
+  }
+ },
+ "deepbook_sui_usdc": {
+  "pool": "0xe05dafb5133bcffb8d59f4e12465dc0e9faeaa05e3e342a08fe135800e3e4407",
+  "vault": {
+   "base_balance": "369295935016384",
+   "quote_balance": "474646689049",
+   "deep_balance": "3366344576821"
+  },
+  "trade_params": {
+   "taker_fee": "200000",
+   "maker_fee": "0",
+   "stake_required": "100000000000"
+  }
+ },
+ "pools": {
+  "0x51e883ba7c0b566a26cbc8a94cd33eb0abd418a77cc1e60ad22fd9b1f29cd2ab": {
+   "coin_a": "226518975415",
+   "coin_b": "627247199726607",
+   "fee_rate": "500"
+  },
+  "0xb8d7d9e66a60c239e7a60110efcf8de6c705580ed924d0dde141f4a0e2c90105": {
+   "coin_a": "1184645785500",
+   "coin_b": "2991473616221574",
+   "fee_rate": "2500"
+  },
+  "0x455cf8d2ac91e7cb883f515874af750ed3cd18195c970b7a2d46235ac2b0c388": {
+   "reserve_x": "839857731367329",
+   "reserve_y": "943960914608",
+   "swap_fee_rate": "1750",
+   "flash_loan_fee_rate": "0"
+  }
+ },
+ "navi_api": {
+  "USDSUI": {
+   "id": 34,
+   "totalSupply": "7260609688502463",
+   "totalBorrow": "6290134156480116",
+   "liquidationFactor": {
+    "bonus": "0.08",
+    "ratio": "0.35",
+    "threshold": "0.78"
+   },
+   "price": 1.002
+  },
+  "suiUSDe": {
+   "id": 33,
+   "totalSupply": "27355400702115",
+   "totalBorrow": "21394015578926",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.8"
+   },
+   "price": 0.998
+  },
+  "WBTC": {
+   "id": 8,
+   "totalSupply": "468638210",
+   "totalBorrow": "13583198",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.45"
+   },
+   "price": 70544.755
+  },
+  "XAUm": {
+   "id": 31,
+   "totalSupply": "35574958606",
+   "totalBorrow": "258224380",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.45"
+   },
+   "price": 3905.852
+  },
+  "YBTC.B": {
+   "id": 30,
+   "totalSupply": "60093910",
+   "totalBorrow": "0",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.45"
+   },
+   "price": 5073.965
+  },
+  "MBTC": {
+   "id": 29,
+   "totalSupply": "256730",
+   "totalBorrow": "0",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.7"
+   },
+   "price": 70440.852
+  },
+  "enzoBTC": {
+   "id": 28,
+   "totalSupply": "194999942250",
+   "totalBorrow": "0",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.77"
+   },
+   "price": 70468.008
+  },
+  "IKA": {
+   "id": 27,
+   "totalSupply": "48654140883502270",
+   "totalBorrow": "8478414315034623",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.2"
+   },
+   "price": 0.000908
+  },
+  "XBTC": {
+   "id": 26,
+   "totalSupply": "42966140522",
+   "totalBorrow": "7594566820",
+   "liquidationFactor": {
+    "bonus": "0.15",
+    "ratio": "0.35",
+    "threshold": "0.7"
+   },
+   "price": 70470.464
+  },
+  "HAEDAL": {
+   "id": 25,
+   "totalSupply": "700659330249502",
+   "totalBorrow": "1304756569318",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.4"
+   },
+   "price": 0.0254
+  },
+  "WAL": {
+   "id": 24,
+   "totalSupply": "106817652602725376",
+   "totalBorrow": "6752685395014699",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.65"
+   },
+   "price": 0.0266
+  },
+  "LBTC": {
+   "id": 23,
+   "totalSupply": "52993955979",
+   "totalBorrow": "913217597",
+   "liquidationFactor": {
+    "bonus": "0.15",
+    "ratio": "0.35",
+    "threshold": "0.7"
+   },
+   "price": 71058.851
+  },
+  "SOL": {
+   "id": 22,
+   "totalSupply": "706264688722",
+   "totalBorrow": "748999821",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.65"
+   },
+   "price": 80.521
+  },
+  "wBTC": {
+   "id": 21,
+   "totalSupply": "10911775755",
+   "totalBorrow": "823151247",
+   "liquidationFactor": {
+    "bonus": "0.15",
+    "ratio": "0.35",
+    "threshold": "0.7"
+   },
+   "price": 70578.32
+  },
+  "stSUI": {
+   "id": 20,
+   "totalSupply": "7711756537137",
+   "totalBorrow": "577071055728",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.75"
+   },
+   "price": 0.829
+  },
+  "suiUSDT": {
+   "id": 19,
+   "totalSupply": "1834683797133709",
+   "totalBorrow": "423024991322753",
+   "liquidationFactor": {
+    "bonus": "0.08",
+    "ratio": "0.35",
+    "threshold": "0.85"
+   },
+   "price": 0.997
+  },
+  "BUCK": {
+   "id": 18,
+   "totalSupply": "18278682719132657",
+   "totalBorrow": "1697252773918079",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.75"
+   },
+   "price": 0.996
+  },
+  "BLUE": {
+   "id": 17,
+   "totalSupply": "1174823373795870",
+   "totalBorrow": "6415222613491",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.3"
+   },
+   "price": 0.00677
+  },
+  "FDUSD": {
+   "id": 16,
+   "totalSupply": "25494941569151",
+   "totalBorrow": "2888282139378",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.75"
+   },
+   "price": 0.997
+  },
+  "DEEP": {
+   "id": 15,
+   "totalSupply": "258059558835157449",
+   "totalBorrow": "12390021296852754",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.52"
+   },
+   "price": 0.0135
+  },
+  "stBTC": {
+   "id": 14,
+   "totalSupply": "503394499",
+   "totalBorrow": "13489444",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.6"
+   },
+   "price": 70191.188
+  },
+  "NS": {
+   "id": 13,
+   "totalSupply": "6640643489652527",
+   "totalBorrow": "116830567126480",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.35"
+   },
+   "price": 0.00851
+  },
+  "USDY": {
+   "id": 12,
+   "totalSupply": "2026427585176432",
+   "totalBorrow": "908181814776813",
+   "liquidationFactor": {
+    "bonus": "0.08",
+    "ratio": "0.35",
+    "threshold": "0.75"
+   },
+   "price": 1.149
+  },
+  "suiETH": {
+   "id": 11,
+   "totalSupply": "617160353791",
+   "totalBorrow": "22388729035",
+   "liquidationFactor": {
+    "bonus": "0.15",
+    "ratio": "0.35",
+    "threshold": "0.75"
+   },
+   "price": 1995.004
+  },
+  "USDC": {
+   "id": 10,
+   "totalSupply": "21684110672053535",
+   "totalBorrow": "15605755051193974",
+   "liquidationFactor": {
+    "bonus": "0.08",
+    "ratio": "0.35",
+    "threshold": "0.85"
+   },
+   "price": 1
+  },
+  "AUSD": {
+   "id": 9,
+   "totalSupply": "2184531671334",
+   "totalBorrow": "756231656773",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.85"
+   },
+   "price": 1.2
+  },
+  "NAVX": {
+   "id": 7,
+   "totalSupply": "243415431420195076",
+   "totalBorrow": "1458043866464073",
+   "liquidationFactor": {
+    "bonus": "0.05",
+    "ratio": "0.35",
+    "threshold": "0.65"
+   },
+   "price": 0.00809
+  },
+  "haSUI": {
+   "id": 6,
+   "totalSupply": "19663575185622905",
+   "totalBorrow": "455126062895109",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.75"
+   },
+   "price": 0.863
+  },
+  "vSUI": {
+   "id": 5,
+   "totalSupply": "18358854615603101",
+   "totalBorrow": "513153195273080",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.8"
+   },
+   "price": 0.85
+  },
+  "CETUS": {
+   "id": 4,
+   "totalSupply": "6110925104650748",
+   "totalBorrow": "560203538367638",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.4"
+   },
+   "price": 0.0181
+  },
+  "WETH": {
+   "id": 3,
+   "totalSupply": "64167056926",
+   "totalBorrow": "8310924606",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.8"
+   },
+   "price": 1994.593
+  },
+  "wUSDT": {
+   "id": 2,
+   "totalSupply": "1047607579437052",
+   "totalBorrow": "594312529633924",
+   "liquidationFactor": {
+    "bonus": "0.08",
+    "ratio": "0.35",
+    "threshold": "0.85"
+   },
+   "price": 0.997
+  },
+  "wUSDC": {
+   "id": 1,
+   "totalSupply": "1989093192406994",
+   "totalBorrow": "1241144263918722",
+   "liquidationFactor": {
+    "bonus": "0.08",
+    "ratio": "0",
+    "threshold": "0.85"
+   },
+   "price": 1.042
+  },
+  "SUI": {
+   "id": 0,
+   "totalSupply": "23677947161276495",
+   "totalBorrow": "17761220094907869",
+   "liquidationFactor": {
+    "bonus": "0.1",
+    "ratio": "0.35",
+    "threshold": "0.8"
+   },
+   "price": 0.795
+  }
+ }
+}

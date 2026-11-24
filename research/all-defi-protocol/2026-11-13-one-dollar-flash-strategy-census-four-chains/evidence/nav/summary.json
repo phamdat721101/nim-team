@@ -1,0 +1,12 @@
+{"ts":"2026-11-13T02:40Z","blocks":{"base":"~56734300","arb":"~523736000"},"dexQuoteSource":"ParaSwap/Velora /prices v6.2 (Kyber 403, Odos 1033 blocked); PSM adapter excluded via excludeDEXS=SparkPsm",
+"verdict":"NO live flash-able atomic NAV/redemption gap on Base or Arbitrum at check time",
+"rows":[
+ {"cand":"Spark PSM3 Base 0x1601843c...347E","mint":"swapExactIn USDC->sUSDS/USDS","redeem":"swapExactIn sUSDS/USDS->USDC","fee":"0","gapBps":{"usdc->susds 1k":-108.9,"susds->usdc 1k":-171.7,"usdc->usds 1k":-0.1,"usds->usdc 1k":-0.3,"10k":"-2.6..-8019"},"alive":false,"limit":"USDC pocket 999,963 USDC"},
+ {"cand":"Spark PSM3 Arb 0x2B05F8e1...7266","fee":"0","gapBps":"-6679..-9828 (DEX depth ~nil)","alive":false,"limit":"USDC pocket 9.99M"},
+ {"cand":"weETH Base ether.fi L2 sync pool 0xc38e046d...08a5","mint":"deposit(ETH,amt,min) instant, sim 1 ETH->0.902541645 weETH","redeem":"none on L2","mintThenDexSellBps":{"1":-2.3,"10":-2.4,"50":-2.7},"alive":false},
+ {"cand":"superOETHb Base vault 0x98a0CbeF...CC93","mint":"mint 1:1 WETH instant","redeem":"async queue, withdrawalClaimDelay=600s","mintThenSellBps":-7.8,"alive":false},
+ {"cand":"wrsETH Base/Arb Kelp pools","mint":"paused()=true both","alive":false},
+ {"cand":"ezETH Base/Arb xRenzoDeposit 0xf2548465...ab99","mint":"depositETH sim reverts; legacy/offboarded","alive":false},
+ {"cand":"wstETH, cbETH, rETH, sUSDe, USDe, syrupUSDC, GHO, USDbC, USDC.e on L2","mint":"no","redeem":"no","alive":false,"note":"needs inventory"},
+ {"cand":"ERC-4626 yoUSD, wsuperOETHb, fUSDC(Base/Arb), steakUSDC, sparkUSDC, mwUSDC, gtUSDCp","mint":"deposit instant","redeem":"redeem instant (liquidity-bounded)","dex":"no real DEX market (ParaSwap routes via vault adapter or junk <$1k pools)","alive":false}
+]}

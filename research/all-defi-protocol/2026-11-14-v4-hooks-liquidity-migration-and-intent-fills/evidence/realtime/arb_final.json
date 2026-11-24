@@ -1,0 +1,664 @@
+{
+ "chain": "arbitrum",
+ "blocks": [
+  524075922,
+  524087176
+ ],
+ "posm": "0xd88f38f930b7952f2db2432cb002e7abbf3dd869",
+ "flow": {
+  "Aero Slipstream (Arbitrum)": {
+   "add_n": 258,
+   "rem_n": 246,
+   "col_n": 493,
+   "add_usd": 3069817.7810205584,
+   "rem_usd": 3007690.990457644,
+   "pools": 7
+  },
+  "Uniswap v3": {
+   "add_n": 94,
+   "rem_n": 57,
+   "col_n": 122,
+   "add_usd": 898349.9695755475,
+   "rem_usd": 862363.4103833587,
+   "pools": 29
+  },
+  "PancakeSwap v3": {
+   "add_n": 4,
+   "rem_n": 5,
+   "col_n": 6,
+   "add_usd": 138743.1705938374,
+   "rem_usd": 141817.26242437703,
+   "pools": 4
+  },
+  "SushiSwap v3": {
+   "add_n": 6,
+   "rem_n": 5,
+   "col_n": 16,
+   "add_usd": 217103.98804473618,
+   "rem_usd": 67709.37018113388,
+   "pools": 5
+  },
+  "0x1a3c9b1d": {
+   "add_n": 0,
+   "rem_n": 1,
+   "col_n": 4,
+   "add_usd": 0.0,
+   "rem_usd": 466.7849999999635,
+   "pools": 3
+  },
+  "v4-hookless": {
+   "add_n": 10,
+   "rem_n": 9,
+   "col_n": 7,
+   "add_usd": 4808.9675155628765,
+   "rem_usd": 4798.147083923747,
+   "pools": 12
+  },
+  "v4-unresolved": {
+   "add_n": 6,
+   "rem_n": 1,
+   "col_n": 0,
+   "add_usd": 0.0,
+   "rem_usd": 0.0,
+   "pools": 1
+  },
+  "v4-hooked": {
+   "add_n": 1,
+   "rem_n": 1,
+   "col_n": 0,
+   "add_usd": 1100.6585619999998,
+   "rem_usd": 1100.6585619999998,
+   "pools": 1
+  }
+ },
+ "patterns": {
+  "collect + add (compound/top-up)": {
+   "n": 214,
+   "usd": 2931867.0039038
+  },
+  "add only": {
+   "n": 122,
+   "usd": 525721.3467946941
+  },
+  "rebalance (remove+add same tx)": {
+   "n": 24,
+   "usd": 1595215.6157964468
+  },
+  "collect fees only": {
+   "n": 168,
+   "usd": 0.0
+  },
+  "remove only": {
+   "n": 285,
+   "usd": 3363067.1929097367
+  }
+ },
+ "adds": {
+  "n": 373,
+  "one_sided": 200,
+  "one_sided_usd": 2004015.8255983822,
+  "width_pct_median": 1.0049662092875389,
+  "width_p25": 1.0049662092875389,
+  "width_p75": 5.12684683767608
+ },
+ "rebalances": [
+  {
+   "tx": "0x8277ed6504e94eb9522a3fad0ec74c1397e10618dba576cf7b6f950c6bc6acab",
+   "venue": "Uniswap v3",
+   "pair": "WETH/USDC",
+   "old": [
+    -202390,
+    -198890
+   ],
+   "new": [
+    -200630,
+    -198890
+   ],
+   "shift": 880,
+   "oldW": 3500,
+   "newW": 1740,
+   "cur": -200819,
+   "usd": 230438.77816867558,
+   "owner": "0x8db5940cece9364ae73ce50e4bb225c6fe6dcd75"
+  },
+  {
+   "tx": "0x689afeee77d535793db56660b55f8451484c13d901e36ff0e47f188d49f8b6f7",
+   "venue": "SushiSwap v3",
+   "pair": "WETH/USDC",
+   "old": [
+    -202260,
+    -199260
+   ],
+   "new": [
+    -200750,
+    -199260
+   ],
+   "shift": 755,
+   "oldW": 3000,
+   "newW": 1490,
+   "cur": -200817,
+   "usd": 149322.35332104887,
+   "owner": "0x5d242e6143a85a0ee05211323f3c61b7b989e606"
+  },
+  {
+   "tx": "0x2d7fd2af5c69af44185c78bba69780795f68f85fdc9fb2f761cb2324f991a2fe",
+   "venue": "Uniswap v3",
+   "pair": "WETH/ARB",
+   "old": [
+    94390,
+    95890
+   ],
+   "new": [
+    94390,
+    95890
+   ],
+   "shift": 0,
+   "oldW": 1500,
+   "newW": 1500,
+   "cur": 95232,
+   "usd": 140041.7561965577,
+   "owner": "0xc443a62c6e6410886abd62ad7f4354b0429ee6b5"
+  },
+  {
+   "tx": "0xf62ea20aa5e1696f449174b60db6e23e69c3360bbbd4381ee4576fb714f6c3f6",
+   "venue": "PancakeSwap v3",
+   "pair": "WBTC/USDC",
+   "old": [
+    64500,
+    65900
+   ],
+   "new": [
+    65210,
+    65900
+   ],
+   "shift": 355,
+   "oldW": 1400,
+   "newW": 690,
+   "cur": 65113,
+   "usd": 131947.12059,
+   "owner": "0x46a15b0b27311cedf172ab29e4f4766fbe7f4364"
+  },
+  {
+   "tx": "0x5dd0e66c20db8428da438c0c5472dcdb84a043b103407ef77acd27c08b98ed5f",
+   "venue": "Aero Slipstream (Arbitrum)",
+   "pair": "WBTC/USDC",
+   "old": [
+    65000,
+    65100
+   ],
+   "new": [
+    65050,
+    65150
+   ],
+   "shift": 50,
+   "oldW": 100,
+   "newW": 100,
+   "cur": 65116,
+   "usd": 16704.441186,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0xa1d87cb7524401a5a16a15d24f3580733c4cfe5ca2539d8e4a92f7f96ae128f5",
+   "venue": "Uniswap v3",
+   "pair": "WETH/USDC",
+   "old": [
+    -201960,
+    -198460
+   ],
+   "new": [
+    -200200,
+    -198460
+   ],
+   "shift": 880,
+   "oldW": 3500,
+   "newW": 1740,
+   "cur": -200817,
+   "usd": 7717.490345436164,
+   "owner": "0x676a855bf8655e82291e0055b32e93e73d35ce0d"
+  },
+  {
+   "tx": "0xf5db68814db06eeb989ef7479473c418f599f75d02fb507296dfadf26772a9be",
+   "venue": "Aero Slipstream (Arbitrum)",
+   "pair": "WBTC/WETH",
+   "old": [
+    265900,
+    265980
+   ],
+   "new": [
+    265890,
+    265970
+   ],
+   "shift": -10,
+   "oldW": 80,
+   "newW": 80,
+   "cur": 265935,
+   "usd": 4070.568764330658,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x8f4d1fa8cafa74a5dfdc0daa8d762352b5dc42ef3ec7350e1f5252cb186caa0a",
+   "venue": "Uniswap v3",
+   "pair": "WETH/USDC",
+   "old": [
+    -200740,
+    -199740
+   ],
+   "new": [
+    -200790,
+    -198630
+   ],
+   "shift": 530,
+   "oldW": 1000,
+   "newW": 2160,
+   "cur": -200819,
+   "usd": 2509.72397950903,
+   "owner": "0xc36442b4a4522e871399cd717abdd847ab11fe88"
+  },
+  {
+   "tx": "0xbd3d35488aaac117521a0414b23e898f13320784846ab52bcd835493a14be4f3",
+   "venue": "Uniswap v3",
+   "pair": "WETH/GMX",
+   "old": [
+    52620,
+    59820
+   ],
+   "new": [
+    56280,
+    59820
+   ],
+   "shift": 1830,
+   "oldW": 7200,
+   "newW": 3540,
+   "cur": 55304,
+   "usd": 2428.3928527303415,
+   "owner": "0xda3f8142cc49caa43a0e44909a2238f36c1f8766"
+  },
+  {
+   "tx": "0x2b6dd93c3dcdb8b6b9312c6f9b586ac0bd3e2dbf2e23376bc01c76af795b2228",
+   "venue": "v4-hooked",
+   "pair": "USDC/USD\u20ae0",
+   "old": [
+    -8,
+    8
+   ],
+   "new": [
+    -8,
+    8
+   ],
+   "shift": 0,
+   "oldW": 16,
+   "newW": 16,
+   "cur": 7,
+   "usd": 1100.6585619999998,
+   "owner": "0x5e645c3d580976ca9e3fe77525d954e73a0ce0c0"
+  },
+  {
+   "tx": "0xd8002efe54d93d596b44ecd1c86d33f05b5325addd113006f1703c9fe33a58dd",
+   "venue": "SushiSwap v3",
+   "pair": "WETH/USDC",
+   "old": [
+    -202150,
+    -199150
+   ],
+   "new": [
+    -200640,
+    -199150
+   ],
+   "shift": 755,
+   "oldW": 3000,
+   "newW": 1490,
+   "cur": -200819,
+   "usd": 984.3930423293112,
+   "owner": "0xe80b9b9473d097a43bcf892d0d8d845251d55c52"
+  },
+  {
+   "tx": "0xdd984ddd55e27067ac501c482346e807420fdada615c2ba7b82ca6f7204edfa5",
+   "venue": "SushiSwap v3",
+   "pair": "WETH/USD\u20ae0",
+   "old": [
+    -200670,
+    -199540
+   ],
+   "new": [
+    -200790,
+    -199660
+   ],
+   "shift": -120,
+   "oldW": 1130,
+   "newW": 1130,
+   "cur": -200808,
+   "usd": 720.7173502573429,
+   "owner": "0xf0cbce1942a68beb3d1b73f0dd86c8dcc363ef49"
+  },
+  {
+   "tx": "0xb865b2ae4d7513bab5724e0867efb846604dfd97722fcaf8dfc6635e5d6a720b",
+   "venue": "Uniswap v3",
+   "pair": "WBTC/USDC",
+   "old": [
+    64920,
+    65120
+   ],
+   "new": [
+    65020,
+    65220
+   ],
+   "shift": 100,
+   "oldW": 200,
+   "newW": 200,
+   "cur": 65119,
+   "usd": 411.100956,
+   "owner": "0xc36442b4a4522e871399cd717abdd847ab11fe88"
+  },
+  {
+   "tx": "0x2b6cd0256c85f2c188b530ef693e61ee793eba121587f093713447a689b87641",
+   "venue": "Uniswap v3",
+   "pair": "CRV/WETH",
+   "old": [
+    -92040,
+    -88980
+   ],
+   "new": [
+    -90420,
+    -90180
+   ],
+   "shift": 210,
+   "oldW": 3060,
+   "newW": 240,
+   "cur": -90318,
+   "usd": 176.05667632099798,
+   "owner": "0x267a8cc852006e550ade03673d4af31e47dd7af9"
+  },
+  {
+   "tx": "0x5d0f164949125bd1342178f10be1c8047599059ce5185d75d00172e972607423",
+   "venue": "PancakeSwap v3",
+   "pair": "WETH/USDC",
+   "old": [
+    -200670,
+    -199710
+   ],
+   "new": [
+    -200800,
+    -199840
+   ],
+   "shift": -130,
+   "oldW": 960,
+   "newW": 960,
+   "cur": -200817,
+   "usd": 75.36865161813111,
+   "owner": "0x46a15b0b27311cedf172ab29e4f4766fbe7f4364"
+  },
+  {
+   "tx": "0x84f88d00f25915dee5ec46365d1849d9a990fa56f58ca1c57d2552a8e4c66b43",
+   "venue": "Uniswap v3",
+   "pair": "WETH/USDC",
+   "old": [
+    -200670,
+    -199990
+   ],
+   "new": [
+    -200790,
+    -200110
+   ],
+   "shift": -120,
+   "oldW": 680,
+   "newW": 680,
+   "cur": -200819,
+   "usd": 71.0215196369592,
+   "owner": "0xc36442b4a4522e871399cd717abdd847ab11fe88"
+  },
+  {
+   "tx": "0xd8b88101f4c9f37c608c8958137dc90f902f6b0a7a7311ce700abd07ff832133",
+   "venue": "Uniswap v3",
+   "pair": "USDC/USD\u20ae0",
+   "old": [
+    7,
+    9
+   ],
+   "new": [
+    7,
+    8
+   ],
+   "shift": -1,
+   "oldW": 2,
+   "newW": 1,
+   "cur": 7,
+   "usd": 5.583916,
+   "owner": "0xc36442b4a4522e871399cd717abdd847ab11fe88"
+  },
+  {
+   "tx": "0x191215ded9d7cae4fcd956fff03a52fdc83ad0585cc44312f67b7ab6b4bce151",
+   "venue": "SushiSwap v3",
+   "pair": "NPM/USDC",
+   "old": [
+    -753600,
+    134000
+   ],
+   "new": [
+    -753600,
+    134000
+   ],
+   "shift": 0,
+   "oldW": 887600,
+   "newW": 887600,
+   "cur": -408936,
+   "usd": 0.00617,
+   "owner": "0x3a690c8b9f821150c2cc5e47ee74a74dda0e3bf5"
+  },
+  {
+   "tx": "0x9c11abe5812a6b5562313576ca2c1e5e18f35443a7585c10472e167c37199418",
+   "venue": "Aero Slipstream (Arbitrum)",
+   "pair": "USDG/ARB",
+   "old": [
+    295900,
+    296000
+   ],
+   "new": [
+    295800,
+    295900
+   ],
+   "shift": -100,
+   "oldW": 100,
+   "newW": 100,
+   "cur": 296061,
+   "usd": null,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0xb8d29067d8fd179d33a95e63af90455cdd3bd1e763c0a0eabb679e63ee3740fd",
+   "venue": "Uniswap v3",
+   "pair": "MAGIC/WETH",
+   "old": [
+    -103740,
+    -98940
+   ],
+   "new": [
+    -101280,
+    -98940
+   ],
+   "shift": 1230,
+   "oldW": 4800,
+   "newW": 2340,
+   "cur": -101432,
+   "usd": 0.0,
+   "owner": "0xd65e85f0290a71d8d125e9daf7739439257e3a82"
+  },
+  {
+   "tx": "0x807cf55ee681c9644bd9190267511103595a11f414b0c5dfec1abd6fbb39886a",
+   "venue": "Uniswap v3",
+   "pair": "UNI/USD\u20ae0",
+   "old": [
+    -262200,
+    -255000
+   ],
+   "new": [
+    -258540,
+    -255000
+   ],
+   "shift": 1830,
+   "oldW": 7200,
+   "newW": 3540,
+   "cur": -259207,
+   "usd": 0.0,
+   "owner": "0xd65664c89902a070e5bb9bd6305332a3e35d467f"
+  },
+  {
+   "tx": "0xb6fcf62382da27e4c39e9ee8128ac6e1ff6183a03719da4f113c5cee779078a2",
+   "venue": "Uniswap v3",
+   "pair": "frxETH/svETH",
+   "old": [
+    -10,
+    10
+   ],
+   "new": [
+    -10,
+    10
+   ],
+   "shift": 0,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -249,
+   "usd": null,
+   "owner": "0x2c34230ea7f28d501de925bb9bfcc81ec27d0c70"
+  },
+  {
+   "tx": "0x8a525c4a63ae72b1b500d9c8f17087018a87f9d98efc14aac94e16cfca62e524",
+   "venue": "Aero Slipstream (Arbitrum)",
+   "pair": "USDG/ARB",
+   "old": [
+    295800,
+    295900
+   ],
+   "new": [
+    295900,
+    296000
+   ],
+   "shift": 100,
+   "oldW": 100,
+   "newW": 100,
+   "cur": 296061,
+   "usd": null,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0xb1e01fe9510a38d84e940f9cb8dd094f902613b2b9ba0bbbb9f211b2eda7a451",
+   "venue": "Uniswap v3",
+   "pair": "WETH/DAI",
+   "old": [
+    71880,
+    79080
+   ],
+   "new": [
+    71880,
+    75420
+   ],
+   "shift": -1830,
+   "oldW": 7200,
+   "newW": 3540,
+   "cur": 75481,
+   "usd": 0.0,
+   "owner": "0x5b5e2b911a35173a03b15a9b7bd653c6a96359b3"
+  }
+ ],
+ "actors": [
+  {
+   "addr": "0x4857db576ee0e45f10525ec59527bfd10beec60b",
+   "n": 504,
+   "usd": 6077508.771478204
+  },
+  {
+   "addr": "0xc36442b4a4522e871399cd717abdd847ab11fe88",
+   "n": 120,
+   "usd": 787957.6397055549
+  },
+  {
+   "addr": "0x8db5940cece9364ae73ce50e4bb225c6fe6dcd75",
+   "n": 4,
+   "usd": 619410.089957651
+  },
+  {
+   "addr": "0x5d242e6143a85a0ee05211323f3c61b7b989e606",
+   "n": 3,
+   "usd": 280860.7825136079
+  },
+  {
+   "addr": "0x46a15b0b27311cedf172ab29e4f4766fbe7f4364",
+   "n": 9,
+   "usd": 280560.4330182144
+  },
+  {
+   "addr": "0xc443a62c6e6410886abd62ad7f4354b0429ee6b5",
+   "n": 2,
+   "usd": 280063.1458709421
+  },
+  {
+   "addr": "0xda3f8142cc49caa43a0e44909a2238f36c1f8766",
+   "n": 4,
+   "usd": 28258.304275720544
+  },
+  {
+   "addr": "0x676a855bf8655e82291e0055b32e93e73d35ce0d",
+   "n": 4,
+   "usd": 25313.30206603467
+  },
+  {
+   "addr": "0xd65e85f0290a71d8d125e9daf7739439257e3a82",
+   "n": 3,
+   "usd": 13427.816058128741
+  },
+  {
+   "addr": "0xd88f38f930b7952f2db2432cb002e7abbf3dd869",
+   "n": 19,
+   "usd": 9607.114599486624
+  },
+  {
+   "addr": "0x5b5e2b911a35173a03b15a9b7bd653c6a96359b3",
+   "n": 4,
+   "usd": 4348.828579961748
+  },
+  {
+   "addr": "0xe80b9b9473d097a43bcf892d0d8d845251d55c52",
+   "n": 4,
+   "usd": 2511.1286717475155
+  },
+  {
+   "addr": "0x5e645c3d580976ca9e3fe77525d954e73a0ce0c0",
+   "n": 2,
+   "usd": 2201.3171239999997
+  },
+  {
+   "addr": "0xf0cbce1942a68beb3d1b73f0dd86c8dcc363ef49",
+   "n": 2,
+   "usd": 1441.434700514686
+  },
+  {
+   "addr": "0x267a8cc852006e550ade03673d4af31e47dd7af9",
+   "n": 4,
+   "usd": 1041.9672429126674
+  },
+  {
+   "addr": "0xd65664c89902a070e5bb9bd6305332a3e35d467f",
+   "n": 4,
+   "usd": 892.286202
+  },
+  {
+   "addr": "0x00c7f3082833e796a5b3e4bd59f6642ff44dcd15",
+   "n": 1,
+   "usd": 466.7849999999635
+  },
+  {
+   "addr": "0x3a690c8b9f821150c2cc5e47ee74a74dda0e3bf5",
+   "n": 2,
+   "usd": 0.01234
+  },
+  {
+   "addr": "0x2c34230ea7f28d501de925bb9bfcc81ec27d0c70",
+   "n": 2,
+   "usd": 0.0
+  },
+  {
+   "addr": "0x1c4424b8d6a8c27e7a2d3e81d5ff9da6396f67de",
+   "n": 7,
+   "usd": 0.0
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "sigs": {
+  "compV2_LiquidateBorrow": "LiquidateBorrow(address,address,uint256,address,uint256)",
+  "eulerV2_Liquidate": "Liquidate(address,address,address,uint256,uint256)",
+  "fluid_LogLiquidate": "LogLiquidate(address,uint256,uint256,address)",
+  "morpho_Liquidate": "Liquidate(bytes32,address,address,uint256,uint256,uint256,uint256,uint256)",
+  "aaveFork_LiquidationCall": "LiquidationCall(address,address,address,uint256,uint256,address,bool)",
+  "dolomite_LogLiquidate": "LogLiquidate(address,uint256,address,uint256,uint256,uint256,((bool,uint256),(bool,int128)),((bool,uint256),(bool,int128)),((bool,uint256),(bool,int128)),((bool,uint256),(bool,int128)))"
+ },
+ "base": {
+  "head": "56737086",
+  "from": "56735286",
+  "total": 0,
+  "groups": []
+ },
+ "arb": {
+  "head": "523738163",
+  "from": "523723763",
+  "total": 15,
+  "groups": [
+   {
+    "kind": "fluid_LogLiquidate",
+    "emitter": "0x82b27fa821419f5689381b565a8b0786aa2548de",
+    "n": 6,
+    "sample": [
+     "0x865c3d5b9775dd57492e2e5ae699f79c3c3b43e4c3b17c00c137288f4968f904",
+     "0xe2b928b942ae65ee9198837a311addad1cc96f1b022d9caa725af4b83c57e0d0",
+     "0xf351f5eed96660347f65db1467f15ab5c29deb744de51948c516f74ccd2acaaa"
+    ],
+    "txCount": 6
+   },
+   {
+    "kind": "fluid_LogLiquidate",
+    "emitter": "0xe16a6f5359abb1f61ce71e25dd0932e3e00b00eb",
+    "n": 5,
+    "sample": [
+     "0x941cf89eca6ef3dca04cbef0316a407699602e4de47ad40024a6182f4425f9c2",
+     "0x1b64b30bc25e7bc1bb45bceb41e89d5cebd3138d69fb3f8840bf36cb21503bc3",
+     "0x928130d23d91a0186014f8f046909912ea94cf417e220d477c657d06d737eaab"
+    ],
+    "txCount": 5
+   },
+   {
+    "kind": "aaveFork_LiquidationCall",
+    "emitter": "0x794a61358d6845594f94dc1db02a252b5b4814ad",
+    "n": 4,
+    "sample": [
+     "0x0615fe3747551c972eb550f9746308b82606a6820f8492ccfabd1509c394c18d",
+     "0x0615fe3747551c972eb550f9746308b82606a6820f8492ccfabd1509c394c18d",
+     "0x0615fe3747551c972eb550f9746308b82606a6820f8492ccfabd1509c394c18d"
+    ],
+    "txCount": 2
+   }
+  ]
+ },
+ "transportErrors": [
+  {
+   "k": "base",
+   "from": "56735286",
+   "att": 0,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735286",
+   "att": 1,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735286",
+   "att": 2,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735286",
+   "att": 3,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735286",
+   "att": 4,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735586",
+   "att": 0,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735586",
+   "att": 1,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735586",
+   "att": 2,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735586",
+   "att": 3,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735586",
+   "att": 4,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735886",
+   "att": 0,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735886",
+   "att": 1,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735886",
+   "att": 2,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735886",
+   "att": 3,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56735886",
+   "att": 4,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736186",
+   "att": 0,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736186",
+   "att": 1,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736186",
+   "att": 2,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736186",
+   "att": 3,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736186",
+   "att": 4,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736486",
+   "att": 0,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736486",
+   "att": 1,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736486",
+   "att": 2,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736486",
+   "att": 3,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736486",
+   "att": 4,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736786",
+   "att": 0,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736786",
+   "att": 1,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736786",
+   "att": 2,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736786",
+   "att": 3,
+   "msg": "RPC Request failed."
+  },
+  {
+   "k": "base",
+   "from": "56736786",
+   "att": 4,
+   "msg": "RPC Request failed."
+  }
+ ]
+}

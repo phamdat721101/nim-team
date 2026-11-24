@@ -1,0 +1,173 @@
+{
+  "observed_at_utc": "2026-11-23T16:35:15+00:00",
+  "scope": "Local checkout, read-only state inspection and isolated offline fixtures",
+  "checkout": {
+    "mode": "SIMULATE",
+    "modeReason": "autonomy LEVEL_1_DRAFT",
+    "autonomy": "LEVEL_1_DRAFT",
+    "lockValid": true,
+    "fixture": {
+      "stages": [
+        {
+          "stage": 1,
+          "reason": "OK"
+        },
+        {
+          "stage": 2,
+          "reason": "OK"
+        },
+        {
+          "stage": 3,
+          "reason": "OK"
+        },
+        {
+          "stage": 4,
+          "reason": "OK"
+        },
+        {
+          "stage": 5,
+          "reason": "LEVEL_FORBIDS"
+        }
+      ],
+      "quotedNetMicroUsd": 2985800,
+      "simulatedNetMicroUsd": 2975800,
+      "verdict": "SHADOW_ONLY",
+      "reason": "LEVEL_FORBIDS"
+    }
+  },
+  "runtime_configured_lanes": {
+    "uniswapx": {
+      "enabled": true,
+      "chains": [
+        "eip155:8453"
+      ]
+    },
+    "across": {
+      "enabled": false,
+      "chains": [
+        "eip155:8453",
+        "eip155:42161"
+      ]
+    },
+    "liquidation": {
+      "enabled": false,
+      "chains": [
+        "eip155:8453"
+      ]
+    },
+    "xrpl-clob-amm": {
+      "enabled": false,
+      "chains": [
+        "xrpl:0"
+      ]
+    }
+  },
+  "verification": {
+    "typecheck": "passed",
+    "tests_passed": 40,
+    "tests_failed": 0,
+    "test_policy_writes_isolated": true,
+    "original_policy_and_lock_preserved": true,
+    "static_simulation_coverage": {
+      "detected": 68,
+      "guard_import": 68
+    },
+    "compiled_dependencies": {
+      "spec_id": "SPEC-2026-112302",
+      "verified_count": 11,
+      "dependencies": [
+        {
+          "package_or_module": "policy",
+          "symbol": "loadPolicy",
+          "file_location": "defi-workspace/mcp-server/src/config/loadPolicy.ts"
+        },
+        {
+          "package_or_module": "order adapter",
+          "symbol": "normalizeUniswapXOrder",
+          "file_location": "defi-workspace/mcp-server/src/adapters/uniswapx.ts"
+        },
+        {
+          "package_or_module": "pipeline",
+          "symbol": "evaluateIntent",
+          "file_location": "defi-workspace/mcp-server/src/analyzer/evaluateIntent.ts"
+        },
+        {
+          "package_or_module": "asset validation",
+          "symbol": "decode",
+          "file_location": "defi-workspace/mcp-server/src/analyzer/decode.ts"
+        },
+        {
+          "package_or_module": "eligibility",
+          "symbol": "finality",
+          "file_location": "defi-workspace/mcp-server/src/analyzer/finality.ts"
+        },
+        {
+          "package_or_module": "economics",
+          "symbol": "solve",
+          "file_location": "defi-workspace/mcp-server/src/analyzer/solve.ts"
+        },
+        {
+          "package_or_module": "market adapter",
+          "symbol": "EvmMarket",
+          "file_location": "defi-workspace/mcp-server/src/adapters/evmMarket.ts"
+        },
+        {
+          "package_or_module": "policy decision",
+          "symbol": "critic",
+          "file_location": "defi-workspace/mcp-server/src/critic/symbolicCritic.ts"
+        },
+        {
+          "package_or_module": "trace persistence",
+          "symbol": "StateStore",
+          "file_location": "defi-workspace/mcp-server/src/state/stores.ts"
+        },
+        {
+          "package_or_module": "receipt accounting",
+          "symbol": "reconcileTx",
+          "file_location": "defi-workspace/mcp-server/src/control-plane/reconcileTx.ts"
+        },
+        {
+          "package_or_module": "simulation mode",
+          "symbol": "resolveMode",
+          "file_location": "defi-workspace/mcp-server/src/sim/mode.ts"
+        }
+      ]
+    }
+  },
+  "local_state": {
+    "uniswapx_candidate_traces": 0,
+    "process_simulation_traces": 10,
+    "trace_files": [
+      {
+        "file": "2026-11-22.jsonl",
+        "rows": 10,
+        "by_lane": {
+          "process": 10
+        }
+      }
+    ],
+    "receipt_ledger_rows": 1,
+    "explicitly_simulated_rows_in_receipt_ledger": 0,
+    "simulation_ledger_rows": 8,
+    "explicitly_simulated_rows_in_simulation_ledger": 8,
+    "halt_file_present": false,
+    "sla_state_file_present": false
+  },
+  "source_sha256": {
+    "scripts/daemon.ts": "ada82d4c79c20a1a3a536c404e65c25b90e335530c6972613216e6228c1d46de",
+    "mcp-server/src/analyzer/evaluateIntent.ts": "5d9aafa18d25e31ecb1b9bb6c298ccd0c0c8f2c3a6215b716a528213117cd975",
+    "mcp-server/src/analyzer/decode.ts": "540284f44db2fde3acf3633309cdbac402f22997c3069cb7041d615dc6db46ad",
+    "mcp-server/src/analyzer/finality.ts": "be3c96f332da4a130c5a732d3f0e8a2727791469662cc9d1ff99c1447f842517",
+    "mcp-server/src/analyzer/solve.ts": "ad489234baf38a25a89f7c1f14199b9920c650b3a092aa42f0e725ab97c41c70",
+    "mcp-server/src/adapters/evmMarket.ts": "8599007f5527984993c16b138696f3a97cbe0a7ed223367d1e757d4e875827ea",
+    "mcp-server/src/critic/symbolicCritic.ts": "f82257f81a4f5f6c288d1c9700e1608e9c3ecef0251328b68d0ff736935aa24d",
+    "mcp-server/src/control-plane/reconcile.ts": "d9468785c2ad4ad952447174221b3a97909dbd236237b587023cf4a3642b047c",
+    "mcp-server/src/control-plane/reconcileTx.ts": "a5cae7356af5934c20e128ba7753f6c2457ff20994f3f1bb28c6852545d76ec4",
+    "mcp-server/src/control-plane/slaMonitor.ts": "b01ecee7efa2c4d40bd3c88c0034a7111102be3ad7bc2fd5e1bef88edc59482b",
+    "mcp-server/src/sim/mode.ts": "7ed8b401fa0c3b9851e25ac03b6ffd251856679ce01d21451f4f738ac31b4aeb",
+    "mcp-server/src/sim/guard.ts": "4f281e4ac69b224af53ed95bcfe5abbae8dc2077d43fe47f5b057dffd73e9b34",
+    "mcp-server/src/state/stores.ts": "ad76a28b0492f425af75bf7a4f38eec0c9f5c0f132031a458124bdad241e109e",
+    "mcp-server/test/sim.test.ts": "6dae6283a9c63643454a6a05458cf17256802144c94a82a2a847b61994b6b451",
+    "config/strategy-params.json": "2ec51ffc7d647ab3152dbdea6762570ce3479c21f7b470db7f8f413c2c9b5aa2"
+  }
+}

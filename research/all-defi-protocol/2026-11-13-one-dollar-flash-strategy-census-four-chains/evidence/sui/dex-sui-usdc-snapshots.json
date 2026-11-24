@@ -1,0 +1,306 @@
+{
+ "pair": "SUI/USDC(native)",
+ "note": "CLMM spot from sqrt_price (X64); excludes price impact and gas; net = sell/buy-1 - feeA - feeB",
+ "snapshots": [
+  {
+   "checkpoint": {
+    "sequenceNumber": 344638562,
+    "timestamp": "2026-11-13T02:42:24.545Z"
+   },
+   "venues": {
+    "CETUS-0.05%": {
+     "pool": "0x51e883ba7c0b566a26cbc8a94cd33eb0abd418a77cc1e60ad22fd9b1f29cd2ab",
+     "version": 1084333456,
+     "price_usdc_per_sui": 0.791316,
+     "fee": 0.0005,
+     "liquidity": "71566758892225"
+    },
+    "CETUS-0.25%": {
+     "pool": "0xb8d7d9e66a60c239e7a60110efcf8de6c705580ed924d0dde141f4a0e2c90105",
+     "version": 1084333456,
+     "price_usdc_per_sui": 0.791069,
+     "fee": 0.0025,
+     "liquidity": "16709873057823068"
+    },
+    "TURBOS": {
+     "pool": "0x0df4f02d0e210169cb6d5aabd03c3058328c06f2c4dbb0804faa041159c78443",
+     "version": 1084333456,
+     "price_usdc_per_sui": 0.791311,
+     "fee": 0.0005,
+     "liquidity": "65980614397911"
+    },
+    "BLUEFIN-0.175%": {
+     "pool": "0x15dbcac854b1fc68fc9467dbd9ab34270447aabd8cc0e04a5864d95ccb86b74a",
+     "version": 1084333456,
+     "price_usdc_per_sui": 0.790641,
+     "fee": 0.00175,
+     "liquidity": "7742579589680855"
+    },
+    "BLUEFIN-0.2%": {
+     "pool": "0x3b585786b13af1d8ea067ab37101b6513a05d2f90cfe60e8b1d9e1b46a63c4fa",
+     "version": 1084333124,
+     "price_usdc_per_sui": 0.791097,
+     "fee": 0.002,
+     "liquidity": "2278049653636"
+    },
+    "MOMENTUM": {
+     "pool": "0x455cf8d2ac91e7cb883f515874af750ed3cd18195c970b7a2d46235ac2b0c388",
+     "version": 1084333456,
+     "price_usdc_per_sui": 0.790835,
+     "fee": 0.00175,
+     "liquidity": "32637416057467"
+    },
+    "AFTERMATH": {
+     "pool": "0xb0cc4ce941a6c6ac0ca6d8e6875ae5d86edbec392c3333d008ca88f377e5e181",
+     "version": 1084333117,
+     "price_usdc_per_sui": 0.792611,
+     "fee": 0.0025,
+     "liquidity": null
+    },
+    "DEEPBOOK": {
+     "bid": 0.7916,
+     "ask": 0.79198,
+     "bid_size_sui": "1701.8",
+     "ask_size_sui": "2526",
+     "price_usdc_per_sui": 0.79179,
+     "fee": 0.0002,
+     "fee_note": "taker_fee 200000/1e9 from pool trade_params; +25% if paid in input coin",
+     "indexer_ts": "1794537747819"
+    }
+   },
+   "best_pair": {
+    "buy_on": "TURBOS",
+    "sell_on": "DEEPBOOK",
+    "gross": 0.00036521670999145606,
+    "fees": 0.0007,
+    "net": -0.00033478329000854394
+   },
+   "max_min_spread_bps": 24.92
+  },
+  {
+   "checkpoint": {
+    "sequenceNumber": 344638626,
+    "timestamp": "2026-11-13T02:42:40.242Z"
+   },
+   "venues": {
+    "CETUS-0.05%": {
+     "pool": "0x51e883ba7c0b566a26cbc8a94cd33eb0abd418a77cc1e60ad22fd9b1f29cd2ab",
+     "version": 1084333936,
+     "price_usdc_per_sui": 0.791602,
+     "fee": 0.0005,
+     "liquidity": "71942786065746"
+    },
+    "CETUS-0.25%": {
+     "pool": "0xb8d7d9e66a60c239e7a60110efcf8de6c705580ed924d0dde141f4a0e2c90105",
+     "version": 1084333936,
+     "price_usdc_per_sui": 0.791069,
+     "fee": 0.0025,
+     "liquidity": "18689931792327093"
+    },
+    "TURBOS": {
+     "pool": "0x0df4f02d0e210169cb6d5aabd03c3058328c06f2c4dbb0804faa041159c78443",
+     "version": 1084333937,
+     "price_usdc_per_sui": 0.791606,
+     "fee": 0.0005,
+     "liquidity": "65980614397911"
+    },
+    "BLUEFIN-0.175%": {
+     "pool": "0x15dbcac854b1fc68fc9467dbd9ab34270447aabd8cc0e04a5864d95ccb86b74a",
+     "version": 1084333936,
+     "price_usdc_per_sui": 0.790641,
+     "fee": 0.00175,
+     "liquidity": "198380187889184"
+    },
+    "BLUEFIN-0.2%": {
+     "pool": "0x3b585786b13af1d8ea067ab37101b6513a05d2f90cfe60e8b1d9e1b46a63c4fa",
+     "version": 1084333778,
+     "price_usdc_per_sui": 0.791097,
+     "fee": 0.002,
+     "liquidity": "2278049653636"
+    },
+    "MOMENTUM": {
+     "pool": "0x455cf8d2ac91e7cb883f515874af750ed3cd18195c970b7a2d46235ac2b0c388",
+     "version": 1084333936,
+     "price_usdc_per_sui": 0.790835,
+     "fee": 0.00175,
+     "liquidity": "32637416057467"
+    },
+    "AFTERMATH": {
+     "pool": "0xb0cc4ce941a6c6ac0ca6d8e6875ae5d86edbec392c3333d008ca88f377e5e181",
+     "version": 1084333774,
+     "price_usdc_per_sui": 0.792611,
+     "fee": 0.0025,
+     "liquidity": null
+    },
+    "DEEPBOOK": {
+     "bid": 0.7918,
+     "ask": 0.79215,
+     "bid_size_sui": "2512.6",
+     "ask_size_sui": "2567.6",
+     "price_usdc_per_sui": 0.791975,
+     "fee": 0.0002,
+     "fee_note": "taker_fee 200000/1e9 from pool trade_params; +25% if paid in input coin",
+     "indexer_ts": "1794537763178"
+    }
+   },
+   "best_pair": {
+    "buy_on": "CETUS-0.05%",
+    "sell_on": "DEEPBOOK",
+    "gross": 0.0002501256944775765,
+    "fees": 0.0007,
+    "net": -0.0004498743055224235
+   },
+   "max_min_spread_bps": 24.92
+  },
+  {
+   "checkpoint": {
+    "sequenceNumber": 344638691,
+    "timestamp": "2026-11-13T02:42:55.912Z"
+   },
+   "venues": {
+    "CETUS-0.05%": {
+     "pool": "0x51e883ba7c0b566a26cbc8a94cd33eb0abd418a77cc1e60ad22fd9b1f29cd2ab",
+     "version": 1084334322,
+     "price_usdc_per_sui": 0.791595,
+     "fee": 0.0005,
+     "liquidity": "88679115526851"
+    },
+    "CETUS-0.25%": {
+     "pool": "0xb8d7d9e66a60c239e7a60110efcf8de6c705580ed924d0dde141f4a0e2c90105",
+     "version": 1084334322,
+     "price_usdc_per_sui": 0.791069,
+     "fee": 0.0025,
+     "liquidity": "18689931792327093"
+    },
+    "TURBOS": {
+     "pool": "0x0df4f02d0e210169cb6d5aabd03c3058328c06f2c4dbb0804faa041159c78443",
+     "version": 1084334327,
+     "price_usdc_per_sui": 0.791602,
+     "fee": 0.0005,
+     "liquidity": "65980614397911"
+    },
+    "BLUEFIN-0.175%": {
+     "pool": "0x15dbcac854b1fc68fc9467dbd9ab34270447aabd8cc0e04a5864d95ccb86b74a",
+     "version": 1084334322,
+     "price_usdc_per_sui": 0.790641,
+     "fee": 0.00175,
+     "liquidity": "3945475037262731"
+    },
+    "BLUEFIN-0.2%": {
+     "pool": "0x3b585786b13af1d8ea067ab37101b6513a05d2f90cfe60e8b1d9e1b46a63c4fa",
+     "version": 1084333778,
+     "price_usdc_per_sui": 0.791097,
+     "fee": 0.002,
+     "liquidity": "2278049653636"
+    },
+    "MOMENTUM": {
+     "pool": "0x455cf8d2ac91e7cb883f515874af750ed3cd18195c970b7a2d46235ac2b0c388",
+     "version": 1084334322,
+     "price_usdc_per_sui": 0.790835,
+     "fee": 0.00175,
+     "liquidity": "32956806168740"
+    },
+    "AFTERMATH": {
+     "pool": "0xb0cc4ce941a6c6ac0ca6d8e6875ae5d86edbec392c3333d008ca88f377e5e181",
+     "version": 1084333774,
+     "price_usdc_per_sui": 0.792611,
+     "fee": 0.0025,
+     "liquidity": null
+    },
+    "DEEPBOOK": {
+     "bid": 0.7915,
+     "ask": 0.79186,
+     "bid_size_sui": "2515.2",
+     "ask_size_sui": "2527",
+     "price_usdc_per_sui": 0.7916799999999999,
+     "fee": 0.0002,
+     "fee_note": "taker_fee 200000/1e9 from pool trade_params; +25% if paid in input coin",
+     "indexer_ts": "1794537778542"
+    }
+   },
+   "best_pair": {
+    "buy_on": "CETUS-0.05%",
+    "sell_on": "DEEPBOOK",
+    "gross": -0.00012001086414148432,
+    "fees": 0.0007,
+    "net": -0.0008200108641414843
+   },
+   "max_min_spread_bps": 24.92
+  },
+  {
+   "checkpoint": {
+    "sequenceNumber": 344638754,
+    "timestamp": "2026-11-13T02:43:11.600Z"
+   },
+   "venues": {
+    "CETUS-0.05%": {
+     "pool": "0x51e883ba7c0b566a26cbc8a94cd33eb0abd418a77cc1e60ad22fd9b1f29cd2ab",
+     "version": 1084334703,
+     "price_usdc_per_sui": 0.791347,
+     "fee": 0.0005,
+     "liquidity": "72495815418185"
+    },
+    "CETUS-0.25%": {
+     "pool": "0xb8d7d9e66a60c239e7a60110efcf8de6c705580ed924d0dde141f4a0e2c90105",
+     "version": 1084334703,
+     "price_usdc_per_sui": 0.791069,
+     "fee": 0.0025,
+     "liquidity": "18689411268179434"
+    },
+    "TURBOS": {
+     "pool": "0x0df4f02d0e210169cb6d5aabd03c3058328c06f2c4dbb0804faa041159c78443",
+     "version": 1084334703,
+     "price_usdc_per_sui": 0.791265,
+     "fee": 0.0005,
+     "liquidity": "65980614397911"
+    },
+    "BLUEFIN-0.175%": {
+     "pool": "0x15dbcac854b1fc68fc9467dbd9ab34270447aabd8cc0e04a5864d95ccb86b74a",
+     "version": 1084334703,
+     "price_usdc_per_sui": 0.790641,
+     "fee": 0.00175,
+     "liquidity": "10701930540646594"
+    },
+    "BLUEFIN-0.2%": {
+     "pool": "0x3b585786b13af1d8ea067ab37101b6513a05d2f90cfe60e8b1d9e1b46a63c4fa",
+     "version": 1084333778,
+     "price_usdc_per_sui": 0.791097,
+     "fee": 0.002,
+     "liquidity": "2278049653636"
+    },
+    "MOMENTUM": {
+     "pool": "0x455cf8d2ac91e7cb883f515874af750ed3cd18195c970b7a2d46235ac2b0c388",
+     "version": 1084334703,
+     "price_usdc_per_sui": 0.790835,
+     "fee": 0.00175,
+     "liquidity": "32637416057467"
+    },
+    "AFTERMATH": {
+     "pool": "0xb0cc4ce941a6c6ac0ca6d8e6875ae5d86edbec392c3333d008ca88f377e5e181",
+     "version": 1084333774,
+     "price_usdc_per_sui": 0.792611,
+     "fee": 0.0025,
+     "liquidity": null
+    },
+    "DEEPBOOK": {
+     "bid": 0.7911,
+     "ask": 0.79146,
+     "bid_size_sui": "2528",
+     "ask_size_sui": "2528",
+     "price_usdc_per_sui": 0.79128,
+     "fee": 0.0002,
+     "fee_note": "taker_fee 200000/1e9 from pool trade_params; +25% if paid in input coin",
+     "indexer_ts": "1794537793897"
+    }
+   },
+   "best_pair": {
+    "buy_on": "DEEPBOOK",
+    "sell_on": "CETUS-0.05%",
+    "gross": -0.00014277411366336867,
+    "fees": 0.0007,
+    "net": -0.0008427741136633687
+   },
+   "max_min_spread_bps": 24.92
+  }
+ ]
+}

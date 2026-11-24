@@ -1,0 +1,1206 @@
+{
+ "chain": "base",
+ "blocks": [
+  57225417,
+  57243417
+ ],
+ "posm": "0x7c5f5a4bbd8fd63184577525326123b519429bdc",
+ "flow": {
+  "Aero Slipstream": {
+   "add_n": 10615,
+   "rem_n": 10550,
+   "col_n": 20745,
+   "add_usd": 1187016505.731279,
+   "rem_usd": 1189326248.3013911,
+   "pools": 127
+  },
+  "Uniswap v3": {
+   "add_n": 1122,
+   "rem_n": 1034,
+   "col_n": 267,
+   "add_usd": 13410139.587044932,
+   "rem_usd": 13451315.72217954,
+   "pools": 60
+  },
+  "PancakeSwap v3": {
+   "add_n": 60,
+   "rem_n": 51,
+   "col_n": 94,
+   "add_usd": 65831.42375781454,
+   "rem_usd": 41229.24688056107,
+   "pools": 12
+  },
+  "0xf4502a98": {
+   "add_n": 22,
+   "rem_n": 20,
+   "col_n": 0,
+   "add_usd": 15073.309052708737,
+   "rem_usd": 15206.904073922997,
+   "pools": 9
+  },
+  "0x36077d39": {
+   "add_n": 15,
+   "rem_n": 0,
+   "col_n": 0,
+   "add_usd": 198440.59057170586,
+   "rem_usd": 0.0,
+   "pools": 5
+  },
+  "0xb5e5a9e6": {
+   "add_n": 16,
+   "rem_n": 16,
+   "col_n": 16,
+   "add_usd": 55757.92460194664,
+   "rem_usd": 55757.64837931038,
+   "pools": 1
+  },
+  "Aerodrome Slipstream (legacy)": {
+   "add_n": 54,
+   "rem_n": 51,
+   "col_n": 67,
+   "add_usd": 21599.684361057163,
+   "rem_usd": 25257.337632768118,
+   "pools": 17
+  },
+  "0xf8f2eb49": {
+   "add_n": 10,
+   "rem_n": 36,
+   "col_n": 42,
+   "add_usd": 27.010267892046805,
+   "rem_usd": 147175.7457233911,
+   "pools": 16
+  },
+  "0x70fe4a44": {
+   "add_n": 1,
+   "rem_n": 1,
+   "col_n": 0,
+   "add_usd": 881.2481161837705,
+   "rem_usd": 881.3171339965999,
+   "pools": 1
+  },
+  "0xade65c38": {
+   "add_n": 2,
+   "rem_n": 2,
+   "col_n": 2,
+   "add_usd": 265.41915,
+   "rem_usd": 265.388436,
+   "pools": 1
+  },
+  "SushiSwap v3": {
+   "add_n": 0,
+   "rem_n": 1,
+   "col_n": 0,
+   "add_usd": 0.0,
+   "rem_usd": 972.7596076087118,
+   "pools": 1
+  },
+  "v4-hooked": {
+   "add_n": 1108,
+   "rem_n": 104,
+   "col_n": 490,
+   "add_usd": 25239.476017992423,
+   "rem_usd": 5608.798316470369,
+   "pools": 180
+  },
+  "v4-hookless": {
+   "add_n": 39,
+   "rem_n": 26,
+   "col_n": 21,
+   "add_usd": 32783.54690560002,
+   "rem_usd": 89430.00898160972,
+   "pools": 44
+  },
+  "v4-unresolved": {
+   "add_n": 111,
+   "rem_n": 33,
+   "col_n": 850,
+   "add_usd": 0.0,
+   "rem_usd": 0.0,
+   "pools": 67
+  }
+ },
+ "patterns": {
+  "collect + add (compound/top-up)": {
+   "n": 8896,
+   "usd": 1172553050.0530593
+  },
+  "add only": {
+   "n": 1974,
+   "usd": 20400157.58081386
+  },
+  "rebalance (remove+add same tx)": {
+   "n": 1421,
+   "usd": 15358172.010715796
+  },
+  "remove only": {
+   "n": 10006,
+   "usd": 1195690514.4852736
+  },
+  "collect fees only": {
+   "n": 1534,
+   "usd": 0.0
+  }
+ },
+ "adds": {
+  "n": 12790,
+  "one_sided": 8020,
+  "one_sided_usd": 565889414.0308211,
+  "width_pct_median": 0.6017734268817465,
+  "width_p25": 0.10004501200209237,
+  "width_p75": 2.0200319893931784
+ },
+ "rebalances": [
+  {
+   "tx": "0x8141562a9090a67e8bf91089075f3cddf7bf84f135969e7a2e516d92ea3fe921",
+   "venue": "Aero Slipstream",
+   "pair": "WETH/MORPHO",
+   "old": [
+    68800,
+    69000
+   ],
+   "new": [
+    68800,
+    69000
+   ],
+   "shift": 0,
+   "oldW": 200,
+   "newW": 200,
+   "cur": 68988,
+   "usd": 176420.47250977185,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x46550d82036c8735ed0483d038bfa26bab342988e3ebb39c2bf5ee062e11503d",
+   "venue": "Uniswap v3",
+   "pair": "WETH/cbBTC",
+   "old": [
+    -266880,
+    -264480
+   ],
+   "new": [
+    -266880,
+    -264480
+   ],
+   "shift": 0,
+   "oldW": 2400,
+   "newW": 2400,
+   "cur": -265931,
+   "usd": 125670.58483173809,
+   "owner": "0x0ea64ee4aff8df63a0a15b3babf218d3ba4b9861"
+  },
+  {
+   "tx": "0x82454a6d7c79b999de5a5d089e026e3b0a83c59577017e9849b3893fb21dc482",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/TSLAc",
+   "old": [
+    -13570,
+    -13550
+   ],
+   "new": [
+    -13570,
+    -13550
+   ],
+   "shift": 0,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -13549,
+   "usd": 72863.903044,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x48f4d9efe5dcbc0b2f6590231ab5106afbd037da74ed69f2c2aaf1093dd27d32",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/SPCXc",
+   "old": [
+    -3110,
+    -3090
+   ],
+   "new": [
+    -3110,
+    -3090
+   ],
+   "shift": 0,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -3109,
+   "usd": 67290.130138,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x2089a731a57a2d8d39341163fda88584f7375bffb0c2765e7c46d51d312d6e91",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/MSFTc",
+   "old": [
+    -16540,
+    -16520
+   ],
+   "new": [
+    -16540,
+    -16520
+   ],
+   "shift": 0,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -16535,
+   "usd": 61249.46716,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x3932cc6c8696d720754affa20ca513929d563928c551915b9b52d611fe777c69",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/TSLAc",
+   "old": [
+    -13570,
+    -13550
+   ],
+   "new": [
+    -13570,
+    -13550
+   ],
+   "shift": 0,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -13549,
+   "usd": 57118.887722,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x120d3bc94d7f6fbcde1ac18b33b9058d8e683f5c27fe7676ecdeae4e8a252f0f",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316978,
+    -316977
+   ],
+   "new": [
+    -316978,
+    -316977
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 50666.274222,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x06e834b1d7a70f5dfaccd7766b888cabec1fd85b15bd31f54811a22fa19497e0",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316979,
+    -316978
+   ],
+   "new": [
+    -316979,
+    -316978
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 50666.274206,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x2be3f48eb0abbb3102694d02baed0354fc4f75f265bb9656c22c19d97b72eb0e",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316978,
+    -316977
+   ],
+   "new": [
+    -316978,
+    -316977
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 50666.24187,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0xa1dc76d57c8b3d9134d223ca37cadffe86608c3acd7681b5323b98bde818a115",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -317017,
+    -317016
+   ],
+   "new": [
+    -317017,
+    -317016
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 50612.11256,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0xbc55540900efd9f0ba80e40666ebadbd78fc678a3d678c93251394f6dd83b15a",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -317022,
+    -317021
+   ],
+   "new": [
+    -317022,
+    -317021
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 50611.673902,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x232dc7dd5156f02f2c064eeb1a488dcea46df0522bce4a418905122d54f22286",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -317026,
+    -317025
+   ],
+   "new": [
+    -317026,
+    -317025
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 50195.64997,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0xc6d72304cee28857ea60058fffcbdc9b651a526388a2b7d8435cd91e3aed3089",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316967,
+    -316966
+   ],
+   "new": [
+    -316967,
+    -316966
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 50182.182858,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x1a2d1f3a692fe9ef06a51d3fa500d322124664b9982c806113e1989369d4ca5b",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -317002,
+    -317001
+   ],
+   "new": [
+    -317002,
+    -317001
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 49908.283856,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0xb7cc1be2f12c49e4ce52c2ac3030c9eb2d26f34f1c4fc614d1499c43e1acc1a5",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -317014,
+    -317013
+   ],
+   "new": [
+    -317014,
+    -317013
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 49872.710684,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x4ac29bfe75a5634f607ce03579586d051583e82d6947efcb05f324baa3424ecf",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316977,
+    -316976
+   ],
+   "new": [
+    -316977,
+    -316976
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 49842.23098,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x0abed0456b1db0bab0fa1a1fbbb73d3eba3900e201b9adadf18228c84b7d908d",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -317014,
+    -317013
+   ],
+   "new": [
+    -317014,
+    -317013
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 49832.93292,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0xe9557e7f60859e8bd1f35b4119cadcac1f5081a844e19ca411291022317755da",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316999,
+    -316998
+   ],
+   "new": [
+    -316999,
+    -316998
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 49809.41949,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x98ae2105518d1088523ae8f74b051782a5240fa97ddba8f9a57e792cff1f2830",
+   "venue": "Aero Slipstream",
+   "pair": "WETH/USDC",
+   "old": [
+    -200850,
+    -200750
+   ],
+   "new": [
+    -200850,
+    -200750
+   ],
+   "shift": 0,
+   "oldW": 100,
+   "newW": 100,
+   "cur": -200823,
+   "usd": 49742.593309512726,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x70a84527e781a7d16cb5f9ba6e5aab78194a22810bc461ddb3c7bf05acb633a0",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -317024,
+    -317023
+   ],
+   "new": [
+    -317024,
+    -317023
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 49417.48332,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x32f9e458dc05fc9ca4a8a61e07d20d104404fd0bab512ead3225d628cc5768a7",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -317024,
+    -317023
+   ],
+   "new": [
+    -317024,
+    -317023
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 49417.483318,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x50d8f72096ccc809bbdf43e9c550456e9731bdbc690e78e944445342420fa1ee",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316968,
+    -316967
+   ],
+   "new": [
+    -316968,
+    -316967
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 49402.142126,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x7eb303d7dadffac42c39f5d78818986e9b781851e7f46be7aa3c85b21fa4d13a",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316965,
+    -316964
+   ],
+   "new": [
+    -316965,
+    -316964
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 46250.846266,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x037aceeb8bc0059b62b8713a80af0c732c1734789e90b334ef341c17026c7db1",
+   "venue": "Aero Slipstream",
+   "pair": "WETH/USDC",
+   "old": [
+    -200850,
+    -200750
+   ],
+   "new": [
+    -200850,
+    -200750
+   ],
+   "shift": 0,
+   "oldW": 100,
+   "newW": 100,
+   "cur": -200823,
+   "usd": 44775.700476535596,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x3b60ae43e95ee9ca328e47839c760a896f1b09d2c1b85c2eab6d6dc452acae47",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316978,
+    -316977
+   ],
+   "new": [
+    -316978,
+    -316977
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 43698.63863,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x1b51e64f152a5c3cd432aa22acb58b0db6872bb21edc8f3b0c98477646ebea6e",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/TSLAc",
+   "old": [
+    -13570,
+    -13550
+   ],
+   "new": [
+    -13570,
+    -13550
+   ],
+   "shift": 0,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -13549,
+   "usd": 42884.182952,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x528626ead48ee93c7b11b8909c7aebe2e1e41e740ee7d919a7bafbaa9222554f",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/PLTRc",
+   "old": [
+    -5080,
+    -5060
+   ],
+   "new": [
+    -5080,
+    -5060
+   ],
+   "shift": 0,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -5067,
+   "usd": 40968.509382,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x662c524e8f48556c918928ce5ee87f360a5fd58bbd012aae4c8305db98fa8b90",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316972,
+    -316971
+   ],
+   "new": [
+    -316972,
+    -316971
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 40911.543594,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x990a10894b8008c830a3e44b23508cf0cf9c592a9e02039aa1b0ff08a2f9d575",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/cbBTC",
+   "old": [
+    -65200,
+    -65000
+   ],
+   "new": [
+    -65200,
+    -65000
+   ],
+   "shift": 0,
+   "oldW": 200,
+   "newW": 200,
+   "cur": -65115,
+   "usd": 39829.380404,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x87a57b32cb09424f01287b5c42265004aebc00e3fc647b22bd53e38eecd9c4ca",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/TSLAc",
+   "old": [
+    -13560,
+    -13540
+   ],
+   "new": [
+    -13560,
+    -13540
+   ],
+   "shift": 0,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -13549,
+   "usd": 39427.275436,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x993057e45c3b5a8721c747b0aac5f02225149c0bb1c60d9058c33affcb3539ca",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/SPCXc",
+   "old": [
+    -3110,
+    -3090
+   ],
+   "new": [
+    -3120,
+    -3100
+   ],
+   "shift": -10,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -3109,
+   "usd": 39013.010594,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x2871c96eb5a5027f59b0b35b875868fb01ee9c9ab3618a60b1a9cb9a439ed7f2",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/GOOGLc",
+   "old": [
+    -10770,
+    -10750
+   ],
+   "new": [
+    -10770,
+    -10750
+   ],
+   "shift": 0,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -10760,
+   "usd": 36894.12793,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x94f3d2bbd34a72f37fb46179193c86eff3d14eddadf5709491c96741a52efc1f",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/SNDKc",
+   "old": [
+    -21580,
+    -21470
+   ],
+   "new": [
+    -21610,
+    -21500
+   ],
+   "shift": -30,
+   "oldW": 110,
+   "newW": 110,
+   "cur": -21588,
+   "usd": 34680.495938,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x50a909dcd05077aca5241c730699d88d9568449b0853d6d4bef7cd06c97e1a34",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/MSTRc",
+   "old": [
+    -760,
+    -680
+   ],
+   "new": [
+    -760,
+    -680
+   ],
+   "shift": 0,
+   "oldW": 80,
+   "newW": 80,
+   "cur": -720,
+   "usd": 32530.245462,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x2c1f0acd7e59017db79fc18515a86fbf8776fd87c63d1c560027903268f245e6",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/MSTRc",
+   "old": [
+    -720,
+    -640
+   ],
+   "new": [
+    -730,
+    -650
+   ],
+   "shift": -10,
+   "oldW": 80,
+   "newW": 80,
+   "cur": -720,
+   "usd": 32032.186672,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x037cbe8fa752136e2fc5aa7b34a408472c11b91f4fcfb13a52a1929a3d6dba20",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/SNDKc",
+   "old": [
+    -21610,
+    -21500
+   ],
+   "new": [
+    -21640,
+    -21530
+   ],
+   "shift": -30,
+   "oldW": 110,
+   "newW": 110,
+   "cur": -21588,
+   "usd": 30907.711402,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x1dac813a87344a081ae9d3b4b3dcd2a1b2cd97a81eeea7057d00444aca5cb742",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/cbBTC",
+   "old": [
+    -65150,
+    -65050
+   ],
+   "new": [
+    -65150,
+    -65050
+   ],
+   "shift": 0,
+   "oldW": 100,
+   "newW": 100,
+   "cur": -65116,
+   "usd": 29884.991924,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x7e74fdc113eea8961b4ba857d9fa30422a28a70f922ba0396300f0ccfaba36bc",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/MSFTc",
+   "old": [
+    -16550,
+    -16530
+   ],
+   "new": [
+    -16550,
+    -16530
+   ],
+   "shift": 0,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -16535,
+   "usd": 29311.390628,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x6c33708fcb8f9c664649807efccf5f87fca4316f425ef69cef3c15216e33ce92",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316979,
+    -316978
+   ],
+   "new": [
+    -316979,
+    -316978
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 29259.882504,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0xcde7d9fe44247e5c7613513bec52adee1532e616a30c64743f03e20297649f69",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316979,
+    -316978
+   ],
+   "new": [
+    -316979,
+    -316978
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 29259.209,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x26e9fa841d57d43d73aff84413af839e363f16cb7b74ed8d5414df79ff4001a2",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/TSLAc",
+   "old": [
+    -13580,
+    -13560
+   ],
+   "new": [
+    -13570,
+    -13550
+   ],
+   "shift": 10,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -13549,
+   "usd": 29143.541192,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x8430e82c157abb0de73c797ed6b18da6c425a86c310b8124a7780e622d4a8325",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -317024,
+    -317023
+   ],
+   "new": [
+    -317024,
+    -317023
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 28251.52303,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0x786648dfcbc879698e310a834d391e4d9573423912653e81aec946228b126af9",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/SNDKc",
+   "old": [
+    -21610,
+    -21590
+   ],
+   "new": [
+    -21600,
+    -21580
+   ],
+   "shift": 10,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -21588,
+   "usd": 28084.762304,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x661b1d98632b1620da560147937554aef2f1ba416736974a221246c4ce19c9cf",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/MSTRc",
+   "old": [
+    -760,
+    -680
+   ],
+   "new": [
+    -760,
+    -680
+   ],
+   "shift": 0,
+   "oldW": 80,
+   "newW": 80,
+   "cur": -720,
+   "usd": 27758.704178,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x522678b7c8e932630ef6929c754fb447cd8d5857dd6c8bab627953b2857cdeb3",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -317001,
+    -317000
+   ],
+   "new": [
+    -317001,
+    -317000
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 27620.809586,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0xa0af52d1d71d07e491da91e6160be56da87a3962ff479f3d259a8c06350d65cc",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/MSTRc",
+   "old": [
+    -770,
+    -690
+   ],
+   "new": [
+    -770,
+    -690
+   ],
+   "shift": 0,
+   "oldW": 80,
+   "newW": 80,
+   "cur": -720,
+   "usd": 27008.183712,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0xd0ce16a442797ed46ecfed6dd595fb7c1663ff8ef494cd6faa7975d029979a5b",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/METAc",
+   "old": [
+    -18550,
+    -18530
+   ],
+   "new": [
+    -18550,
+    -18530
+   ],
+   "shift": 0,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -18544,
+   "usd": 26931.589546,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x7f2ab189691ac3b0d11ec12c85fced4d6ae70fa922a5147ab9099e917cb9d828",
+   "venue": "Uniswap v3",
+   "pair": "XDP/USDC",
+   "old": [
+    -316978,
+    -316977
+   ],
+   "new": [
+    -316978,
+    -316977
+   ],
+   "shift": 0,
+   "oldW": 1,
+   "newW": 1,
+   "cur": -317026,
+   "usd": 26903.915992,
+   "owner": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a"
+  },
+  {
+   "tx": "0xffae9492fbab7650220c9afe2a10edc4028e66bc46819902b755e24beca603c5",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/MSTRc",
+   "old": [
+    -740,
+    -580
+   ],
+   "new": [
+    -730,
+    -620
+   ],
+   "shift": -15,
+   "oldW": 160,
+   "newW": 110,
+   "cur": -720,
+   "usd": 25456.475406,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  },
+  {
+   "tx": "0x415dda8db4424c3c20a00475219ce60c44e7cb21058eac9e5b3c44827fc065e4",
+   "venue": "Aero Slipstream",
+   "pair": "USDC/MSFTc",
+   "old": [
+    -16560,
+    -16540
+   ],
+   "new": [
+    -16550,
+    -16530
+   ],
+   "shift": 10,
+   "oldW": 20,
+   "newW": 20,
+   "cur": -16535,
+   "usd": 24939.90751,
+   "owner": "0x4857db576ee0e45f10525ec59527bfd10beec60b"
+  }
+ ],
+ "actors": [
+  {
+   "addr": "0x4857db576ee0e45f10525ec59527bfd10beec60b",
+   "n": 21137,
+   "usd": 2373587041.233736
+  },
+  {
+   "addr": "0x315c82fcd0ed93a0b0d87557877c3b030ea70b5a",
+   "n": 1328,
+   "usd": 25089995.62016397
+  },
+  {
+   "addr": "0x4a4f8f4d6a1764cf392484d1579fe5476ba7b7a7",
+   "n": 6,
+   "usd": 2755577.060683077
+  },
+  {
+   "addr": "0x03a520b32c04bf3beef7beb72e919cf822ed34f1",
+   "n": 572,
+   "usd": 780723.1556602544
+  },
+  {
+   "addr": "0x74d74ff75a06b961c969f2e9abef908c03456fb9",
+   "n": 230,
+   "usd": 660719.384861
+  },
+  {
+   "addr": "0x0ea64ee4aff8df63a0a15b3babf218d3ba4b9861",
+   "n": 2,
+   "usd": 251291.30427173324
+  },
+  {
+   "addr": "0x7c5f5a4bbd8fd63184577525326123b519429bdc",
+   "n": 243,
+   "usd": 148370.80926665643
+  },
+  {
+   "addr": "0xe1f8cd9ac4e4a65f54f38a5cdafca44f6dd68b53",
+   "n": 44,
+   "usd": 147194.21356928314
+  },
+  {
+   "addr": "0xcf27dd90878dd88fd58bfffcbdfbc7e0cf7cd779",
+   "n": 2,
+   "usd": 135494.07847038453
+  },
+  {
+   "addr": "0x9ec3226b73f91d9311eadc96f184ba66b8a2f56e",
+   "n": 32,
+   "usd": 111515.572981257
+  },
+  {
+   "addr": "0x46a15b0b27311cedf172ab29e4f4766fbe7f4364",
+   "n": 111,
+   "usd": 107060.67063837558
+  },
+  {
+   "addr": "0x827922686190790b37229fd06084350e74485b72",
+   "n": 105,
+   "usd": 46857.021993825285
+  },
+  {
+   "addr": "0xda7f08614e2f6dcc883ed7567fafb5e083b17294",
+   "n": 2,
+   "usd": 43902.62831010141
+  },
+  {
+   "addr": "0x07e72e46c319a6d5aca28ad52f5c41a7821989ad",
+   "n": 2,
+   "usd": 35887.454562584535
+  },
+  {
+   "addr": "0xd0f883ea4e7596705522d3ab5589d0c582de99be",
+   "n": 42,
+   "usd": 30280.213126631737
+  },
+  {
+   "addr": "0x884856854c086eca0d542cc3a672650da2fbf013",
+   "n": 3,
+   "usd": 22519.881738685934
+  },
+  {
+   "addr": "0xc63e9672f8e93234c73ce954a1d1292e4103ab86",
+   "n": 7,
+   "usd": 17285.085718000002
+  },
+  {
+   "addr": "0x9c5e676914d6d9707a587dbaf4fe524c678d4b51",
+   "n": 3,
+   "usd": 7177.798123865323
+  },
+  {
+   "addr": "0x25154c35b24af82196bac0d143dd973335201b6a",
+   "n": 2,
+   "usd": 5769.38144
+  },
+  {
+   "addr": "0x5515d40983a1feb2c595ecde1954840c4b8cb495",
+   "n": 4,
+   "usd": 4767.960339438294
+  }
+ ]
+}

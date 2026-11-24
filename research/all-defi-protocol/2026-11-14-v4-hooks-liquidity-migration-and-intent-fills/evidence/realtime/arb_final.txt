@@ -1,0 +1,22 @@
+===== arbitrum: blocks 524075922–524087176 (1h) | v4 swaps 1124 | v4 PositionManager 0xd88f38f930b7952f2db2432cb002e7abbf3dd869
+venue                      pools  adds       add $ removes    remove $       net $ collects
+Aero Slipstream (Arbitrum)     7   258   3,069,818     246   3,007,691     +62,127      493
+Uniswap v3                    29    94     898,350      57     862,363     +35,987      122
+SushiSwap v3                   5     6     217,104       5      67,709    +149,395       16
+PancakeSwap v3                 4     4     138,743       5     141,817      -3,074        6
+v4-hookless                   12    10       4,809       9       4,798         +11        7
+v4-hooked                      1     1       1,101       1       1,101          +0        0
+0x1a3c9b1d                     3     0           0       1         467        -467        4
+v4-unresolved                  1     6           0       1           0          +0        0
+-- management pattern (per tx×pool): remove only: 285 ($3,363,067) | collect + add (compound/top-up): 214 ($2,931,867) | collect fees only: 168 ($0) | add only: 122 ($525,721) | rebalance (remove+add same tx): 24 ($1,595,216)
+-- adds: 373 | one-sided (out of range at add = limit-order style) 200 (54%), $2,004,016 | range width % p25 1.00 median 1.00 p75 5.1 | full-range adds 0
+-- rebalances: 24; top by size:
+   Uniswap v3         WETH/USDC        old [-202390, -198890] -> new [-200630, -198890] shift +880 ticks width 3500->1740 cur -200819 $230,439 owner 0x8db5940c tx 0x8277ed65
+   SushiSwap v3       WETH/USDC        old [-202260, -199260] -> new [-200750, -199260] shift +755 ticks width 3000->1490 cur -200817 $149,322 owner 0x5d242e61 tx 0x689afeee
+   Uniswap v3         WETH/ARB         old [94390, 95890] -> new [94390, 95890] shift +0 ticks width 1500->1500 cur 95232 $140,042 owner 0xc443a62c tx 0x2d7fd2af
+   PancakeSwap v3     WBTC/USDC        old [64500, 65900] -> new [65210, 65900] shift +355 ticks width 1400->690 cur 65113 $131,947 owner 0x46a15b0b tx 0xf62ea20a
+   Aero Slipstream (A WBTC/USDC        old [65000, 65100] -> new [65050, 65150] shift +50 ticks width 100->100 cur 65116 $16,704 owner 0x4857db57 tx 0x5dd0e66c
+   Uniswap v3         WETH/USDC        old [-201960, -198460] -> new [-200200, -198460] shift +880 ticks width 3500->1740 cur -200817 $7,717 owner 0x676a855b tx 0xa1d87cb7
+   Aero Slipstream (A WBTC/WETH        old [265900, 265980] -> new [265890, 265970] shift -10 ticks width 80->80 cur 265935 $4,071 owner 0x4857db57 tx 0xf5db6881
+   Uniswap v3         WETH/USDC        old [-200740, -199740] -> new [-200790, -198630] shift +530 ticks width 1000->2160 cur -200819 $2,510 owner 0xc36442b4 tx 0x8f4d1fa8
+-- top liquidity actors (event owner/sender): 0x4857db57 n=504 $6,077,509 | 0xc36442b4 n=120 $787,958 | 0x8db5940c n=4 $619,410 | 0x5d242e61 n=3 $280,861 | 0x46a15b0b n=9 $280,560 | 0xc443a62c n=2 $280,063 | 0xda3f8142 n=4 $28,258 | 0x676a855b n=4 $25,313

@@ -1,0 +1,5653 @@
+{
+ "sui_usd": 0.795,
+ "price_source": "https://coins.llama.fi/prices/current",
+ "protocols": {
+  "NAVI": {
+   "event_type": "0x1e4a13a0494d5facdbe8473e74127b838c2d446ecec0ce262e2eddafa77259cb::event::LiquidationEvent",
+   "events": 100,
+   "txs": 96,
+   "window_utc": [
+    "2026-11-12T14:24:01.814Z",
+    "2026-11-13T02:15:30.397Z"
+   ],
+   "window_days": 0.49,
+   "events_per_day": 202.4,
+   "distinct_liquidators": 5,
+   "top_liquidators": [
+    [
+     "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     37,
+     0.385
+    ],
+    [
+     "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     33,
+     0.344
+    ],
+    [
+     "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     19,
+     0.198
+    ]
+   ],
+   "gas_sui_median": 0.00294,
+   "gas_sui_p90": 0.0035,
+   "gas_usd_median": 0.0023,
+   "repay_usd_median": 0.01,
+   "repay_usd_sum": 6.0,
+   "repay_usd_max": 2.0,
+   "repay_lt_100usd_share": 1.0,
+   "liquidator_net_usd_median": -0.002,
+   "liquidator_net_usd_sum": -0.0,
+   "liquidator_net_usd_max": 0.1,
+   "priced_profit_txs": 94,
+   "flash_loan_txs": 57,
+   "obfuscated_bot_txs": 6,
+   "flash_sources": [
+    [
+     "0x0e735f8c::pool::borrow_flashloan_quote",
+     41
+    ],
+    [
+     "0x0e735f8c::pool::return_flashloan_quote",
+     41
+    ],
+    [
+     "0x260693ec::pool::flash_swap",
+     37
+    ],
+    [
+     "0x260693ec::pool::repay_flash_swap",
+     37
+    ],
+    [
+     "0x0e735f8c::pool::borrow_flashloan_base",
+     14
+    ],
+    [
+     "0x0e735f8c::pool::return_flashloan_base",
+     14
+    ]
+   ],
+   "sample_digests": [
+    "Cst5rrB8E6aXLUfxwrxg4BWkNbVPSwEabfVJkabMNgDT",
+    "GpgkHfkyw8Jgw5s8BwyskAQtH7SnhtquxyfWiomUDa5Z",
+    "9fB8aCFuPXPaNj5KtMprF27RHrAJJLHo1MCWr54UH9YC",
+    "7FyJkNTsMegYkbnv1onNQm1DZMfuowtDh2pSmiQkoCeX",
+    "GHKwsKieoRE6etqfEaPpfsURb8Ji22uuyDWwN6jFVUFb"
+   ],
+   "rows": [
+    {
+     "ts": "2026-11-12T14:24:01.814Z",
+     "digest": "3Vo7TthZ172mVwaVaQtPpEZPW3CWNdUV2AfGsVcQhJzW",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.003501548,
+     "repay_usd": 0.12566154258924037,
+     "sender_net_usd_incl_gas": 0.0026,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:24:06.221Z",
+     "digest": "HYZ3Ce8gjMs7Y6JLn15e6h71jrwmah7bEjncDNz4Q6iQ",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002879193,
+     "repay_usd": 0.03942652003674467,
+     "sender_net_usd_incl_gas": -0.0011,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:24:11.335Z",
+     "digest": "8k3zEi4gvHYxLjLX2JRrK7jtoX6KKe89PfK2WDCMtthS",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002994611,
+     "repay_usd": 0.0842529068076928,
+     "sender_net_usd_incl_gas": 0.0004,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:24:14.739Z",
+     "digest": "CR93Ugci81sVA4hmc2rNgWwTwZcgYjpgN9Ch8ZAkAp88",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.000839086,
+     "repay_usd": 0.11203949209509345,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:24:15.493Z",
+     "digest": "2qsctfz81NR3RtADzKLvotcAyWgd1pLxgcqrX3jDGmYm",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002879102,
+     "repay_usd": 0.052200361955872736,
+     "sender_net_usd_incl_gas": -0.0007,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:48.008Z",
+     "digest": "brJ18Y92bXrP4ioWxZNk2a7reKHo5Pbzvy4VEeE6TVL",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003033217,
+     "repay_usd": 0.010796145611101015,
+     "sender_net_usd_incl_gas": -0.0024,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:48.008Z",
+     "digest": "9frYddHPu7LMJ9fhi3tqmJVDvWogpMC8jyExj2wVBqML",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.009046786,
+     "repay_usd": 0.0555053577,
+     "sender_net_usd_incl_gas": -0.0072,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:49.364Z",
+     "digest": "5rzYxQnwRsLqaaG5A6KjXjFK2JNrK6khrBR3iiRZ5YYJ",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003099132,
+     "repay_usd": 0.007963730951886563,
+     "sender_net_usd_incl_gas": -0.0025,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:49.364Z",
+     "digest": "7Q1roE7K364YYLKbMMcW2DrzDWZGfvWbGwrDp98Phvfn",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001756353,
+     "repay_usd": 0.03414433575,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:50.690Z",
+     "digest": "HNtbAa9YgYQsW9x7byFj5FFT4DjxZKV6MU3w6TKW5hLU",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003196034,
+     "repay_usd": 0.006638940180063506,
+     "sender_net_usd_incl_gas": -0.0025,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:50.690Z",
+     "digest": "2ZW9NiVNSGaN8CLZuLswQ6sRaRFj7aoDs28nm6Muqp3Z",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001756353,
+     "repay_usd": 0.021008151660000002,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:52.109Z",
+     "digest": "C8Q9E8eHaNAWR1Yp6B5bh4SvRn3w9YfcnMZxA1BRTAJp",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003098399,
+     "repay_usd": 0.0048975296858798055,
+     "sender_net_usd_incl_gas": -0.0025,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:52.109Z",
+     "digest": "FRGDMfeQzC2uNgEH4w9MMEJ7s8enBgffJbozsw2RRFZU",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001757855,
+     "repay_usd": 0.012919752495,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:53.789Z",
+     "digest": "GJ4wuzSWUFewTe23ETXE1keyPDHKBBvMzLC1Vr8BVmqW",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003196034,
+     "repay_usd": 0.0040802756501699565,
+     "sender_net_usd_incl_gas": -0.0025,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:53.789Z",
+     "digest": "GB5Bob6N5T1S42dNtH1BaSQ8k3xwqpWfjZmbpuSZe2Gk",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001756353,
+     "repay_usd": 0.00794505987,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:55.406Z",
+     "digest": "2E1yqyM6pRJmUXMCn5NHELB9jEepaHz7vXK3yjpBs8gR",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003098399,
+     "repay_usd": 0.0030142486867195785,
+     "sender_net_usd_incl_gas": -0.0025,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:55.406Z",
+     "digest": "CZV9uUcjKbUaoQAfQtaqY4QwK3F9NdJrwVa3PWpY213X",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001757855,
+     "repay_usd": 0.004884720885000001,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:56.695Z",
+     "digest": "2DTtnNq5M3KSDscFkSawjUefNTkh2xcgrBqJz69ajpMe",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003218434,
+     "repay_usd": 0.002509709214796016,
+     "sender_net_usd_incl_gas": -0.0026,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:56.695Z",
+     "digest": "FVBuaXYom52PAnPxWBNUpmxbZG7p7be3vjvLKnZkVn7p",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001756353,
+     "repay_usd": 0.0030044695650000004,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:57.993Z",
+     "digest": "FPnWyDXTfSfP2QvynqD1jM1seBieAT7Mbx9NNuNeqFxE",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003109599,
+     "repay_usd": 0.001853308357263778,
+     "sender_net_usd_incl_gas": -0.0025,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:57.993Z",
+     "digest": "GC9vsYLvaqyLmrTzaoZvigw4PEA3pQNwnZuF5AVLz1cU",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001756353,
+     "repay_usd": 0.00184779465,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:59.177Z",
+     "digest": "AJ4M291b839tKmUPn1SdQLX4h8TVgmUF9Gk3tA7tFW56",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003218434,
+     "repay_usd": 0.0015435910576671356,
+     "sender_net_usd_incl_gas": -0.0026,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:36:59.177Z",
+     "digest": "5FBJRae7RUSBrYMH3xjAJUpK1SLPCJWTtWUs74gm1Syx",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001756353,
+     "repay_usd": 0.0011358021899999999,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:00.322Z",
+     "digest": "AJfLynZGgeaXuhr4KYi8unTcf7P24gYLdEehwBEzfFDJ",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003098399,
+     "repay_usd": 0.0011399594801282862,
+     "sender_net_usd_incl_gas": -0.0025,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:00.601Z",
+     "digest": "AC2ajCBrmor2ZYML3rA8A7ggcTACiTeuL93nwXnKT4n8",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001757855,
+     "repay_usd": 0.0006985816050000001,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:00.601Z",
+     "digest": "BfZ3x6p5ZJyw9N7GKQP6KKSiMVY9fEdhFM9vpQavqmQn",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001304346,
+     "repay_usd": 0.0001749174407329388,
+     "sender_net_usd_incl_gas": -0.001,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:01.733Z",
+     "digest": "DU8PMi7BLwaSCTWC8FGdx4phbfM78j9SUsxpFH9uy277",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003218434,
+     "repay_usd": 0.0009491336600542258,
+     "sender_net_usd_incl_gas": -0.0026,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:02.213Z",
+     "digest": "DTULwqHrNCdbYDrwgkd6k4cNBwPd8BKi5RsTQonMKspB",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001757855,
+     "repay_usd": 0.00043002027,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:03.668Z",
+     "digest": "8HJXig14HEbFa2znVGaNSw675Q1CG8Z8fhkNfZJyJjzB",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003098399,
+     "repay_usd": 0.0007013598203769122,
+     "sender_net_usd_incl_gas": -0.0025,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:03.907Z",
+     "digest": "8c9gBdQvd37E9rfYXSeJwrfx3YbS85KdvtEiMEoXJ5j5",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001757855,
+     "repay_usd": 0.0002642898,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:05.085Z",
+     "digest": "G9obvnD5wxntM3ZgPf5VWNPyqHdfVCwHrEefFfVChrY5",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003218434,
+     "repay_usd": 0.0005834674289175451,
+     "sender_net_usd_incl_gas": -0.0026,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:05.293Z",
+     "digest": "5PyVt7TZLwSLpqBkMJevwt69hD68fShV9tcPLys4BavF",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001758955,
+     "repay_usd": 0.00016256637000000001,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:06.463Z",
+     "digest": "DDEHPV9wTEQ8W23THq7YPnvSXUgoBEQu4PmAKqC7FcBq",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003098399,
+     "repay_usd": 0.000431606043308869,
+     "sender_net_usd_incl_gas": -0.0025,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:06.689Z",
+     "digest": "A3Y9urRqd3YwSKivoc6QaSZ5Scku3vQCjitoFcVEuDUa",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001757855,
+     "repay_usd": 9.995535000000001e-05,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:07.886Z",
+     "digest": "G3wQP661qD7ViamWnbrCqEAZFkc67feKWfhRCxKCGJXu",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003218434,
+     "repay_usd": 0.00035867261469417586,
+     "sender_net_usd_incl_gas": -0.0026,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:08.366Z",
+     "digest": "6oXBitjugyWyg2EQgGtGzaQjhW6VLcbmDAcGaw65CFFi",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001758955,
+     "repay_usd": 6.148848e-05,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:09.485Z",
+     "digest": "BBuKuKYuogLZGKD6FBEZ6SXAjczCxMF5skBesjd3S7cK",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.003098399,
+     "repay_usd": 0.00026475833675196824,
+     "sender_net_usd_incl_gas": -0.0025,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:37:09.729Z",
+     "digest": "6wqynZk5ZRXsryTv2Vcg6vCykdp8BLhtwxqrFYVY68pC",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.001757855,
+     "repay_usd": 3.779907000000001e-05,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:44:24.854Z",
+     "digest": "6pX4U7tedM7PWcMaWbG1vNHJbjdtYWbZ7w4dkoXD5ZyH",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002979962,
+     "repay_usd": 0.009373089676280623,
+     "sender_net_usd_incl_gas": -0.0016,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T15:03:58.405Z",
+     "digest": "5RPv3wYYVxr1wuF2TEy5MvdsodfoV9x4en4vrXdRaHnT",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.031741627,
+     "repay_usd": 1.8807880697520434,
+     "sender_net_usd_incl_gas": 0.059,
+     "flash_calls": [],
+     "obfuscated_calls": 48
+    },
+    {
+     "ts": "2026-11-12T15:03:59.450Z",
+     "digest": "2gqoSFU6N77ki5S7v47z9Es4mo9VBGUiaTsFg4PMpQmy",
+     "sender": "0x041c09a3cde2713f5ea4e8b152c50f0516d2b22a51c15b73d39403eab00bbc84",
+     "status": "SUCCESS",
+     "gas_sui": 0.001505728,
+     "repay_usd": 1.6450475541534186,
+     "sender_net_usd_incl_gas": 0.0576,
+     "flash_calls": [
+      "0x2edcd250::liq::flash_liq_navi_cetus_direct"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T15:42:45.774Z",
+     "digest": "5Cp3WLkxbgKciqUvzbr73n5PoZNkyCaMnpDMX3Jm6Adt",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.001863216,
+     "repay_usd": 0.20067328423468947,
+     "sender_net_usd_incl_gas": 0.0048,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T15:44:41.208Z",
+     "digest": "Dy2LtBEbGFCzZcms92jSFhb6YwRN5iByz7PTrrSG2kU2",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.003308731,
+     "repay_usd": 0.3331137736600414,
+     "sender_net_usd_incl_gas": 0.0088,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T15:47:49.211Z",
+     "digest": "CZoRAmpMFfUmoF1igYTkN1eQhWDH32AeTMKsX6Vp8pks",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002927867,
+     "repay_usd": 0.020529460558887002,
+     "sender_net_usd_incl_gas": -0.0017,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:09:48.660Z",
+     "digest": "6gpqDBnNFF2iHMKSQ1JfdGoGFfwEewNAGZ5uti3Acqps",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002876398,
+     "repay_usd": 0.004988896863195,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:23:25.727Z",
+     "digest": "7nfpaAXAd4mvmE8nACMgAZUwnCHi72pek4KNtmL61ytD",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.003879425,
+     "repay_usd": 0.028365035396393037,
+     "sender_net_usd_incl_gas": -0.001,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:23:25.727Z",
+     "digest": "7nfpaAXAd4mvmE8nACMgAZUwnCHi72pek4KNtmL61ytD",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.003879425,
+     "repay_usd": 0.0303651340461387,
+     "sender_net_usd_incl_gas": -0.001,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:32:56.533Z",
+     "digest": "9vVY1U8jGtiqRGNCwQmaCzRHsTt7ShYLEk266LiMYjWi",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002881102,
+     "repay_usd": 0.01229019915001266,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:37:01.242Z",
+     "digest": "8fnkVszxPayGd5y9sYE91igfvoJWx7FNBmgfXdmvB42z",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002873137,
+     "repay_usd": 0.011096451399962575,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:42:54.885Z",
+     "digest": "4eJ5us398MZrCHuLJCf7XoXRB3EXL1dPGpaNiTQBzjHm",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.00292986,
+     "repay_usd": 0.036278978051053505,
+     "sender_net_usd_incl_gas": -0.0011,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:42:56.621Z",
+     "digest": "HqhmmxufGRiSVkvdjjcV9Dgdz81Lm6kuQPmfG7fYSfV",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002959399,
+     "repay_usd": 0.042994493127222005,
+     "sender_net_usd_incl_gas": -0.0017,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:42:58.316Z",
+     "digest": "GcJm1NDV4if1FpXJSUhq6zqx4BoutQc7YDPoTEaD3C5P",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002959399,
+     "repay_usd": 0.0271949866885305,
+     "sender_net_usd_incl_gas": -0.002,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:43:10.897Z",
+     "digest": "7HaFocKJbm2L8G9tocwdaH3w34KYPgoTD99H2j8AMvRg",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002866076,
+     "repay_usd": 0.006295607925358501,
+     "sender_net_usd_incl_gas": -0.002,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:44:30.898Z",
+     "digest": "An6RQs4seqWtCruquVYK2XLyyNsZ7qrQLKuAmNwHzYNx",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.00022254,
+     "repay_usd": 0.026256040266716164,
+     "sender_net_usd_incl_gas": 0.0009,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:44:34.363Z",
+     "digest": "AkLpJMjvrWqjbcUUp3ZpooKXZXhsxvYvM89dPYbiM6Fw",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.003401991,
+     "repay_usd": 0.024859367982827833,
+     "sender_net_usd_incl_gas": -0.0008,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:44:34.363Z",
+     "digest": "AkLpJMjvrWqjbcUUp3ZpooKXZXhsxvYvM89dPYbiM6Fw",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.003401991,
+     "repay_usd": 0.024889339491065785,
+     "sender_net_usd_incl_gas": -0.0008,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:47:39.299Z",
+     "digest": "52jLUHbwRLJYUbGPpuAAQKoTm7oZ8dbUG4Rj2umeHsRQ",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.00020986,
+     "repay_usd": 0.02705028523502176,
+     "sender_net_usd_incl_gas": 0.0008,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:47:42.765Z",
+     "digest": "6zrbhrTmon171FAFt351tvbp2S6bqvvKCRg5UaicJbpR",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.003698449,
+     "repay_usd": 0.08364750399921302,
+     "sender_net_usd_incl_gas": 0.0008,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:48:25.355Z",
+     "digest": "4STy3QADTCrVvLegQZH9TduiDWFU2YbWuJ14Zu9pJDFv",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002961399,
+     "repay_usd": 0.017197197383530503,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:48:27.830Z",
+     "digest": "FfCjzJZZGXj2tQ2thojd8FHMP3vFK6BZPhjyqUnpC2L7",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.0002096,
+     "repay_usd": 0.02694338685563975,
+     "sender_net_usd_incl_gas": 0.0008,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:51:30.206Z",
+     "digest": "5qTVS57LmAz1e1oVEWHsZebCMPLeymKyeFfQai5cEy52",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.00298812,
+     "repay_usd": 0.010085793998155169,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T16:54:35.932Z",
+     "digest": "Xo6Rpr1hEAngJqMhsQp2HodEuzPqzyptn9jCcN319xX",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.001763331,
+     "repay_usd": 0.022017131607471003,
+     "sender_net_usd_incl_gas": -0.0003,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:04:33.379Z",
+     "digest": "B4onSm8a9Mq75y7BrGBeMgrVLuEjQSV6ADqcAkaxPnEj",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.002616855,
+     "repay_usd": 0.027613749589895164,
+     "sender_net_usd_incl_gas": -0.0,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:04:33.379Z",
+     "digest": "B4onSm8a9Mq75y7BrGBeMgrVLuEjQSV6ADqcAkaxPnEj",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.002616855,
+     "repay_usd": 0.02751484361270994,
+     "sender_net_usd_incl_gas": -0.0,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:04:36.447Z",
+     "digest": "CFbv5VA85JrGPTzt3Fk4VA5uXz3pc6Xe84VvKnHMTpRp",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.003675908,
+     "repay_usd": 0.027850524504974945,
+     "sender_net_usd_incl_gas": -0.001,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:04:36.447Z",
+     "digest": "CFbv5VA85JrGPTzt3Fk4VA5uXz3pc6Xe84VvKnHMTpRp",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.003675908,
+     "repay_usd": 0.025403850382483873,
+     "sender_net_usd_incl_gas": -0.001,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:14:18.330Z",
+     "digest": "4QaQnw3AX32MBX8huwVyywZT93sfjUdQTH1ygSdBZ7tt",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.00287584,
+     "repay_usd": 0.008494924484908777,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:44:00.042Z",
+     "digest": "9YChMHZxXDhVavZxYYkYBo41xzKMNsX5tggNcJbeTC3W",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002883193,
+     "repay_usd": 0.011016527377994717,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:53:27.211Z",
+     "digest": "Cj46B3AxKbLDKwC3LCskhiP4oXdvH9P1czUdXXrqKePN",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.00436779,
+     "repay_usd": 0.06402578047765216,
+     "sender_net_usd_incl_gas": -0.0013,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:59:49.448Z",
+     "digest": "2BeqGG2fmdqsvRRZwvKhZ41Pff5yLz7TyjGDkrRjRvNg",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002896698,
+     "repay_usd": 0.011539030671609593,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T18:44:32.178Z",
+     "digest": "2j21JEBRj2fGpAqcpdCiyJhUBGQDQrm3PnsQT2f2X141",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.010451501,
+     "repay_usd": 0.06728004169254341,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T18:44:34.495Z",
+     "digest": "5QZNaEfypbDoeNiNmCcBjFmwriq8jYYwvzo5uEhJ7KNn",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.003423763,
+     "repay_usd": 0.04137666617276042,
+     "sender_net_usd_incl_gas": 0.0014,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T18:44:38.451Z",
+     "digest": "BpiPHhWc9gVYSbeybrtxvHeJMU4ei4GsqFYo1gSDxcor",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.003127283,
+     "repay_usd": 0.0254468095442916,
+     "sender_net_usd_incl_gas": -0.0001,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T18:44:40.872Z",
+     "digest": "8Wz4RFYygKq2Y2kxZru2p42jutRi4cstn6xyUtEzn6mp",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.003123283,
+     "repay_usd": 0.01563413774718775,
+     "sender_net_usd_incl_gas": -0.0012,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T18:44:43.759Z",
+     "digest": "6ZzzHHjdTuC3qLvBBT6GTWrQ9wQevn1ZqZaxcdsSUPX7",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.003127283,
+     "repay_usd": 0.009614859842733397,
+     "sender_net_usd_incl_gas": -0.0019,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T18:45:28.419Z",
+     "digest": "6Z7pEimH49CbGTCZXDAbA2QUT3iQTFU3AxvyhAKtag6k",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002899695,
+     "repay_usd": 0.011295262404607624,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T18:45:51.819Z",
+     "digest": "AqMenEXe59ssMAp7HxAKcjgdoHVV7PCns4mkVoXeFicV",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002931198,
+     "repay_usd": 0.01726458779533207,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T19:03:00.970Z",
+     "digest": "2fsnfaUe9ppj9Jf51p1wpGFRHapgbarPq7p8ELSpLV9W",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002924695,
+     "repay_usd": 0.01203256150726112,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T19:03:14.341Z",
+     "digest": "GKivmun4gG1455hM98QSYaQ8Jm52sU5QM86DQsykqLBb",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002884193,
+     "repay_usd": 0.011062483690626235,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T19:41:42.314Z",
+     "digest": "CNfSBHQeHvA6GVbGErgpfSLbRCAnef5STqpWkThnETDt",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.002893237,
+     "repay_usd": 0.026405085606883327,
+     "sender_net_usd_incl_gas": -0.001,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T21:09:24.029Z",
+     "digest": "2dN3Tw3z7JGUAm8Mkt81GiGqrkddjMpexTTFAZwYpaJg",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002886648,
+     "repay_usd": 0.010818715423624267,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T21:36:27.623Z",
+     "digest": "BQ9HapkorPNJfJ7Be93rexHS8z6z29zgj33g8SgU6c1Q",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002954399,
+     "repay_usd": 0.010993569119778002,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T22:00:22.568Z",
+     "digest": "HzR4TjyYAc4UwRyuYBRVd2m9UE152qiqGAF5pS7TfvnS",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002998699,
+     "repay_usd": 0.007103429301202501,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T22:01:09.941Z",
+     "digest": "6aTXRM2cCTDTgVniP9qPKFchCExxPjWxeU5NNPZTMtTM",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002884193,
+     "repay_usd": 0.011021522629367708,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T22:25:38.218Z",
+     "digest": "4sNJ26ZQVDkr44jrtA2T3NXRfzL2Ys1EisDNHcSQAtKG",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.001879731,
+     "repay_usd": 0.096874579249728,
+     "sender_net_usd_incl_gas": 0.002,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T22:25:39.206Z",
+     "digest": "HEoN7eGuhbwioQumWSSnLTinrayqctJLyKrEGcwVnEyh",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002890041,
+     "repay_usd": 0.0063615933347715,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T22:37:26.998Z",
+     "digest": "6rj9UJ1ygGj4swzxkcepCeo7wrazj1MH6LwqcN2zTqL1",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.002897695,
+     "repay_usd": 0.01160896419083147,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T23:53:15.217Z",
+     "digest": "8RNRJN44GnKozhsdistej9RMrYuSyg2KLBsDqDuwTiU2",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.003103466,
+     "repay_usd": 0.005964330139351452,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-13T00:00:01.182Z",
+     "digest": "CpUzZjZosmJNdLxZZAtk4BzUr3jjx3H3QmDBRQRWZK6y",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003202992,
+     "repay_usd": 0.02936808187208966,
+     "sender_net_usd_incl_gas": -0.0016,
+     "flash_calls": [],
+     "obfuscated_calls": 38
+    },
+    {
+     "ts": "2026-11-13T00:00:01.182Z",
+     "digest": "BogdzAwe5suKAZKbmqhWu6u11DWeUsH9VW2hKxngFRBu",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003193022,
+     "repay_usd": 0.035111621900754904,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 38
+    },
+    {
+     "ts": "2026-11-13T00:00:01.451Z",
+     "digest": "DcBbb9qiWSwpaGZLwmj3ZvVGkZeNR27GwTKQF6tPUPMi",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003196872,
+     "repay_usd": 0.017999888797436366,
+     "sender_net_usd_incl_gas": -0.002,
+     "flash_calls": [],
+     "obfuscated_calls": 38
+    },
+    {
+     "ts": "2026-11-13T00:00:01.451Z",
+     "digest": "GjniQcP8HCpay5FZkoFqMwmJ85StEDCibJLSUhUpCsjj",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003196872,
+     "repay_usd": 0.03090761834524554,
+     "sender_net_usd_incl_gas": -0.0015,
+     "flash_calls": [],
+     "obfuscated_calls": 38
+    },
+    {
+     "ts": "2026-11-13T00:00:01.451Z",
+     "digest": "8ArMMeYXnAu8s72nHm67mmuYQWLUiW8XUZRUmw7TZtLG",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003196872,
+     "repay_usd": 0.020397609456472128,
+     "sender_net_usd_incl_gas": -0.0019,
+     "flash_calls": [],
+     "obfuscated_calls": 38
+    },
+    {
+     "ts": "2026-11-13T00:23:11.096Z",
+     "digest": "4ad8gQeEGuNZuydBhLyCxgxevCsQ5AkiNpceR2QjXyXn",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.003121432,
+     "repay_usd": 0.02468753133559694,
+     "sender_net_usd_incl_gas": -0.002,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-13T02:04:56.941Z",
+     "digest": "2SwjUgjEgw9fdkjNJDfqUmd7kDn33fYQggxA9x1n1vVJ",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.004506966,
+     "repay_usd": 0.09160574428599301,
+     "sender_net_usd_incl_gas": 0.0006,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-13T02:10:15.837Z",
+     "digest": "Cst5rrB8E6aXLUfxwrxg4BWkNbVPSwEabfVJkabMNgDT",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.00207615,
+     "repay_usd": 0.06154948931744795,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-13T02:10:19.914Z",
+     "digest": "GpgkHfkyw8Jgw5s8BwyskAQtH7SnhtquxyfWiomUDa5Z",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.003590092,
+     "repay_usd": 0.06609117186577151,
+     "sender_net_usd_incl_gas": -0.0007,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-13T02:10:21.659Z",
+     "digest": "9fB8aCFuPXPaNj5KtMprF27RHrAJJLHo1MCWr54UH9YC",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.003589092,
+     "repay_usd": 0.04064636042202911,
+     "sender_net_usd_incl_gas": -0.0017,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-13T02:10:22.628Z",
+     "digest": "7FyJkNTsMegYkbnv1onNQm1DZMfuowtDh2pSmiQkoCeX",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.001518905,
+     "repay_usd": 0.05414944200975406,
+     "sender_net_usd_incl_gas": 0.0007,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-13T02:15:30.397Z",
+     "digest": "GHKwsKieoRE6etqfEaPpfsURb8Ji22uuyDWwN6jFVUFb",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.001527078,
+     "repay_usd": 0.02848691952989402,
+     "sender_net_usd_incl_gas": -0.0,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    }
+   ]
+  },
+  "Suilend": {
+   "event_type": "0xf95b06141ed4a174f239417323bde3f209b972f5930d8521ea38a52aff3a6ddf::lending_market::LiquidateEvent",
+   "events": 100,
+   "txs": 90,
+   "window_utc": [
+    "2026-10-30T00:22:02.285Z",
+    "2026-11-12T14:57:05.210Z"
+   ],
+   "window_days": 13.61,
+   "events_per_day": 7.3,
+   "distinct_liquidators": 18,
+   "top_liquidators": [
+    [
+     "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     27,
+     0.3
+    ],
+    [
+     "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     12,
+     0.133
+    ],
+    [
+     "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     9,
+     0.1
+    ]
+   ],
+   "gas_sui_median": 0.49303,
+   "gas_sui_p90": 8.55739,
+   "gas_usd_median": 0.392,
+   "repay_usd_median": 62.34,
+   "repay_usd_sum": 133583.0,
+   "repay_usd_max": 89283.0,
+   "repay_lt_100usd_share": 0.61,
+   "liquidator_net_usd_median": 0.022,
+   "liquidator_net_usd_sum": 317.1,
+   "liquidator_net_usd_max": 152.5,
+   "priced_profit_txs": 86,
+   "flash_loan_txs": 65,
+   "obfuscated_bot_txs": 2,
+   "flash_sources": [
+    [
+     "0x260693ec::pool::flash_swap",
+     46
+    ],
+    [
+     "0x260693ec::pool::repay_flash_swap",
+     46
+    ],
+    [
+     "0xd0e7fbce::dex_cetus::flash_borrow_a",
+     9
+    ],
+    [
+     "0xd0e7fbce::dex_cetus::flash_repay_owe_b",
+     9
+    ],
+    [
+     "0x0e735f8c::pool::borrow_flashloan_quote",
+     3
+    ],
+    [
+     "0x0e735f8c::pool::return_flashloan_quote",
+     3
+    ]
+   ],
+   "sample_digests": [
+    "7UH2EhDfa1tGvL4SD2w6wJMitdoAAt1PH7j3ETXfb6q3",
+    "6sqyQrk7WhbiqGs7Mh1sA7e3aVsYNwtTzs8pBKCogifF",
+    "5pPURhD5L4hyhLQfwVp9VH5seDSzANi1cftrDTpYPbjk",
+    "5pPURhD5L4hyhLQfwVp9VH5seDSzANi1cftrDTpYPbjk",
+    "5yd8hzWt2x6izJwWVKgFktEUWQpRaTmc5iHN6xV3qHQF"
+   ],
+   "rows": [
+    {
+     "ts": "2026-10-30T00:22:02.285Z",
+     "digest": "GSUP69qFYStunUfAYQ2RxQyHfUo6qycv8Bskd2L9ESKb",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 7.518119072,
+     "repay_usd": 7448.292506608327,
+     "sender_net_usd_incl_gas": -5.9769,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T00:22:02.285Z",
+     "digest": "DPJajFE5SxCrn4bYwrXs2K4cAZF68kcZNSHGR7JPrFDM",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 5.095979127,
+     "repay_usd": 1232.0808682712616,
+     "sender_net_usd_incl_gas": 28.2948,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T00:22:02.285Z",
+     "digest": "GwcHbtoc63LrsrFeMYsSwqvVjQQpf31mmrpJ3392kfGS",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 0.940758255,
+     "repay_usd": 578.5810800874085,
+     "sender_net_usd_incl_gas": -0.7479,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T00:22:03.589Z",
+     "digest": "775CL8esB5H3pohDjhPGFXkA9oxQ3R3viy3DSApyVar7",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.804677267,
+     "repay_usd": 130.82708372685516,
+     "sender_net_usd_incl_gas": 8.3657,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T00:22:04.607Z",
+     "digest": "EhPCnDAsiGhvs3ykk5GCwCezZ2LNgH3j9q7RQUUmDw7V",
+     "sender": "0x7f2f47b55ca7766f6606daa6bd0f035594bcbadaaabcbf63ba96ec5231b01dfa",
+     "status": "SUCCESS",
+     "gas_sui": 0.077115609,
+     "repay_usd": 23.355301713461614,
+     "sender_net_usd_incl_gas": -0.0613,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T00:22:30.985Z",
+     "digest": "kDmoX9wFsWmkxSWZtRF6wFnYmQunVSPuDigSdwjWy2z",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.002636306,
+     "repay_usd": 1.061733882042743,
+     "sender_net_usd_incl_gas": 0.0191,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T00:23:17.532Z",
+     "digest": "H3pDQUvFL6wcJGMtL42Sy8abERHz8q13hHzjP9D8RX6n",
+     "sender": "0xce0145824b2de189f3599b98ded9f19222c30abdc65bc60b48307f9c4f6274fe",
+     "status": "SUCCESS",
+     "gas_sui": 0.3509241,
+     "repay_usd": 90.47548020815773,
+     "sender_net_usd_incl_gas": -5.5917,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T00:30:19.666Z",
+     "digest": "BEFkQPobk4jVvhBcfYLafRhg94DVS2ToaLT453hCebSH",
+     "sender": "0x8c14b3a0244d945e7695f9f114caab609f49e080ef80df0a395dcc6ddc165b59",
+     "status": "SUCCESS",
+     "gas_sui": 0.127550193,
+     "repay_usd": 26.0567282217349,
+     "sender_net_usd_incl_gas": 0.6064,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T01:31:11.529Z",
+     "digest": "86aSufmpTCuXHfMTaaNbzGhed6NvF9opsQg96656da4E",
+     "sender": "0x8c14b3a0244d945e7695f9f114caab609f49e080ef80df0a395dcc6ddc165b59",
+     "status": "SUCCESS",
+     "gas_sui": 0.843587979,
+     "repay_usd": 267.1943704129931,
+     "sender_net_usd_incl_gas": 6.8332,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T12:42:24.335Z",
+     "digest": "CSurdpaDxidVKojHzqNK9s5wUyBmfW9huRu3zNq7mdaw",
+     "sender": "0x7f2f47b55ca7766f6606daa6bd0f035594bcbadaaabcbf63ba96ec5231b01dfa",
+     "status": "SUCCESS",
+     "gas_sui": 0.045245624,
+     "repay_usd": 33.893975418977845,
+     "sender_net_usd_incl_gas": -0.036,
+     "flash_calls": [
+      "0xd075338d::pool::flash_swap",
+      "0xd075338d::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-02T16:22:27.559Z",
+     "digest": "76PjkniN9BFXg5c86F32idv2TJKKR62A95Sj9k2gd8vd",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.019753917,
+     "repay_usd": 0.013314056017468502,
+     "sender_net_usd_incl_gas": -0.0155,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-03T14:35:35.030Z",
+     "digest": "8oNLtL4ACS36CV21MJ2M2U1CTVksrbpmfEqnujarN9Pu",
+     "sender": "0xf4fed53ed5258ba318c5dcb3ff9054b1238e0aa61453410149a6cd39f3ca0755",
+     "status": "SUCCESS",
+     "gas_sui": 0.005228465,
+     "repay_usd": 0.9446601182826045,
+     "sender_net_usd_incl_gas": 0.0244,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-04T15:04:22.882Z",
+     "digest": "9estD1ayBqUrGNZvawFoTKLS9i9XUeVD46ozPDDpTWhG",
+     "sender": "0xce0145824b2de189f3599b98ded9f19222c30abdc65bc60b48307f9c4f6274fe",
+     "status": "SUCCESS",
+     "gas_sui": 0.00137832,
+     "repay_usd": 0.15529584552505554,
+     "sender_net_usd_incl_gas": 0.004,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T15:11:44.442Z",
+     "digest": "CxUkNpoDCzfLzGVgD7t4wYMPoR59z4YMLxsDn9ptowCP",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 1.004780897,
+     "repay_usd": 389.7343355741014,
+     "sender_net_usd_incl_gas": 9.8141,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T15:24:25.919Z",
+     "digest": "H33vjrKaVMRJnHZZvpyKzYJsWGqgvCJsgpxmuKvqYyMf",
+     "sender": "0x041c09a3cde2713f5ea4e8b152c50f0516d2b22a51c15b73d39403eab00bbc84",
+     "status": "SUCCESS",
+     "gas_sui": 0.06248506,
+     "repay_usd": 7.116603992990368,
+     "sender_net_usd_incl_gas": 0.2023,
+     "flash_calls": [
+      "0xfa8b470f::liq::flash_liq_suilend_usdc_bridge_b_0"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T15:24:45.349Z",
+     "digest": "GKfWuPy42dm2DZAn5qCcQhwdUJzqWuYuMSYWmFiCFWog",
+     "sender": "0xb7f7e5fa41cf776d26ca18936e89d18517c0e592fe9b39ae02578c17d35fe27c",
+     "status": "SUCCESS",
+     "gas_sui": 0.001256696,
+     "repay_usd": 1.99823414250091e-06,
+     "sender_net_usd_incl_gas": -0.001,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T15:51:15.314Z",
+     "digest": "4zLjsWPmPpccAHF1zHJW3B7zDPrf5UMVL1f3gm7QMiCc",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.077782275,
+     "repay_usd": 27.1167386768686,
+     "sender_net_usd_incl_gas": 0.6727,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T15:51:22.652Z",
+     "digest": "9erBxU8CRhVBKnYL2M6yGheWY9wuGBDjCZZKbWzq11iU",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.417984898,
+     "repay_usd": 0.002177518510629,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T15:51:22.652Z",
+     "digest": "9erBxU8CRhVBKnYL2M6yGheWY9wuGBDjCZZKbWzq11iU",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.417984898,
+     "repay_usd": 48.4381254400499,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T15:52:44.704Z",
+     "digest": "2a3hSDbE2zoPS2QkLcj18maUC83j1buK5ThQW3v2CKnZ",
+     "sender": "0xb7f7e5fa41cf776d26ca18936e89d18517c0e592fe9b39ae02578c17d35fe27c",
+     "status": "SUCCESS",
+     "gas_sui": -0.000700193,
+     "repay_usd": 0.00012197302952100002,
+     "sender_net_usd_incl_gas": 0.0006,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T15:53:08.706Z",
+     "digest": "8LsN8hFnXSjnG3pjH2QPQnn7FYhWr1HGWc8ZYYbwFF68",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 2.930802434,
+     "repay_usd": 1.0997568235500001e-05,
+     "sender_net_usd_incl_gas": -2.33,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T15:53:08.706Z",
+     "digest": "8LsN8hFnXSjnG3pjH2QPQnn7FYhWr1HGWc8ZYYbwFF68",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 2.930802434,
+     "repay_usd": 128.3691652178203,
+     "sender_net_usd_incl_gas": -2.33,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T21:25:57.472Z",
+     "digest": "FbDXrPnggUAJSkXCcTBaGz2HAXiUoWgHKZYnPx65sg4m",
+     "sender": "0x9576acfffb017754c7c3ab84768d09e2b2d017a797490e1ebdb8e53dcb14596d",
+     "status": "SUCCESS",
+     "gas_sui": 0.659602202,
+     "repay_usd": 98.43509219163037,
+     "sender_net_usd_incl_gas": 2.2403,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T23:08:20.472Z",
+     "digest": "G7ntukGbUYB6Vz1KVf756CXUzQAwt97TB8giWZiX4N62",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 29.008198238,
+     "repay_usd": 1797.4763289878588,
+     "sender_net_usd_incl_gas": -23.0615,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T23:08:23.485Z",
+     "digest": "DV39m8DuTZoKcpn2b7daHU4mk8Hrw5UpbuzD3funnH25",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.563125918,
+     "repay_usd": 96.60691843445456,
+     "sender_net_usd_incl_gas": 2.5446,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-07T07:46:35.729Z",
+     "digest": "9aQRmqGo2Z8YWKe6qNZ9jr4ikWubzB2Xiqq7AEKjmDYZ",
+     "sender": "0x8c14b3a0244d945e7695f9f114caab609f49e080ef80df0a395dcc6ddc165b59",
+     "status": "SUCCESS",
+     "gas_sui": 0.057087604,
+     "repay_usd": 54.71568172791255,
+     "sender_net_usd_incl_gas": 1.4401,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:53:05.331Z",
+     "digest": "9AjLZUqLAjruzMdfP2PkZdJ7K4ntes89X9hNLvUjMvRQ",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.971223839,
+     "repay_usd": 195.33126300458335,
+     "sender_net_usd_incl_gas": 5.5989,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:15.002Z",
+     "digest": "As1HLUheLQuCubVCixFAgotjQqjiz6VwzfK9J39GBr8G",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.304394967,
+     "repay_usd": 33.87898530660603,
+     "sender_net_usd_incl_gas": -0.242,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:34.430Z",
+     "digest": "5Skr4zrwNLzM421QwWJmQZrZtrFjPB5ci8dziR3UryiG",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 5.016886278,
+     "repay_usd": 349.25838355114405,
+     "sender_net_usd_incl_gas": -3.9884,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:35.268Z",
+     "digest": "AbiUMjGh8BSGh2GoyKGr9xfSMnV2kThP6v6s7tuGP9qc",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 9.821547629,
+     "repay_usd": 4008.678129575904,
+     "sender_net_usd_incl_gas": 105.5482,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:38.171Z",
+     "digest": "D5zC5LtTXRKvho6YGR8GKW6th8Q1sJBQTUKEDx6TmkAn",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 5.02624392,
+     "repay_usd": 311.97216821876907,
+     "sender_net_usd_incl_gas": -3.9959,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:38.171Z",
+     "digest": "C3H2NDt1j9xHTZsG4upXS6iGGw4zXivkKzh6xb4pfFv9",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 8.557390219,
+     "repay_usd": 610.8936591821837,
+     "sender_net_usd_incl_gas": -6.8031,
+     "flash_calls": [
+      "0xd0e7fbce::dex_bluefin::flash_borrow_b",
+      "0xd0e7fbce::dex_bluefin::flash_repay_owe_a"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:40.016Z",
+     "digest": "996ZUxG4puV96F1Yyj6FnN3KLqM2JPMoDMz8ZAitqNr5",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 16.146106095,
+     "repay_usd": 1201.1274816340485,
+     "sender_net_usd_incl_gas": -12.8362,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:41.535Z",
+     "digest": "DeTMM5uhgMKHLexy9sYCYFJx1aqDsqaCfV14T1mEbb2U",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 4.236635735,
+     "repay_usd": 401.3619351984114,
+     "sender_net_usd_incl_gas": -3.3681,
+     "flash_calls": [
+      "0xd0e7fbce::dex_bluefin::flash_borrow_a",
+      "0xd0e7fbce::dex_bluefin::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:42.052Z",
+     "digest": "9FkkuJCHfjYUFAw7q83G8LvRaihynVS655jTGcrS42br",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 2.695528807,
+     "repay_usd": 189.38173121791235,
+     "sender_net_usd_incl_gas": -2.1429,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:42.552Z",
+     "digest": "3pvXS1w2mnnVCjiibENQ1AuqCsUiyDEsjKmRfrjYT1Bs",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.554659814,
+     "repay_usd": 48.56826227027546,
+     "sender_net_usd_incl_gas": -0.441,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:43.727Z",
+     "digest": "EUih4yFNt71K5eBA4tkdB7ChkFZ9KX7JQou8CyEgv6ZE",
+     "sender": "0x041c09a3cde2713f5ea4e8b152c50f0516d2b22a51c15b73d39403eab00bbc84",
+     "status": "SUCCESS",
+     "gas_sui": 0.414402261,
+     "repay_usd": 60.34499161306072,
+     "sender_net_usd_incl_gas": 1.3099,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:44.191Z",
+     "digest": "HYNaF84suKvUy9krmo5a2KHh46xNfkoLebGXpS76pXxU",
+     "sender": "0xa63573498f634fcbd98193e8982c45c2e1780fb30734a0b32799c00c81885045",
+     "status": "SUCCESS",
+     "gas_sui": 0.015757673,
+     "repay_usd": 5.240232288312326,
+     "sender_net_usd_incl_gas": 0.1545,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:06.810Z",
+     "digest": "vGFr5Y7apk3fPW52ucXb4JJLH3qR4GCGqhuuoa5f6ch",
+     "sender": "0x8c14b3a0244d945e7695f9f114caab609f49e080ef80df0a395dcc6ddc165b59",
+     "status": "SUCCESS",
+     "gas_sui": 0.416596758,
+     "repay_usd": 11.566103990805,
+     "sender_net_usd_incl_gas": -0.0543,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:16.435Z",
+     "digest": "DYeWz2GcxW4p9awdfE7y6XyXe7eHgRdgh76h57x3ceFi",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 23.175614758,
+     "repay_usd": 0.08941198582327448,
+     "sender_net_usd_incl_gas": -18.4246,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:16.435Z",
+     "digest": "DYeWz2GcxW4p9awdfE7y6XyXe7eHgRdgh76h57x3ceFi",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 23.175614758,
+     "repay_usd": 0.05206199234871871,
+     "sender_net_usd_incl_gas": -18.4246,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:16.435Z",
+     "digest": "DYeWz2GcxW4p9awdfE7y6XyXe7eHgRdgh76h57x3ceFi",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 23.175614758,
+     "repay_usd": 539.5455227647443,
+     "sender_net_usd_incl_gas": -18.4246,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:17.230Z",
+     "digest": "9wgasJ6SHc3n1eBp3Y16pasD5oG8j9dsiLevnoZrcZsR",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 8.456236245,
+     "repay_usd": 402.5555130694452,
+     "sender_net_usd_incl_gas": -6.7227,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:18.549Z",
+     "digest": "DjjThZzqb7s9Nk4wEThaomQYY8o5n5pVdCThKwFWk8xX",
+     "sender": "0xd09783e7fe926e738c17522fed72866ef53b85d764bf10c0448854ba041a23ee",
+     "status": "SUCCESS",
+     "gas_sui": 2.072393093,
+     "repay_usd": 75.33434019254766,
+     "sender_net_usd_incl_gas": -1.6476,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:18.774Z",
+     "digest": "2ABBYpYPJZJ485TVFVRrABzWadCYZTLg7Dg3jm1DsRwo",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.187776532,
+     "repay_usd": 25.054599967380273,
+     "sender_net_usd_incl_gas": 1.5429,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:21.140Z",
+     "digest": "GUf78hsdcZW9J21tZVHPTm5MhPvjCbXY7SDcob6K4D84",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.147143678,
+     "repay_usd": 46.30194655303814,
+     "sender_net_usd_incl_gas": 1.4979,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:25.238Z",
+     "digest": "BCKGoAxXRjjMt5UJ7zjCxBEzszF8bGJ6EGfqaT59Hf9M",
+     "sender": "0xce0145824b2de189f3599b98ded9f19222c30abdc65bc60b48307f9c4f6274fe",
+     "status": "SUCCESS",
+     "gas_sui": 0.002495686,
+     "repay_usd": 0.018257335267190443,
+     "sender_net_usd_incl_gas": -0.0007,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:30.744Z",
+     "digest": "6UmCCVJgVQjcnraVRnaNKKeApkPB7hz7vQSsMMVFBUWE",
+     "sender": "0xb7f7e5fa41cf776d26ca18936e89d18517c0e592fe9b39ae02578c17d35fe27c",
+     "status": "SUCCESS",
+     "gas_sui": -0.000223421,
+     "repay_usd": 2.9993367915000006e-06,
+     "sender_net_usd_incl_gas": 0.0002,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:36.047Z",
+     "digest": "56Hjk7wwesCLtp8Ea4QntXx8cJyvWSWvrdZbotM4Wy3q",
+     "sender": "0x8c14b3a0244d945e7695f9f114caab609f49e080ef80df0a395dcc6ddc165b59",
+     "status": "SUCCESS",
+     "gas_sui": 0.341130304,
+     "repay_usd": 11.670047227755001,
+     "sender_net_usd_incl_gas": -0.0315,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:37.130Z",
+     "digest": "74i8edhKL8TffkBhDemW8D6GcoFH3rgiDSRCZMv32kKW",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 12.312105991,
+     "repay_usd": 829.1385592228913,
+     "sender_net_usd_incl_gas": -9.7881,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:38.337Z",
+     "digest": "9Y4Ptj5uMhDZywzjLZcW3uLkmU9fmYbRBN6CEwuNyYu9",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.098364743,
+     "repay_usd": 29.038877208071447,
+     "sender_net_usd_incl_gas": 0.8247,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:38.545Z",
+     "digest": "B1ybzgMBrJ9T3Dv43eMTZJbuLZRTttrU29s4UPGkQFWW",
+     "sender": "0x3eb5e1bcaf2d6b8d608ce648d307f3f763b6ad5e6be316ffa40cea1d718bd27d",
+     "status": "SUCCESS",
+     "gas_sui": 0.287818858,
+     "repay_usd": 28.86180412455508,
+     "sender_net_usd_incl_gas": 0.5739,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:39.423Z",
+     "digest": "3eZ1fn6rH7Tmycy6byYS3qGXiBVYQUBXTzaGwHL9ppvE",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.363398714,
+     "repay_usd": 98.68070188281273,
+     "sender_net_usd_incl_gas": 2.9546,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:39.423Z",
+     "digest": "5K1NAqRXL7iBaRMZVh72skBuoMsfgTRwdiLFhiPiSQXw",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.08624838,
+     "repay_usd": 24.19648271287961,
+     "sender_net_usd_incl_gas": 0.7243,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:40.167Z",
+     "digest": "2tBJNi8tLYjmKRyoeJTQY7YthJmuMVkEc2bNkVtN2DPY",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 1.06956268,
+     "repay_usd": 281.8698663910596,
+     "sender_net_usd_incl_gas": 8.8472,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:41.077Z",
+     "digest": "3NXuu3YgvGt3fdnXBVCwddF8R1ubK8JUj8rAhsChVRqc",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 20.905672583,
+     "repay_usd": 5056.551102599012,
+     "sender_net_usd_incl_gas": 152.4617,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:41.955Z",
+     "digest": "7XMCmxGGijuxeLssKmL43nzMiEbYAZfNd52ng1qCPwue",
+     "sender": "0x8a173388d7ec32d6f79277eb17c4cee13612508aa4dc9f722742dad648c34234",
+     "status": "SUCCESS",
+     "gas_sui": 0.065259509,
+     "repay_usd": 11.78227072335512,
+     "sender_net_usd_incl_gas": 0.318,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:42.755Z",
+     "digest": "DJHNFPBuAWxTADzMBw8MSoTshUZxzQU5BtTATHFNxv2k",
+     "sender": "0xa63573498f634fcbd98193e8982c45c2e1780fb30734a0b32799c00c81885045",
+     "status": "SUCCESS",
+     "gas_sui": 0.020636617,
+     "repay_usd": 17.90255641568221,
+     "sender_net_usd_incl_gas": 0.7259,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:44.781Z",
+     "digest": "457Ufcwg4Ej2eSzL7zbT7qZrei2Bw283AF6UD2FVZoKm",
+     "sender": "0xa63573498f634fcbd98193e8982c45c2e1780fb30734a0b32799c00c81885045",
+     "status": "SUCCESS",
+     "gas_sui": 0.820636181,
+     "repay_usd": 1034.7037499804064,
+     "sender_net_usd_incl_gas": 35.7101,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:45.611Z",
+     "digest": "3323N6mjrBwbYPqb3h4t2uTadW3s5hwEUdScyAq1Q6C8",
+     "sender": "0xce0145824b2de189f3599b98ded9f19222c30abdc65bc60b48307f9c4f6274fe",
+     "status": "SUCCESS",
+     "gas_sui": 0.003769159,
+     "repay_usd": 5.998673583000001e-05,
+     "sender_net_usd_incl_gas": -0.003,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:47.273Z",
+     "digest": "AGT9zpC3wUTvCJUu8bAa8CHy3tWMYiA1NLYStahLc2wW",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.562331197,
+     "repay_usd": 90.65597302249394,
+     "sender_net_usd_incl_gas": 2.6294,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:53.642Z",
+     "digest": "Eq2J2PFtVLNzUghoUcQ4y4ZiYNn7QnGZcGhDAGCevrj",
+     "sender": "0xce0145824b2de189f3599b98ded9f19222c30abdc65bc60b48307f9c4f6274fe",
+     "status": "SUCCESS",
+     "gas_sui": 0.431405608,
+     "repay_usd": 93.90355219842405,
+     "sender_net_usd_incl_gas": -0.9895,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:58:04.189Z",
+     "digest": "HUKqRVpJNuhmzx7SsAPuHgb3Lq5kt2tT1FnR7mSEv3DV",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.234321616,
+     "repay_usd": 9.997789305000001e-07,
+     "sender_net_usd_incl_gas": -0.1863,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:58:04.189Z",
+     "digest": "HUKqRVpJNuhmzx7SsAPuHgb3Lq5kt2tT1FnR7mSEv3DV",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 0.234321616,
+     "repay_usd": 17.9125801992394,
+     "sender_net_usd_incl_gas": -0.1863,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T13:30:07.513Z",
+     "digest": "HQS2pRmat2v8YrBCCrZSnww8RFyLuSXs7GqRMzdYTAiY",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 7.719759722,
+     "repay_usd": 1.9983441293783732,
+     "sender_net_usd_incl_gas": -6.1372,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T13:30:07.513Z",
+     "digest": "HQS2pRmat2v8YrBCCrZSnww8RFyLuSXs7GqRMzdYTAiY",
+     "sender": "0x7da6872f15af113ffacbe83a8c2cfb03cc0f9fb1283f9434b053e9639668155b",
+     "status": "SUCCESS",
+     "gas_sui": 7.719759722,
+     "repay_usd": 304.02396871178803,
+     "sender_net_usd_incl_gas": -6.1372,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T13:30:25.665Z",
+     "digest": "3TQgt7abctnGRkCiEvc2xAUvauKhgxJqCTD1FVBTpzKh",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 3.274029746,
+     "repay_usd": 0.005324822583843001,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T13:30:25.665Z",
+     "digest": "3TQgt7abctnGRkCiEvc2xAUvauKhgxJqCTD1FVBTpzKh",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 3.274029746,
+     "repay_usd": 297.9440980829475,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:37:30.941Z",
+     "digest": "GFDvrpiC69TyKHe3cRute2rbCDKeaUBqN6TeBj2FAU96",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.293949292,
+     "repay_usd": 78.81552343893891,
+     "sender_net_usd_incl_gas": 2.1365,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:37:33.973Z",
+     "digest": "AjBRuRZ75TTF2admzbrGgCbo7EcKZDuQin7bpzRDo979",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.004652682,
+     "repay_usd": 0.004091095383606001,
+     "sender_net_usd_incl_gas": -0.0036,
+     "flash_calls": [],
+     "obfuscated_calls": 30
+    },
+    {
+     "ts": "2026-11-10T15:37:39.552Z",
+     "digest": "FkMKLUZatAbeJWBALEZJNhYbygNd3vsQ73emfVhs46s9",
+     "sender": "0xb7f7e5fa41cf776d26ca18936e89d18517c0e592fe9b39ae02578c17d35fe27c",
+     "status": "SUCCESS",
+     "gas_sui": 0.017148648,
+     "repay_usd": 2.2994915401500004e-05,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:37:39.552Z",
+     "digest": "FkMKLUZatAbeJWBALEZJNhYbygNd3vsQ73emfVhs46s9",
+     "sender": "0xb7f7e5fa41cf776d26ca18936e89d18517c0e592fe9b39ae02578c17d35fe27c",
+     "status": "SUCCESS",
+     "gas_sui": 0.017148648,
+     "repay_usd": 2.5845305127934113,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:40:27.128Z",
+     "digest": "CHJYyQCwW5y7edG9fhidiFWUW1ZfwPRKJ4i9Y1E6uHE4",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 7.558551494,
+     "repay_usd": 638.9685423094369,
+     "sender_net_usd_incl_gas": -6.009,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:44:30.445Z",
+     "digest": "3jLm7gTv7NdfZH9BypJPWKceGtGFSAByaKHAuAsqTCa2",
+     "sender": "0xb7f7e5fa41cf776d26ca18936e89d18517c0e592fe9b39ae02578c17d35fe27c",
+     "status": "SUCCESS",
+     "gas_sui": 0.004874471,
+     "repay_usd": 0.6164273441230071,
+     "sender_net_usd_incl_gas": 0.0079,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:44:39.480Z",
+     "digest": "DjwMBp4MQvuj7pAF62DcsrohsVMm9X13doyXZFSngDnK",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.773405178,
+     "repay_usd": 306.892472432885,
+     "sender_net_usd_incl_gas": 8.3608,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:44:40.266Z",
+     "digest": "9pi1XVqZvKRjQWDExFnGXe2rUXmaa6cVAtpZwE91aCD6",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 3.369714688,
+     "repay_usd": 0.004923648927122243,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:44:40.266Z",
+     "digest": "9pi1XVqZvKRjQWDExFnGXe2rUXmaa6cVAtpZwE91aCD6",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 3.369714688,
+     "repay_usd": 889.742706361255,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T04:07:03.250Z",
+     "digest": "BBYdEHVejt9HHSQeGGTnWpFF32hF4fKHQ9Ktwc3tzTZA",
+     "sender": "0xb7f7e5fa41cf776d26ca18936e89d18517c0e592fe9b39ae02578c17d35fe27c",
+     "status": "SUCCESS",
+     "gas_sui": 0.001414526,
+     "repay_usd": 0.0023994694332,
+     "sender_net_usd_incl_gas": -0.0011,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:08:29.906Z",
+     "digest": "BN2NY9YhD2ekXCqnn1ZFr16jh8MHK2b3nvJJYfkeNZgN",
+     "sender": "0x041c09a3cde2713f5ea4e8b152c50f0516d2b22a51c15b73d39403eab00bbc84",
+     "status": "SUCCESS",
+     "gas_sui": 0.728638192,
+     "repay_usd": 53.716128376577586,
+     "sender_net_usd_incl_gas": 0.9577,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:09:45.319Z",
+     "digest": "6VaidiYZseQgkucCbnRXVmQ4n8E4ravCyHWC6Qq4brAK",
+     "sender": "0x9576acfffb017754c7c3ab84768d09e2b2d017a797490e1ebdb8e53dcb14596d",
+     "status": "SUCCESS",
+     "gas_sui": 0.426656438,
+     "repay_usd": 64.34231173210155,
+     "sender_net_usd_incl_gas": 1.5528,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:09:49.730Z",
+     "digest": "2oW8HH36THGEhHc6T1NA99t3n85PvoRbPYWPSJnGZBUB",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 40.929331026,
+     "repay_usd": 89282.69143368225,
+     "sender_net_usd_incl_gas": -32.5388,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:09:50.985Z",
+     "digest": "AyYAMVLxx9DK9EcUqmnzKwE4Td1fNQFg4RUgnzLMjYNU",
+     "sender": "0xb7f7e5fa41cf776d26ca18936e89d18517c0e592fe9b39ae02578c17d35fe27c",
+     "status": "SUCCESS",
+     "gas_sui": 0.66359619,
+     "repay_usd": 188.42072771345283,
+     "sender_net_usd_incl_gas": 6.4543,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:09:50.985Z",
+     "digest": "C3ZidtXagNCNuZLgwU6mk2gdhfYd1p3LKt1LrnPn69sK",
+     "sender": "0xb7f7e5fa41cf776d26ca18936e89d18517c0e592fe9b39ae02578c17d35fe27c",
+     "status": "SUCCESS",
+     "gas_sui": 0.095041804,
+     "repay_usd": 18.842072671367394,
+     "sender_net_usd_incl_gas": 0.4609,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:09:52.653Z",
+     "digest": "FHiaep1nAFNNk4jc6jHka8rFzpr7KK4xBwMEsZvHNQvC",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 26.142774032,
+     "repay_usd": 5935.4878185340385,
+     "sender_net_usd_incl_gas": -20.7835,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:09:56.099Z",
+     "digest": "mwLKVmPfQYtvDMCs5uKnZ565gPL1nNKzsWnxP3SJr6Z",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.810728437,
+     "repay_usd": 104.91702291759259,
+     "sender_net_usd_incl_gas": 6.3034,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:09:59.363Z",
+     "digest": "Bk2uRayR5dyTWrejntyaBko2uTYZiDa4GzaFHyvEKzhg",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.286218294,
+     "repay_usd": 119.30985739731241,
+     "sender_net_usd_incl_gas": 3.3313,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:10:00.093Z",
+     "digest": "GRdxRNRfakfmNqTvt72yaM5GYTdu1KrU3FnsC88ZfZhj",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 7.802728421,
+     "repay_usd": 3209.0312382031198,
+     "sender_net_usd_incl_gas": 80.9091,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:10:00.343Z",
+     "digest": "GUNqwu5d3STHjm1etdTw4mcTySBK9YKHUAxQfaSxqCHm",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 14.96456087,
+     "repay_usd": 1575.9776873628666,
+     "sender_net_usd_incl_gas": -11.8968,
+     "flash_calls": [
+      "0xd0e7fbce::dex_bluefin::flash_borrow_b",
+      "0xd0e7fbce::dex_bluefin::flash_repay_owe_a"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:10:04.266Z",
+     "digest": "75VRWz5JZ27Z3DCpDBHepLudjR7Csqbp4ThwP6VxSidK",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.32162468,
+     "repay_usd": 78.44302680479215,
+     "sender_net_usd_incl_gas": 2.3841,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:10:04.470Z",
+     "digest": "HHfCi3kS1RM37BP7UWuafSeeJ2gqDfKHkN7wxWfBjREg",
+     "sender": "0x041c09a3cde2713f5ea4e8b152c50f0516d2b22a51c15b73d39403eab00bbc84",
+     "status": "SUCCESS",
+     "gas_sui": 0.27224078,
+     "repay_usd": 27.120766999939484,
+     "sender_net_usd_incl_gas": 0.3722,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:10:05.521Z",
+     "digest": "6C5pGna3uisnYqS6Np3maFdvpe41bUjvuFUesuapd1rp",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.685359632,
+     "repay_usd": 279.58869280047423,
+     "sender_net_usd_incl_gas": 7.5224,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:10:07.161Z",
+     "digest": "DZ1amkpcoZcaZnTQGuMy7rw2xuKSx3ydzWrGTXoqjyeb",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.408259627,
+     "repay_usd": 78.1847509143393,
+     "sender_net_usd_incl_gas": 2.3086,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:10:08.285Z",
+     "digest": "Ddgo286z9hHL13v467gts4KWoSMLKdYu8C15qSRntRFe",
+     "sender": "0xcd094da1f95aacd34f73ce37208a626dd06b48e514e457c5135fd83ea04309b3",
+     "status": "SUCCESS",
+     "gas_sui": 0.697649649,
+     "repay_usd": 249.74029283039673,
+     "sender_net_usd_incl_gas": 6.8872,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:10:08.697Z",
+     "digest": "2kTVjqRN1peG9hzKvuVdYZSq8asDZnYaMLF5Xg5AP9qX",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.292488629,
+     "repay_usd": 48.307409343781686,
+     "sender_net_usd_incl_gas": 1.1963,
+     "flash_calls": [],
+     "obfuscated_calls": 28
+    },
+    {
+     "ts": "2026-11-12T13:10:09.370Z",
+     "digest": "2qV5xvhUvWv6KoqWHUn9fqT88CRv1GJq63tHQtgv7HcV",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 7.312214625,
+     "repay_usd": 530.2864559165901,
+     "sender_net_usd_incl_gas": -5.8132,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:23.544Z",
+     "digest": "7UH2EhDfa1tGvL4SD2w6wJMitdoAAt1PH7j3ETXfb6q3",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 2.504197064,
+     "repay_usd": 151.30224429246886,
+     "sender_net_usd_incl_gas": 2.5279,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:30.172Z",
+     "digest": "6sqyQrk7WhbiqGs7Mh1sA7e3aVsYNwtTzs8pBKCogifF",
+     "sender": "0x8c14b3a0244d945e7695f9f114caab609f49e080ef80df0a395dcc6ddc165b59",
+     "status": "SUCCESS",
+     "gas_sui": 0.634400211,
+     "repay_usd": 5.210469461234396,
+     "sender_net_usd_incl_gas": -0.3488,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:56.156Z",
+     "digest": "5pPURhD5L4hyhLQfwVp9VH5seDSzANi1cftrDTpYPbjk",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 7.592683944,
+     "repay_usd": 1.99823414250091e-06,
+     "sender_net_usd_incl_gas": -6.0362,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:56.156Z",
+     "digest": "5pPURhD5L4hyhLQfwVp9VH5seDSzANi1cftrDTpYPbjk",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 7.592683944,
+     "repay_usd": 408.8316927529631,
+     "sender_net_usd_incl_gas": -6.0362,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:57:05.210Z",
+     "digest": "5yd8hzWt2x6izJwWVKgFktEUWQpRaTmc5iHN6xV3qHQF",
+     "sender": "0x7f2f47b55ca7766f6606daa6bd0f035594bcbadaaabcbf63ba96ec5231b01dfa",
+     "status": "SUCCESS",
+     "gas_sui": 0.018595567,
+     "repay_usd": 27.165268259821392,
+     "sender_net_usd_incl_gas": -0.0148,
+     "flash_calls": [
+      "0xd075338d::pool::flash_swap",
+      "0xd075338d::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    }
+   ]
+  },
+  "Scallop": {
+   "event_type": "0x6e641f0dca8aedab3101d047e96439178f16301bf0b57fe8745086ff1195eb3e::liquidate::LiquidateEventV2",
+   "events": 100,
+   "txs": 99,
+   "window_utc": [
+    "2026-11-07T14:30:28.606Z",
+    "2026-11-13T01:38:52.435Z"
+   ],
+   "window_days": 5.46,
+   "events_per_day": 18.3,
+   "distinct_liquidators": 12,
+   "top_liquidators": [
+    [
+     "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     34,
+     0.343
+    ],
+    [
+     "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     22,
+     0.222
+    ],
+    [
+     "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     15,
+     0.152
+    ]
+   ],
+   "gas_sui_median": 0.00267,
+   "gas_sui_p90": 0.01676,
+   "gas_usd_median": 0.0021,
+   "repay_usd_median": 0.1,
+   "repay_usd_sum": 20252.0,
+   "repay_usd_max": 17745.0,
+   "repay_lt_100usd_share": 0.92,
+   "liquidator_net_usd_median": 0.001,
+   "liquidator_net_usd_sum": 8.4,
+   "liquidator_net_usd_max": 21.8,
+   "priced_profit_txs": 99,
+   "flash_loan_txs": 57,
+   "obfuscated_bot_txs": 34,
+   "flash_sources": [
+    [
+     "0x260693ec::pool::flash_swap",
+     33
+    ],
+    [
+     "0x260693ec::pool::repay_flash_swap",
+     33
+    ],
+    [
+     "0x0e735f8c::pool::borrow_flashloan_quote",
+     22
+    ],
+    [
+     "0x0e735f8c::pool::return_flashloan_quote",
+     21
+    ],
+    [
+     "0xde5c09ad::flash_loan::borrow_flash_loan",
+     11
+    ],
+    [
+     "0xde5c09ad::flash_loan::repay_flash_loan",
+     11
+    ]
+   ],
+   "sample_digests": [
+    "FfgNVev68y6Co1j5L3Mq6kcfv6QhooSHWZ3TQ1QNDpAK",
+    "DC6FrqVGo6p5uwe5VyJDCaY6oWgt5YTqudhTsMjEAo8G",
+    "3b5WcN89yacntiWCyp5cz1hKttdGxDb8e7gPLoS6HpXU",
+    "CF51dmpK3qRfcRP3PUrnhbesH9hH26kDVDTLuNxEZbQh",
+    "FtbZsvFCBod1YaZxhySpd5MAGc8QSCLqjatL1rvvRu25"
+   ],
+   "rows": [
+    {
+     "ts": "2026-11-07T14:30:28.606Z",
+     "digest": "3MneCjyigMRa9KfoECKpoxcC1H6sBRUrv1xJRaAQrjkz",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -2.7113e-05,
+     "repay_usd": 0.04257590460263007,
+     "sender_net_usd_incl_gas": 0.0008,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-07T19:22:18.333Z",
+     "digest": "86958hz6JzBLHn32NvkdoTMzM4hLV4XVcYriKiUTNyH1",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -0.000303411,
+     "repay_usd": 0.016453234239456604,
+     "sender_net_usd_incl_gas": 0.0004,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-07T20:12:33.325Z",
+     "digest": "CVCcvHddyFh5jQb89ULpCaCus2etHn4tMarrnb7bt7Nz",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 5.291e-06,
+     "repay_usd": 0.042802797511466505,
+     "sender_net_usd_incl_gas": 0.0008,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T00:11:35.124Z",
+     "digest": "Aumqr6j4uhPLyxhnuoo7XgR3csWfPymhjrQPJx9aNBv5",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": -2.477e-06,
+     "repay_usd": 0.044318659095000004,
+     "sender_net_usd_incl_gas": 0.0009,
+     "flash_calls": [],
+     "obfuscated_calls": 36
+    },
+    {
+     "ts": "2026-11-08T02:46:52.014Z",
+     "digest": "85M7AfZnJBj7uD2TtcRU63F7MyPwcwMwypq9dnTasR1A",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.004234054,
+     "repay_usd": 0.1820938964001962,
+     "sender_net_usd_incl_gas": 0.0004,
+     "flash_calls": [],
+     "obfuscated_calls": 37
+    },
+    {
+     "ts": "2026-11-08T03:06:03.441Z",
+     "digest": "wL1H7N2wvCv4EauaY4LyCaEiEkx1CPv1SWuWHuSgYDW",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003404728,
+     "repay_usd": 2.0962545318000002e-06,
+     "sender_net_usd_incl_gas": -0.0027,
+     "flash_calls": [],
+     "obfuscated_calls": 32
+    },
+    {
+     "ts": "2026-11-08T03:06:05.263Z",
+     "digest": "GbQk1EkkPHoJtg7bNwm9siHxhoX1Hejxv1y7iCi4tuN5",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.0025856,
+     "repay_usd": 9.3333e-07,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [],
+     "obfuscated_calls": 29
+    },
+    {
+     "ts": "2026-11-08T03:33:46.331Z",
+     "digest": "9vdFgB97UJtW9xk3EyyCyY8FbcurYj5tEDD4tNMZc9Ux",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003595819,
+     "repay_usd": 1.015394631768e-06,
+     "sender_net_usd_incl_gas": -0.0029,
+     "flash_calls": [],
+     "obfuscated_calls": 40
+    },
+    {
+     "ts": "2026-11-08T13:31:26.416Z",
+     "digest": "FWwPWnR4iXQzxKEse3xsNwk1vswhmZJZr16Nj8BqJgLF",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -0.000276559,
+     "repay_usd": 0.014132329682988696,
+     "sender_net_usd_incl_gas": 0.0005,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T16:59:22.875Z",
+     "digest": "G442BFWRDMQqoqRP4QebJhqFSyj1ZMHUKhf7cwQCw9Kk",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -3.406e-06,
+     "repay_usd": 0.03883766901210897,
+     "sender_net_usd_incl_gas": 0.0006,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:00:11.636Z",
+     "digest": "BsdJhUfBvv5dNJJynweRG2mxU5MqegGg9MpaVRY1YoDb",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -0.000315458,
+     "repay_usd": 0.01654818942156877,
+     "sender_net_usd_incl_gas": 0.0005,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:53:06.074Z",
+     "digest": "4QRG5YNYMpGwGMJJVECZ18Xsx1uNNhQuGnhXkuNkdnJY",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.004024349,
+     "repay_usd": 4.841099543899186,
+     "sender_net_usd_incl_gas": 0.1192,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:44.658Z",
+     "digest": "3XY8qj9rrQaHcX3u7KvM6Z6kCf5y23Z7xiqpBDkLfnAJ",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.008549888,
+     "repay_usd": 74.76049608002964,
+     "sender_net_usd_incl_gas": 1.3442,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_a_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:01.619Z",
+     "digest": "BFW1bVHVPxbxsDMkc9kJAR5iTqUPu57pRVSR9ufgU3fq",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.003312919,
+     "repay_usd": 0.7085853187604311,
+     "sender_net_usd_incl_gas": 0.0273,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:28.095Z",
+     "digest": "Ff2oQktzY2QKtih5hUvK9Cd6Vz9J4dPRVqQUcKKwunAc",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.003460948,
+     "repay_usd": 29.27073870160284,
+     "sender_net_usd_incl_gas": 0.5829,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_a_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:44.010Z",
+     "digest": "AFN7Jmj1RpGdmDg37w9ZqDs53uKQaWwhitPoYhMxM2iG",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.008318999,
+     "repay_usd": 59.80840926128245,
+     "sender_net_usd_incl_gas": 1.3139,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_a_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:44.010Z",
+     "digest": "9kxexmX7eApUwoEKZZGXa3VsE3mv5rBVadCLwHsTyC2N",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.002812027,
+     "repay_usd": 153.0268239562031,
+     "sender_net_usd_incl_gas": 3.0664,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_a_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:52.342Z",
+     "digest": "3sqxWb6xBR5VemZqEnnLn2D5MXg4FgrySh3x4oxcHb3P",
+     "sender": "0x27d3bde23f6d0d1a58234a4f9e4a745ab2bb2086feea96c4c0f2b663c1adb7cc",
+     "status": "SUCCESS",
+     "gas_sui": -0.001021073,
+     "repay_usd": 0.32021985945744197,
+     "sender_net_usd_incl_gas": 0.0097,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:56.975Z",
+     "digest": "7hmGhb8FuwgbwT6EAyf4SySNEq72irGSNKu1q8A9r4C1",
+     "sender": "0x27d3bde23f6d0d1a58234a4f9e4a745ab2bb2086feea96c4c0f2b663c1adb7cc",
+     "status": "SUCCESS",
+     "gas_sui": -0.001144997,
+     "repay_usd": 0.28191194040869555,
+     "sender_net_usd_incl_gas": 0.0077,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:57.663Z",
+     "digest": "4EDwe3YddkxgnznpAXom5bxC6gZMTWe8SKpZSWvtVo2Q",
+     "sender": "0x9e0fd0f0041750616ae4ad18933b7cf5c1d769c5980513a94b87a6730423d719",
+     "status": "SUCCESS",
+     "gas_sui": 0.004492929,
+     "repay_usd": 208.18218852602078,
+     "sender_net_usd_incl_gas": 3.783,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:56:24.350Z",
+     "digest": "FJfzsB4LLJHFhVg4A5fTZrvhjQRUHn4Z1S7Yw7moTGQV",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.000738726,
+     "repay_usd": 0.17495468313791718,
+     "sender_net_usd_incl_gas": 0.0021,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:56:31.646Z",
+     "digest": "84KxSH2Ko3zoRaQgxtNN1sBf9V5djS6xxiEwCpa4Dnmj",
+     "sender": "0x27d3bde23f6d0d1a58234a4f9e4a745ab2bb2086feea96c4c0f2b663c1adb7cc",
+     "status": "SUCCESS",
+     "gas_sui": -0.00091714,
+     "repay_usd": 1.427723129089186,
+     "sender_net_usd_incl_gas": 0.0232,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:57:41.199Z",
+     "digest": "4xvWrVn7vrXrBRzEeYMd8cXMJE8YngQrybqZV7KN5J56",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -0.000241206,
+     "repay_usd": 0.06286432867118545,
+     "sender_net_usd_incl_gas": 0.0011,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:58:51.825Z",
+     "digest": "8BR96figwUD9ZtLg5ZNPeFdmLbobYQXp4cmYK9iiohnD",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.000298924,
+     "repay_usd": 0.114113139749471,
+     "sender_net_usd_incl_gas": 0.0019,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T22:11:34.460Z",
+     "digest": "AAC65De4LFiBFz5EvHfcp8cyr8R92Bb5HXoW8m3U8V9D",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -2.4694e-05,
+     "repay_usd": 0.020865151858857702,
+     "sender_net_usd_incl_gas": 0.0015,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T22:30:15.854Z",
+     "digest": "FdXVtNDsaFHJDJsN2SQxnmVhYuJQAmfh7zCH6WBctKyh",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.006112503,
+     "repay_usd": 2.7246042148350003,
+     "sender_net_usd_incl_gas": 0.056,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_b_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T23:03:30.932Z",
+     "digest": "dtDcS8kR52VQXLXy2gpz8pYf2g1WQK5pMVVPAWCXovL",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.002934444,
+     "repay_usd": 0.06456162589536162,
+     "sender_net_usd_incl_gas": -0.0013,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T23:04:05.657Z",
+     "digest": "BhbXuDjn98NrbvjyYCzoRV7tLgm1EwpimcfPMmPTRguu",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.044801821,
+     "repay_usd": 0.2063136220521522,
+     "sender_net_usd_incl_gas": -0.0322,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T23:04:13.788Z",
+     "digest": "EiyEdT4tFabBFBJcqYdmjSZHnCs3S4jpGXWMUj1RFSBt",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.007385753,
+     "repay_usd": 0.00883493574301002,
+     "sender_net_usd_incl_gas": -0.0054,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T23:04:44.836Z",
+     "digest": "3X1VmYxfzeqLG3s5zZPM8S5rmJRVKCH5XyuPGY1bLodm",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.058053452,
+     "repay_usd": 0.2066794493853422,
+     "sender_net_usd_incl_gas": -0.0428,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-09T00:06:48.664Z",
+     "digest": "HRuQsWxjFt2jRJpLiNKsBaKjSb2AiEgzwWNfzJyZ2aXx",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": -3.8365e-05,
+     "repay_usd": 0.01080596118,
+     "sender_net_usd_incl_gas": 0.0002,
+     "flash_calls": [],
+     "obfuscated_calls": 36
+    },
+    {
+     "ts": "2026-11-09T00:11:05.448Z",
+     "digest": "3TKc7mxU8eUybirYEf7b8KZ3fD5X6M4RwJUMYUgEt6iY",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003621331,
+     "repay_usd": 1.0074670389960002e-06,
+     "sender_net_usd_incl_gas": -0.0029,
+     "flash_calls": [],
+     "obfuscated_calls": 40
+    },
+    {
+     "ts": "2026-11-09T00:11:05.695Z",
+     "digest": "3vqpukAfJUDRwnqWfLo36rHBe6bJh2qYe5cfV63QwHsz",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002994005,
+     "repay_usd": 1.0074670389960002e-06,
+     "sender_net_usd_incl_gas": -0.0024,
+     "flash_calls": [],
+     "obfuscated_calls": 40
+    },
+    {
+     "ts": "2026-11-09T00:16:00.487Z",
+     "digest": "EVapG78akyUM1D5Fiquk5Ppz6hWCqNM36BecdCVEXd3d",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002646408,
+     "repay_usd": 0.0075108062250000005,
+     "sender_net_usd_incl_gas": -0.002,
+     "flash_calls": [],
+     "obfuscated_calls": 30
+    },
+    {
+     "ts": "2026-11-09T00:17:20.716Z",
+     "digest": "F6mvfnrpvjUcoxozWLAJnXsUv61XsnTHfUzutFPcq6PX",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003408538,
+     "repay_usd": 0.015319769223507161,
+     "sender_net_usd_incl_gas": -0.0024,
+     "flash_calls": [],
+     "obfuscated_calls": 30
+    },
+    {
+     "ts": "2026-11-09T06:28:21.147Z",
+     "digest": "EywY1ZKEQq9snntxgVppEEbmGKVJHSFMskKmqcEvvWci",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 1.3337e-05,
+     "repay_usd": 0.003418386556038004,
+     "sender_net_usd_incl_gas": 0.0001,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-09T07:15:04.579Z",
+     "digest": "5Wob8JXwreUXA7gCwrzRM46cb1C5n8eak1iNxePtMEvB",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 5.2242e-05,
+     "repay_usd": 0.05222734921815725,
+     "sender_net_usd_incl_gas": 0.0008,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-09T07:17:20.078Z",
+     "digest": "GiiG5WhtX8eBwEBCuoxQPaFW7qN7FrsKGt1qMTzqwayr",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -0.000325796,
+     "repay_usd": 0.02138966637914817,
+     "sender_net_usd_incl_gas": 0.0006,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-09T07:25:15.586Z",
+     "digest": "8AyEZT6FTiEDdBdA4j6KSq62D3V1FuWGwjpjD3vn6vNQ",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -0.000341023,
+     "repay_usd": 0.02246564352489047,
+     "sender_net_usd_incl_gas": 0.0007,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-09T11:44:47.191Z",
+     "digest": "BBqKnKihwfBGJ2sq4z62ymRf1cuwq9HeW6D6nZXYoM7",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.004594775,
+     "repay_usd": 0.17532025061074094,
+     "sender_net_usd_incl_gas": 0.0035,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-09T11:44:47.191Z",
+     "digest": "BBqKnKihwfBGJ2sq4z62ymRf1cuwq9HeW6D6nZXYoM7",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.004594775,
+     "repay_usd": 0.16835353882840617,
+     "sender_net_usd_incl_gas": 0.0035,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-09T13:46:30.229Z",
+     "digest": "Fiq7ydgb1MwtuyyS5AY2H8cDudLu5siUz6F6kkkj74nV",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -9.3105e-05,
+     "repay_usd": 0.02795580514205466,
+     "sender_net_usd_incl_gas": 0.0003,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-09T17:51:48.548Z",
+     "digest": "WMy3fRr17zNtJGnp54NNFZsmDcrymcTxndU691r7VjR",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.001983839,
+     "repay_usd": 1.002218229495,
+     "sender_net_usd_incl_gas": 0.0185,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T00:20:38.140Z",
+     "digest": "DZonVJQaSJEicKqb7FZSkc7G7vGwGKiar3YbLHAegTnj",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.005211607,
+     "repay_usd": 0.04173730041534472,
+     "sender_net_usd_incl_gas": -0.0033,
+     "flash_calls": [],
+     "obfuscated_calls": 23
+    },
+    {
+     "ts": "2026-11-10T00:25:44.929Z",
+     "digest": "D4HeZ5pDemn2xDu36FAtMX6ba9LUXd4BTor4u9ZBSweA",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.004519591,
+     "repay_usd": 0.00568259796191475,
+     "sender_net_usd_incl_gas": -0.0031,
+     "flash_calls": [],
+     "obfuscated_calls": 46
+    },
+    {
+     "ts": "2026-11-10T00:38:05.381Z",
+     "digest": "CR7kCYgyAxFedfEnKAARRhPVo659TgwibvzPJYrBvowy",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003352307,
+     "repay_usd": 1.0838115417360002e-06,
+     "sender_net_usd_incl_gas": -0.0027,
+     "flash_calls": [],
+     "obfuscated_calls": 38
+    },
+    {
+     "ts": "2026-11-10T00:38:05.381Z",
+     "digest": "GDTBjWjxHozGyEBYgyUVQMjEaSkv1g4ezd9EJmPFKn61",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002925339,
+     "repay_usd": 1.0838115417360002e-06,
+     "sender_net_usd_incl_gas": -0.0023,
+     "flash_calls": [],
+     "obfuscated_calls": 38
+    },
+    {
+     "ts": "2026-11-10T01:17:05.641Z",
+     "digest": "5jvLhERLQpBBQWgX1zEvrdkbJZjQQzmgFKB7h4hRCD8u",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.00329823,
+     "repay_usd": 6.697464864163364,
+     "sender_net_usd_incl_gas": 0.1309,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T05:04:24.027Z",
+     "digest": "5tb2gxtzb5ZJhWXATWhykebqhmC2PmeqmrPrHPbJ86qR",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003443787,
+     "repay_usd": 0.07375588557248916,
+     "sender_net_usd_incl_gas": -0.0015,
+     "flash_calls": [],
+     "obfuscated_calls": 36
+    },
+    {
+     "ts": "2026-11-10T09:42:26.108Z",
+     "digest": "HxGZAiDx74jzFW3x93Fo3W33gp2vp1sVYuspJ6UmWMYy",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -0.000386355,
+     "repay_usd": 0.017971517625018512,
+     "sender_net_usd_incl_gas": 0.0006,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T10:06:35.339Z",
+     "digest": "8xnQVVqgh3XB1nddLV3FSJr5uPiiB4E8vCUzqYcmjCtE",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -0.000383995,
+     "repay_usd": 0.01807047092006172,
+     "sender_net_usd_incl_gas": 0.0006,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T10:36:45.151Z",
+     "digest": "7XWNKnCGSJxz2a3sj5zMMh8P7VXYgBaGfatGNvu6p3N3",
+     "sender": "0x1d576ca9bb0ee9c09201adbd6a3f9ef1d38ec79dc57dd36d70d9ba86df0e4277",
+     "status": "SUCCESS",
+     "gas_sui": 0.000636769,
+     "repay_usd": 14.226289213458275,
+     "sender_net_usd_incl_gas": -0.0005,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T13:30:12.157Z",
+     "digest": "EZgShrraKTFX4XgvuiRrXdhGBxgKurv2PMJPkS5xGBCN",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.00329111,
+     "repay_usd": 3.8763408697767394,
+     "sender_net_usd_incl_gas": 0.1083,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:38:20.907Z",
+     "digest": "FSLmRskXrvsABqq5HwNr9mFa2R2k3ngcYPsqnmM67nYh",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.000817138,
+     "repay_usd": 0.2021285973415875,
+     "sender_net_usd_incl_gas": 0.0033,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:44:25.572Z",
+     "digest": "77UuJ8MPvEqUrPDiWiLkEryfShQ77pZKo1y88mAjF5rP",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 32.696995218,
+     "repay_usd": 17745.3603106307,
+     "sender_net_usd_incl_gas": -25.9941,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:44:28.725Z",
+     "digest": "HB8oqR9vSUGR8ofMpCCjk1PnRpsF7icrqsQ3dTA3cCRP",
+     "sender": "0x4e662e06db4a3e183592fdc39e7939df0e0e3660a78f222d25717717725dc2c1",
+     "status": "SUCCESS",
+     "gas_sui": 0.001639684,
+     "repay_usd": 0.5562100117418566,
+     "sender_net_usd_incl_gas": 0.0081,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:44:29.712Z",
+     "digest": "338zjYSW38S4onpwXAgnyTfgbsN3X7WC9cXc5zokntzF",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.003473999,
+     "repay_usd": 47.75536741040108,
+     "sender_net_usd_incl_gas": 0.8257,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_a_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T16:37:47.534Z",
+     "digest": "6u96Gxn25wDLKUQ5En6AiBLmhWi4KvZFiMso9gTF1N25",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.000175795,
+     "repay_usd": 0.07884878416947777,
+     "sender_net_usd_incl_gas": 0.0012,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T16:56:32.873Z",
+     "digest": "bTEDeYd2mS5JCSX3NieAaSK3dn2U8i3pceCazru6mVZ",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.002023881,
+     "repay_usd": 8.845086477732284,
+     "sender_net_usd_incl_gas": 0.1753,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_b_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T17:28:39.872Z",
+     "digest": "5mazg8qLmquq77fNsKcbcnPbzQC2kqmqibAP1RZppbr5",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.00201697,
+     "repay_usd": 5.132878026313097,
+     "sender_net_usd_incl_gas": 0.1102,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_b_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T07:14:09.236Z",
+     "digest": "DQeN87C1fyFs8M9bHmRQPFe61KY77iAVQX9Zct7zSApH",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002670289,
+     "repay_usd": 1.9995578610000002e-06,
+     "sender_net_usd_incl_gas": -0.0021,
+     "flash_calls": [],
+     "obfuscated_calls": 35
+    },
+    {
+     "ts": "2026-11-11T07:14:09.743Z",
+     "digest": "DchENi3abR4BgtWPijNpzWbRHxSHhx51E8k56DbyRiyh",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002195525,
+     "repay_usd": 9.73875e-07,
+     "sender_net_usd_incl_gas": -0.0017,
+     "flash_calls": [],
+     "obfuscated_calls": 29
+    },
+    {
+     "ts": "2026-11-11T07:14:10.008Z",
+     "digest": "HjwwTS5v76poQinmbFas5wkyB5gHkwxrFALnVyiXqsGk",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002921535,
+     "repay_usd": 0.04368937905392432,
+     "sender_net_usd_incl_gas": -0.0014,
+     "flash_calls": [],
+     "obfuscated_calls": 35
+    },
+    {
+     "ts": "2026-11-11T07:14:10.008Z",
+     "digest": "H2ZbwjQ6KhXfyVhxgbj8VHE2ckL64GekbounTQ7ecpso",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002895289,
+     "repay_usd": 2.1634421770500003e-06,
+     "sender_net_usd_incl_gas": -0.0023,
+     "flash_calls": [],
+     "obfuscated_calls": 32
+    },
+    {
+     "ts": "2026-11-11T07:14:10.509Z",
+     "digest": "DMxA4vRasq9Znfp4nq5MdrS5BXpRAW3LUANYoRdGio9s",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003917948,
+     "repay_usd": 9.441515448911214e-07,
+     "sender_net_usd_incl_gas": -0.0031,
+     "flash_calls": [],
+     "obfuscated_calls": 37
+    },
+    {
+     "ts": "2026-11-11T14:35:55.065Z",
+     "digest": "Gu2zQv6xfAPqgacpswCmgtyHy8Wget9GPvrWmBQBw6kG",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.0021419,
+     "repay_usd": 1.19295225801,
+     "sender_net_usd_incl_gas": 0.0222,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T00:36:37.962Z",
+     "digest": "7KzTD7tvkegbVe8ey5N7A8UjchWbaodPDZMefUqvs1vX",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003520823,
+     "repay_usd": 0.005968183077807871,
+     "sender_net_usd_incl_gas": -0.0027,
+     "flash_calls": [],
+     "obfuscated_calls": 39
+    },
+    {
+     "ts": "2026-11-12T00:36:37.962Z",
+     "digest": "DRJKHoZoue4UBpkjMuR9M91mVQqvGBnLQzyEq1iWAN1E",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002210381,
+     "repay_usd": 1.9990564655193006e-06,
+     "sender_net_usd_incl_gas": -0.0018,
+     "flash_calls": [],
+     "obfuscated_calls": 29
+    },
+    {
+     "ts": "2026-11-12T00:46:00.883Z",
+     "digest": "Nrsmeznz7NbPwgcJL6RcuM2khvvh5oBpQfjYSa8wc2V",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003586213,
+     "repay_usd": 9.829450317720001e-07,
+     "sender_net_usd_incl_gas": -0.0029,
+     "flash_calls": [],
+     "obfuscated_calls": 40
+    },
+    {
+     "ts": "2026-11-12T01:13:21.274Z",
+     "digest": "5pW2gDpbWotTSyd1jqRDXaLk6CuVM9tHTd3BL4sYQLvw",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002816822,
+     "repay_usd": 9.699e-07,
+     "sender_net_usd_incl_gas": -0.0022,
+     "flash_calls": [],
+     "obfuscated_calls": 35
+    },
+    {
+     "ts": "2026-11-12T01:13:21.274Z",
+     "digest": "ABSYhhjzf2KwQzZXiE7kzY2yV4b9mqhXWnYv7EsD2zQD",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.00222059,
+     "repay_usd": 1.9995578610000002e-06,
+     "sender_net_usd_incl_gas": -0.0018,
+     "flash_calls": [],
+     "obfuscated_calls": 35
+    },
+    {
+     "ts": "2026-11-12T02:14:58.007Z",
+     "digest": "2csyhJhxFLLN1QeDNskoQMPYjd9diFd5G1n2L8eQovAK",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 3.8088e-05,
+     "repay_usd": 0.005163562850436353,
+     "sender_net_usd_incl_gas": 0.0003,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T08:58:34.877Z",
+     "digest": "DWJ25xRYxK4rjgDMdRQV7MkCDW4WpvANNdzErDPsfGp7",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.016763402,
+     "repay_usd": 165.52877966792022,
+     "sender_net_usd_incl_gas": 3.2888,
+     "flash_calls": [
+      "0x80d62992::liq::flash_liq_scallop_usdc_bridge_a"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T11:52:54.581Z",
+     "digest": "26Vt5JLK3bDSG6qge2JGud9Q9dypLmsJgYd8vbZHCNzG",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": -0.0002794,
+     "repay_usd": 0.047471593886686834,
+     "sender_net_usd_incl_gas": 0.0009,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:08:29.564Z",
+     "digest": "5ncoWE1RGmGVsEvbUuYDH3Jyj4KnR4GvQQHoBR5AA3d7",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 11.386483372,
+     "repay_usd": 1005.4497535767737,
+     "sender_net_usd_incl_gas": -9.0523,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_a",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:09:59.647Z",
+     "digest": "CMHGCyktaqpUhkUKFU71y1DNb3BTZDQC8GS91W31i742",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.031030176,
+     "repay_usd": 38.22086366444761,
+     "sender_net_usd_incl_gas": 0.7052,
+     "flash_calls": [],
+     "obfuscated_calls": 24
+    },
+    {
+     "ts": "2026-11-12T13:10:20.171Z",
+     "digest": "7wSPw2MEwsrUwmhH6KbrEjXr3JFTPTd65Jn1mLU7MSz2",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.00203026,
+     "repay_usd": 3.110259264502184,
+     "sender_net_usd_incl_gas": 0.0807,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_a_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:12:53.253Z",
+     "digest": "2pGaWvsLqYYnD1wMVzcE1dAPcZm2vx1MwYQrnfQ7vqPp",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 1.891e-05,
+     "repay_usd": 0.05084200308755237,
+     "sender_net_usd_incl_gas": 0.0008,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:21:47.776Z",
+     "digest": "3VTfUoifcWFuQCJJJvXTxeqnsc8hX8WbqwnX4ZcfeUJZ",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.001689618,
+     "repay_usd": 23.436732707571913,
+     "sender_net_usd_incl_gas": 0.4698,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_a_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:30.629Z",
+     "digest": "BsiRMffJZK8e7KfZc1BUmuNRqXrcUwJHGMfrSh9xmb2j",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.000299242,
+     "repay_usd": 0.11130046730248533,
+     "sender_net_usd_incl_gas": 0.0018,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:31.281Z",
+     "digest": "12BtLFSiUE5PHpJ43WQM1c7d7jQt2WQUdzwojqL8ChjB",
+     "sender": "0xcea6d22143227eb991e0696d6ece6d5ecf800d584100090b97f30ea62b267c40",
+     "status": "SUCCESS",
+     "gas_sui": 0.002895671,
+     "repay_usd": 0.521330724193503,
+     "sender_net_usd_incl_gas": 0.008,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:35.204Z",
+     "digest": "BYUUx4bnev4o6Cmfen9HquaR7qXd1gDhLj8JG9fLwDxm",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.00043856,
+     "repay_usd": 0.24068739797675653,
+     "sender_net_usd_incl_gas": 0.0047,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:36.189Z",
+     "digest": "2vsM7q9QKmz8VtfUZwepWXhCeCts24L2R8XPpzpxSvCd",
+     "sender": "0xcea6d22143227eb991e0696d6ece6d5ecf800d584100090b97f30ea62b267c40",
+     "status": "SUCCESS",
+     "gas_sui": 0.000870927,
+     "repay_usd": 0.844215328472061,
+     "sender_net_usd_incl_gas": 0.0155,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:50.134Z",
+     "digest": "6D6dETZbu8YTx7PyPi9SRzFqoZMiYV1UCqYJaJCFa9cE",
+     "sender": "0xcea6d22143227eb991e0696d6ece6d5ecf800d584100090b97f30ea62b267c40",
+     "status": "SUCCESS",
+     "gas_sui": 0.000867776,
+     "repay_usd": 0.564189247386177,
+     "sender_net_usd_incl_gas": 0.0101,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:52.103Z",
+     "digest": "CmJfvCx6hdKi3mMCjC4yPUHfLpYd87mAXtryZv7kUCnh",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.008403896,
+     "repay_usd": 54.77495924960757,
+     "sender_net_usd_incl_gas": 0.8017,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_scallop_lst_redeem_a"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:53.891Z",
+     "digest": "5QGp9MjGpmn78TogEBiDDsK4GmN34gdEAKuDudx57fnf",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.030564987,
+     "repay_usd": 30.57698986545831,
+     "sender_net_usd_incl_gas": 0.5726,
+     "flash_calls": [],
+     "obfuscated_calls": 24
+    },
+    {
+     "ts": "2026-11-12T14:27:17.190Z",
+     "digest": "2amEdBHPpCyRPNibDDtzsuQ382MhdZvrPgQcKumnhkqw",
+     "sender": "0x06e1ce76e965bc45c3c2ae25af9f49978bae584403714832e7a1a12bba23e828",
+     "status": "SUCCESS",
+     "gas_sui": 0.000627928,
+     "repay_usd": 0.19181746409243897,
+     "sender_net_usd_incl_gas": 0.0032,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote",
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:54:32.408Z",
+     "digest": "AjtNp1j8eWh1QJAHLFyt2XogHTgP4HJwcPmsZ3pWoh3L",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.007006589,
+     "repay_usd": 2.597955163636067,
+     "sender_net_usd_incl_gas": 0.0461,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:54:36.737Z",
+     "digest": "2CBpChAWDwe36hsSqXmWznnMcWxfGtcBN4t1fxmp28T4",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 1.355549414,
+     "repay_usd": 161.10031320305725,
+     "sender_net_usd_incl_gas": 1.9734,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_base",
+      "0x0e735f8c::pool::return_flashloan_base"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:08:52.925Z",
+     "digest": "GfLFypXe5paPq7N6Y9FvsnaPZfHiqHaoigrYEC2g9tBZ",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.002031652,
+     "repay_usd": 4.0340948026239705,
+     "sender_net_usd_incl_gas": 0.0797,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_b_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:33:34.659Z",
+     "digest": "3r9Az9hwJCvLsgugt8tnM4GsSD5FPhesvHaR7XknmsoL",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.002033747,
+     "repay_usd": 5.744036020992525,
+     "sender_net_usd_incl_gas": 0.1144,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_b_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:34:11.728Z",
+     "digest": "3MNhuTMsaGpBQ6nhLpU9b6BRRt7Mwv8c9b2pBAJLQmAQ",
+     "sender": "0x54124b4e5f95da7f3ec46e6faf4aa89f3791238fffa18e841caf48223f72b9f9",
+     "status": "SUCCESS",
+     "gas_sui": 0.017410153,
+     "repay_usd": 8.130853407660847,
+     "sender_net_usd_incl_gas": 0.1506,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T17:36:48.770Z",
+     "digest": "AAYZZyjE3CKgZg7gq3bUyxvN1j2GN9dW8k2MEcgMCjBQ",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.002027773,
+     "repay_usd": 3.311296550586591,
+     "sender_net_usd_incl_gas": 0.0653,
+     "flash_calls": [
+      "0x9ae6bab3::liq::flash_liq_native_b_keeper_ride"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-13T00:20:06.744Z",
+     "digest": "23FLQf8db1nJ9k9va5ZKQJbmPkZ8j6SjsZMFYHJcPwUy",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002793944,
+     "repay_usd": 1.9990564655193006e-06,
+     "sender_net_usd_incl_gas": -0.0022,
+     "flash_calls": [],
+     "obfuscated_calls": 39
+    },
+    {
+     "ts": "2026-11-13T00:20:06.744Z",
+     "digest": "BWY9djnPtrTy9vvzMSFFHu8vuBWLt6nrC7x1UaWzP1k1",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002895857,
+     "repay_usd": 1.7603163055500004e-06,
+     "sender_net_usd_incl_gas": -0.0023,
+     "flash_calls": [],
+     "obfuscated_calls": 32
+    },
+    {
+     "ts": "2026-11-13T00:20:06.997Z",
+     "digest": "FfgNVev68y6Co1j5L3Mq6kcfv6QhooSHWZ3TQ1QNDpAK",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002206251,
+     "repay_usd": 9.860516650305e-07,
+     "sender_net_usd_incl_gas": -0.0018,
+     "flash_calls": [],
+     "obfuscated_calls": 35
+    },
+    {
+     "ts": "2026-11-13T00:20:07.477Z",
+     "digest": "DC6FrqVGo6p5uwe5VyJDCaY6oWgt5YTqudhTsMjEAo8G",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002801146,
+     "repay_usd": 9.8739e-07,
+     "sender_net_usd_incl_gas": -0.0022,
+     "flash_calls": [],
+     "obfuscated_calls": 31
+    },
+    {
+     "ts": "2026-11-13T00:20:08.631Z",
+     "digest": "3b5WcN89yacntiWCyp5cz1hKttdGxDb8e7gPLoS6HpXU",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.004111439,
+     "repay_usd": 1.0003434675546694e-06,
+     "sender_net_usd_incl_gas": -0.0033,
+     "flash_calls": [],
+     "obfuscated_calls": 36
+    },
+    {
+     "ts": "2026-11-13T00:36:04.631Z",
+     "digest": "CF51dmpK3qRfcRP3PUrnhbesH9hH26kDVDTLuNxEZbQh",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.164651938,
+     "repay_usd": 122.5006498544453,
+     "sender_net_usd_incl_gas": 1.7272,
+     "flash_calls": [],
+     "obfuscated_calls": 31
+    },
+    {
+     "ts": "2026-11-13T01:38:52.435Z",
+     "digest": "FtbZsvFCBod1YaZxhySpd5MAGc8QSCLqjatL1rvvRu25",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 2.108981964,
+     "repay_usd": 248.27473330351503,
+     "sender_net_usd_incl_gas": 21.7593,
+     "flash_calls": [],
+     "obfuscated_calls": 31
+    }
+   ]
+  },
+  "AlphaLend": {
+   "event_type": "0xd631cd66138909636fc3f73ed75820d0c5b76332d1644608ed1c85ea2b8219b4::events::Event<0xd631cd66138909636fc3f73ed75820d0c5b76332d1644608ed1c85ea2b8219b4::alpha_lending::LiquidationEvent>",
+   "events": 100,
+   "txs": 100,
+   "window_utc": [
+    "2026-10-30T00:05:49.244Z",
+    "2026-11-13T00:36:35.196Z"
+   ],
+   "window_days": 14.02,
+   "events_per_day": 7.1,
+   "distinct_liquidators": 14,
+   "top_liquidators": [
+    [
+     "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     17,
+     0.17
+    ],
+    [
+     "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     15,
+     0.15
+    ],
+    [
+     "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     12,
+     0.12
+    ]
+   ],
+   "gas_sui_median": 0.02423,
+   "gas_sui_p90": 0.22611,
+   "gas_usd_median": 0.0193,
+   "repay_usd_median": 0.0,
+   "repay_usd_sum": 1.0,
+   "repay_usd_max": 0.0,
+   "repay_lt_100usd_share": 1.0,
+   "liquidator_net_usd_median": 0.07,
+   "liquidator_net_usd_sum": 43.1,
+   "liquidator_net_usd_max": 8.7,
+   "priced_profit_txs": 98,
+   "flash_loan_txs": 74,
+   "obfuscated_bot_txs": 15,
+   "flash_sources": [
+    [
+     "0xde5c09ad::flash_loan::borrow_flash_loan",
+     30
+    ],
+    [
+     "0xde5c09ad::flash_loan::repay_flash_loan",
+     30
+    ],
+    [
+     "0x512f2826::lending::flash_loan_with_ctx_v2",
+     16
+    ],
+    [
+     "0x512f2826::lending::flash_repay_with_ctx",
+     16
+    ],
+    [
+     "0x260693ec::pool::flash_swap",
+     10
+    ],
+    [
+     "0x260693ec::pool::repay_flash_swap",
+     10
+    ]
+   ],
+   "sample_digests": [
+    "8zsGwbscVw8c6wit5VamrDa3W6foTxJ1cKA5Zxrh63nQ",
+    "GnVi8fyck76M9zHspvHrxeSTMcR7MZgkwkNajggc5Wp8",
+    "G4TQATZAedUJo2YPTjfXjtuVcW6dkUhMvdgHod9xf9HB",
+    "DwuD3YsYasMcvY3vBBn71iT36hPaVAhokkgwkgnq5mGD",
+    "AbrjKRVm3nUK67haJwMAP4BoR8zVzadYLo46cYP86qfk"
+   ],
+   "rows": [
+    {
+     "ts": "2026-10-30T00:05:49.244Z",
+     "digest": "Bty1uqs35yYMRY7aqDQYKSV6FXi2mfy9ZQCgZKQEjT1g",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.071315165,
+     "repay_usd": 0.000129971260965,
+     "sender_net_usd_incl_gas": -0.0379,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T00:18:48.705Z",
+     "digest": "ZsrhM9BEPyTD5XvW1bkknxACf7DbEipE9AqRD3nb4Qv",
+     "sender": "0xd09783e7fe926e738c17522fed72866ef53b85d764bf10c0448854ba041a23ee",
+     "status": "SUCCESS",
+     "gas_sui": 0.253858623,
+     "repay_usd": 0.004065101131413001,
+     "sender_net_usd_incl_gas": -0.2018,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T00:18:49.701Z",
+     "digest": "EusmwBkrt47reTUfVxUzLQdcyV5p3yyRvtMrxYknxGai",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.247396443,
+     "repay_usd": 0.0032522808609165,
+     "sender_net_usd_incl_gas": -0.1967,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T00:18:58.021Z",
+     "digest": "8j8DC8XrVFzEaDndnQdyRgnNdMRcewhtenLZvgBykSMh",
+     "sender": "0xd09783e7fe926e738c17522fed72866ef53b85d764bf10c0448854ba041a23ee",
+     "status": "SUCCESS",
+     "gas_sui": 0.175213182,
+     "repay_usd": 0.0026014247771610002,
+     "sender_net_usd_incl_gas": -0.1393,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T00:29:31.314Z",
+     "digest": "GLgocuciWfosZLCJ84Qcg5SGQdGCemixADad17Jr8xAL",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.221674591,
+     "repay_usd": 0.0066975190554195005,
+     "sender_net_usd_incl_gas": -0.1762,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T03:09:59.912Z",
+     "digest": "BpdJzs1EtT8fKHVfBGrd6k2QRvpTbAghQQuhQLCdeAvZ",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.508620308,
+     "repay_usd": 0.009626871321784502,
+     "sender_net_usd_incl_gas": -0.4044,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T06:13:15.240Z",
+     "digest": "GUX3cWnJPRWGzzb1a8L3scByPu7bAD5Ujk2UtJ6vw7KW",
+     "sender": "0xd09783e7fe926e738c17522fed72866ef53b85d764bf10c0448854ba041a23ee",
+     "status": "SUCCESS",
+     "gas_sui": 0.508620308,
+     "repay_usd": 0.007702296880572001,
+     "sender_net_usd_incl_gas": -0.4044,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T07:36:18.031Z",
+     "digest": "DbtXaWho1hKm6HA59ywbjUpikiqN5Z9GmWNYckUqAbJR",
+     "sender": "0xd09783e7fe926e738c17522fed72866ef53b85d764bf10c0448854ba041a23ee",
+     "status": "SUCCESS",
+     "gas_sui": 0.502073768,
+     "repay_usd": 0.0061626373276020005,
+     "sender_net_usd_incl_gas": -0.3991,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T07:50:57.167Z",
+     "digest": "31V1o6xdsp3G5RRoSRDwSzpKBjeBiBwzNe9deYRfFv94",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.443614888,
+     "repay_usd": 0.0049299099062955,
+     "sender_net_usd_incl_gas": -0.3527,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T11:55:56.808Z",
+     "digest": "8Zzxpqn76yVjK9N9SrQfhtW5Yh7JdsXPw6DXf1cFmZBA",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.180978904,
+     "repay_usd": 0.003945127659753,
+     "sender_net_usd_incl_gas": -0.1439,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T12:42:26.267Z",
+     "digest": "Go1pvKt6Cwjki5HK8EuvWPbgfK9hwjpp365ydYRjqmcM",
+     "sender": "0xc3e2b7406c589d1eae55afab521556d8162e07ceb0031241dd29f1d9bdf0998f",
+     "status": "SUCCESS",
+     "gas_sui": 0.005424991,
+     "repay_usd": 0.0031563020835885004,
+     "sender_net_usd_incl_gas": 0.5724,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T13:04:28.404Z",
+     "digest": "GnCtv1XWogJw3heqeCoasoxSTXSBoQhUXQDM6HP498xD",
+     "sender": "0xc3e2b7406c589d1eae55afab521556d8162e07ceb0031241dd29f1d9bdf0998f",
+     "status": "SUCCESS",
+     "gas_sui": 0.005404991,
+     "repay_usd": 0.0025244417995125,
+     "sender_net_usd_incl_gas": 0.5094,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T13:07:46.699Z",
+     "digest": "6Sc6R1CWrN8M9DG41X4o4ANu6FrrPWD7kYDviyGx3AmA",
+     "sender": "0xd09783e7fe926e738c17522fed72866ef53b85d764bf10c0448854ba041a23ee",
+     "status": "SUCCESS",
+     "gas_sui": 0.082620188,
+     "repay_usd": 0.00201955343961,
+     "sender_net_usd_incl_gas": -0.0657,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T13:33:28.838Z",
+     "digest": "ENuD1hti2oe45rn3WE558zXkbPceU6FscyiNwx2GuiVo",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.107247028,
+     "repay_usd": 0.0016156427516880003,
+     "sender_net_usd_incl_gas": -0.0853,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T13:48:11.679Z",
+     "digest": "7gM1wEoBiKHAjYnq4APZLHJehtcUJmkFcMDuTcXZSp1W",
+     "sender": "0xd09783e7fe926e738c17522fed72866ef53b85d764bf10c0448854ba041a23ee",
+     "status": "SUCCESS",
+     "gas_sui": 0.081344244,
+     "repay_usd": 0.0012927141571365001,
+     "sender_net_usd_incl_gas": -0.0647,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T13:54:24.887Z",
+     "digest": "9CMsoXTp3ap8YXJTpbRgW7U7DLFLcKh23FJgMvoQxHLy",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.047130378,
+     "repay_usd": 0.001033771414137,
+     "sender_net_usd_incl_gas": -0.0375,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T14:08:39.170Z",
+     "digest": "3jVDLJa9hJDhX9YLdhedoEHmR6xGReiMmRRS6vWUrFk8",
+     "sender": "0xd09783e7fe926e738c17522fed72866ef53b85d764bf10c0448854ba041a23ee",
+     "status": "SUCCESS",
+     "gas_sui": 0.044039318,
+     "repay_usd": 0.0008268171755235001,
+     "sender_net_usd_incl_gas": -0.035,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T14:21:53.204Z",
+     "digest": "At39YRZLoqE7mGtdcSFisfGQTwKQifepD9hbyapRJ1uc",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.039983288,
+     "repay_usd": 0.0006618536519910002,
+     "sender_net_usd_incl_gas": -0.0318,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T14:25:30.827Z",
+     "digest": "8ZBvonVMxVSj1fxjegQKSVabruLroFTfWC5vK2ne8ah5",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.036173978,
+     "repay_usd": 0.0005288830542345,
+     "sender_net_usd_incl_gas": -0.0288,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T17:34:08.263Z",
+     "digest": "GALR4NGwAaXre7ZmXLtDAfpmhf6GAMgjw8BgUSzukKW6",
+     "sender": "0xd09783e7fe926e738c17522fed72866ef53b85d764bf10c0448854ba041a23ee",
+     "status": "SUCCESS",
+     "gas_sui": 0.021011248,
+     "repay_usd": 0.00042290648760150005,
+     "sender_net_usd_incl_gas": -0.0167,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T18:03:46.774Z",
+     "digest": "GX2dMES5msZvYrcDTbqdRZF9H5BznJmB1uPN3s2i8d31",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.019334888,
+     "repay_usd": 0.00033892505743950005,
+     "sender_net_usd_incl_gas": -0.0154,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-10-30T18:19:05.957Z",
+     "digest": "KyMf9xLe8JPpmHenAKtn8abNzyXDeTeuXGJ3gibjJ5P",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003781666,
+     "repay_usd": 0.0,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [],
+     "obfuscated_calls": 28
+    },
+    {
+     "ts": "2026-10-31T10:43:41.782Z",
+     "digest": "ZW8qKdS9gNCwsy3LP4xeLC5d46NSH9oapP5GmiDHDBv",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003089454,
+     "repay_usd": 0.0,
+     "sender_net_usd_incl_gas": null,
+     "flash_calls": [],
+     "obfuscated_calls": 20
+    },
+    {
+     "ts": "2026-10-31T19:41:53.283Z",
+     "digest": "FUSb1EHo9nYepz6ytYFUPTmNiMyNgyC5mhndJpgk7kDK",
+     "sender": "0x396c8d5f9560f2ffa5d67dcdf3f458ee654ad3e3e08d4eb6ff50e7ddf66a82e5",
+     "status": "SUCCESS",
+     "gas_sui": 0.003164488,
+     "repay_usd": 0.019480692460792502,
+     "sender_net_usd_incl_gas": 3.715,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-01T22:00:57.738Z",
+     "digest": "6EPxF1HdyZZenxW3SrGUrcPe2MJSEc6LpgL26ckET6gJ",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003030439,
+     "repay_usd": 8.898032481450001e-05,
+     "sender_net_usd_incl_gas": 0.013,
+     "flash_calls": [],
+     "obfuscated_calls": 14
+    },
+    {
+     "ts": "2026-11-02T20:31:13.292Z",
+     "digest": "BPeZmrcAUpFTS4CTiP1Rd6KffsKGo6v7zcYkPHxSY1TS",
+     "sender": "0xc3e2b7406c589d1eae55afab521556d8162e07ceb0031241dd29f1d9bdf0998f",
+     "status": "SUCCESS",
+     "gas_sui": 0.041124019,
+     "repay_usd": 0.0052258444697235,
+     "sender_net_usd_incl_gas": 1.4056,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-02T23:22:57.531Z",
+     "digest": "Exi5FzTggJPum7KmNaLEgxGozBzfn2XNpN37A971ZGjh",
+     "sender": "0x2dcb18eb9abb05a3002ec38eded817c31d1db33586052a170260e72b68b58668",
+     "status": "SUCCESS",
+     "gas_sui": 0.183118974,
+     "repay_usd": 0.0041880739398645,
+     "sender_net_usd_incl_gas": 0.6461,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-02T23:52:57.480Z",
+     "digest": "2CQYEdp3WuBXTPQYE9jPpEGmDgwxMSLPvvyvZFZyLcH5",
+     "sender": "0x2dcb18eb9abb05a3002ec38eded817c31d1db33586052a170260e72b68b58668",
+     "status": "SUCCESS",
+     "gas_sui": 0.22611094,
+     "repay_usd": 0.0033502591961055003,
+     "sender_net_usd_incl_gas": 0.6073,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-03T00:01:53.353Z",
+     "digest": "5wbsHUC9Usto79F86MKzMaA8wKW7JeEQkg91SrzwYXsN",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.066613369,
+     "repay_usd": 0.002754485790283685,
+     "sender_net_usd_incl_gas": 0.3584,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-03T17:15:11.168Z",
+     "digest": "8s1FMCJ7ypFPa7tnCnD9f6RM9toHnC76pg3YPC2aRyqx",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002387722,
+     "repay_usd": 8.99179256893477e-06,
+     "sender_net_usd_incl_gas": -0.0009,
+     "flash_calls": [],
+     "obfuscated_calls": 27
+    },
+    {
+     "ts": "2026-11-05T18:25:36.275Z",
+     "digest": "EEVbrQKCFJsouCKg3RLp5Q6UQGsrZJXg4AntazPUwMxZ",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003086443,
+     "repay_usd": 0.0,
+     "sender_net_usd_incl_gas": -0.0024,
+     "flash_calls": [],
+     "obfuscated_calls": 33
+    },
+    {
+     "ts": "2026-11-05T21:55:12.833Z",
+     "digest": "8m33zDLpZZCqv7diiwDdzpprt4ekoe2ocydKoyyaDvyx",
+     "sender": "0xc3e2b7406c589d1eae55afab521556d8162e07ceb0031241dd29f1d9bdf0998f",
+     "status": "SUCCESS",
+     "gas_sui": 0.013260785,
+     "repay_usd": 0.007417359885379501,
+     "sender_net_usd_incl_gas": 1.6333,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T23:08:44.610Z",
+     "digest": "7EED8cwE2o3fM7eEvZi9eoxUYYsJRPPyqTBBLbxSuxFt",
+     "sender": "0x8008ba5f7bba596cc2283cab98682568faa1fcca29acd2b7594110ce1cbd46fb",
+     "status": "SUCCESS",
+     "gas_sui": 0.00368959,
+     "repay_usd": 0.003720670984274,
+     "sender_net_usd_incl_gas": 0.4809,
+     "flash_calls": [
+      "0x260693ec::pool::flash_loan",
+      "0x260693ec::pool::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-05T23:51:59.748Z",
+     "digest": "9rpngaha5mUN9PjRgRSH7cUfdguanYnXe7zcqV7VbqL",
+     "sender": "0x2dcb18eb9abb05a3002ec38eded817c31d1db33586052a170260e72b68b58668",
+     "status": "SUCCESS",
+     "gas_sui": 0.44742243,
+     "repay_usd": 0.007931246255656502,
+     "sender_net_usd_incl_gas": 1.4847,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-06T17:44:52.946Z",
+     "digest": "Hw9bujuHVcJus2VbaYBux71EZ4BkrmTM8wd41Yf8qybi",
+     "sender": "0x2dcb18eb9abb05a3002ec38eded817c31d1db33586052a170260e72b68b58668",
+     "status": "SUCCESS",
+     "gas_sui": 0.089967595,
+     "repay_usd": 0.0022149782361475983,
+     "sender_net_usd_incl_gas": 0.2674,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-07T01:38:02.235Z",
+     "digest": "2M2Uocv54XzZYVnSm5VpnLRm3E9sW6wgZaikpQd6ZQKz",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.008825157,
+     "repay_usd": 0.00011897369272950002,
+     "sender_net_usd_incl_gas": 0.0289,
+     "flash_calls": [],
+     "obfuscated_calls": 27
+    },
+    {
+     "ts": "2026-11-08T16:32:01.684Z",
+     "digest": "FPug989ATB61Qb2eMVznJCDTR7cvzp5QZxyQ6ryEuL3k",
+     "sender": "0x8008ba5f7bba596cc2283cab98682568faa1fcca29acd2b7594110ce1cbd46fb",
+     "status": "SUCCESS",
+     "gas_sui": 0.00345679,
+     "repay_usd": 0.002990631072296,
+     "sender_net_usd_incl_gas": 0.3689,
+     "flash_calls": [
+      "0x260693ec::pool::flash_loan",
+      "0x260693ec::pool::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:53:09.757Z",
+     "digest": "9JvVJyuMdF1vkNPufdCs29J6WLqHWv4KcWead2vD2orq",
+     "sender": "0x8008ba5f7bba596cc2283cab98682568faa1fcca29acd2b7594110ce1cbd46fb",
+     "status": "SUCCESS",
+     "gas_sui": 0.00345919,
+     "repay_usd": 0.002392725081038,
+     "sender_net_usd_incl_gas": 0.2866,
+     "flash_calls": [
+      "0x260693ec::pool::flash_loan",
+      "0x260693ec::pool::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:54:37.911Z",
+     "digest": "Cw8aBWXSLhEVZwAVWcF9FaB8proLDKRFxNVTT3JogXaG",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.069534267,
+     "repay_usd": 0.0021005355329805,
+     "sender_net_usd_incl_gas": 0.2291,
+     "flash_calls": [],
+     "obfuscated_calls": 34
+    },
+    {
+     "ts": "2026-11-08T21:55:37.366Z",
+     "digest": "H35LuGPbMDPh242nfptCY4Pjm1ve3AKG81mXk4RQegWG",
+     "sender": "0xc3e2b7406c589d1eae55afab521556d8162e07ceb0031241dd29f1d9bdf0998f",
+     "status": "SUCCESS",
+     "gas_sui": 0.041338616,
+     "repay_usd": 0.0016726301507265001,
+     "sender_net_usd_incl_gas": 0.2949,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T21:55:58.178Z",
+     "digest": "CZJHKyBfzPsxikqHaaD5avC8YYmwQgEsABPZAmaookoy",
+     "sender": "0x8008ba5f7bba596cc2283cab98682568faa1fcca29acd2b7594110ce1cbd46fb",
+     "status": "SUCCESS",
+     "gas_sui": 0.00344119,
+     "repay_usd": 0.001913739618428,
+     "sender_net_usd_incl_gas": 0.4598,
+     "flash_calls": [
+      "0x260693ec::pool::flash_loan",
+      "0x260693ec::pool::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-08T23:46:36.409Z",
+     "digest": "Fjn64Qgc16rwLQTRUjwRsZJUCeuYBFda1HwZjZoJb2gR",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.046505526,
+     "repay_usd": 0.0006678523255740001,
+     "sender_net_usd_incl_gas": 0.0662,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-09T12:31:40.301Z",
+     "digest": "DTHWR2DA7yGV5B3BLB4KEXh7E1oHumjXFZHAjTU8wMSd",
+     "sender": "0x396c8d5f9560f2ffa5d67dcdf3f458ee654ad3e3e08d4eb6ff50e7ddf66a82e5",
+     "status": "SUCCESS",
+     "gas_sui": 0.002963488,
+     "repay_usd": 0.0157015281035025,
+     "sender_net_usd_incl_gas": 2.5117,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T10:41:19.328Z",
+     "digest": "2mV1eurGtXEQ5PDEgEsfypBG9QJcj5EkGSXAsZjYruFm",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.010682778,
+     "repay_usd": 0.0013467022193835003,
+     "sender_net_usd_incl_gas": 0.0825,
+     "flash_calls": [
+      "0xd075338d::pool::flash_swap",
+      "0xd075338d::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T13:25:40.866Z",
+     "digest": "EvfEKk7vjoVdPU9UXAvtZcBwG39vMckVQu2SfFAQjfMu",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.033225954,
+     "repay_usd": 0.0017803749286490846,
+     "sender_net_usd_incl_gas": 0.197,
+     "flash_calls": [],
+     "obfuscated_calls": 31
+    },
+    {
+     "ts": "2026-11-10T13:31:02.374Z",
+     "digest": "GjChN6D4g148dhPY9MzF9i2jw8JSeEic4rJBqkiN7TRF",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.026242322,
+     "repay_usd": 0.001077761687079,
+     "sender_net_usd_incl_gas": 0.1232,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T15:35:17.292Z",
+     "digest": "97FznsRhPzgKYD9AqpRHyWeLrP8RDEp31avQzmBRmaGP",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.02108434,
+     "repay_usd": 0.0008618094380910002,
+     "sender_net_usd_incl_gas": 0.139,
+     "flash_calls": [],
+     "obfuscated_calls": 27
+    },
+    {
+     "ts": "2026-11-10T16:36:32.899Z",
+     "digest": "AQqnur8viCd4Lpwt3DXCsAi9MVm7DeH9ZMy17N1Jjdy8",
+     "sender": "0x8008ba5f7bba596cc2283cab98682568faa1fcca29acd2b7594110ce1cbd46fb",
+     "status": "SUCCESS",
+     "gas_sui": 0.00345799,
+     "repay_usd": 0.001533854596358,
+     "sender_net_usd_incl_gas": 0.1785,
+     "flash_calls": [
+      "0x260693ec::pool::flash_loan",
+      "0x260693ec::pool::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-10T16:37:30.539Z",
+     "digest": "4J82ERy3Z7fHgaaKZEv45Y7bf8QLFVJ2jNVNzZ7MBA1c",
+     "sender": "0x2dcb18eb9abb05a3002ec38eded817c31d1db33586052a170260e72b68b58668",
+     "status": "SUCCESS",
+     "gas_sui": 0.02295745,
+     "repay_usd": 0.0006898474620450001,
+     "sender_net_usd_incl_gas": 0.0831,
+     "flash_calls": [
+      "0xcf60a40f::trade::flash_swap",
+      "0xcf60a40f::trade::repay_flash_swap",
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T15:23:20.119Z",
+     "digest": "BvGxvr6fGKxvKhGHkHgUZcFGdnwi5b2rfHtPAvc6aCAB",
+     "sender": "0xc3e2b7406c589d1eae55afab521556d8162e07ceb0031241dd29f1d9bdf0998f",
+     "status": "SUCCESS",
+     "gas_sui": 0.011000995,
+     "repay_usd": 0.0066655261296435005,
+     "sender_net_usd_incl_gas": 0.9913,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T15:24:44.336Z",
+     "digest": "8gHZJV1kwRWXVY3ueDAfSnqFBZGBau3dD6gZHMCJWqbR",
+     "sender": "0xc3e2b7406c589d1eae55afab521556d8162e07ceb0031241dd29f1d9bdf0998f",
+     "status": "SUCCESS",
+     "gas_sui": 0.028887328,
+     "repay_usd": 0.0026984033334195,
+     "sender_net_usd_incl_gas": 1.0569,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T15:29:48.848Z",
+     "digest": "3RgiTUtYLEQX2iGRDuvGZ3wm5X13s4z9mMVTyoyQxEWr",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.244730719,
+     "repay_usd": 0.005328821699565001,
+     "sender_net_usd_incl_gas": 1.4509,
+     "flash_calls": [],
+     "obfuscated_calls": 21
+    },
+    {
+     "ts": "2026-11-11T15:46:26.697Z",
+     "digest": "DsVvzj3cNAc7huBH3px66LoPqH73ZWmSajGenNk9GTSi",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.106014696,
+     "repay_usd": 0.0021605222688105006,
+     "sender_net_usd_incl_gas": 0.5175,
+     "flash_calls": [],
+     "obfuscated_calls": 37
+    },
+    {
+     "ts": "2026-11-11T15:49:24.656Z",
+     "digest": "BUjVF9eUqyubTqbh4NRrVwQL7z8eeTmkorJ4hkbeUHR3",
+     "sender": "0x2dcb18eb9abb05a3002ec38eded817c31d1db33586052a170260e72b68b58668",
+     "status": "SUCCESS",
+     "gas_sui": 0.182873624,
+     "repay_usd": 0.0017276179919040002,
+     "sender_net_usd_incl_gas": 0.6336,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T16:03:00.845Z",
+     "digest": "Hsx3nbEZNn9BVsdSEmmtNVeqxHc6Z2Ym2HijagFZPf7A",
+     "sender": "0xc3e2b7406c589d1eae55afab521556d8162e07ceb0031241dd29f1d9bdf0998f",
+     "status": "SUCCESS",
+     "gas_sui": 0.030798631,
+     "repay_usd": 0.0013826942608815,
+     "sender_net_usd_incl_gas": 1.1507,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T16:05:58.539Z",
+     "digest": "4ZY8PHFJ2iwyNLp1fXaYNHBUtzwFUWeYikrMQk6xuuKH",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.017257288,
+     "repay_usd": 0.001105755497133,
+     "sender_net_usd_incl_gas": 0.038,
+     "flash_calls": [],
+     "obfuscated_calls": 41
+    },
+    {
+     "ts": "2026-11-11T16:05:59.659Z",
+     "digest": "HYc7UttrKs57VkQCAEUGPKvPpYrS9rCG8Qg1g9kBLRVK",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.349105967,
+     "repay_usd": 0.0008848043534925001,
+     "sender_net_usd_incl_gas": -0.2775,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T16:06:01.352Z",
+     "digest": "5w6gJiQC35MQ33QSmnPJGXEqakCAcV8D39CrusEv44R5",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.036915487,
+     "repay_usd": 0.0007078434827940001,
+     "sender_net_usd_incl_gas": 0.6667,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T16:27:36.768Z",
+     "digest": "4u5cMGfdakEbpB5rn5UFCjAiDzgW5yPULDWLQJc5pEVj",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.003969816,
+     "repay_usd": 1.2988144821794668e-05,
+     "sender_net_usd_incl_gas": 0.0113,
+     "flash_calls": [],
+     "obfuscated_calls": 46
+    },
+    {
+     "ts": "2026-11-11T16:30:30.363Z",
+     "digest": "6MeMjFrbRGx9ckDYrPLHL3kmoXoPomAotzFk6jdbYW9K",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.013415487,
+     "repay_usd": 0.00025694318513850005,
+     "sender_net_usd_incl_gas": 0.5151,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T18:28:00.870Z",
+     "digest": "B1Bf8FGdZk6WwKPAsjbCHpyXX7baRuSCxV9eoTC2rb89",
+     "sender": "0xcafd32d8324fb0c8d6eb10fe4fcdeb59c8ea8e5bd58fd3c669dd8b15ed6c20ec",
+     "status": "SUCCESS",
+     "gas_sui": 0.00614193,
+     "repay_usd": 0.0005058881388330001,
+     "sender_net_usd_incl_gas": 0.0143,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T19:05:03.138Z",
+     "digest": "DFH9yRXY583D5jYzaHpy2hpewSfbh3EYJ2aDQX1tSYkn",
+     "sender": "0xcafd32d8324fb0c8d6eb10fe4fcdeb59c8ea8e5bd58fd3c669dd8b15ed6c20ec",
+     "status": "SUCCESS",
+     "gas_sui": 0.002907679,
+     "repay_usd": 0.00040491046685250004,
+     "sender_net_usd_incl_gas": 0.0182,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T22:15:24.380Z",
+     "digest": "CcwktxeDUDxncGojGfcRrjpW7xu51dusFSd9kbVUTQBK",
+     "sender": "0xc3e2b7406c589d1eae55afab521556d8162e07ceb0031241dd29f1d9bdf0998f",
+     "status": "SUCCESS",
+     "gas_sui": 0.024103834,
+     "repay_usd": 0.006369591566215501,
+     "sender_net_usd_incl_gas": 1.5615,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T22:31:50.329Z",
+     "digest": "DPXSxiti9bQ77dM9vyjAUnX6ueAiYXUwJb41J5w9mQ5H",
+     "sender": "0xc0a22adde6de0eee5f87f19fee90296eb5965f8c7d38525fbe0ef1ab303e6f13",
+     "status": "SUCCESS",
+     "gas_sui": 0.006380456,
+     "repay_usd": 0.001229946578702,
+     "sender_net_usd_incl_gas": 0.1732,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T22:36:01.654Z",
+     "digest": "H6ir83JYHbbwB2abcTWD729PagxzNjgaQgZkNG8UfiDr",
+     "sender": "0xcafd32d8324fb0c8d6eb10fe4fcdeb59c8ea8e5bd58fd3c669dd8b15ed6c20ec",
+     "status": "SUCCESS",
+     "gas_sui": 0.005011568,
+     "repay_usd": 0.00032592793134300006,
+     "sender_net_usd_incl_gas": 0.0117,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T22:42:32.280Z",
+     "digest": "A89oQ77SLcXeQLNH3Mddty6e3Tc4ya5PTyeZwbxDHCY1",
+     "sender": "0xcafd32d8324fb0c8d6eb10fe4fcdeb59c8ea8e5bd58fd3c669dd8b15ed6c20ec",
+     "status": "SUCCESS",
+     "gas_sui": 0.007850882,
+     "repay_usd": 0.00026194207979100007,
+     "sender_net_usd_incl_gas": 0.0086,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T23:08:13.678Z",
+     "digest": "HqS9wbMmxswSZTt3MePZ6dWrsNNRZKbD1dBDYgtgqEBU",
+     "sender": "0xcafd32d8324fb0c8d6eb10fe4fcdeb59c8ea8e5bd58fd3c669dd8b15ed6c20ec",
+     "status": "SUCCESS",
+     "gas_sui": 0.006341163,
+     "repay_usd": 0.00020995357540500004,
+     "sender_net_usd_incl_gas": 0.0062,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T23:12:51.940Z",
+     "digest": "6pe9BCEcCZNnKVm8Kav5WbvXubnEtTUag5Uswv2apqpQ",
+     "sender": "0xc0a22adde6de0eee5f87f19fee90296eb5965f8c7d38525fbe0ef1ab303e6f13",
+     "status": "SUCCESS",
+     "gas_sui": 0.006360456,
+     "repay_usd": 0.0009843977093640002,
+     "sender_net_usd_incl_gas": 0.1134,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T23:13:30.582Z",
+     "digest": "BLW2MnMJFVvQxWYDNxgcS1PDNcMT4erxEsXvjZt8B6Ab",
+     "sender": "0xcafd32d8324fb0c8d6eb10fe4fcdeb59c8ea8e5bd58fd3c669dd8b15ed6c20ec",
+     "status": "SUCCESS",
+     "gas_sui": 0.008044945,
+     "repay_usd": 0.00016896263925450001,
+     "sender_net_usd_incl_gas": 0.0033,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-11T23:28:49.706Z",
+     "digest": "6Z9n3zGCaRNxL8tBkwZPJB4LMv7TEtaLjbpfKzQqkN81",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.061712101,
+     "repay_usd": 0.004846928255064001,
+     "sender_net_usd_incl_gas": 0.5559,
+     "flash_calls": [],
+     "obfuscated_calls": 16
+    },
+    {
+     "ts": "2026-11-12T00:05:50.088Z",
+     "digest": "7rbi1yujzx5gUweMs8qSqKoE4YfAQUMEm4DgmFYW2t39",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.005493366,
+     "repay_usd": 1.798358513786954e-05,
+     "sender_net_usd_incl_gas": 0.0006,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T01:37:37.729Z",
+     "digest": "C5QkuaUwkjSAmMYT575R5ELQoQHcdKtqEmiFGEaPBLCc",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.006671528,
+     "repay_usd": 0.000312716945704,
+     "sender_net_usd_incl_gas": 0.0696,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T10:46:06.820Z",
+     "digest": "GffoWKZfNsbh4PN1myu1voQ2KkFSL8HNnDxDxMRn8LB6",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.004835776,
+     "repay_usd": 2.397811351715939e-05,
+     "sender_net_usd_incl_gas": -0.0025,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T10:57:07.985Z",
+     "digest": "Fq7111ooX9n8SwNxHDbQkUs82CQEcSHJTbfYecBFjZGi",
+     "sender": "0x6350692ecf1186689c91fa72a6e1fd5e9e46e4c9319294f72941e5cb7155ad6f",
+     "status": "SUCCESS",
+     "gas_sui": 0.000612763,
+     "repay_usd": 1.4986320948224618e-05,
+     "sender_net_usd_incl_gas": 0.0026,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T11:29:09.913Z",
+     "digest": "EvYZdeFv9hp6C3JS9CyWMjzgnrVmh9ekQrPQAqAVTkDs",
+     "sender": "0x2dcb18eb9abb05a3002ec38eded817c31d1db33586052a170260e72b68b58668",
+     "status": "SUCCESS",
+     "gas_sui": 0.066558025,
+     "repay_usd": 0.0014306836495455002,
+     "sender_net_usd_incl_gas": 0.1609,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T11:29:32.895Z",
+     "digest": "EqKMdCXUizoYTrvRUMY9e5FLw2Us7qNG8rMXb2ibgxZC",
+     "sender": "0xcafd32d8324fb0c8d6eb10fe4fcdeb59c8ea8e5bd58fd3c669dd8b15ed6c20ec",
+     "status": "SUCCESS",
+     "gas_sui": 0.005020142,
+     "repay_usd": 0.00013596993454800002,
+     "sender_net_usd_incl_gas": 0.0018,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T11:39:08.128Z",
+     "digest": "6pc52Jnf9njiEzmjg2HtwgSt1eceX7q8uw9oMWsuqLya",
+     "sender": "0xc0a22adde6de0eee5f87f19fee90296eb5965f8c7d38525fbe0ef1ab303e6f13",
+     "status": "SUCCESS",
+     "gas_sui": 0.006370456,
+     "repay_usd": 0.0007872979442900001,
+     "sender_net_usd_incl_gas": 0.1087,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T11:54:28.543Z",
+     "digest": "FeDLzvm2qi745yGfBHpQ2Xs2K6QKRwHsPX6sPgdaoYZk",
+     "sender": "0xcafd32d8324fb0c8d6eb10fe4fcdeb59c8ea8e5bd58fd3c669dd8b15ed6c20ec",
+     "status": "SUCCESS",
+     "gas_sui": 0.005564651,
+     "repay_usd": 0.00010897590342450002,
+     "sender_net_usd_incl_gas": 0.0008,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:08:29.564Z",
+     "digest": "GiHhCCdD5YWXvo8YJzLWUJcXg9GtxtttK4hgki9zzGhy",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.015082322,
+     "repay_usd": 0.0005528777485665,
+     "sender_net_usd_incl_gas": 0.062,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:09:57.222Z",
+     "digest": "3aBrnXAKyFvhaxDRmhSUkUbaqrvBmjADn2qbZEAicHKg",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.033569499,
+     "repay_usd": 0.0011447468754225,
+     "sender_net_usd_incl_gas": 0.1443,
+     "flash_calls": [
+      "0x260693ec::pool::flash_swap",
+      "0x260693ec::pool::repay_flash_swap",
+      "0x35812fad::arb_flash::flash_begin",
+      "0x35812fad::arb_flash::flash_repay_plus"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:10:22.068Z",
+     "digest": "5dC3tghBeUdJ5N4EFGccxKAzLJ4DNNFK6S851kDgSzYM",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.003795074,
+     "repay_usd": 0.000618827195372,
+     "sender_net_usd_incl_gas": 0.0468,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:14:37.184Z",
+     "digest": "BEwothwMqtujRPgwyUDcSeehi9sFdXKvUpnPHx73eyqH",
+     "sender": "0xc0a22adde6de0eee5f87f19fee90296eb5965f8c7d38525fbe0ef1ab303e6f13",
+     "status": "SUCCESS",
+     "gas_sui": 0.002960587,
+     "repay_usd": 0.012591215850717001,
+     "sender_net_usd_incl_gas": 1.883,
+     "flash_calls": [],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:27:53.298Z",
+     "digest": "6pHbcddmzgvQ5U7V396zA9Yoeswsx8c8kVWRhCGrm44C",
+     "sender": "0xf0d493fd1bf63ebce692f67fadea410807ea31b5e2a410033c59b0eac0315263",
+     "status": "SUCCESS",
+     "gas_sui": 0.002883559,
+     "repay_usd": 0.0,
+     "sender_net_usd_incl_gas": -0.0023,
+     "flash_calls": [],
+     "obfuscated_calls": 14
+    },
+    {
+     "ts": "2026-11-12T13:27:54.443Z",
+     "digest": "4NQNyxDHVPz5R9P7zJTd8VYB2SJ8zbH59d13jaDkU1Qj",
+     "sender": "0x6c0d08c59e029b5354c4f0e836e0de311f8117b57aecce41f364871ac123d257",
+     "status": "SUCCESS",
+     "gas_sui": 0.05950066,
+     "repay_usd": 0.00024194650118100004,
+     "sender_net_usd_incl_gas": -0.0473,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:33:48.587Z",
+     "digest": "2NthEmKZgTnz1Zmjn74bpupqrWmUKuZhUr8Pz8ZQJAgv",
+     "sender": "0xc3e2b7406c589d1eae55afab521556d8162e07ceb0031241dd29f1d9bdf0998f",
+     "status": "SUCCESS",
+     "gas_sui": 0.069848078,
+     "repay_usd": 0.013752958967958003,
+     "sender_net_usd_incl_gas": 2.8678,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:33:49.812Z",
+     "digest": "ECNWiSQp7pTawWKcNqemvqEZ3USA4MbddURWAASvykcM",
+     "sender": "0xf4fed53ed5258ba318c5dcb3ff9054b1238e0aa61453410149a6cd39f3ca0755",
+     "status": "SUCCESS",
+     "gas_sui": 0.005811067,
+     "repay_usd": 0.00020695423861350002,
+     "sender_net_usd_incl_gas": 0.0385,
+     "flash_calls": [
+      "0xcaf6ba05::pool::borrow_flashloan_quote",
+      "0xcaf6ba05::pool::return_flashloan_quote"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:43:14.730Z",
+     "digest": "ot7mjpsZaNYevMqXeK33yPMjsoSEDm58iw34hMLX3mw",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.002974387,
+     "repay_usd": 8.698076695350001e-05,
+     "sender_net_usd_incl_gas": 0.0044,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:46:51.291Z",
+     "digest": "9CJ7JcS5uRgbuuQoB9VknUea1Lt2bRnVVmTVqBBZByVw",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.007145005,
+     "repay_usd": 0.0008308162912455001,
+     "sender_net_usd_incl_gas": 0.1324,
+     "flash_calls": [
+      "0xd075338d::pool::flash_swap",
+      "0xd075338d::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:50:30.153Z",
+     "digest": "2SKVcfSG7qhSEb4kzknaCMniP9K5HzA1RnNopBmutE1f",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.069525892,
+     "repay_usd": 0.011002567130152501,
+     "sender_net_usd_incl_gas": 1.5963,
+     "flash_calls": [
+      "0xd075338d::pool::flash_swap",
+      "0xd075338d::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T13:54:36.327Z",
+     "digest": "51zRPptu2h3VxF263jmVeP5HcBsJ9qRxDVaV5kQXmhac",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.050638574,
+     "repay_usd": 0.008802053704122001,
+     "sender_net_usd_incl_gas": 1.7773,
+     "flash_calls": [
+      "0xd075338d::pool::flash_swap",
+      "0xd075338d::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:05:33.365Z",
+     "digest": "GoRkWsX5S3ytoN7vhJs3gsenahCrMdLpeSriozjh5HFA",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.000396805,
+     "repay_usd": 6.9984525135e-05,
+     "sender_net_usd_incl_gas": 0.0026,
+     "flash_calls": [
+      "0x0e735f8c::pool::borrow_flashloan_quote",
+      "0x0e735f8c::pool::return_flashloan_quote"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:23:56.657Z",
+     "digest": "9sR8f42yr3F4CW4i3pjEq1x7C4i5KR9GzkvBJuHHGCUU",
+     "sender": "0x2dcb18eb9abb05a3002ec38eded817c31d1db33586052a170260e72b68b58668",
+     "status": "SUCCESS",
+     "gas_sui": 0.02435634,
+     "repay_usd": 0.0009157975003380002,
+     "sender_net_usd_incl_gas": 0.0702,
+     "flash_calls": [
+      "0xde5c09ad::flash_loan::borrow_flash_loan",
+      "0xde5c09ad::flash_loan::repay_flash_loan"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:32:58.020Z",
+     "digest": "7RM235rjs33U4eamA3zijewBgTVBtKwVeKAxB5ip143",
+     "sender": "0x51227fd49119df01522a891688caa682df1746cd03d3df1dd9a29d71be90e970",
+     "status": "SUCCESS",
+     "gas_sui": 0.001373701,
+     "repay_usd": 5.598762010800001e-05,
+     "sender_net_usd_incl_gas": 0.0031,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:55:51.437Z",
+     "digest": "7c5t4WNn5Xfi3BuUqxRryijbEDzhSsz68bpsxZnWdVrQ",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 0.220977163,
+     "repay_usd": 0.10447763603457953,
+     "sender_net_usd_incl_gas": -0.1757,
+     "flash_calls": [
+      "0xd0e7fbce::dex_cetus::flash_borrow_b",
+      "0xd0e7fbce::dex_cetus::flash_repay_owe_a"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:56:12.241Z",
+     "digest": "BxyG6gLbUXW5kN9ZDceB1NBHBQxdyMk4mSJTDbh6HgCH",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.040835574,
+     "repay_usd": 0.007041443007511501,
+     "sender_net_usd_incl_gas": 0.8938,
+     "flash_calls": [
+      "0xd075338d::pool::flash_swap",
+      "0xd075338d::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T14:56:55.256Z",
+     "digest": "8zsGwbscVw8c6wit5VamrDa3W6foTxJ1cKA5Zxrh63nQ",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.033266574,
+     "repay_usd": 0.005632754494437001,
+     "sender_net_usd_incl_gas": 0.7893,
+     "flash_calls": [
+      "0xd075338d::pool::flash_swap",
+      "0xd075338d::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T15:07:29.587Z",
+     "digest": "GnVi8fyck76M9zHspvHrxeSTMcR7MZgkwkNajggc5Wp8",
+     "sender": "0x55ba0de97ef574b0bad7641366f31c44162642a3a28f4051bb0b8978b9f025bc",
+     "status": "SUCCESS",
+     "gas_sui": 0.160663668,
+     "repay_usd": 0.08358470645662798,
+     "sender_net_usd_incl_gas": -0.1277,
+     "flash_calls": [
+      "0xd0e7fbce::dex_bluefin::flash_borrow_a",
+      "0xd0e7fbce::dex_bluefin::flash_repay_owe_b"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T15:07:37.175Z",
+     "digest": "G4TQATZAedUJo2YPTjfXjtuVcW6dkUhMvdgHod9xf9HB",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.026916574,
+     "repay_usd": 0.004506003639763501,
+     "sender_net_usd_incl_gas": 0.4335,
+     "flash_calls": [
+      "0xd075338d::pool::flash_swap",
+      "0xd075338d::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-12T15:23:25.312Z",
+     "digest": "DwuD3YsYasMcvY3vBBn71iT36hPaVAhokkgwkgnq5mGD",
+     "sender": "0x9d1d93f595fbfc241d1a25c864d195bd401ba814368178e7fa5a21e552014382",
+     "status": "SUCCESS",
+     "gas_sui": 0.025376892,
+     "repay_usd": 0.0036052028233830003,
+     "sender_net_usd_incl_gas": 0.4967,
+     "flash_calls": [
+      "0xd075338d::pool::flash_swap",
+      "0xd075338d::pool::repay_flash_swap"
+     ],
+     "obfuscated_calls": 0
+    },
+    {
+     "ts": "2026-11-13T00:36:35.196Z",
+     "digest": "AbrjKRVm3nUK67haJwMAP4BoR8zVzadYLo46cYP86qfk",
+     "sender": "0xc3e2b7406c589d1eae55afab521556d8162e07ceb0031241dd29f1d9bdf0998f",
+     "status": "SUCCESS",
+     "gas_sui": 0.909509166,
+     "repay_usd": 0.060236018419294025,
+     "sender_net_usd_incl_gas": 8.7022,
+     "flash_calls": [
+      "0x512f2826::lending::flash_loan_with_ctx_v2",
+      "0x512f2826::lending::flash_repay_with_ctx"
+     ],
+     "obfuscated_calls": 0
+    }
+   ]
+  }
+ }
+}

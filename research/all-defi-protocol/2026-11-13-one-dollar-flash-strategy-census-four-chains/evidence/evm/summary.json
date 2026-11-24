@@ -1,0 +1,41 @@
+{
+ "generated_utc": "2026-11-13",
+ "eth_usd": 1997.46,
+ "btc_usd": 70381.25,
+ "price_source": "Aave v3 Arbitrum oracle at block 523732951",
+ "windows": {
+  "base_aave": [
+   "56736439",
+   "56738239"
+  ],
+  "arb_aave": [
+   "523724284",
+   "523738684"
+  ],
+  "base_addr_scan": [
+   "56736324",
+   "56738124"
+  ],
+  "morpho_arb_7d": "2026-11-06..11-13"
+ },
+ "moonwell_markets_scanned": 21,
+ "transport_notes": [
+  "mainnet.base.org returned [] with no error for topic-only eth_getLogs while Morpho API showed liquidations in-range -> treated as transport failure, Base topic-only scan INVALID",
+  "mainnet.base.org frequently -32011 request limit reached",
+  "base-rpc.publicnode.com requires address filter; used for all Base address-filtered scans",
+  "base.llamarpc.com 525, arbitrum.llamarpc.com empty; debug_traceTransaction unavailable on all public Arbitrum RPCs tried"
+ ],
+ "verify_3cba": {
+  "tx": "0x3cba7e2606717f9d532586252bea29c35045ad7ac3283f25900525921a9d9190",
+  "block": "523732951",
+  "txIndex": 1,
+  "debtToCover_raw_usdc": 29198.109896,
+  "debt_usd_oracle": 29190.557220913204,
+  "coll_usd_oracle": 31029.5609251875,
+  "gross_bonus_usd": 1839.0037042742952,
+  "fee_usd": 0.17862346353372052,
+  "svr": "SecondaryRoundIdUpdated(uint32) emitted by WBTC DualAggregator 0xE7c522c6 inside this tx (log 0): oracle update unlocked by the liquidator in the same tx (Chainlink SVR/OEV). AnswerUpdated for that round at block 523732942 (9 blocks earlier).",
+  "flash_source": "Morpho Blue Arbitrum 0x6c247b1f (FlashLoan of 29,198.11 USDC, 0 fee)",
+  "profit_disposition": "liquidator swapped surplus to 0.89495 WETH and unwrapped it; liquidator contract ETH balance +0.00081 ETH, EOA +0.000007 ETH, tx-to contract -0.0000964 ETH between blocks 523732950/951 -> ~0.894 ETH (~$1,786) left to an unidentified recipient (consistent with an SVR/OEV bid payment; no trace RPC to confirm)"
+ }
+}

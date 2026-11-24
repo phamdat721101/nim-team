@@ -1,0 +1,153 @@
+{
+ "summary": {
+  "window_from": 1793932342,
+  "window_to": 1794537142,
+  "countTotal": 5,
+  "fetched": 4,
+  "gross_bonus_usd": -31.752450321211196,
+  "median_bonus": 0.0852674179887544,
+  "max_bonus": 2.037845682182578,
+  "repaid_total": 1099.4531866896916,
+  "distinct_liquidators": 4,
+  "top5": [
+   [
+    "0x272ccC632B4043105c59ccd42301E3b779e57424",
+    1
+   ],
+   [
+    "0xD9FFFDf0c4b18fB7e225DA15B2aF9f88E55676C3",
+    1
+   ],
+   [
+    "0xdB56F3cfBFDf8FCD151b3cA033181C9B441EC4b3",
+    1
+   ],
+   [
+    "0x056Ae21896e6A12dc842E561692A790602F55b06",
+    1
+   ]
+  ],
+  "top5_share": 1.0,
+  "pairs": [
+   [
+    "thBILL/USDC",
+    1
+   ],
+   [
+    "GLV [WETH-USDC]/USDC",
+    1
+   ],
+   [
+    "WBTC/USDC",
+    1
+   ],
+   [
+    "wstETH/USDC",
+    1
+   ]
+  ],
+  "by_day": [
+   [
+    "11-08",
+    1
+   ],
+   [
+    "11-09",
+    1
+   ],
+   [
+    "11-10",
+    1
+   ],
+   [
+    "11-11",
+    1
+   ]
+  ],
+  "samples": [
+   {
+    "ts": 1794381138,
+    "tx": "0x3dd749d2dfdf03eeeaa91000f3a354c56ba71fbcec446b3cc58b65a003284c7a",
+    "liq": "0x272ccC632B4043105c59ccd42301E3b779e57424",
+    "pair": "thBILL/USDC",
+    "repaid_usd": 10.749079180997809,
+    "seized_usd": 10.919720347756417,
+    "bonus_usd": 0.17064116675860852,
+    "bad": 0
+   },
+   {
+    "ts": 1794324945,
+    "tx": "0x91a5e1e4d19cb0452adebd929d7a290d51bc2627867935feb15daf8102351cc4",
+    "liq": "0xD9FFFDf0c4b18fB7e225DA15B2aF9f88E55676C3",
+    "pair": "GLV [WETH-USDC]/USDC",
+    "repaid_usd": 33.635045673104436,
+    "seized_usd": 35.672891355287014,
+    "bonus_usd": 2.037845682182578,
+    "bad": 0
+   },
+   {
+    "ts": 1794211113,
+    "tx": "0xb4c7c7c5681588f8bf64339f14bc58b9a780f79a60aee77efcf00a09b7457d20",
+    "liq": "0xdB56F3cfBFDf8FCD151b3cA033181C9B441EC4b3",
+    "pair": "WBTC/USDC",
+    "repaid_usd": 0.0741406061490885,
+    "seized_usd": 0.07403427536798877,
+    "bonus_usd": -0.00010633078109972827,
+    "bad": 0
+   },
+   {
+    "ts": 1794174914,
+    "tx": "0x30bb8f91883838994be759e40b3a463c3aa6abaa831fd9c0fbd8b6347759881e",
+    "liq": "0x056Ae21896e6A12dc842E561692A790602F55b06",
+    "pair": "wstETH/USDC",
+    "repaid_usd": 1054.9949212294403,
+    "seized_usd": 1021.034090390069,
+    "bonus_usd": -33.96083083937128,
+    "bad": 0
+   }
+  ],
+  "note": "bonus = seized*usd - repaid*usd at CURRENT API price (not historical)"
+ },
+ "rows": [
+  {
+   "ts": 1794381138,
+   "tx": "0x3dd749d2dfdf03eeeaa91000f3a354c56ba71fbcec446b3cc58b65a003284c7a",
+   "liq": "0x272ccC632B4043105c59ccd42301E3b779e57424",
+   "pair": "thBILL/USDC",
+   "repaid_usd": 10.749079180997809,
+   "seized_usd": 10.919720347756417,
+   "bonus_usd": 0.17064116675860852,
+   "bad": 0
+  },
+  {
+   "ts": 1794324945,
+   "tx": "0x91a5e1e4d19cb0452adebd929d7a290d51bc2627867935feb15daf8102351cc4",
+   "liq": "0xD9FFFDf0c4b18fB7e225DA15B2aF9f88E55676C3",
+   "pair": "GLV [WETH-USDC]/USDC",
+   "repaid_usd": 33.635045673104436,
+   "seized_usd": 35.672891355287014,
+   "bonus_usd": 2.037845682182578,
+   "bad": 0
+  },
+  {
+   "ts": 1794211113,
+   "tx": "0xb4c7c7c5681588f8bf64339f14bc58b9a780f79a60aee77efcf00a09b7457d20",
+   "liq": "0xdB56F3cfBFDf8FCD151b3cA033181C9B441EC4b3",
+   "pair": "WBTC/USDC",
+   "repaid_usd": 0.0741406061490885,
+   "seized_usd": 0.07403427536798877,
+   "bonus_usd": -0.00010633078109972827,
+   "bad": 0
+  },
+  {
+   "ts": 1794174914,
+   "tx": "0x30bb8f91883838994be759e40b3a463c3aa6abaa831fd9c0fbd8b6347759881e",
+   "liq": "0x056Ae21896e6A12dc842E561692A790602F55b06",
+   "pair": "wstETH/USDC",
+   "repaid_usd": 1054.9949212294403,
+   "seized_usd": 1021.034090390069,
+   "bonus_usd": -33.96083083937128,
+   "bad": 0
+  }
+ ]
+}
