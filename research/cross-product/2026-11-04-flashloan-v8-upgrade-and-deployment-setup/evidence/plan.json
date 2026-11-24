@@ -1,0 +1,314 @@
+{
+  "revision": "fcd0c8bb6e83ccf22cc07cf04c2157e600ccfd1f",
+  "payload": {
+    "agents/openai.yaml": "871324512fea31ce9eacc46a5b3e0a541ab2415de87e49f909baf0d3176b045e",
+    "contracts/admission-producers.json": "1312abcd3766c71257b73114166925aa243dee84eb6dd0850a26b1651a3eeca1",
+    "contracts/deployments/arbitrum-price-gap-executor-20261028.json": "aec28575dc1b1b0471059d5ebabbaf8621bee47d5c8ac7e6b0666276f681d60c",
+    "contracts/deployments/base-executors.json": "dbcf37499c50ed6d6e3ca3a331c3fe8c224481ba883ba51cceb5b06b86edf347",
+    "contracts/deployments/base-native-v4-20261104.json": "d5ec6ce731b3f2c2d38c1e3df5ba06c5ad7376e41d6060889f3ebe68dbcc34d6",
+    "contracts/deployments/base-portable-roots-v8.json": "cd264aee51a6292adf3ed3b8e5ed51f87e439cbf7a98e1d3763a7eaa0d377b8b",
+    "contracts/deployments/robinhood-executors.json": "b1f342536ac625640cece30ba09c79d9faa5d50cd7cc639bf17373053f7cc69e",
+    "contracts/deployments/robinhood-native-v4-20261104.json": "81184ce53b541cea68ee8709625d92eea3794fdb975c3809659419e08f1d1c64",
+    "contracts/examples/intent-tightened.json": "c85def8cc44ee38e12b14da4f2eacbba9a164b2392773bcc16ef9e8451eeefe2",
+    "contracts/examples/intent-valid.json": "e0471f1775954044c180d74935b11167a25d42b13966a3aace808194a0a38b60",
+    "contracts/examples/resolved-pool-mismatch.json": "a6e6e1fc9b36ad8430e26293c9d34e636f7466206bb91b2cd3144a43c06617a5",
+    "contracts/examples/resolved-pool-native.json": "b416be151e04f52f7f9af387d7edbf89b771ca7c97c6e821494629b10d8f514b",
+    "contracts/examples/resolved-pool-zero-erc20.json": "467a18f74993b3aa669ace1580cdf1a8fd30cbc18d7b21bed9942b089807f02b",
+    "contracts/examples/vectors.json": "cabe65ea8939f8ef901b47797aded5fdf13efdad4e9bf8faf76719a492b98ed7",
+    "contracts/flashloan-integration-v1.schema.json": "1de7fced7a55bccf7fc5c45ab41934087344054961238a48484598944256aaaf",
+    "contracts/flashloan-integration-versions.json": "2f3c5f934f2f05da16758e35abf3eabafd4dd11c6c6aa3449a650880be11c40a",
+    "contracts/flashloan-versions.json": "08aa952c0493aecf5f553f9ad79743de527133b145a4395e8bb4f219dcd30d97",
+    "prompt-v4.md": "749af34648923d524030ad11adbd356fa5755fea635ccce207afe1e1850b8c27",
+    "prompt-v6.md": "50400aae4be0f282fb7103bac3c8b23c18e3fbe00394a9b74e3fc43e18f5c1ee",
+    "prompt-v7.md": "2567050aa890ac0e9959ae735d489dbaa93425ba313e715e4297c5394b3a70e1",
+    "SKILL.md": "6e2bd7ecda467c2040872f713ff56bedaad68cbf38f4421f365e86fd44ff435e"
+  },
+  "targets": [
+    {
+      "path": "/Users/phamdat/.adal/skills/flashloan-agent",
+      "real": "/Users/phamdat/.adal/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.agent/skills/flashloan-agent",
+      "real": "/Users/phamdat/.agent/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.agents/skills/flashloan-agent",
+      "real": "/Users/phamdat/.agents/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.aside/u/0/skills/flashloan-agent",
+      "real": "/Users/phamdat/.aside/u/0/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.augment/skills/flashloan-agent",
+      "real": "/Users/phamdat/.augment/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.claude/skills/flashloan-agent",
+      "real": "/Users/phamdat/.claude/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.cline/skills/flashloan-agent",
+      "real": "/Users/phamdat/.cline/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.codebuddy/skills/flashloan-agent",
+      "real": "/Users/phamdat/.codebuddy/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.codeium/windsurf/skills/flashloan-agent",
+      "real": "/Users/phamdat/.codeium/windsurf/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.codex/skills/flashloan-agent",
+      "real": "/Users/phamdat/.codex/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.commandcode/skills/flashloan-agent",
+      "real": "/Users/phamdat/.commandcode/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.config/agents/skills/flashloan-agent",
+      "real": "/Users/phamdat/.config/agents/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.config/crush/skills/flashloan-agent",
+      "real": "/Users/phamdat/.config/crush/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.config/goose/skills/flashloan-agent",
+      "real": "/Users/phamdat/.config/goose/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.config/opencode/skills/flashloan-agent",
+      "real": "/Users/phamdat/.config/opencode/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.continue/skills/flashloan-agent",
+      "real": "/Users/phamdat/.continue/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.copilot/skills/flashloan-agent",
+      "real": "/Users/phamdat/.copilot/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.cursor/skills/flashloan-agent",
+      "real": "/Users/phamdat/.cursor/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.factory/skills/flashloan-agent",
+      "real": "/Users/phamdat/.factory/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.gemini/antigravity-ide/skills/flashloan-agent",
+      "real": "/Users/phamdat/.agents/skills/flashloan-agent",
+      "symlink": true
+    },
+    {
+      "path": "/Users/phamdat/.gemini/config/skills/flashloan-agent",
+      "real": "/Users/phamdat/.gemini/config/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.gemini/skills/flashloan-agent",
+      "real": "/Users/phamdat/.gemini/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.hermes/hermes-agent/skills/flashloan-agent",
+      "real": "/Users/phamdat/.hermes/hermes-agent/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.hermes/skills/flashloan-agent",
+      "real": "/Users/phamdat/.hermes/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.iflow/skills/flashloan-agent",
+      "real": "/Users/phamdat/.iflow/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.junie/skills/flashloan-agent",
+      "real": "/Users/phamdat/.junie/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.kilocode/skills/flashloan-agent",
+      "real": "/Users/phamdat/.kilocode/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.kiro/skills/flashloan-agent",
+      "real": "/Users/phamdat/.kiro/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.kode/skills/flashloan-agent",
+      "real": "/Users/phamdat/.kode/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.mcpjam/skills/flashloan-agent",
+      "real": "/Users/phamdat/.mcpjam/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.moltbot/skills/flashloan-agent",
+      "real": "/Users/phamdat/.moltbot/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.mux/skills/flashloan-agent",
+      "real": "/Users/phamdat/.mux/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.neovate/skills/flashloan-agent",
+      "real": "/Users/phamdat/.neovate/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.openclaude/skills/flashloan-agent",
+      "real": "/Users/phamdat/.openclaude/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.opencode/skills/flashloan-agent",
+      "real": "/Users/phamdat/.opencode/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.openhands/skills/flashloan-agent",
+      "real": "/Users/phamdat/.openhands/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.ori/global/.agents/skills/flashloan-agent",
+      "real": "/Users/phamdat/.ori/global/.agents/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.ori/global/.claude/skills/flashloan-agent",
+      "real": "/Users/phamdat/.ori/global/.claude/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.pi/agent/skills/flashloan-agent",
+      "real": "/Users/phamdat/.pi/agent/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.pochi/skills/flashloan-agent",
+      "real": "/Users/phamdat/.pochi/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.qoder/skills/flashloan-agent",
+      "real": "/Users/phamdat/.qoder/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.qwen/skills/flashloan-agent",
+      "real": "/Users/phamdat/.qwen/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.roo/skills/flashloan-agent",
+      "real": "/Users/phamdat/.roo/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.trae-cn/skills/flashloan-agent",
+      "real": "/Users/phamdat/.trae-cn/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.trae/skills/flashloan-agent",
+      "real": "/Users/phamdat/.trae/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.vibe/skills/flashloan-agent",
+      "real": "/Users/phamdat/.vibe/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.zcode/skills/flashloan-agent",
+      "real": "/Users/phamdat/.zcode/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/.zencoder/skills/flashloan-agent",
+      "real": "/Users/phamdat/.zencoder/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/biz-team/bd-team/.agents/skills/flashloan-agent",
+      "real": "/Users/phamdat/biz-team/bd-team/.agents/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/biz-team/bd-team/.claude/skills/flashloan-agent",
+      "real": "/Users/phamdat/biz-team/bd-team/.claude/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/biz-team/bd-team/.codex/skills/flashloan-agent",
+      "real": "/Users/phamdat/biz-team/bd-team/.codex/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/biz-team/bd-team/.cursor/skills/flashloan-agent",
+      "real": "/Users/phamdat/biz-team/bd-team/.cursor/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/biz-team/bd-team/.kiro/skills/flashloan-agent",
+      "real": "/Users/phamdat/biz-team/bd-team/.kiro/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/liventy/claude.workspace.engineer/.agents/skills/flashloan-agent",
+      "real": "/Users/phamdat/liventy/claude.workspace.engineer/.agents/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/liventy/claude.workspace.engineer/.claude/skills/flashloan-agent",
+      "real": "/Users/phamdat/liventy/claude.workspace.engineer/.claude/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/liventy/claude.workspace.engineer/licus-partner-portal-backend/.claude/skills/flashloan-agent",
+      "real": "/Users/phamdat/liventy/claude.workspace.engineer/licus-partner-portal-backend/.claude/skills/flashloan-agent",
+      "symlink": false
+    },
+    {
+      "path": "/Users/phamdat/openx/openx-portal/agent/skills/flashloan-agent",
+      "real": "/Users/phamdat/openx/openx-portal/agent/skills/flashloan-agent",
+      "symlink": false
+    }
+  ],
+  "discoveryErrors": 0
+}

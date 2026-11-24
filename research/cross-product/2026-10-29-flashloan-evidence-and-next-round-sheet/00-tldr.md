@@ -1,0 +1,3 @@
+# 00 — Flashloan review
+
+The [daily package](../../../openx-flashloan/daily-reports/2026-10-29/README.md) covers route history, asset selection, hop decisions, Level-2 liquidity, tick ranges, approval limits and a fillable operational sheet. It is based on saved work and does not claim a new run or exhaustive private history. Base R77's two-route, 128-evaluation search reported `NO_OPPORTUNITY` for that bounded state; Arbitrum R23 was `INPUT_BLOCKED`. A previous cumulative-profit claim conflicts with older receipt-accounting rows and remains unresolved. No transaction was submitted by this review.

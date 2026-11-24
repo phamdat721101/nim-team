@@ -1,0 +1,1124 @@
+{
+ "positive": {
+  "liquidity-pattern-base": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "liquidity-pattern",
+   "state": {
+    "namespace": "eip155",
+    "networkId": "8453",
+    "height": "53140237",
+    "stateHashOrDigest": "0xa9ceff699fba3953ada45e21a54410e794f2a8e32ea939bde8559fcd5bd65f60",
+    "finality": "node-confirmed"
+   },
+   "stateDigest": "b7e126ef8d72f70dc395f74ae0fa5350751151ae800a06907c71d5e73259cbce",
+   "pairAssets": [
+    {
+     "namespace": "eip155",
+     "networkId": "8453",
+     "assetId": "0x4200000000000000000000000000000000000006",
+     "decimals": 18
+    },
+    {
+     "namespace": "eip155",
+     "networkId": "8453",
+     "assetId": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "decimals": 6
+    }
+   ],
+   "pools": [
+    {
+     "poolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "feePips": 500,
+     "spotPrice": {
+      "numerator": "2311933",
+      "denominator": "1000"
+     },
+     "activeLiquidityRaw": "911328477112149704",
+     "depth": [
+      {
+       "bps": 10,
+       "side": "ask",
+       "inputRaw": "22497000000",
+       "reason": null
+      },
+      {
+       "bps": 25,
+       "side": "ask",
+       "inputRaw": "56412000000",
+       "reason": null
+      }
+     ],
+     "coverage": {
+      "lowerTick": -202240,
+      "upperTick": -194561,
+      "complete": false
+     }
+    },
+    {
+     "poolId": "eip155:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+     "feePips": 3000,
+     "spotPrice": {
+      "numerator": "2317819",
+      "denominator": "1000"
+     },
+     "activeLiquidityRaw": "39571074289195334954",
+     "depth": [
+      {
+       "bps": 10,
+       "side": "ask",
+       "inputRaw": "952312000000",
+       "reason": null
+      },
+      {
+       "bps": 25,
+       "side": "ask",
+       "inputRaw": null,
+       "reason": "fixture: band not recomputed"
+      }
+     ],
+     "coverage": {
+      "lowerTick": -215040,
+      "upperTick": -168961,
+      "complete": false
+     }
+    }
+   ],
+   "referenceBandBps": 10,
+   "deepPoolId": "eip155:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+   "thinPoolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+   "depthRatio": {
+    "numerator": "952312",
+    "denominator": "22497"
+   },
+   "pattern": "DEEP_HIGH_FEE",
+   "restingGap": {
+    "spotGapBps": {
+     "numerator": "2546",
+     "denominator": "100"
+    },
+    "roundTripFeeBps": {
+     "numerator": "35",
+     "denominator": "1"
+    },
+    "netAtRestBps": {
+     "numerator": "-954",
+     "denominator": "100"
+    }
+   },
+   "evidence": [
+    {
+     "kind": "canonical-state",
+     "contentHash": "b7e126ef8d72f70dc395f74ae0fa5350751151ae800a06907c71d5e73259cbce",
+     "sourceId": "flashloan_ingest_l2_tickmap_and_reserves",
+     "locator": "openx-flashloan/daily-reports/2026-10-27/evidence/l2-snapshot-base.json",
+     "observedAtNs": "1793069828224000000",
+     "expiresAtNs": "1793070428224000000"
+    }
+   ]
+  },
+  "entry-band-base": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "entry-band",
+   "counterfactual": true,
+   "stateDigest": "b7e126ef8d72f70dc395f74ae0fa5350751151ae800a06907c71d5e73259cbce",
+   "policyHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "patternRef": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "lender": {
+    "provider": "AAVE_V3",
+    "feePips": 500,
+    "capacityRaw": "17646929256538",
+    "callbackAdmitted": true
+   },
+   "costEvidenceRef": null,
+   "rows": [
+    {
+     "triggerPoolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "triggerDirection": "sell-base",
+     "triggerAsset": {
+      "namespace": "eip155",
+      "networkId": "8453",
+      "assetId": "0x4200000000000000000000000000000000000006",
+      "decimals": 18
+     },
+     "triggerRaw": "43253840000000000000",
+     "projectedStateDigest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+     "gapAfterBps": {
+      "numerator": "72",
+      "denominator": "1"
+     },
+     "solve": {
+      "status": "selected",
+      "optimality": "best-found",
+      "sizeRaw": "84703000000",
+      "grossRaw": "138860000",
+      "lenderFeeRaw": "42351500",
+      "networkCostRaw": null,
+      "netRaw": null,
+      "evaluations": 40,
+      "reason": "network cost not evidenced; net withheld"
+     }
+    },
+    {
+     "triggerPoolId": "eip155:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+     "triggerDirection": "sell-base",
+     "triggerAsset": {
+      "namespace": "eip155",
+      "networkId": "8453",
+      "assetId": "0x4200000000000000000000000000000000000006",
+      "decimals": 18
+     },
+     "triggerRaw": "43253840000000000000",
+     "projectedStateDigest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+     "gapAfterBps": {
+      "numerator": "-2435",
+      "denominator": "100"
+     },
+     "solve": {
+      "status": "no-profitable-size",
+      "optimality": "best-found",
+      "sizeRaw": null,
+      "grossRaw": null,
+      "lenderFeeRaw": null,
+      "networkCostRaw": null,
+      "netRaw": null,
+      "evaluations": 40,
+      "reason": "gap stays below fees"
+     }
+    }
+   ],
+   "sMin": [
+    {
+     "triggerPoolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "triggerDirection": "sell-base",
+     "minimumTriggerRaw": null,
+     "bracketLowRaw": "10813460000000000000",
+     "bracketHighRaw": "21626920000000000000",
+     "method": "grid-first-positive",
+     "evaluations": 5,
+     "reason": "coarse grid; bisection not run"
+    }
+   ],
+   "validThroughHeight": "53140267"
+  },
+  "trigger-observation-solve": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-watch",
+   "recordType": "trigger-observation",
+   "state": {
+    "namespace": "eip155",
+    "networkId": "8453",
+    "height": "53140237",
+    "stateHashOrDigest": "0xa9ceff699fba3953ada45e21a54410e794f2a8e32ea939bde8559fcd5bd65f60",
+    "finality": "node-confirmed"
+   },
+   "transactionId": "0x1111111111111111111111111111111111111111111111111111111111111111",
+   "logIndex": 7,
+   "poolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+   "direction": "sell-base",
+   "amountInRaw": "43253840000000000000",
+   "bandRef": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+   "sMinRaw": "21626920000000000000",
+   "observedAtNs": "1793069830000000000",
+   "inclusionToObservationMs": 420,
+   "decision": "SOLVE",
+   "solverRunId": "fixture-20261027-solve"
+  },
+  "leg-attribution-base": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "leg-attribution",
+   "planHash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "stateDigest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+   "legs": [
+    {
+     "branchId": "b0",
+     "legIndex": 0,
+     "poolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "inputRaw": "84703000000",
+     "outputRaw": "36580000000000000000",
+     "spotOutputRaw": "36670000000000000000",
+     "feeRaw": "42351500",
+     "impactBps": {
+      "numerator": "2232",
+      "denominator": "100"
+     },
+     "isDislocatedLeg": true
+    },
+    {
+     "branchId": "b0",
+     "legIndex": 1,
+     "poolId": "eip155:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+     "inputRaw": "36580000000000000000",
+     "outputRaw": "84841860000",
+     "spotOutputRaw": "84849000000",
+     "feeRaw": "254109000",
+     "impactBps": {
+      "numerator": "62",
+      "denominator": "100"
+     },
+     "isDislocatedLeg": false
+    }
+   ],
+   "dominantImpactLeg": {
+    "branchId": "b0",
+    "legIndex": 0
+   },
+   "hopDecision": {
+    "action": "KEEP",
+    "alternativesEvaluated": 0,
+    "netGainRaw": null,
+    "addedCostRaw": null,
+    "reason": "dominant impact is on the dislocated leg; size is the only lever"
+   }
+  },
+  "artifact-integrity-r67": {
+   "schemaVersion": "5.1",
+   "runId": "base-r67-20261026",
+   "recordType": "artifact-integrity",
+   "roundId": "base-R67",
+   "artifacts": [
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/pool-discovery.json",
+     "kind": "discovery",
+     "sha256": "ebd106283a7a01375954a10d2a5a952b549e480c95afeb3c8ed9bce1739ecbc0",
+     "bytes": 93219,
+     "parse": "ok",
+     "reusedFrom": {
+      "runId": "base-r66-20261026",
+      "path": "research/base/2026-10-26-base-round66-force-execution-dynamic-split/evidence/pool-discovery.json"
+     },
+     "declaredReuse": false
+    },
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/l2-tickmap-snapshot.json",
+     "kind": "canonical-state",
+     "sha256": "54e6dc86cd88f2cf45de78045431dbfd8ecf322b935bce92a4217af58cf8939f",
+     "bytes": 139346,
+     "parse": "ok",
+     "reusedFrom": null,
+     "declaredReuse": false
+    },
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/forced-trade-simulation.json",
+     "kind": "counterfactual-model",
+     "sha256": "86d9ae3edc5c6e629cacd53331a9fa9250d0eb66fab91cbac4f34d6a54314cf0",
+     "bytes": 1486,
+     "parse": "ok",
+     "reusedFrom": null,
+     "declaredReuse": false
+    }
+   ],
+   "stateInvariance": {
+    "comparedRunId": "base-r66-20261026",
+    "stateDigestChanged": true,
+    "economicResultChanged": false,
+    "verdict": "PARAMETRIC_SUSPECT"
+   },
+   "evidenceClass": "PARAMETRIC",
+   "flags": [
+    "UNDECLARED_REUSE",
+    "PARAMETRIC_SUSPECT",
+    "MISSING_NATIVE_PAYLOAD",
+    "UNUSED_PRINCIPAL_AS_LOSS",
+    "SELF_DECLARED_CLASS_MISMATCH"
+   ],
+   "verdict": "BLOCK"
+  },
+  "lesson-check-warn": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "lesson-check",
+   "checkId": "chk-parametric",
+   "lessonId": "flashloan-report-parametric-sim-20261026",
+   "lessonVersionHash": "1111111111111111111111111111111111111111111111111111111111111111",
+   "stage": "report",
+   "predicate": {
+    "kind": "RESULT_MUST_CHANGE_WITH_STATE",
+    "resultPointer": "/lenderFacilities/primary/shortfallWeth"
+   },
+   "severity": "WARN",
+   "ownerApprovalRef": null
+  },
+  "recall-application-blocked": {
+   "schemaVersion": "5.1",
+   "runId": "base-r67-20261026",
+   "recordType": "recall-application",
+   "memorySequence": 354,
+   "recalled": [
+    {
+     "lessonId": "flashloan-report-parametric-sim-20261026",
+     "versionHash": "1111111111111111111111111111111111111111111111111111111111111111",
+     "status": "active",
+     "checkIds": [
+      "chk-parametric"
+     ]
+    }
+   ],
+   "results": [
+    {
+     "checkId": "chk-parametric",
+     "artifactPath": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/forced-trade-simulation.json",
+     "result": "VIOLATION",
+     "severity": "BLOCK",
+     "detail": "shortfall identical to base-r66 at a different state digest"
+    }
+   ],
+   "uncheckedLessons": [],
+   "blocked": true
+  },
+  "readiness-zero-gas": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "readiness",
+   "mode": "unsigned_simulation",
+   "state": {
+    "namespace": "eip155",
+    "networkId": "8453",
+    "height": "53140237",
+    "stateHashOrDigest": "0xa9ceff699fba3953ada45e21a54410e794f2a8e32ea939bde8559fcd5bd65f60",
+    "finality": "node-confirmed"
+   },
+   "operatorGasBalanceRaw": "0",
+   "gasBudgetRaw": null,
+   "executorStrayBalances": [],
+   "adapterAdmitted": false,
+   "pnlUnknownHalt": false,
+   "verdict": "RESEARCH_ONLY",
+   "reasons": [
+    "operator gas balance is 0",
+    "no admitted execution adapter for this lane"
+   ]
+  },
+  "round-row-r67": {
+   "schemaVersion": "5.1",
+   "recordType": "round-row",
+   "date": "2026-10-26",
+   "round_id": "base-R67",
+   "chain": "base",
+   "phase": "force-execution",
+   "strategy": "S8",
+   "route": "WETH/USDC uni-v3 5bp <-> 30bp",
+   "deployed_notional": null,
+   "tx": null,
+   "block_or_checkpoint": "53120934",
+   "status": "PREFLIGHT_BLOCKED_CLAIM",
+   "swap_legs_or_events": 0,
+   "distinct_pools": 2,
+   "borrow": null,
+   "swept": null,
+   "prefund": null,
+   "trade_pnl_usd": null,
+   "gas": null,
+   "net_usd": null,
+   "flags": [
+    "PARAMETRIC_SUSPECT",
+    "UNDECLARED_REUSE"
+   ],
+   "log_claim": "force trade intercepted; shortfall -1.8818 WETH",
+   "verdict": "MISMATCH: state-independent shortfall",
+   "evidence_class": "PARAMETRIC",
+   "hops": 2,
+   "branches": 2,
+   "split_weights": [
+    5200,
+    4400
+   ],
+   "artifact_path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/",
+   "integrityRef": "2222222222222222222222222222222222222222222222222222222222222222"
+  }
+ },
+ "negative": {
+  "native-sim-without-payload": {
+   "schemaVersion": "5.1",
+   "runId": "base-r67-20261026",
+   "recordType": "artifact-integrity",
+   "roundId": "base-R67",
+   "artifacts": [
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/pool-discovery.json",
+     "kind": "discovery",
+     "sha256": "ebd106283a7a01375954a10d2a5a952b549e480c95afeb3c8ed9bce1739ecbc0",
+     "bytes": 93219,
+     "parse": "ok",
+     "reusedFrom": {
+      "runId": "base-r66-20261026",
+      "path": "research/base/2026-10-26-base-round66-force-execution-dynamic-split/evidence/pool-discovery.json"
+     },
+     "declaredReuse": false
+    },
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/l2-tickmap-snapshot.json",
+     "kind": "canonical-state",
+     "sha256": "54e6dc86cd88f2cf45de78045431dbfd8ecf322b935bce92a4217af58cf8939f",
+     "bytes": 139346,
+     "parse": "ok",
+     "reusedFrom": null,
+     "declaredReuse": false
+    },
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/forced-trade-simulation.json",
+     "kind": "counterfactual-model",
+     "sha256": "86d9ae3edc5c6e629cacd53331a9fa9250d0eb66fab91cbac4f34d6a54314cf0",
+     "bytes": 1486,
+     "parse": "ok",
+     "reusedFrom": null,
+     "declaredReuse": false
+    }
+   ],
+   "stateInvariance": {
+    "comparedRunId": "base-r66-20261026",
+    "stateDigestChanged": true,
+    "economicResultChanged": false,
+    "verdict": "PARAMETRIC_SUSPECT"
+   },
+   "evidenceClass": "NATIVE_SIM",
+   "flags": [],
+   "verdict": "PASS"
+  },
+  "parametric-flag-but-pass": {
+   "schemaVersion": "5.1",
+   "runId": "base-r67-20261026",
+   "recordType": "artifact-integrity",
+   "roundId": "base-R67",
+   "artifacts": [
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/pool-discovery.json",
+     "kind": "discovery",
+     "sha256": "ebd106283a7a01375954a10d2a5a952b549e480c95afeb3c8ed9bce1739ecbc0",
+     "bytes": 93219,
+     "parse": "ok",
+     "reusedFrom": {
+      "runId": "base-r66-20261026",
+      "path": "research/base/2026-10-26-base-round66-force-execution-dynamic-split/evidence/pool-discovery.json"
+     },
+     "declaredReuse": false
+    },
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/l2-tickmap-snapshot.json",
+     "kind": "canonical-state",
+     "sha256": "54e6dc86cd88f2cf45de78045431dbfd8ecf322b935bce92a4217af58cf8939f",
+     "bytes": 139346,
+     "parse": "ok",
+     "reusedFrom": null,
+     "declaredReuse": false
+    },
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/forced-trade-simulation.json",
+     "kind": "counterfactual-model",
+     "sha256": "86d9ae3edc5c6e629cacd53331a9fa9250d0eb66fab91cbac4f34d6a54314cf0",
+     "bytes": 1486,
+     "parse": "ok",
+     "reusedFrom": null,
+     "declaredReuse": false
+    }
+   ],
+   "stateInvariance": {
+    "comparedRunId": "base-r66-20261026",
+    "stateDigestChanged": true,
+    "economicResultChanged": false,
+    "verdict": "PARAMETRIC_SUSPECT"
+   },
+   "evidenceClass": "PARAMETRIC",
+   "flags": [
+    "UNDECLARED_REUSE",
+    "PARAMETRIC_SUSPECT",
+    "MISSING_NATIVE_PAYLOAD",
+    "UNUSED_PRINCIPAL_AS_LOSS",
+    "SELF_DECLARED_CLASS_MISMATCH"
+   ],
+   "verdict": "PASS"
+  },
+  "zero-bytes-parsed-ok": {
+   "schemaVersion": "5.1",
+   "runId": "base-r67-20261026",
+   "recordType": "artifact-integrity",
+   "roundId": "base-R67",
+   "artifacts": [
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/pool-discovery.json",
+     "kind": "discovery",
+     "sha256": "ebd106283a7a01375954a10d2a5a952b549e480c95afeb3c8ed9bce1739ecbc0",
+     "bytes": 0,
+     "parse": "ok",
+     "reusedFrom": {
+      "runId": "base-r66-20261026",
+      "path": "research/base/2026-10-26-base-round66-force-execution-dynamic-split/evidence/pool-discovery.json"
+     },
+     "declaredReuse": false
+    },
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/l2-tickmap-snapshot.json",
+     "kind": "canonical-state",
+     "sha256": "54e6dc86cd88f2cf45de78045431dbfd8ecf322b935bce92a4217af58cf8939f",
+     "bytes": 139346,
+     "parse": "ok",
+     "reusedFrom": null,
+     "declaredReuse": false
+    },
+    {
+     "path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/forced-trade-simulation.json",
+     "kind": "counterfactual-model",
+     "sha256": "86d9ae3edc5c6e629cacd53331a9fa9250d0eb66fab91cbac4f34d6a54314cf0",
+     "bytes": 1486,
+     "parse": "ok",
+     "reusedFrom": null,
+     "declaredReuse": false
+    }
+   ],
+   "stateInvariance": {
+    "comparedRunId": "base-r66-20261026",
+    "stateDigestChanged": true,
+    "economicResultChanged": false,
+    "verdict": "PARAMETRIC_SUSPECT"
+   },
+   "evidenceClass": "PARAMETRIC",
+   "flags": [
+    "UNDECLARED_REUSE",
+    "PARAMETRIC_SUSPECT",
+    "MISSING_NATIVE_PAYLOAD",
+    "UNUSED_PRINCIPAL_AS_LOSS",
+    "SELF_DECLARED_CLASS_MISMATCH"
+   ],
+   "verdict": "BLOCK"
+  },
+  "band-not-counterfactual": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "entry-band",
+   "counterfactual": false,
+   "stateDigest": "b7e126ef8d72f70dc395f74ae0fa5350751151ae800a06907c71d5e73259cbce",
+   "policyHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "patternRef": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "lender": {
+    "provider": "AAVE_V3",
+    "feePips": 500,
+    "capacityRaw": "17646929256538",
+    "callbackAdmitted": true
+   },
+   "costEvidenceRef": null,
+   "rows": [
+    {
+     "triggerPoolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "triggerDirection": "sell-base",
+     "triggerAsset": {
+      "namespace": "eip155",
+      "networkId": "8453",
+      "assetId": "0x4200000000000000000000000000000000000006",
+      "decimals": 18
+     },
+     "triggerRaw": "43253840000000000000",
+     "projectedStateDigest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+     "gapAfterBps": {
+      "numerator": "72",
+      "denominator": "1"
+     },
+     "solve": {
+      "status": "selected",
+      "optimality": "best-found",
+      "sizeRaw": "84703000000",
+      "grossRaw": "138860000",
+      "lenderFeeRaw": "42351500",
+      "networkCostRaw": null,
+      "netRaw": null,
+      "evaluations": 40,
+      "reason": "network cost not evidenced; net withheld"
+     }
+    },
+    {
+     "triggerPoolId": "eip155:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+     "triggerDirection": "sell-base",
+     "triggerAsset": {
+      "namespace": "eip155",
+      "networkId": "8453",
+      "assetId": "0x4200000000000000000000000000000000000006",
+      "decimals": 18
+     },
+     "triggerRaw": "43253840000000000000",
+     "projectedStateDigest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+     "gapAfterBps": {
+      "numerator": "-2435",
+      "denominator": "100"
+     },
+     "solve": {
+      "status": "no-profitable-size",
+      "optimality": "best-found",
+      "sizeRaw": null,
+      "grossRaw": null,
+      "lenderFeeRaw": null,
+      "networkCostRaw": null,
+      "netRaw": null,
+      "evaluations": 40,
+      "reason": "gap stays below fees"
+     }
+    }
+   ],
+   "sMin": [
+    {
+     "triggerPoolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "triggerDirection": "sell-base",
+     "minimumTriggerRaw": null,
+     "bracketLowRaw": "10813460000000000000",
+     "bracketHighRaw": "21626920000000000000",
+     "method": "grid-first-positive",
+     "evaluations": 5,
+     "reason": "coarse grid; bisection not run"
+    }
+   ],
+   "validThroughHeight": "53140267"
+  },
+  "net-without-network-cost": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "entry-band",
+   "counterfactual": true,
+   "stateDigest": "b7e126ef8d72f70dc395f74ae0fa5350751151ae800a06907c71d5e73259cbce",
+   "policyHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "patternRef": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "lender": {
+    "provider": "AAVE_V3",
+    "feePips": 500,
+    "capacityRaw": "17646929256538",
+    "callbackAdmitted": true
+   },
+   "costEvidenceRef": null,
+   "rows": [
+    {
+     "triggerPoolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "triggerDirection": "sell-base",
+     "triggerAsset": {
+      "namespace": "eip155",
+      "networkId": "8453",
+      "assetId": "0x4200000000000000000000000000000000000006",
+      "decimals": 18
+     },
+     "triggerRaw": "43253840000000000000",
+     "projectedStateDigest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+     "gapAfterBps": {
+      "numerator": "72",
+      "denominator": "1"
+     },
+     "solve": {
+      "status": "selected",
+      "optimality": "best-found",
+      "sizeRaw": "84703000000",
+      "grossRaw": "138860000",
+      "lenderFeeRaw": "42351500",
+      "networkCostRaw": null,
+      "netRaw": "96508500",
+      "evaluations": 40,
+      "reason": "network cost not evidenced; net withheld"
+     }
+    },
+    {
+     "triggerPoolId": "eip155:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+     "triggerDirection": "sell-base",
+     "triggerAsset": {
+      "namespace": "eip155",
+      "networkId": "8453",
+      "assetId": "0x4200000000000000000000000000000000000006",
+      "decimals": 18
+     },
+     "triggerRaw": "43253840000000000000",
+     "projectedStateDigest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+     "gapAfterBps": {
+      "numerator": "-2435",
+      "denominator": "100"
+     },
+     "solve": {
+      "status": "no-profitable-size",
+      "optimality": "best-found",
+      "sizeRaw": null,
+      "grossRaw": null,
+      "lenderFeeRaw": null,
+      "networkCostRaw": null,
+      "netRaw": null,
+      "evaluations": 40,
+      "reason": "gap stays below fees"
+     }
+    }
+   ],
+   "sMin": [
+    {
+     "triggerPoolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "triggerDirection": "sell-base",
+     "minimumTriggerRaw": null,
+     "bracketLowRaw": "10813460000000000000",
+     "bracketHighRaw": "21626920000000000000",
+     "method": "grid-first-positive",
+     "evaluations": 5,
+     "reason": "coarse grid; bisection not run"
+    }
+   ],
+   "validThroughHeight": "53140267"
+  },
+  "money-as-json-number": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "entry-band",
+   "counterfactual": true,
+   "stateDigest": "b7e126ef8d72f70dc395f74ae0fa5350751151ae800a06907c71d5e73259cbce",
+   "policyHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "patternRef": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "lender": {
+    "provider": "AAVE_V3",
+    "feePips": 500,
+    "capacityRaw": "17646929256538",
+    "callbackAdmitted": true
+   },
+   "costEvidenceRef": null,
+   "rows": [
+    {
+     "triggerPoolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "triggerDirection": "sell-base",
+     "triggerAsset": {
+      "namespace": "eip155",
+      "networkId": "8453",
+      "assetId": "0x4200000000000000000000000000000000000006",
+      "decimals": 18
+     },
+     "triggerRaw": "43253840000000000000",
+     "projectedStateDigest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+     "gapAfterBps": {
+      "numerator": "72",
+      "denominator": "1"
+     },
+     "solve": {
+      "status": "selected",
+      "optimality": "best-found",
+      "sizeRaw": 84703000000,
+      "grossRaw": "138860000",
+      "lenderFeeRaw": "42351500",
+      "networkCostRaw": null,
+      "netRaw": null,
+      "evaluations": 40,
+      "reason": "network cost not evidenced; net withheld"
+     }
+    },
+    {
+     "triggerPoolId": "eip155:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+     "triggerDirection": "sell-base",
+     "triggerAsset": {
+      "namespace": "eip155",
+      "networkId": "8453",
+      "assetId": "0x4200000000000000000000000000000000000006",
+      "decimals": 18
+     },
+     "triggerRaw": "43253840000000000000",
+     "projectedStateDigest": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+     "gapAfterBps": {
+      "numerator": "-2435",
+      "denominator": "100"
+     },
+     "solve": {
+      "status": "no-profitable-size",
+      "optimality": "best-found",
+      "sizeRaw": null,
+      "grossRaw": null,
+      "lenderFeeRaw": null,
+      "networkCostRaw": null,
+      "netRaw": null,
+      "evaluations": 40,
+      "reason": "gap stays below fees"
+     }
+    }
+   ],
+   "sMin": [
+    {
+     "triggerPoolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "triggerDirection": "sell-base",
+     "minimumTriggerRaw": null,
+     "bracketLowRaw": "10813460000000000000",
+     "bracketHighRaw": "21626920000000000000",
+     "method": "grid-first-positive",
+     "evaluations": 5,
+     "reason": "coarse grid; bisection not run"
+    }
+   ],
+   "validThroughHeight": "53140267"
+  },
+  "block-check-without-approval": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "lesson-check",
+   "checkId": "chk-parametric",
+   "lessonId": "flashloan-report-parametric-sim-20261026",
+   "lessonVersionHash": "1111111111111111111111111111111111111111111111111111111111111111",
+   "stage": "report",
+   "predicate": {
+    "kind": "RESULT_MUST_CHANGE_WITH_STATE",
+    "resultPointer": "/lenderFacilities/primary/shortfallWeth"
+   },
+   "severity": "BLOCK",
+   "ownerApprovalRef": null
+  },
+  "ready-in-research-mode": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "readiness",
+   "mode": "research",
+   "state": {
+    "namespace": "eip155",
+    "networkId": "8453",
+    "height": "53140237",
+    "stateHashOrDigest": "0xa9ceff699fba3953ada45e21a54410e794f2a8e32ea939bde8559fcd5bd65f60",
+    "finality": "node-confirmed"
+   },
+   "operatorGasBalanceRaw": "0",
+   "gasBudgetRaw": null,
+   "executorStrayBalances": [],
+   "adapterAdmitted": false,
+   "pnlUnknownHalt": false,
+   "verdict": "READY",
+   "reasons": [
+    "operator gas balance is 0",
+    "no admitted execution adapter for this lane"
+   ]
+  },
+  "parametric-row-with-pnl": {
+   "schemaVersion": "5.1",
+   "recordType": "round-row",
+   "date": "2026-10-26",
+   "round_id": "base-R67",
+   "chain": "base",
+   "phase": "force-execution",
+   "strategy": "S8",
+   "route": "WETH/USDC uni-v3 5bp <-> 30bp",
+   "deployed_notional": null,
+   "tx": null,
+   "block_or_checkpoint": "53120934",
+   "status": "PREFLIGHT_BLOCKED_CLAIM",
+   "swap_legs_or_events": 0,
+   "distinct_pools": 2,
+   "borrow": null,
+   "swept": null,
+   "prefund": null,
+   "trade_pnl_usd": null,
+   "gas": null,
+   "net_usd": {
+    "numerator": "-4418",
+    "denominator": "1"
+   },
+   "flags": [
+    "PARAMETRIC_SUSPECT",
+    "UNDECLARED_REUSE"
+   ],
+   "log_claim": "force trade intercepted; shortfall -1.8818 WETH",
+   "verdict": "MISMATCH: state-independent shortfall",
+   "evidence_class": "PARAMETRIC",
+   "hops": 2,
+   "branches": 2,
+   "split_weights": [
+    5200,
+    4400
+   ],
+   "artifact_path": "research/base/2026-10-26-base-round67-force-execution-dynamic-split/evidence/",
+   "integrityRef": "2222222222222222222222222222222222222222222222222222222222222222"
+  },
+  "solve-without-band": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-watch",
+   "recordType": "trigger-observation",
+   "state": {
+    "namespace": "eip155",
+    "networkId": "8453",
+    "height": "53140237",
+    "stateHashOrDigest": "0xa9ceff699fba3953ada45e21a54410e794f2a8e32ea939bde8559fcd5bd65f60",
+    "finality": "node-confirmed"
+   },
+   "transactionId": "0x1111111111111111111111111111111111111111111111111111111111111111",
+   "logIndex": 7,
+   "poolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+   "direction": "sell-base",
+   "amountInRaw": "43253840000000000000",
+   "bandRef": null,
+   "sMinRaw": "21626920000000000000",
+   "observedAtNs": "1793069830000000000",
+   "inclusionToObservationMs": 420,
+   "decision": "SOLVE",
+   "solverRunId": "fixture-20261027-solve"
+  },
+  "split-without-alternatives": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "leg-attribution",
+   "planHash": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "stateDigest": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+   "legs": [
+    {
+     "branchId": "b0",
+     "legIndex": 0,
+     "poolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "inputRaw": "84703000000",
+     "outputRaw": "36580000000000000000",
+     "spotOutputRaw": "36670000000000000000",
+     "feeRaw": "42351500",
+     "impactBps": {
+      "numerator": "2232",
+      "denominator": "100"
+     },
+     "isDislocatedLeg": true
+    },
+    {
+     "branchId": "b0",
+     "legIndex": 1,
+     "poolId": "eip155:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+     "inputRaw": "36580000000000000000",
+     "outputRaw": "84841860000",
+     "spotOutputRaw": "84849000000",
+     "feeRaw": "254109000",
+     "impactBps": {
+      "numerator": "62",
+      "denominator": "100"
+     },
+     "isDislocatedLeg": false
+    }
+   ],
+   "dominantImpactLeg": {
+    "branchId": "b0",
+    "legIndex": 0
+   },
+   "hopDecision": {
+    "action": "SPLIT_EXIT_LEG",
+    "alternativesEvaluated": 0,
+    "netGainRaw": null,
+    "addedCostRaw": null,
+    "reason": "dominant impact is on the dislocated leg; size is the only lever"
+   }
+  },
+  "unknown-field": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "liquidity-pattern",
+   "state": {
+    "namespace": "eip155",
+    "networkId": "8453",
+    "height": "53140237",
+    "stateHashOrDigest": "0xa9ceff699fba3953ada45e21a54410e794f2a8e32ea939bde8559fcd5bd65f60",
+    "finality": "node-confirmed"
+   },
+   "stateDigest": "b7e126ef8d72f70dc395f74ae0fa5350751151ae800a06907c71d5e73259cbce",
+   "pairAssets": [
+    {
+     "namespace": "eip155",
+     "networkId": "8453",
+     "assetId": "0x4200000000000000000000000000000000000006",
+     "decimals": 18
+    },
+    {
+     "namespace": "eip155",
+     "networkId": "8453",
+     "assetId": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+     "decimals": 6
+    }
+   ],
+   "pools": [
+    {
+     "poolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+     "feePips": 500,
+     "spotPrice": {
+      "numerator": "2311933",
+      "denominator": "1000"
+     },
+     "activeLiquidityRaw": "911328477112149704",
+     "depth": [
+      {
+       "bps": 10,
+       "side": "ask",
+       "inputRaw": "22497000000",
+       "reason": null
+      },
+      {
+       "bps": 25,
+       "side": "ask",
+       "inputRaw": "56412000000",
+       "reason": null
+      }
+     ],
+     "coverage": {
+      "lowerTick": -202240,
+      "upperTick": -194561,
+      "complete": false
+     }
+    },
+    {
+     "poolId": "eip155:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+     "feePips": 3000,
+     "spotPrice": {
+      "numerator": "2317819",
+      "denominator": "1000"
+     },
+     "activeLiquidityRaw": "39571074289195334954",
+     "depth": [
+      {
+       "bps": 10,
+       "side": "ask",
+       "inputRaw": "952312000000",
+       "reason": null
+      },
+      {
+       "bps": 25,
+       "side": "ask",
+       "inputRaw": null,
+       "reason": "fixture: band not recomputed"
+      }
+     ],
+     "coverage": {
+      "lowerTick": -215040,
+      "upperTick": -168961,
+      "complete": false
+     }
+    }
+   ],
+   "referenceBandBps": 10,
+   "deepPoolId": "eip155:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+   "thinPoolId": "eip155:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+   "depthRatio": {
+    "numerator": "952312",
+    "denominator": "22497"
+   },
+   "pattern": "DEEP_HIGH_FEE",
+   "restingGap": {
+    "spotGapBps": {
+     "numerator": "2546",
+     "denominator": "100"
+    },
+    "roundTripFeeBps": {
+     "numerator": "35",
+     "denominator": "1"
+    },
+    "netAtRestBps": {
+     "numerator": "-954",
+     "denominator": "100"
+    }
+   },
+   "evidence": [
+    {
+     "kind": "canonical-state",
+     "contentHash": "b7e126ef8d72f70dc395f74ae0fa5350751151ae800a06907c71d5e73259cbce",
+     "sourceId": "flashloan_ingest_l2_tickmap_and_reserves",
+     "locator": "openx-flashloan/daily-reports/2026-10-27/evidence/l2-snapshot-base.json",
+     "observedAtNs": "1793069828224000000",
+     "expiresAtNs": "1793070428224000000"
+    }
+   ],
+   "verified": true
+  },
+  "fixed-weight-free-text-predicate": {
+   "schemaVersion": "5.1",
+   "runId": "fixture-20261027-base",
+   "recordType": "lesson-check",
+   "checkId": "chk-parametric",
+   "lessonId": "flashloan-report-parametric-sim-20261026",
+   "lessonVersionHash": "1111111111111111111111111111111111111111111111111111111111111111",
+   "stage": "report",
+   "predicate": {
+    "kind": "JS_EXPRESSION",
+    "code": "x=>true"
+   },
+   "severity": "WARN",
+   "ownerApprovalRef": null
+  }
+ }
+}

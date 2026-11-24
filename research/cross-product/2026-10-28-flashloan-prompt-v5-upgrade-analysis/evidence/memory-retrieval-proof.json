@@ -1,0 +1,210 @@
+{
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 445,
+    "hits": [
+      {
+        "id": "flashloan-prompt-v5-upgrade-defaults-and-trigger-watcher-20261028:chunk:0",
+        "recordId": "flashloan-prompt-v5-upgrade-defaults-and-trigger-watcher-20261028",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Prompt v5 upgrade analysis establishes that verified environment defaults eliminate INPUT_BLOCKED halts, while continuous trigger watching (S_min >= $50k on Bas",
+        "score": 24.230087424511126,
+        "citations": [
+          {
+            "sourceId": "src-aa1604325917782cca49f96b1fe0b98d",
+            "sourceVersionHash": "e3fcf02da35fd5b1daf187492b38ffcafc81db6cb50da922750b25cee10e2151",
+            "contentHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f",
+            "startLine": 1,
+            "endLine": 9,
+            "quoteHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-aec923e352424c85e8b2366b913e202e:chunk:0",
+        "recordId": "ep-aec923e352424c85e8b2366b913e202e",
+        "kind": "episode",
+        "status": "active",
+        "summary": "prompt-v5-upgrade-analysis Analyze prompt v4 gaps, compile Spec SPEC-2026-102855, draft prompt v5 with verified defaults and closed-form sizing SUCCESS All 5 pr",
+        "score": 21.924316951457726,
+        "citations": [],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-aa1604325917782cca49f96b1fe0b98d:chunk:0",
+        "recordId": "src-aa1604325917782cca49f96b1fe0b98d",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Lessons, Memory Layer and Upgrade Commitments — 2026-10-28 Lessons extracted from the Prompt v4 teardown and committed to durable memory (`.nim-memory`): 1. *",
+        "score": 18.474812373308573,
+        "citations": [
+          {
+            "sourceId": "src-aa1604325917782cca49f96b1fe0b98d",
+            "sourceVersionHash": "e3fcf02da35fd5b1daf187492b38ffcafc81db6cb50da922750b25cee10e2151",
+            "contentHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f",
+            "startLine": 1,
+            "endLine": 9,
+            "quoteHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-ba80ff4456e92ea486914cd70766d0c1:chunk:1",
+        "recordId": "src-ba80ff4456e92ea486914cd70766d0c1",
+        "kind": "source",
+        "status": "active",
+        "summary": "| P5 | `VERIFY_EXISTING_BEHAVIOR_BEFORE_DESIGN` | My first PRD draft said \"extend the l2-follow path\" for continuous watching without reading its loop; the outs",
+        "score": 18.30589999712905,
+        "citations": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 11,
+            "endLine": 19,
+            "quoteHash": "bccd6c5331a00cd13d2496c448797af3a9f27914d9999d08570524110c0d1f5f"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 502,
+    "budget": {
+      "limit": 1200,
+      "used": 630,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": [
+    {
+      "snapshotSequence": 445,
+      "slices": [
+        {
+          "id": "flashloan-prompt-v5-upgrade-defaults-and-trigger-watcher-20261028:chunk:0",
+          "recordId": "flashloan-prompt-v5-upgrade-defaults-and-trigger-watcher-20261028",
+          "kind": "fact",
+          "status": "active",
+          "summary": "Prompt v5 upgrade analysis establishes that verified environment defaults eliminate INPUT_BLOCKED halts, while continuous trigger watching (S_min >= $50k on Bas",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-aa1604325917782cca49f96b1fe0b98d",
+              "sourceVersionHash": "e3fcf02da35fd5b1daf187492b38ffcafc81db6cb50da922750b25cee10e2151",
+              "contentHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f",
+              "startLine": 1,
+              "endLine": 9,
+              "quoteHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Prompt v5 upgrade analysis establishes that verified environment defaults eliminate INPUT_BLOCKED halts, while continuous trigger watching (S_min >= $50k on Base) resolves the resting AMM fee deficit."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 236
+    },
+    {
+      "snapshotSequence": 445,
+      "slices": [
+        {
+          "id": "ep-aec923e352424c85e8b2366b913e202e:chunk:0",
+          "recordId": "ep-aec923e352424c85e8b2366b913e202e",
+          "kind": "episode",
+          "status": "active",
+          "summary": "prompt-v5-upgrade-analysis Analyze prompt v4 gaps, compile Spec SPEC-2026-102855, draft prompt v5 with verified defaults and closed-form sizing SUCCESS All 5 pr",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "prompt-v5-upgrade-analysis\nAnalyze prompt v4 gaps, compile Spec SPEC-2026-102855, draft prompt v5 with verified defaults and closed-form sizing\nSUCCESS\nAll 5 prompt v4 blockers resolved; prompt v5 drafted; 14 verification checks passed; 2 cited records committed at sequence 442."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 162
+    },
+    {
+      "snapshotSequence": 445,
+      "slices": [
+        {
+          "id": "src-aa1604325917782cca49f96b1fe0b98d:chunk:0",
+          "recordId": "src-aa1604325917782cca49f96b1fe0b98d",
+          "kind": "source",
+          "status": "active",
+          "summary": "# Lessons, Memory Layer and Upgrade Commitments — 2026-10-28 Lessons extracted from the Prompt v4 teardown and committed to durable memory (`.nim-memory`): 1. *",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-aa1604325917782cca49f96b1fe0b98d",
+              "sourceVersionHash": "e3fcf02da35fd5b1daf187492b38ffcafc81db6cb50da922750b25cee10e2151",
+              "contentHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f",
+              "startLine": 1,
+              "endLine": 9,
+              "quoteHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "# Lessons, Memory Layer and Upgrade Commitments — 2026-10-28\n\nLessons extracted from the Prompt v4 teardown and committed to durable memory (`.nim-memory`):\n\n1. **PROMPT_V4_STATIC_BIAS**: Prompt v4's reliance on one-shot snapshots at rest made `NO_TRADE` the inevitable outcome. AMM pools at rest are in equilibrium. An edge exists only as an event-driven back-run against an exogenous trigger swap $\\ge S_{\\min}$.\n2. **VERIFIED_DEFAULTS_PREVENT_INPUT_BLOCKS**: Requiring operators to manually specify risk profile refs, borrow assets, and lender addresses in chat prompts caused repeated `INPUT_BLOCKED` halts. Verified environment defaults must be embedded in the prompt.\n3. **FORCE_TRADE_DIRECTIVE_TRANSLATION**: Flatly refusing \"force trade\" directives halts autonomous execution. Translating the directive to `min_profit = max(1 wei, fee + gas)` respects user intent while strictly preserving atomic loan repayment solvency.\n4. **CLOSED_FORM_SIZING_SUPERSEDES_GRIDS**: Iterative heuristic grid sweeps in solver loops waste API calls and hit evaluation budgets. Closed-form analytical sizing $S^*(T)$ provides deterministic, single-step optimal capital allocation.\n"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 468
+    },
+    {
+      "snapshotSequence": 445,
+      "slices": [
+        {
+          "id": "src-ba80ff4456e92ea486914cd70766d0c1:chunk:1",
+          "recordId": "src-ba80ff4456e92ea486914cd70766d0c1",
+          "kind": "source",
+          "status": "active",
+          "summary": "| P5 | `VERIFY_EXISTING_BEHAVIOR_BEFORE_DESIGN` | My first PRD draft said \"extend the l2-follow path\" for continuous watching without reading its loop; the outs",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+              "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+              "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+              "startLine": 11,
+              "endLine": 19,
+              "quoteHash": "bccd6c5331a00cd13d2496c448797af3a9f27914d9999d08570524110c0d1f5f"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "| P5 | `VERIFY_EXISTING_BEHAVIOR_BEFORE_DESIGN` | My first PRD draft said \"extend the l2-follow path\" for continuous watching without reading its loop; the outside reviewer found it single-shot. Read the claimed behavior (loop vs single call, units of a budget) of every \"existing\" component before designing on it. | inference (provisional) | gstack review O5/O6/O7 |\n| P6 | `EQUALITY_NEEDS_PROVENANCE` | Identical values across changed state are not proof of fabrication (quantized sizes, quiet pools); block only when the value is also not lineage-bound to its state, otherwise warn. | inference (provisional) | review D9 |\n| P7 | `MEASURE_SURVIVAL_FIRST` | Selected design: measure post-trigger window survival with a minimal shadow watcher before building band machinery; gate evidence before saving. Owner approval and implementation evidence are required before any procedural use. | inference (provisional) | review D15, PRD \"Selected approach\" |\n\n## Changed state\n\n- New: `prompt/flashloan-prompt.md` version 4 (v3 archived in `evidence/prompt-v3-before.md`).\n- New: PRD addendum R17–R22, tests T43–T73, v5.1 schema, 13 approved review decisions; exported to `openx/rollover-skill/docs/PRD-flashloan-trigger-first-execution-upgrade-2026-10-27.md` (sha256 `b0e1b18f…`, not committed).\n- Unresolved for the owner: procedure approval of P7; BLOCK-level entries in `config/lesson-checks.json`; retirement of the 10 contradicted R64–R67 memory records."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 541
+    }
+  ],
+  "episode": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "8395f582b236f7bf8658c55d3c2e669705c566807472a66ac7ef77c82768b3f1",
+      "sequence": 445,
+      "previousReceiptHash": "53ab8f2bdad4baadd1ca37b04ff1e5dd055f44ef7cb790d841f9552778dba00b",
+      "proposalHash": "e16d438f8e5c4963128f559c48bf1640798536a24d33654ef7d495b8e39dfd2a",
+      "idempotencyKey": "ep-aec923e352424c85e8b2366b913e202e",
+      "recordsHash": "83d81c9cf07eb5ea323ca5866ac382fdbc379cb7e5cfee4c5cd9a801a76a4376",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-28T12:34:48.291Z",
+      "receiptHash": "31be9a68b3a3342eed2f0b0a30c4081bfcc5df3c2c32256f03fc32b42b805ae1",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "procedure_approved": false
+}

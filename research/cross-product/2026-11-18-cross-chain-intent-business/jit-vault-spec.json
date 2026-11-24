@@ -1,0 +1,56 @@
+{
+  "spec_id": "SPEC-2026-111803",
+  "feature_name": "XRPL and Sui treasury reservation and delivery candidate",
+  "source_evidence": [
+    {
+      "source_uri": "scripts/lib/jit-router.ts",
+      "entity_id": "symbol::jit-router.ts::JitRouteQuote",
+      "hash": "12c8f645f63131b339ccebf98a3fc5de28c7514b827c7da954d1255a2bc75339"
+    }
+  ],
+  "dependencies": [
+    {
+      "package_or_module": "jit-router",
+      "symbol": "JitRouteQuote",
+      "file_location": "jit-router.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Independent native treasury balances with common quote and reservation records. Legacy estimate input only.",
+    "isolation_boundaries": "Chain-specific signer policies, no custody or operating procedure enabled by this candidate.",
+    "execution_flow": [
+      "Bind exact assets and recipient",
+      "Reserve verified destination balance",
+      "Verify source finality",
+      "Verify destination delivery",
+      "Restore destination inventory through a separately tracked rail"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "asset": "issuer-qualified XRPL currency or full Sui Move type",
+      "balance": "fresh spendable chain balance",
+      "orderId": "idempotency key"
+    },
+    "outputs": {
+      "reservation": "reserved quantity",
+      "delivery": "verified native receipt",
+      "replenishment": "independent pending or restored state"
+    },
+    "error_states": [
+      "UNSUPPORTED_ASSET",
+      "MISSING_TRUST_LINE",
+      "DESTINATION_LIQUIDITY_LOW",
+      "DUPLICATE_EVENT",
+      "ATTESTATION_PENDING",
+      "PAYOUT_FAILED"
+    ]
+  },
+  "test_criteria": [
+    "Do not count unfunded or reserved assets as capacity",
+    "Source and payout receipts are distinct",
+    "Verify actual XRP Ledger delivered_amount and issuer",
+    "Verify exact Sui USDC type and recipient",
+    "Reconcile failed destination mint without double credit"
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "proposalId": "e128915e6f3bda759e15a636ea48f164515364a44a15e2752ccb86358f5195b5",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "flashloan-prompt-multi-pool-arbitrage-upgrade-v1",
+    "expectedSequence": 489,
+    "sourceVersions": [
+      "b9bfab11aff4bf25f65df412524ad8e677fd7934246b31645e53fa21055c89d2"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-daba39ed7f79f4107fd4128e37748428",
+        "expectedUnits": 15,
+        "coveredUnits": 15,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "flashloan-prompt-multi-pool-arbitrage-upgrade-multi-pool-routing-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T16:47:23.595Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-daba39ed7f79f4107fd4128e37748428",
+            "sourceVersionHash": "b9bfab11aff4bf25f65df412524ad8e677fd7934246b31645e53fa21055c89d2",
+            "contentHash": "0d57dbaee5b841e65922442452d5c7690ca7a28b2ba286eb2f62dcc5ab4408a9",
+            "startLine": 1,
+            "endLine": 22,
+            "quoteHash": "0d57dbaee5b841e65922442452d5c7690ca7a28b2ba286eb2f62dcc5ab4408a9"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Multi-pool flashloan upgrade analysis proves that routing 1 borrowed token across distinct venues (e.g. Aerodrome Slipstream 1 bp + Uniswap v3 5 bp) cuts fee hurdles from 40.13 bps to 6.00 bps, converting previously unprofitable static deficits into positive executable arbitrage spreads.",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "flashloan-prompt-multi-pool-arbitrage-upgrade-defaults-and-solver-activation-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-28T16:47:23.595Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-daba39ed7f79f4107fd4128e37748428",
+            "sourceVersionHash": "b9bfab11aff4bf25f65df412524ad8e677fd7934246b31645e53fa21055c89d2",
+            "contentHash": "0d57dbaee5b841e65922442452d5c7690ca7a28b2ba286eb2f62dcc5ab4408a9",
+            "startLine": 1,
+            "endLine": 22,
+            "quoteHash": "0d57dbaee5b841e65922442452d5c7690ca7a28b2ba286eb2f62dcc5ab4408a9"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning: Verified environment defaults (USDC anchor, tiered principal caps) resolve INPUT_BLOCKED halts, enabling automatic invocation of flashloan_solve_dynamic_route_split and flashloan_simulate_atomic_revm for multi-pool sizing. Procedural adoption requires owner approval and live simulation proof.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 454,
+    "hits": [
+      {
+        "id": "ep-577855f3527e19e230b9ee1a11b52b4d:chunk:0",
+        "recordId": "ep-577855f3527e19e230b9ee1a11b52b4d",
+        "kind": "episode",
+        "status": "active",
+        "summary": "dynamic-pool-expansion-analysis Analyze prompt v4 static pool lock-in; design 5-stage dynamic pool expansion architecture with movers and multi-venue cluster ra",
+        "score": 21.21613319891462,
+        "citations": [],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-2a0da36afa3b326c4fb3dcd8e9610aa6:chunk:1",
+        "recordId": "src-2a0da36afa3b326c4fb3dcd8e9610aa6",
+        "kind": "source",
+        "status": "active",
+        "summary": "| **The 5-Stage Dynamic Architecture** | **Stage 1 (Movers Generator)**: Calls `flashloan_get_token_movers` to fetch high-momentum assets ($\\ge 10\\%$ 24h change",
+        "score": 21.13936911895083,
+        "citations": [
+          {
+            "sourceId": "src-2a0da36afa3b326c4fb3dcd8e9610aa6",
+            "sourceVersionHash": "0e160d815dd6755a21938fa2fcfd29b24b340fbd5e7c494546c6356c1a2f7349",
+            "contentHash": "edbc514b97cebd6f1068a2a6c3a583fb68f102d528289c0f64382cc6a3f98f10",
+            "startLine": 7,
+            "endLine": 10,
+            "quoteHash": "398e5e965d0cd58a44b05d3e7fed3779d1bc901060dba70c77b602fc8f9462ca"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-c3515517ecc55178861017fb1c9d790a:chunk:0",
+        "recordId": "ep-c3515517ecc55178861017fb1c9d790a",
+        "kind": "episode",
+        "status": "active",
+        "summary": "flashloan-prompt-dynamic-pool-expansion-20261028-delivery flashloan-prompt-dynamic-pool-expansion-20261028-delivery SUCCESS Task flashloan-prompt-dynamic-pool-e",
+        "score": 20.015207325222445,
+        "citations": [],
+        "conflictsWith": []
+      },
+      {
+        "id": "flashloan-dynamic-pool-prompt-upgrade-spec-20261028:chunk:0",
+        "recordId": "flashloan-dynamic-pool-prompt-upgrade-spec-20261028",
+        "kind": "fact",
+        "status": "provisional",
+        "summary": "Proposed reusable learning and specification: Upgrading /prompt/flashloan-prompt.md with SPEC-2026-102856 replaces static asset addresses with flashloan_get_tok",
+        "score": 15.887684168117785,
+        "citations": [
+          {
+            "sourceId": "src-2a0da36afa3b326c4fb3dcd8e9610aa6",
+            "sourceVersionHash": "0e160d815dd6755a21938fa2fcfd29b24b340fbd5e7c494546c6356c1a2f7349",
+            "contentHash": "edbc514b97cebd6f1068a2a6c3a583fb68f102d528289c0f64382cc6a3f98f10",
+            "startLine": 1,
+            "endLine": 10,
+            "quoteHash": "edbc514b97cebd6f1068a2a6c3a583fb68f102d528289c0f64382cc6a3f98f10"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 517,
+    "budget": {
+      "limit": 1200,
+      "used": 544,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": [
+    {
+      "snapshotSequence": 454,
+      "slices": [
+        {
+          "id": "ep-577855f3527e19e230b9ee1a11b52b4d:chunk:0",
+          "recordId": "ep-577855f3527e19e230b9ee1a11b52b4d",
+          "kind": "episode",
+          "status": "active",
+          "summary": "dynamic-pool-expansion-analysis Analyze prompt v4 static pool lock-in; design 5-stage dynamic pool expansion architecture with movers and multi-venue cluster ra",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "dynamic-pool-expansion-analysis\nAnalyze prompt v4 static pool lock-in; design 5-stage dynamic pool expansion architecture with movers and multi-venue cluster ranker; compile SPEC-2026-102856; verify and commit memory facts\nSUCCESS\nAll verification checks passed; 2 cited memory records committed; prompt diff ready for owner review."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 175
+    },
+    {
+      "snapshotSequence": 454,
+      "slices": [
+        {
+          "id": "src-2a0da36afa3b326c4fb3dcd8e9610aa6:chunk:1",
+          "recordId": "src-2a0da36afa3b326c4fb3dcd8e9610aa6",
+          "kind": "source",
+          "status": "active",
+          "summary": "| **The 5-Stage Dynamic Architecture** | **Stage 1 (Movers Generator)**: Calls `flashloan_get_token_movers` to fetch high-momentum assets ($\\ge 10\\%$ 24h change",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-2a0da36afa3b326c4fb3dcd8e9610aa6",
+              "sourceVersionHash": "0e160d815dd6755a21938fa2fcfd29b24b340fbd5e7c494546c6356c1a2f7349",
+              "contentHash": "edbc514b97cebd6f1068a2a6c3a583fb68f102d528289c0f64382cc6a3f98f10",
+              "startLine": 7,
+              "endLine": 10,
+              "quoteHash": "398e5e965d0cd58a44b05d3e7fed3779d1bc901060dba70c77b602fc8f9462ca"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "| **The 5-Stage Dynamic Architecture** | **Stage 1 (Movers Generator)**: Calls `flashloan_get_token_movers` to fetch high-momentum assets ($\\ge 10\\%$ 24h change, $\\ge \\$15\\text{k}$ liq) + liquid anchors.<br>**Stage 2 (Multi-Venue Clustering)**: Discovers pools across Uniswap v3, Aerodrome, PancakeSwap, Alien Base, SushiSwap and clusters by asset pair.<br>**Stage 3 (Pre-Snapshot Filter)**: Ranks clusters by $\\Delta_{\\text{net}} = \\text{Spread}_{\\text{indicative}} - \\text{Fee}_{\\text{toll}}$ and selects the top 4 candidate pools.<br>**Stage 4 (Dynamic Lender Matcher)**: Automatically binds Aave v3, Balancer v2, or Uniswap v3 flash based on the traded pair.<br>**Stage 5 (Multi-Hop Triangular Routing)**: Evaluates $A \\to B \\to C \\to A$ cycles when direct 2-pool spreads are fee-blocked at rest. |\n| **Key Findings** | In the 60 discovered pools on Base, multi-venue WETH/USDC spreads reach **+91.58 bps** (between Uniswap v3 100 bp and Aerodrome volatile), yielding a positive gross edge of **+51.46 bps** before size-dependent price impact! |\n| **Deliverables** | Architecture in [01-dynamic-pool-expansion-architecture.md](./01-dynamic-pool-expansion-architecture.md), prompt diff in [02-prompt-v5-dynamic-pool-diff-spec.md](./02-prompt-v5-dynamic-pool-diff-spec.md), and data in [evidence/](./evidence/). |\n"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 506
+    },
+    {
+      "snapshotSequence": 454,
+      "slices": [
+        {
+          "id": "ep-c3515517ecc55178861017fb1c9d790a:chunk:0",
+          "recordId": "ep-c3515517ecc55178861017fb1c9d790a",
+          "kind": "episode",
+          "status": "active",
+          "summary": "flashloan-prompt-dynamic-pool-expansion-20261028-delivery flashloan-prompt-dynamic-pool-expansion-20261028-delivery SUCCESS Task flashloan-prompt-dynamic-pool-e",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "flashloan-prompt-dynamic-pool-expansion-20261028-delivery\nflashloan-prompt-dynamic-pool-expansion-20261028-delivery\nSUCCESS\nTask flashloan-prompt-dynamic-pool-expansion-20261028-delivery; verification passed"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 144
+    },
+    {
+      "snapshotSequence": 454,
+      "slices": [
+        {
+          "id": "flashloan-dynamic-pool-prompt-upgrade-spec-20261028:chunk:0",
+          "recordId": "flashloan-dynamic-pool-prompt-upgrade-spec-20261028",
+          "kind": "fact",
+          "status": "provisional",
+          "summary": "Proposed reusable learning and specification: Upgrading /prompt/flashloan-prompt.md with SPEC-2026-102856 replaces static asset addresses with flashloan_get_tok",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-2a0da36afa3b326c4fb3dcd8e9610aa6",
+              "sourceVersionHash": "0e160d815dd6755a21938fa2fcfd29b24b340fbd5e7c494546c6356c1a2f7349",
+              "contentHash": "edbc514b97cebd6f1068a2a6c3a583fb68f102d528289c0f64382cc6a3f98f10",
+              "startLine": 1,
+              "endLine": 10,
+              "quoteHash": "edbc514b97cebd6f1068a2a6c3a583fb68f102d528289c0f64382cc6a3f98f10"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Proposed reusable learning and specification: Upgrading /prompt/flashloan-prompt.md with SPEC-2026-102856 replaces static asset addresses with flashloan_get_token_movers, groups pools into multi-venue trading-pair clusters, ranks clusters by net spread score, dynamically binds Aave/Balancer lenders, and evaluates triangular routing when 2-pool cycles sit at resting equilibrium. Procedural adoption requires owner approval."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 287
+    }
+  ],
+  "episode": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "423a7ec049fcf9d6d47a08714a68a1aaca240bdd8f424826d1683797e0a9624d",
+      "sequence": 454,
+      "previousReceiptHash": "f7807e5c5db292455182bb79b53670461c33de895e23b69ce7d2adc5d1e26b10",
+      "proposalHash": "482918d2d1f990a06d2e31208a2e8d652f9fcec72323de8aa4df9bb47e7bd840",
+      "idempotencyKey": "ep-577855f3527e19e230b9ee1a11b52b4d",
+      "recordsHash": "7b97703b905a51afd97497985ecd355c520f808874865ad97236b36487b363f4",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-28T12:58:06.652Z",
+      "receiptHash": "369edf50b84d9f701902558c3d9482ee4ad32b774ee952b2a81d1d6417b260ac",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "procedure_approved": false
+}

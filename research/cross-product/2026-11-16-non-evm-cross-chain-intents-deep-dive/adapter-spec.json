@@ -1,0 +1,63 @@
+{
+  "spec_id": "SPEC-2026-111602",
+  "feature_name": "Proposed native intent capability and receipt boundary",
+  "source_evidence": [
+    {
+      "source_uri": "scripts/lib/robinhood-intent-solver-engine.ts",
+      "entity_id": "symbol::robinhood-intent-solver-engine.ts::CrossChainBridgeIntent",
+      "hash": "7c784e8abb9cdec3be083c34b66bdfa73bf444ab2e517f9f056aa65c36a43053"
+    }
+  ],
+  "dependencies": [
+    {
+      "package_or_module": "robinhood-intent-solver-engine",
+      "symbol": "CrossChainBridgeIntent",
+      "file_location": "robinhood-intent-solver-engine.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Proposed quote/preparation and receipt observation boundary; existing EVM type is a migration reference, not a reusable native executor",
+    "isolation_boundaries": "No signing, transactions, product code edits, automatic procedure adoption or simulated order promotion",
+    "execution_flow": [
+      "Resolve protocol/method/direction/version capabilities",
+      "Preserve chain-family and full asset/address identity",
+      "Validate quote outcome and recovery terms",
+      "Prepare native unsigned payload only in a future reviewed implementation",
+      "Track source, destination, settlement and recovery separately"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "family": "evm|solana|sui",
+      "protocolMethodVersion": "explicit source-backed tuple",
+      "amount": "integer string",
+      "asset": "namespaced mint/type/address",
+      "recipient": "native address with network",
+      "deadline": "verified route-specific clock"
+    },
+    "outputs": {
+      "capability": "documented|registryActive|builderReachable|quoteEligible|simulated|executed",
+      "receipt": "separate source/destination/settlement/refund evidence",
+      "procedureStatus": "proposed-owner-review"
+    },
+    "error_states": [
+      "METHOD_DISABLED",
+      "SIGNING_STANDARD_UNVERIFIED",
+      "NATIVE_ADAPTER_PLACEHOLDER",
+      "SOURCE_CONFLICT",
+      "QUOTE_EXPIRED",
+      "SOURCE_SUBMISSION_AMBIGUOUS",
+      "DESTINATION_FAILED",
+      "SETTLEMENT_PENDING",
+      "REFUND_PENDING"
+    ]
+  },
+  "test_criteria": [
+    "Existing type symbol resolves and exact source hash is verified",
+    "Sui SWIFT is rejected for the inspected dispatcher",
+    "General chain support never implies a successful quote",
+    "MCTP refund chain/asset remain explicit",
+    "Unconfirmed fills and source claims are separate",
+    "Synthetic benchmark orders are not executable evidence"
+  ]
+}

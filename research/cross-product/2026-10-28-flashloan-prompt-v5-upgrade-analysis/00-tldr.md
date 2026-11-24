@@ -1,0 +1,8 @@
+# TL;DR — Flashloan Prompt v5 Upgrade Analysis (2026-10-28)
+
+| Dimension | Architectural Assessment & Upgrade Path |
+|---|---|
+| **Core Problem** | Prompt v4 routinely terminates in **INPUT_BLOCKED** (missing parameters) or **NO_TRADE** (resting AMM fee deficit of -17.18 bps). Operator "force trade" directives are rejected without attempting trigger discovery. |
+| **Root Causes** | (1) One-shot static snapshot bias; (2) Absence of pre-verified environment defaults; (3) Grid sweeps rather than analytic $S^*(T)$ sizing; (4) Unclear hop placement criteria; (5) Conflation of research simulation with broadcast transport. |
+| **The v5 Solution** | (1) **Verified Defaults Contract**: Pre-binds anchor WETH/USDC, Aave lender, and 25 WETH cap when omitted.<br>(2) **Trigger-Watcher Pipeline**: Transitions from static polling to continuous event watching on the thin pool ($S_{\min} \ge \$50\text{k}$).<br>(3) **Closed-Form Sizing**: Injects closed-form $S^*(T)$ calculation directly into the prompt.<br>(4) **Leg-Specific Hop Gate**: Enforces that more hops are admitted ONLY when exiting through a thin leg.<br>(5) **Force-Trade Translation**: Maps "force trade" into aggressive hurdle minimization ($>0$ net) while strictly preserving atomic loan repayment. |
+| **Output Deliverables** | Full PRD in [01-gap-and-root-cause-analysis-prompt-v4.md](./01-gap-and-root-cause-analysis-prompt-v4.md), architecture in [02-architecture-and-mechanics-prompt-v5.md](./02-architecture-and-mechanics-prompt-v5.md), and ready-to-deploy draft in [03-upgraded-prompt-v5-draft.md](./03-upgraded-prompt-v5-draft.md). |

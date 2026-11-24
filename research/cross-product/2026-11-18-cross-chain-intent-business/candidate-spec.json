@@ -1,0 +1,58 @@
+{
+  "spec_id": "SPEC-2026-111802",
+  "feature_name": "Candidate cross-chain delivery and reconciliation contract",
+  "source_evidence": [
+    {
+      "source_uri": "scripts/lib/robinhood-intent-solver-engine.ts",
+      "entity_id": "symbol::robinhood-intent-solver-engine.ts::CrossChainBridgeIntent",
+      "hash": "7c784e8abb9cdec3be083c34b66bdfa73bf444ab2e517f9f056aa65c36a43053"
+    }
+  ],
+  "dependencies": [
+    {
+      "package_or_module": "robinhood-intent-solver-engine",
+      "symbol": "CrossChainBridgeIntent",
+      "file_location": "robinhood-intent-solver-engine.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Candidate API using the existing intent type solely as a legacy import boundary",
+    "isolation_boundaries": "Wallet supplies authorization. Route provider operates rail. Receipt verification is independent. No operating procedure is active.",
+    "execution_flow": [
+      "Quote exact route and recovery terms",
+      "Collect wallet-authorized source order",
+      "Reconcile native destination evidence and receipt",
+      "Record settlement and recovery separately"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "intentId": "idempotent order key",
+      "minimumDelivery": "exact native quantity",
+      "recipient": "typed chain-family address with optional XRPL tag",
+      "asset": "chain-specific address, mint, coin type or issuer-qualified identifier"
+    },
+    "outputs": {
+      "source": "provider order and transaction",
+      "delivery": "independently verified chain receipt",
+      "action": "optional destination-action status",
+      "settlement": "provider reimbursement status where applicable",
+      "recovery": "asset, chain and deadline"
+    },
+    "error_states": [
+      "AMBIGUOUS_SOURCE",
+      "STALE_QUOTE",
+      "DELIVERY_MISMATCH",
+      "MISSING_DESTINATION_TAG",
+      "REIMBURSEMENT_PENDING",
+      "RECOVERY_PENDING"
+    ]
+  },
+  "test_criteria": [
+    "Legacy source hash and type resolve",
+    "Confirmed source and destination acceptance are distinct",
+    "Duplicate events cannot duplicate credits",
+    "XRPL wrong issuer tag or delivered amount fails acceptance",
+    "Sui mint remainder and route refund can be reconciled"
+  ]
+}

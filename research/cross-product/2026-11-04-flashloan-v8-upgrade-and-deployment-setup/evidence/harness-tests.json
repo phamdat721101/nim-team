@@ -1,0 +1,114 @@
+{
+  "skill": "flashloan-upgrade-deployment",
+  "output": {
+    "status": "PASS",
+    "phase": "tests",
+    "checks": [
+      {
+        "command": [
+          "node",
+          "--test",
+          "dist/test/adaptive-sizing.test.js",
+          "dist/test/aero-quotes.test.js",
+          "dist/test/aero-split.test.js",
+          "dist/test/aero-state.test.js",
+          "dist/test/aero-v2.test.js",
+          "dist/test/arbitrage.test.js",
+          "dist/test/config.test.js",
+          "dist/test/cycle-engine.test.js",
+          "dist/test/dex-pair.test.js",
+          "dist/test/dynamic.test.js",
+          "dist/test/evm-execution.test.js",
+          "dist/test/evm-profiles.test.js",
+          "dist/test/execution-outcome.test.js",
+          "dist/test/execution-state.test.js",
+          "dist/test/executor-fork-e2e.test.js",
+          "dist/test/fixed-point.test.js",
+          "dist/test/flash-executor-deployment.test.js",
+          "dist/test/flashloan-evidence-gap.test.js",
+          "dist/test/flashloan-evidence-watcher.test.js",
+          "dist/test/flashloan-evidence.test.js",
+          "dist/test/flashloan-v6-edge.test.js",
+          "dist/test/flashloan-v7-integration.test.js",
+          "dist/test/flashloan-v7-robinhood-native.test.js",
+          "dist/test/flashloan-v7-runtime.test.js",
+          "dist/test/flashloan-v8.test.js",
+          "dist/test/level-2-e2e.test.js",
+          "dist/test/liquid-pattern-e2e.test.js",
+          "dist/test/liquidity-algebra.test.js",
+          "dist/test/liquidity-analytics.test.js",
+          "dist/test/liquidity-arbitrum-execution.test.js",
+          "dist/test/liquidity-clmm.test.js",
+          "dist/test/liquidity-encoding.test.js",
+          "dist/test/liquidity-ingestion.test.js",
+          "dist/test/liquidity-sources.test.js",
+          "dist/test/liquidity-sui-analytics.test.js",
+          "dist/test/liquidity-sui-execution.test.js",
+          "dist/test/liquidity-sui-state.test.js",
+          "dist/test/native-price.test.js",
+          "dist/test/nim-memory.test.js",
+          "dist/test/orchestrator.test.js",
+          "dist/test/pool-universe.test.js",
+          "dist/test/scan-store.test.js",
+          "dist/test/scanner-cli.test.js",
+          "dist/test/scanner-config.test.js",
+          "dist/test/scanner-e2e.test.js",
+          "dist/test/scanner-protocols.test.js",
+          "dist/test/state-adapters-fork-e2e.test.js",
+          "dist/test/state-adapters.test.js",
+          "dist/test/sui-adapters.test.js",
+          "dist/test/sui-cetus.test.js",
+          "dist/test/sui-config.test.js",
+          "dist/test/sui-deepbook.test.js",
+          "dist/test/sui-flash-lenders.test.js",
+          "dist/test/sui-manifest-route.test.js"
+        ],
+        "passed": true,
+        "originalChars": 34378,
+        "compactedChars": 5076
+      },
+      {
+        "command": [
+          "forge",
+          "test",
+          "--offline"
+        ],
+        "passed": true,
+        "originalChars": 6844,
+        "compactedChars": 6408
+      }
+    ],
+    "prefixStable": true,
+    "providerCacheSavingsMeasured": false
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status,phase,checks)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "flashloan-upgrade-deployment",
+    "traceId": "a87e403d-3ea4-4a65-9c8a-afb047d546e6",
+    "startedAt": "2026-11-04T05:58:59.371Z",
+    "durationMs": 44417,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0,
+    "logCompact": {
+      "text": "",
+      "originalChars": 41222,
+      "compactedChars": 11484,
+      "reductionPct": 72
+    }
+  }
+}

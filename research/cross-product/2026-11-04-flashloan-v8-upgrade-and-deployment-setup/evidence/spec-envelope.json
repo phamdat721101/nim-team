@@ -1,0 +1,60 @@
+{
+  "spec_id": "SPEC-2026-110401",
+  "feature_name": "Flashloan v8 upgrade and verified deployment setup",
+  "dependencies": [
+    {
+      "package_or_module": "src/evm/deployment.ts",
+      "symbol": "verifyRuntime",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/deployment.ts:78"
+    },
+    {
+      "package_or_module": "src/evm/cycle-watch.ts",
+      "symbol": "runCycleWatch",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evm/cycle-watch.ts:181"
+    },
+    {
+      "package_or_module": "src/evidence/integration.ts",
+      "symbol": "v8Features",
+      "file_location": "/Users/phamdat/.flashloan-agent/flashloan-skill/src/evidence/integration.ts:186"
+    }
+  ],
+  "architecture": {
+    "pattern": "Shared runtime with explicit host installation and chain plus ABI bindings",
+    "isolation_boundaries": "Read-only RPC adapter; installation excludes secrets and memory projections; signing admission remains separate",
+    "execution_flow": [
+      "Back up overlapping edits",
+      "Fast-forward upstream",
+      "Restore owner overrides",
+      "Build and verify",
+      "Install public payload",
+      "Verify chain and code and pins",
+      "Record cited changed state"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "chainIds": [
+        8453,
+        4663,
+        42161
+      ],
+      "installationPaths": 57
+    },
+    "outputs": {
+      "installation": "sha256 manifest parity",
+      "deployments": "live block-pinned RPC observations"
+    },
+    "error_states": [
+      "RUNTIME_HASH_MISMATCH",
+      "OWNER_MISMATCH",
+      "PIN_MISMATCH",
+      "BLOCK_REORG"
+    ]
+  },
+  "test_criteria": [
+    "Preserve owner integrationV7=true and v8 defaults off",
+    "57 paths verify with no mismatch",
+    "Five executor deployment receipts and selected trust roots match",
+    "No signing or transaction broadcast"
+  ]
+}

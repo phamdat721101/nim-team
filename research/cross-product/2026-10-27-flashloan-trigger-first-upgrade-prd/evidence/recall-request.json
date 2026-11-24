@@ -1,0 +1,31 @@
+{
+ "intent": "Recall all flashloan failure lessons, evidence gaps and prompt defects before writing the trigger-first upgrade PRD",
+ "tool": "flashloan-agent",
+ "action": "plan",
+ "identifiers": [
+  "flashloan",
+  "Base",
+  "Arbitrum",
+  "RECALL_NOT_ENFORCED",
+  "TRIGGER_INTO_THIN_POOL",
+  "HOP_ONLY_ON_THIN_NON_DISLOCATED_LEG",
+  "UNUSED_PRINCIPAL_BOOKED_AS_SHORTFALL",
+  "PARAMETRIC_FORCE_SIM",
+  "FIXED_SPLIT_WEIGHTS",
+  "TRIGGER_FIRST_ENTRY",
+  "ARTIFACT_REUSED_ACROSS_ROUNDS",
+  "SHELL_INTERPOLATION_CORRUPTED_FIELD",
+  "APPROVAL_SIGNAL_UNVALIDATED",
+  "L2_OPPOSITE_DEPTH_STRUCTURE"
+ ],
+ "paths": [
+  "research/cross-product/2026-10-27-flashloan-trigger-first-upgrade-prd/01-PRD.md",
+  "prompt/flashloan-prompt.md"
+ ],
+ "stack": [
+  "web3"
+ ],
+ "topK": 16,
+ "budget": 6000,
+ "includeProvisional": true
+}

@@ -1,0 +1,117 @@
+{
+  "spec_id": "SPEC-2026-887434",
+  "feature_name": "Flashloan evidence-driven execution remediation implementation specification",
+  "dependencies": [
+    {
+      "package_or_module": "src/adaptive-sizing.ts",
+      "symbol": "optimizeTradeSize",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/adaptive-sizing.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/sizing.ts",
+      "symbol": "sizeRoute",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/sizing.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/sizing.ts",
+      "symbol": "sizingToCandidate",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/sizing.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/clmm.ts",
+      "symbol": "quoteV3ExactInput",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/clmm.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/state.ts",
+      "symbol": "SnapshotStore",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/state.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/runtime.ts",
+      "symbol": "LiquidityRuntime",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/runtime.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/l2-execution.ts",
+      "symbol": "runL2Candidates",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-execution.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/l2-ingestion.ts",
+      "symbol": "L2ContextEngine",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-ingestion.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/l2-metrics.ts",
+      "symbol": "buildMicrostructureFrame",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-metrics.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/l2-agent.ts",
+      "symbol": "L2AgentServer",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-agent.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/l2-prediction.ts",
+      "symbol": "evaluateL2",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-prediction.ts"
+    },
+    {
+      "package_or_module": "src/nim-memory.ts",
+      "symbol": "NimRuntimeMemory",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/nim-memory.ts"
+    },
+    {
+      "package_or_module": "src/execution-outcome.ts",
+      "symbol": "executionOutcome",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/execution-outcome.ts"
+    },
+    {
+      "package_or_module": "src/evm/discovery.ts",
+      "symbol": "discoverEvmPools",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/evm/discovery.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Additive v5 evidence contracts around existing canonical integer quote and execution runtime",
+    "isolation_boundaries": "Specification and prompt delivery only; target runtime is read-only; future implementation map Draft and unapproved",
+    "execution_flow": [
+      "Inventory working logs and graph lessons",
+      "Verify target-source AST dependencies",
+      "Specify R01-R16 and T01-T42",
+      "Validate schemas/fixtures",
+      "Review design and Gstack gate",
+      "Revise prompt",
+      "Verify document delivery",
+      "Export one Markdown file"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "sourceInventory": "research/cross-product/2026-10-26-flashloan-skill-remediation-prd/evidence/source-dependencies.json",
+      "memoryInventory": "research/cross-product/2026-10-26-flashloan-skill-remediation-prd/evidence/memory-recall.json"
+    },
+    "outputs": {
+      "spec": "research/cross-product/2026-10-26-flashloan-skill-remediation-prd/01-PRD-flashloan-evidence-driven-execution-upgrade-2026-10-26.md",
+      "prompt": "prompt/flashloan-prompt.md",
+      "targetDocument": "docs/PRD-flashloan-evidence-driven-execution-upgrade-2026-10-26.md"
+    },
+    "error_states": [
+      "UNVERIFIED_DEPENDENCY",
+      "SCHEMA_INVALID",
+      "PROMPT_DRIFT",
+      "OWNER_APPROVAL_REQUIRED",
+      "EXPORT_PERMISSION_REQUIRED"
+    ]
+  },
+  "test_criteria": [
+    "live source hashes and actual AST symbols agree",
+    "proposed schemas compile with strict validator",
+    "negative/positive fixtures and independent arithmetic pass",
+    "all 84 memory records map to requirements without promotion",
+    "embedded prompt bytes agree",
+    "nim-deliver specification profile passes",
+    "export byte identity checked separately"
+  ]
+}

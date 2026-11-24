@@ -1,0 +1,140 @@
+{
+  "schema_version": "flashloan.public.v3",
+  "request_id": "c131f0ee-7f76-4e4a-bd61-4b8175f4f7e3",
+  "operation": "flashloan_get_token_movers",
+  "ok": true,
+  "data": {
+    "schema_version": "flashloan.movers.v1",
+    "provider": "dexscreener",
+    "started_at": "2026-10-28T16:50:40.027Z",
+    "completed_at": "2026-10-28T16:50:42.399Z",
+    "parameters": {
+      "networks": [
+        "base"
+      ],
+      "direction": "both",
+      "min_change_24h_pct": 10,
+      "limit_per_chain": 10,
+      "min_liquidity_usd": 15000,
+      "seed_tokens": {}
+    },
+    "chains": [
+      {
+        "network": "base",
+        "chain_id": 8453,
+        "environment": "mainnet",
+        "outcome": "SUCCESS",
+        "tokens": [
+          {
+            "rank": 1,
+            "token_id": "0x456ac19c8a72aed16376d57c367640d69ff9e6ea",
+            "name": "one coin",
+            "symbol": "ONECOIN",
+            "price_change_24h_pct": 110,
+            "direction": "gain",
+            "price_usd": "0.00007846",
+            "liquidity_usd": "27597.7",
+            "volume_24h_usd": "97756.85",
+            "representative_market": {
+              "provider_pair_id": "0x957a3862984613d312d3ae47976762b8e4d0ee24652c7575ed9dca1427d99436",
+              "dex_id": "uniswap",
+              "quote_token_id": "0x0000000000000000000000000000000000000000",
+              "pair_created_at": "2026-10-25T19:46:45.000Z",
+              "fetched_at": "2026-10-28T16:50:42.399Z",
+              "provider_updated_at": null,
+              "selection": "highest_liquidity_observed",
+              "metric": "dexscreener.priceChange.h24"
+            },
+            "discovery_sources": [
+              "/token-boosts/latest/v1"
+            ]
+          }
+        ],
+        "coverage": {
+          "scope": "bounded_discovery",
+          "exhaustive": false,
+          "candidate_count": 9,
+          "scanned_count": 9,
+          "eligible_count": 4,
+          "matched_count": 1,
+          "returned_count": 1,
+          "truncated_candidate_count": 0,
+          "excluded_counts": {
+            "BELOW_CHANGE_THRESHOLD": 3,
+            "MISSING_24H_CHANGE": 1,
+            "NO_ELIGIBLE_BASE_MARKET": 1,
+            "BELOW_LIQUIDITY_THRESHOLD": 3
+          },
+          "source_results": [
+            {
+              "source": "/token-profiles/latest/v1",
+              "status": "SUCCESS",
+              "fetched_at": "2026-10-28T16:50:40.060Z",
+              "attempts": 1,
+              "raw_count": 30,
+              "valid_count": 0,
+              "truncated": false
+            },
+            {
+              "source": "/latest/dex/search?q=base",
+              "status": "SUCCESS",
+              "fetched_at": "2026-10-28T16:50:40.078Z",
+              "attempts": 1,
+              "raw_count": 30,
+              "valid_count": 11,
+              "truncated": false
+            },
+            {
+              "source": "/latest/dex/search?q=WETH%20USDC",
+              "status": "SUCCESS",
+              "fetched_at": "2026-10-28T16:50:40.508Z",
+              "attempts": 1,
+              "raw_count": 30,
+              "valid_count": 0,
+              "truncated": false
+            },
+            {
+              "source": "/token-boosts/latest/v1",
+              "status": "SUCCESS",
+              "fetched_at": "2026-10-28T16:50:41.114Z",
+              "attempts": 1,
+              "raw_count": 30,
+              "valid_count": 1,
+              "truncated": false
+            },
+            {
+              "source": "/token-boosts/top/v1",
+              "status": "SUCCESS",
+              "fetched_at": "2026-10-28T16:50:42.159Z",
+              "attempts": 1,
+              "raw_count": 30,
+              "valid_count": 0,
+              "truncated": false
+            },
+            {
+              "source": "/tokens/v1/base/0x0000000000000000000000000000000000000000,0x2821d96b5fc81aec3763340b375a846a89a3ec1b,0x4200000000000000000000000000000000000006,0x833589fcd6edb6e08f4c7c32d4f71b54bda02913,0x95601928ccf03868dc53a6e7b57b500eec839e45,0xb20000000000000000000005b21d8272a739ea01,0xb200000000000000000000a5f9b850e4aee18c01,0xd07379a755a8f11b57610154861d694b2a0f615a,0x456ac19c8a72aed16376d57c367640d69ff9e6ea",
+              "status": "SUCCESS",
+              "fetched_at": "2026-10-28T16:50:42.399Z",
+              "attempts": 1,
+              "raw_count": 9,
+              "valid_count": 9,
+              "truncated": false
+            }
+          ]
+        },
+        "diagnostics": []
+      }
+    ],
+    "warnings": [
+      "Top movers are ranked only within this bounded scan; chain-wide coverage is not exhaustive.",
+      "Profiles and boosts introduce selection bias. The representative is the deepest returned base-token market, not necessarily the deepest market on chain.",
+      "Provider-reported 24h changes are market-derived; retrieval time does not establish provider price freshness or arbitrage viability."
+    ]
+  },
+  "warnings": [
+    "Top movers are ranked only within this bounded scan; chain-wide coverage is not exhaustive.",
+    "Profiles and boosts introduce selection bias. The representative is the deepest returned base-token market, not necessarily the deepest market on chain.",
+    "Provider-reported 24h changes are market-derived; retrieval time does not establish provider price freshness or arbitrage viability."
+  ],
+  "execution": false
+}

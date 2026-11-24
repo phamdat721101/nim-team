@@ -1,0 +1,753 @@
+{
+  "proposalId": "03212de09b6dc89bbe253fe83961a6278c6f719c30a2e170ae093a7253343b5d",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "flashloan-trigger-prd-20261027-lessons-15",
+    "expectedSequence": 368,
+    "sourceVersions": [
+      "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+        "expectedUnits": 18,
+        "coveredUnits": 18,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-l2-follow-single-block",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "In rollover-skill at e5177c1, l2-follow with an Arbitrum source calls captureArbitrumL2 once for one configured block (src/liquidity/l2-cli.ts:73-75, l2-sources.ts:111-117); there is no continuous watcher, so any trigger/back-run design needs its own block loop.",
+          "claimType": "observation",
+          "failureClass": "L2_FOLLOW_SINGLE_BLOCK",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "rollover-skill",
+              "L2_FOLLOW_SINGLE_BLOCK"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "src/liquidity/**",
+              "research/cross-product/**",
+              "prompt/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3",
+              "typescript"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+              "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+                "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+              },
+              "receiptHash": "ddc52de286b4fad925508094c14b23c91315ded55f9f7e2ee8f034d0f315c042"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-l2-follow-single-block-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-ba80ff4456e92ea486914cd70766d0c1",
+          "to": "flashloan-trigger-prd-20261027-l2-follow-single-block",
+          "relation": "supports",
+          "fromVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+          "toVersionHash": "c7ea17f85ff15978cd5d88da721a8ab07fa88baa21cc8155e97b2689a394b6e2"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-sizing-evaluations-double",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "sizeConditionalCycle bounds sampled amounts by maxEvaluations but evaluates each amount in both directions (src/liquidity/sizing.ts:208-217); reported evaluations reach twice maxEvaluations.",
+          "claimType": "observation",
+          "failureClass": "SIZING_EVALUATIONS_DOUBLE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "rollover-skill",
+              "SIZING_EVALUATIONS_DOUBLE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "src/liquidity/**",
+              "research/cross-product/**",
+              "prompt/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3",
+              "typescript"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+              "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+                "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+              },
+              "receiptHash": "ddc52de286b4fad925508094c14b23c91315ded55f9f7e2ee8f034d0f315c042"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-sizing-evaluations-double-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-ba80ff4456e92ea486914cd70766d0c1",
+          "to": "flashloan-trigger-prd-20261027-sizing-evaluations-double",
+          "relation": "supports",
+          "fromVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+          "toVersionHash": "142721626843393fc2975eda3a423e567de70bdfae876bca41eee16908cd254b"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-projected-state-not-candidate",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "sizeRoute and sizeConditionalCycle accept projected pool states and mark results projected (sizing.ts:149); sizingToCandidate rejects any projected pool (sizing.ts:159), so a hypothetical trigger band cannot become an execution candidate.",
+          "claimType": "observation",
+          "failureClass": "PROJECTED_STATE_NOT_CANDIDATE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "rollover-skill",
+              "PROJECTED_STATE_NOT_CANDIDATE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "src/liquidity/**",
+              "research/cross-product/**",
+              "prompt/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3",
+              "typescript"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+              "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+                "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+              },
+              "receiptHash": "ddc52de286b4fad925508094c14b23c91315ded55f9f7e2ee8f034d0f315c042"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-projected-state-not-candidate-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-ba80ff4456e92ea486914cd70766d0c1",
+          "to": "flashloan-trigger-prd-20261027-projected-state-not-candidate",
+          "relation": "supports",
+          "fromVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+          "toVersionHash": "64eefda8d586b852e4b835376ee6304daa1496658c7eeb31511e646f59d9c206"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-solver-all-venues-legs",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "sizeConditionalCycle requires every supplied venue as a route leg (sizing.ts:196); selecting an exit venue requires enumerating (victim, exit) pairs.",
+          "claimType": "observation",
+          "failureClass": "SOLVER_ALL_VENUES_ARE_LEGS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "rollover-skill",
+              "SOLVER_ALL_VENUES_ARE_LEGS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "src/liquidity/**",
+              "research/cross-product/**",
+              "prompt/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3",
+              "typescript"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+              "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+                "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+              },
+              "receiptHash": "ddc52de286b4fad925508094c14b23c91315ded55f9f7e2ee8f034d0f315c042"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-solver-all-venues-legs-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-ba80ff4456e92ea486914cd70766d0c1",
+          "to": "flashloan-trigger-prd-20261027-solver-all-venues-legs",
+          "relation": "supports",
+          "fromVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+          "toVersionHash": "1fbb0df8a17ab92065be378aa421b9f7c82b9b335f354bc4dbe2d4bc86f56209"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-verify-existing-behavior",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: before designing on an existing component, read its claimed behavior (continuous loop versus single call, budget units); the first trigger-first PRD draft assumed l2-follow was a watcher and that maxEvaluations counted route evaluations.",
+          "claimType": "inference",
+          "failureClass": "VERIFY_EXISTING_BEHAVIOR_BEFORE_DESIGN",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "rollover-skill",
+              "VERIFY_EXISTING_BEHAVIOR_BEFORE_DESIGN"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "src/liquidity/**",
+              "research/cross-product/**",
+              "prompt/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3",
+              "typescript"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and implementation evidence are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+              "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+                "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+              },
+              "receiptHash": "ddc52de286b4fad925508094c14b23c91315ded55f9f7e2ee8f034d0f315c042"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-verify-existing-behavior-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-ba80ff4456e92ea486914cd70766d0c1",
+          "to": "flashloan-trigger-prd-20261027-verify-existing-behavior",
+          "relation": "supports",
+          "fromVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+          "toVersionHash": "1df1634ecd9bdd611df3f78b37ce8e788e167e363e9ae9a0e91ae62f34b61984"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-equality-needs-provenance",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: identical economic values across changed state are not proof of fabrication; block only when the value is also not lineage-bound to its state, otherwise warn.",
+          "claimType": "inference",
+          "failureClass": "EQUALITY_NEEDS_PROVENANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "rollover-skill",
+              "EQUALITY_NEEDS_PROVENANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "src/liquidity/**",
+              "research/cross-product/**",
+              "prompt/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3",
+              "typescript"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and implementation evidence are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+              "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+                "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+              },
+              "receiptHash": "ddc52de286b4fad925508094c14b23c91315ded55f9f7e2ee8f034d0f315c042"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-equality-needs-provenance-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-ba80ff4456e92ea486914cd70766d0c1",
+          "to": "flashloan-trigger-prd-20261027-equality-needs-provenance",
+          "relation": "supports",
+          "fromVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+          "toVersionHash": "2ac3e3efcb81a27031207a2cda8c92e1a5f281f916396e9a95f122894cf0a793"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-measure-survival-first",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: measure post-trigger window survival with a minimal continuous shadow watcher before building entry-band machinery, and gate evidence before saving; owner approval and implementation evidence required before procedural use.",
+          "claimType": "inference",
+          "failureClass": "MEASURE_SURVIVAL_FIRST",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "rollover-skill",
+              "MEASURE_SURVIVAL_FIRST"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "src/liquidity/**",
+              "research/cross-product/**",
+              "prompt/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3",
+              "typescript"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and implementation evidence are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+              "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-808d2cbef193a0ff6a1c8036f45e234b",
+                "versionHash": "4e8e41107a3144d6e636e73e35baf1b79ffa6c8dec54aa72baaaeeab10c6370a"
+              },
+              "receiptHash": "ddc52de286b4fad925508094c14b23c91315ded55f9f7e2ee8f034d0f315c042"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-measure-survival-first-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-ba80ff4456e92ea486914cd70766d0c1",
+          "to": "flashloan-trigger-prd-20261027-measure-survival-first",
+          "relation": "supports",
+          "fromVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+          "toVersionHash": "b656fef80889f744c87ac11211d0af50f574c45c8c820286c97c3e9e535d0eea"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-trigger-prd-20261027-refines-thin-pool",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T04:50:27.782Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-trigger-prd-20261027",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-ba80ff4456e92ea486914cd70766d0c1",
+            "sourceVersionHash": "23930cc7b595fa11d3926a673495ef54b35b0fdba3d51e113cf99774d90f9174",
+            "contentHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8",
+            "startLine": 1,
+            "endLine": 25,
+            "quoteHash": "a0877807495a7428d536d1acab35d2c397d95539748eded00abef82ecf18b5c8"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-trigger-prd-20261027-measure-survival-first",
+          "to": "flashloan-daily-20261027-trigger-into-thin-pool",
+          "relation": "related",
+          "fromVersionHash": "b656fef80889f744c87ac11211d0af50f574c45c8c820286c97c3e9e535d0eea",
+          "toVersionHash": "e861732bd82f93c705f44ecec0b241b5ab99a3baa9b48f70f848894db8f7da05"
+        }
+      }
+    ]
+  }
+}

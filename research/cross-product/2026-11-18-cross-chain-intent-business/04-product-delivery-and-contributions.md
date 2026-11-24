@@ -1,0 +1,49 @@
+# From the JIT vault to a usable product
+
+**November 18, 2026. Candidate delivery plan.** Start with an invoice payment for a treasury team that already holds RLUSD on XRP Ledger and owes native USDC on Sui. The product records the invoice, shows the pay-in and expected payout, and gives both parties one receipt with independently checked transactions. The faster version uses a reservation from an operator or partner's existing Sui balance. Launch the first direction before adding the reverse.
+
+## Ship in three releases
+
+| Release | Customer sees | Who moves funds | Acceptance |
+|---|---|---|---|
+| **1. Receipt workspace** | Create an invoice with an XRPL pay-in and Sui payout, attach two transaction IDs, and export the verified receipt | Customer or existing payout partner submits each leg using their own wallet | The receipt shows the source, delivery and any mismatch independently. One native receipt can count against only one order. The workflow can be demonstrated with fixtures and public testnet. |
+| **2. Partner-assisted payout** | An eligible quote with fixed expiry, minimum Sui USDC, payout and refund terms, and status | An authorized partner or a design partner's own treasury reserves and pays Sui USDC after verifying the RLUSD deposit | One reviewed end-to-end pilot ties source deposit to destination payout and tracks restoration of the Sui balance. Role ownership, exception support and commercial terms are documented. |
+| **3. Vault automation** | Payout availability from spendable balances, predictable recovery and reconciliation for more orders | The agreed operator automates reservation and replenishment under approved limits | Proven concurrency, delivery-time distribution, budget and incident recovery. Add Sui → XRPL only after this evidence. |
+
+The first release serves teams that already perform both legs manually. Its value is linking native evidence to an invoice and explaining exceptions. Buy-side discovery should start with three existing treasury or wallet operators who can share how they reconcile today. Seek one paid pilot. Price platform access plus verified deliveries, with live payout and conversion costs quoted separately for later releases. Treat pricing and demand as hypotheses until a customer pays.
+
+## Use the available products
+
+| Component | Use now | Boundary to implement or verify |
+|---|---|---|
+| **n-payment XRPL** | Reuse RLUSD asset and trust-line helpers and review the existing unsigned Payment builder. | Keep T54-specific transaction policy in its own adapter. For the invoice, bind the exact issuer, amount, destination, tag or memo, and expiry. Use Xaman for the buyer's native wallet approval. [Xaman payloads](https://docs.xaman.dev/concepts/payloads-sign-requests) |
+| **HyperMove** | The local settlement code already reads an XRPL transaction by hash, checks validated success, supports both RPC shapes and claims a receipt in storage. | Extract or implement a verifier with strict invoice semantics. Require actual delivery metadata. The current path falls back to the requested amount when delivery metadata is absent and uses numeric tolerance. That behavior should stay out of the new verifier. Fixture coverage should include underpayment and old/new RPC response shapes. |
+| **Sui wallet and SDK** | Use Mysten Sui dApp Kit for the operator's wallet session and the Sui SDK for independent transaction effects and credit verification. | Bind the full native USDC Move type, exact credited quantity, intended owner, network and transaction identity. Check successful effects and the required checkpoint policy. Use a separate operator wallet session for payout. [Sui dApp Kit](https://sdk.mystenlabs.com/dapp-kit) |
+| **Circle CCTP** | Its Sui V2 quickstart gives an existing testnet burn, attestation and mint example. | Use it for a separate replenishment demonstration. Record burn, attestation and destination mint independently, and resume after delay or restart. The first product demo can use a supervised Sui wallet transfer. [Circle Sui–Arc V2 example](https://developers.circle.com/cctp/quickstarts/transfer-usdc-sui-arc) |
+| **OpenX** | A place to distribute the receipt service and display downloadable records. | Provide an operations view for invoice, pay-in, payout, discrepancies and exports. Keep HyperMove focused on read-only status and receipt tools for agents in the pilot. |
+
+Local source review found the RLUSD payment builder in `n-payment/src/xrpl/payments.ts` and the existing receipt read and unique insert in `hypermove-app/src/lib/mcp/npayment-rails.ts`. These findings describe the checked-out source. Sui support in wallet identity types does not establish a Sui USDC transfer or CCTP adapter in n-payment.
+
+## First build slice
+
+1. **Create invoice.** Enter customer reference, RLUSD amount and Sui recipient. Save network, asset identity, exact decimal or atomic units, deadline, and one quoted outcome. Add a distinct reservation state only when a funding operator joins.
+2. **Attach pay-in.** Accept a source tx hash, look it up independently, and validate network, success, invoice binding, asset issuer, exact amount and destination. Mark missing delivery metadata for review. Use deterministic decimal comparison.
+3. **Attach payout.** Look up the Sui digest independently, check success and native USDC credit, and confirm the recipient. A standalone movement with a matching amount still requires order binding through a partner-signed reference or the operator's recorded payout attempt.
+4. **Export the result.** Show what was received and delivered, ledger/checkpoint, settlement times, and recovery status. Display replenishment as a separate operator field.
+5. **Review exceptions.** Record mismatched issuer or type, wrong destination, unavailable metadata, duplicates, ambiguous attempts, and a funded but pending Sui payout. On an ambiguous submission, reconcile the original attempt before asking the operator to send again.
+
+Suggested API for the first slice is `POST /orders`, `POST /orders/:id/receipts`, and `GET /orders/:id`. An internal collection can enforce unique chain plus transaction plus delivery identity and atomically update order claims. Use an execution-attempt record and outbox before sending funds in a later release. Bind signer limits and receipts to order IDs. The initial release can be operated without deploying a new contract on either chain.
+
+**Demo acceptance.** Show one successful XRPL test-issued asset payment and one successful Sui testnet USDC transfer with an exported receipt. Label the XRPL test asset and issuer. Include recorded fixtures for wrong issuer, mismatched Sui recipient, duplicate receipt, and pending payout. Record external account roles and testnet network IDs. Preserve fixture creation inputs separately so the test can be recreated after XRPL's scheduled November 25 reset. [XRPL reset advisory](https://xrpl.org/blog/2026/testnet-devnet-reset)
+
+**Paid pilot acceptance.** A partner owns the funds and payout relationship, can confirm recipient eligibility and refund ownership, and approves supported jurisdictions and terms. Record one full pay-in, payout, and inventory restoration. Compare manual reconciliation time against the product. Measure quote-to-final-payout latency, effective cost, and unresolved exceptions from a bounded set of agreed orders. Decide whether to automate vault releases only after these results.
+
+## Two reusable ecosystem contributions
+
+**XRPL contribution draft — issuer-aware payment receipt example.** Package an example that accepts a transaction ID and expected issued-asset payment terms, compares authoritative delivery metadata, and emits a typed receipt with ledger and status. Include API v1/v2 fixtures, a destination tag case, and safe failures for missing metadata, wrong issuer and duplicate receipt. The official docs already explain partial payments. Add the reusable integration example and invoice reconciliation fixtures. Share the proposal with XRPL Dev Portal maintainers after checking for overlap. Xaman sign-request integration can be a separate example. [XRPL Dev Portal repository](https://github.com/XRPLF/xrpl-dev-portal) · [Official payment metadata reference](https://xrpl.org/docs/concepts/payment-types/partial-payments)
+
+**Sui contribution draft — USDC payout and mint reconciliation.** Extend the Sui/CCTP reference flow with a standalone testnet example that reads the destination digest after restart, verifies the exact USDC type and recipient, and exports a durable receipt. Provide separate states for attestation pending, submit pending, failed effects and confirmed delivery. Include a duplicate-event fixture and document the difference between a Coin-object receipt and a SIP-58 address balance. Propose the CCTP-specific material to Circle's Sui implementation maintainers. If a transport-independent receipt example is useful to Mysten, propose that part to the Sui SDK documentation separately. The current guides already show how to build and send the transaction. The addition is restart and receipt handling. [Circle Sui CCTP repository](https://github.com/circlefin/sui-cctp) · [Sui SDK repository](https://github.com/MystenLabs/ts-sdks) · [Circle testnet walkthrough](https://developers.circle.com/cctp/quickstarts/transfer-usdc-sui-arc)
+
+**Distribution order.** Demo to one design partner first, then share the public fixture-based examples once approved. XRPL Grants lists an invitation process through its application entry point. A verified demo, public reusable contribution, and partner evidence can support a later application. No application or upstream submission was made. [XRPL Grants](https://xrplgrants.org/)
+
+**Locked sentence:** The first product is an invoice receipt that proves both native transfers; prefunded delivery becomes an add-on after a partner verifies the complete settlement loop.

@@ -1,0 +1,132 @@
+{
+  "type": "recall-application",
+  "evaluated_before_save": true,
+  "checks": [
+    {
+      "predicate": "FORBID_POLICY_VALUE",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Solvency invariant preserved; balanceAfter >= principal + fee"
+    },
+    {
+      "predicate": "REQUIRES_EVIDENCE_KIND",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Prompt v5 multi-pool upgrade verified against AST symbols"
+    },
+    {
+      "predicate": "PRINCIPAL_CONSERVED",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Multi-split sizing enforces deployed + unused == principal"
+    },
+    {
+      "predicate": "RESULT_MUST_CHANGE_WITH_STATE",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Cross-venue fee toll drops from 40.13 bps to 6.00 bps"
+    },
+    {
+      "predicate": "NONEMPTY_ARTIFACTS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "All 5 markdown documents non-empty and serialized"
+    }
+  ],
+  "lesson_mapping": [
+    {
+      "ref": {
+        "id": "flashloan-trigger-prd-20261027-solver-all-venues-legs",
+        "versionHash": "1fbb0df8a17ab92065be378aa421b9f7c82b9b335f354bc4dbe2d4bc86f56209"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 multi-pool upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-daily-20261028-force-trade-solvency",
+        "versionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 multi-pool upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "robinhood-r56-r56-route-split-invariance-under-force-20261025",
+        "versionHash": "81d6e2df80f1379bdcf590af1dffff283a165b4d48482bd27afcf87a56d1dd84"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 multi-pool upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-trigger-prd-20261027-projected-state-not-candidate",
+        "versionHash": "64eefda8d586b852e4b835376ee6304daa1496658c7eeb31511e646f59d9c206"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 multi-pool upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "base-r63-r63-route-split-invariance-under-force-20261025",
+        "versionHash": "12f3187cee78a0655c8fddf1767e6e0f8d7c61566353874d70b71ce541f255ab"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 multi-pool upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "base-r64-base-r64-flashloan-solvency-invariant-20261026",
+        "versionHash": "c2b9fc1970c980cc54627bbabb02f338ee9cbca8fab8fc2adfcd7cc8fc2848d0"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 multi-pool upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "robinhood-r56-robinhood-r56-flashloan-solvency-invariant-20261025",
+        "versionHash": "a841f5a5ee773321639470f45f9be7b1eb33059b3ff7a474d28ede8e496f2144"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 multi-pool upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "base-r63-base-r63-flashloan-solvency-invariant-20261025",
+        "versionHash": "081cd168d25897bf8c6044d4fbe3f49ac5b73714c91d8be3342f2f74ab23e71e"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 multi-pool upgrade architecture verified"
+    }
+  ],
+  "procedures_loaded": false
+}

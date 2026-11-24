@@ -1,0 +1,83 @@
+{
+  "proposalId": "18ca314ab77af99c59dc3523331785198c34ae64b59713d2a58ea75080dd7f82",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "flashloan-prompt-dynamic-pool-expansion-20261028-v1",
+    "expectedSequence": 452,
+    "sourceVersions": [
+      "0e160d815dd6755a21938fa2fcfd29b24b340fbd5e7c494546c6356c1a2f7349"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-2a0da36afa3b326c4fb3dcd8e9610aa6",
+        "expectedUnits": 8,
+        "coveredUnits": 8,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "flashloan-dynamic-pool-expansion-evidence-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:58:03.547Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-2a0da36afa3b326c4fb3dcd8e9610aa6",
+            "sourceVersionHash": "0e160d815dd6755a21938fa2fcfd29b24b340fbd5e7c494546c6356c1a2f7349",
+            "contentHash": "edbc514b97cebd6f1068a2a6c3a583fb68f102d528289c0f64382cc6a3f98f10",
+            "startLine": 1,
+            "endLine": 10,
+            "quoteHash": "edbc514b97cebd6f1068a2a6c3a583fb68f102d528289c0f64382cc6a3f98f10"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Analysis of 60 discovered pools on Base proved that static WETH/USDC lock-in was caused by missing dynamic asset discovery, hardcoded reviewed deployment filters, and single-pair math. Multi-venue clustering across Uniswap v3, Aerodrome, and PancakeSwap surfaces a +91.58 bps indicative spread (+51.46 bps net over fee toll).",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "flashloan-dynamic-pool-prompt-upgrade-spec-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-28T12:58:03.547Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-2a0da36afa3b326c4fb3dcd8e9610aa6",
+            "sourceVersionHash": "0e160d815dd6755a21938fa2fcfd29b24b340fbd5e7c494546c6356c1a2f7349",
+            "contentHash": "edbc514b97cebd6f1068a2a6c3a583fb68f102d528289c0f64382cc6a3f98f10",
+            "startLine": 1,
+            "endLine": 10,
+            "quoteHash": "edbc514b97cebd6f1068a2a6c3a583fb68f102d528289c0f64382cc6a3f98f10"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning and specification: Upgrading /prompt/flashloan-prompt.md with SPEC-2026-102856 replaces static asset addresses with flashloan_get_token_movers, groups pools into multi-venue trading-pair clusters, ranks clusters by net spread score, dynamically binds Aave/Balancer lenders, and evaluates triangular routing when 2-pool cycles sit at resting equilibrium. Procedural adoption requires owner approval.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

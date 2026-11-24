@@ -1,0 +1,57 @@
+{
+  "spec_id": "SPEC-2026-102858",
+  "feature_name": "Flashloan prompt v5 dynamic MCP token selection and multi-pool arbitrage upgrade",
+  "dependencies": [
+    {
+      "package_or_module": "src/liquidity/l2-metrics.ts",
+      "symbol": "executableDepth",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-metrics.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/projection.ts",
+      "symbol": "projectPool",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/projection.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/projection.ts",
+      "symbol": "parsePoolState",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/projection.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Dynamic MCP token mover discovery with multi-venue cross-DEX clustering, automated borrow token anchoring, solver split optimization, and atomic REVM simulation",
+    "isolation_boundaries": "Unsigned simulation segregated from execution adapter; force-trade mapped to minimal positive hurdle while strictly enforcing atomic loan repayment",
+    "execution_flow": [
+      "Recall prior verified lessons and graph boundaries",
+      "Query flashloan_get_token_movers for active mover tokens on the target network",
+      "Combine mover tokens with base anchor tokens (USDC, WETH) to form candidate token pairs",
+      "Discover all multi-venue liquidity pools via flashloan_discover_arbitrage_pools",
+      "Rank clusters by cross-venue indicative price spread (Aerodrome vs Uniswap vs Pancake)",
+      "Ingest multi-pool snapshot and solve route splits via flashloan_solve_dynamic_route_split",
+      "Simulate atomic execution with REVM against deployed multi-split executor",
+      "Verify repayment invariant: balanceAfter >= principal + fee"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "packet": "dynamic-run-packet-v5",
+      "movers": "flashloan_get_token_movers"
+    },
+    "outputs": {
+      "plan": "executable-route-split-plan",
+      "records": "round-records"
+    },
+    "error_states": [
+      "NO_ACTIVE_MOVERS",
+      "INSUFFICIENT_LIQUIDITY",
+      "INSOLVENT_REPAYMENT",
+      "ADAPTER_UNADMITTED"
+    ]
+  },
+  "test_criteria": [
+    "Token movers discovery retrieves active tokens per chain dynamically",
+    "Dynamic token discovery eliminates hardcoded WETH/USDC constraint",
+    "Multi-venue routing cuts fee toll from 40.13 bps to 6-10 bps",
+    "Solvency invariant strictly guaranteed: balanceAfter >= principal + fee"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 495,
+    "hits": [
+      {
+        "id": "ep-6e4950649716e48f0dd740fffc5dc77b:chunk:0",
+        "recordId": "ep-6e4950649716e48f0dd740fffc5dc77b",
+        "kind": "episode",
+        "status": "active",
+        "summary": "dynamic-token-multi-pool-upgrade-analysis Analyze MCP token movers discovery and 1-token multi-pool arbitrage, compile SPEC-2026-102858, draft prompt v5 drop-in",
+        "score": 25.696187541547708,
+        "citations": [],
+        "conflictsWith": []
+      },
+      {
+        "id": "flashloan-prompt-dynamic-token-and-multi-pool-upgrade-dynamic-token-discovery-20261028:chunk:0",
+        "recordId": "flashloan-prompt-dynamic-token-and-multi-pool-upgrade-dynamic-token-discovery-20261028",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Flashloan prompt v5 upgrade establishes dynamic token selection via flashloan_get_token_movers, replacing static single-pair lock-in with volume/volatility-driv",
+        "score": 21.96545166605181,
+        "citations": [
+          {
+            "sourceId": "src-e9e3cf97cf360813a6fd9ff7c6bd8908",
+            "sourceVersionHash": "1026873d4d1decc73449014f57004732940ac573ce89f233e913ec83f5ae9947",
+            "contentHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2",
+            "startLine": 1,
+            "endLine": 21,
+            "quoteHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-e9e3cf97cf360813a6fd9ff7c6bd8908:chunk:0",
+        "recordId": "src-e9e3cf97cf360813a6fd9ff7c6bd8908",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Lessons Learned, Workrule Alignment & Institutional Memory --- ## Institutional Lessons 1. **Dynamic Token Discovery Breaks the Negative-Fee Trap**: Anchoring",
+        "score": 21.272852079397648,
+        "citations": [
+          {
+            "sourceId": "src-e9e3cf97cf360813a6fd9ff7c6bd8908",
+            "sourceVersionHash": "1026873d4d1decc73449014f57004732940ac573ce89f233e913ec83f5ae9947",
+            "contentHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2",
+            "startLine": 1,
+            "endLine": 21,
+            "quoteHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-98625ff81ff6df92a2f1c59622ffe0c2:chunk:0",
+        "recordId": "ep-98625ff81ff6df92a2f1c59622ffe0c2",
+        "kind": "episode",
+        "status": "active",
+        "summary": "flashloan-prompt-dynamic-token-and-multi-pool-upgrade-delivery flashloan-prompt-dynamic-token-and-multi-pool-upgrade-delivery SUCCESS Task flashloan-prompt-dyna",
+        "score": 18.841275780279496,
+        "citations": [],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 601,
+    "budget": {
+      "limit": 1200,
+      "used": 559,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": [
+    {
+      "snapshotSequence": 495,
+      "slices": [
+        {
+          "id": "ep-6e4950649716e48f0dd740fffc5dc77b:chunk:0",
+          "recordId": "ep-6e4950649716e48f0dd740fffc5dc77b",
+          "kind": "episode",
+          "status": "active",
+          "summary": "dynamic-token-multi-pool-upgrade-analysis Analyze MCP token movers discovery and 1-token multi-pool arbitrage, compile SPEC-2026-102858, draft prompt v5 drop-in",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "dynamic-token-multi-pool-upgrade-analysis\nAnalyze MCP token movers discovery and 1-token multi-pool arbitrage, compile SPEC-2026-102858, draft prompt v5 drop-in upgrade\nSUCCESS\nDynamic token pipeline and multi-venue routing verified; 18 verification checks passed; 2 cited records committed at sequence 492."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 169
+    },
+    {
+      "snapshotSequence": 495,
+      "slices": [
+        {
+          "id": "flashloan-prompt-dynamic-token-and-multi-pool-upgrade-dynamic-token-discovery-20261028:chunk:0",
+          "recordId": "flashloan-prompt-dynamic-token-and-multi-pool-upgrade-dynamic-token-discovery-20261028",
+          "kind": "fact",
+          "status": "active",
+          "summary": "Flashloan prompt v5 upgrade establishes dynamic token selection via flashloan_get_token_movers, replacing static single-pair lock-in with volume/volatility-driv",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-e9e3cf97cf360813a6fd9ff7c6bd8908",
+              "sourceVersionHash": "1026873d4d1decc73449014f57004732940ac573ce89f233e913ec83f5ae9947",
+              "contentHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2",
+              "startLine": 1,
+              "endLine": 21,
+              "quoteHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Flashloan prompt v5 upgrade establishes dynamic token selection via flashloan_get_token_movers, replacing static single-pair lock-in with volume/volatility-driven candidate discovery across multi-venue liquidity pools."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 252
+    },
+    {
+      "snapshotSequence": 495,
+      "slices": [
+        {
+          "id": "src-e9e3cf97cf360813a6fd9ff7c6bd8908:chunk:0",
+          "recordId": "src-e9e3cf97cf360813a6fd9ff7c6bd8908",
+          "kind": "source",
+          "status": "active",
+          "summary": "# Lessons Learned, Workrule Alignment & Institutional Memory --- ## Institutional Lessons 1. **Dynamic Token Discovery Breaks the Negative-Fee Trap**: Anchoring",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-e9e3cf97cf360813a6fd9ff7c6bd8908",
+              "sourceVersionHash": "1026873d4d1decc73449014f57004732940ac573ce89f233e913ec83f5ae9947",
+              "contentHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2",
+              "startLine": 1,
+              "endLine": 21,
+              "quoteHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "# Lessons Learned, Workrule Alignment & Institutional Memory\n\n---\n\n## Institutional Lessons\n\n1. **Dynamic Token Discovery Breaks the Negative-Fee Trap**:\n   Anchoring solely to mature, highly-arbitraged pairs like WETH/USDC on a single DEX guaranteed that fees exceeded price gaps. Querying active mover tokens via `flashloan_get_token_movers` surfaces tokens experiencing active external trading volume where temporary cross-DEX spreads easily clear low fee barriers.\n2. **1-Token Multi-Pool Routing is the Native Arbitrage Paradigm**:\n   A flashloan transaction must start and end with the same asset. By borrowing 1 token (USDC) and trading through a multi-pool cycle (Aerodrome $\\to$ Uniswap), capital is conserved, repayment is atomically guaranteed, and profit accumulates directly in the borrowed asset.\n3. **Environment Defaults Eliminate Synthetic Deadlocks**:\n   Requiring external injection of every single operational parameter caused automated prompts to halt with `INPUT_BLOCKED`. Embedding verified defaults enables autonomous execution while maintaining strict safety invariants.\n\n---\n\n## Workrule Compliance\n\n- **WR-01 (SOLID)**: Clear separation between token discovery, pool clustering, split sizing, and REVM simulation.\n- **WR-02 (No Repeated Mistakes)**: Solves the static WETH/USDC lock-in and input-blocked paralysis.\n- **WR-05 (Deterministic & Secret-Free)**: Pure read-only MCP analysis; zero private keys or credentials.\n"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 540
+    },
+    {
+      "snapshotSequence": 495,
+      "slices": [
+        {
+          "id": "ep-98625ff81ff6df92a2f1c59622ffe0c2:chunk:0",
+          "recordId": "ep-98625ff81ff6df92a2f1c59622ffe0c2",
+          "kind": "episode",
+          "status": "active",
+          "summary": "flashloan-prompt-dynamic-token-and-multi-pool-upgrade-delivery flashloan-prompt-dynamic-token-and-multi-pool-upgrade-delivery SUCCESS Task flashloan-prompt-dyna",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "flashloan-prompt-dynamic-token-and-multi-pool-upgrade-delivery\nflashloan-prompt-dynamic-token-and-multi-pool-upgrade-delivery\nSUCCESS\nTask flashloan-prompt-dynamic-token-and-multi-pool-upgrade-delivery; verification passed"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 147
+    }
+  ],
+  "episode": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "3bde002a8a32ff851971fe452ecec6888f028f4f7ea84c09b38639d8596c679f",
+      "sequence": 495,
+      "previousReceiptHash": "3324e28897a20aa96739e2713fe116988f7f6a885c2187c7d748b8764977488c",
+      "proposalHash": "03e85a5d8e3f468d7d699abcc1675a04a7838fcef77f3ab6d7df24e77a1f72bc",
+      "idempotencyKey": "ep-6e4950649716e48f0dd740fffc5dc77b",
+      "recordsHash": "1e5c53206f8b9844b61510bb9266f4287bda2b2689ce7c8a9ec763e78b6fa335",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-28T16:54:36.260Z",
+      "receiptHash": "196d7b1f6839c82ba8f8104c5b1d111eaa8a6e6eab3a9164412f54b29f2bca2d",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "procedure_approved": false
+}

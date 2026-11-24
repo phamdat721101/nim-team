@@ -1,0 +1,98 @@
+{
+  "earlierMarkdownHydration": "file nodes cannot hydrate; verified source directly, then traversed IMPLEMENTS to symbol nodes",
+  "graph": {
+    "origin_node_id": "file::live-config.ts",
+    "traversed_edges": [
+      {
+        "target_node_id": "symbol::live-config.ts::LiveState",
+        "target_type": "Symbol",
+        "target_uri": "file://live-config.ts#L60-L66",
+        "relationship": "IMPLEMENTS",
+        "summary": "Symbol LiveState",
+        "confidence_weight": 1
+      },
+      {
+        "target_node_id": "symbol::live-config.ts::loadLiveState",
+        "target_type": "Symbol",
+        "target_uri": "file://live-config.ts#L68-L77",
+        "relationship": "IMPLEMENTS",
+        "summary": "Symbol loadLiveState",
+        "confidence_weight": 1
+      },
+      {
+        "target_node_id": "symbol::live-config.ts::saveLiveState",
+        "target_type": "Symbol",
+        "target_uri": "file://live-config.ts#L79-L83",
+        "relationship": "IMPLEMENTS",
+        "summary": "Symbol saveLiveState",
+        "confidence_weight": 1
+      },
+      {
+        "target_node_id": "symbol::live-config.ts::OperatorContext",
+        "target_type": "Symbol",
+        "target_uri": "file://live-config.ts#L85-L94",
+        "relationship": "IMPLEMENTS",
+        "summary": "Symbol OperatorContext",
+        "confidence_weight": 1
+      },
+      {
+        "target_node_id": "symbol::live-config.ts::initOperatorContext",
+        "target_type": "Symbol",
+        "target_uri": "file://live-config.ts#L96-L149",
+        "relationship": "IMPLEMENTS",
+        "summary": "Symbol initOperatorContext",
+        "confidence_weight": 1
+      },
+      {
+        "target_node_id": "symbol::live-config.ts::checkGasBalance",
+        "target_type": "Symbol",
+        "target_uri": "file://live-config.ts#L151-L165",
+        "relationship": "IMPLEMENTS",
+        "summary": "Symbol checkGasBalance",
+        "confidence_weight": 1
+      }
+    ]
+  },
+  "hydrated": {
+    "vfs_hydrated_dir": "/Users/phamdat/biz-team/bd-team/scripts/lib/.nim/search_serp/q_3dda8582/hydrated",
+    "hydrated_nodes": [
+      {
+        "node_id": "symbol::live-config.ts::LiveState",
+        "uri": "file://live-config.ts#L60-L66",
+        "token_count": 43
+      },
+      {
+        "node_id": "symbol::live-config.ts::loadLiveState",
+        "uri": "file://live-config.ts#L68-L77",
+        "token_count": 52
+      }
+    ],
+    "total_tokens_consumed": 95
+  },
+  "dependencies": [
+    {
+      "package_or_module": "nim-skill@0.18.0",
+      "symbol": "runHarnessed",
+      "file_location": "/Users/phamdat/pqd/nim-skill/src/harness/runtime.ts",
+      "hash": "c069bf6ce3e3f589008f78d5aef73ff47933f6e70c1a2c715bd4551d2c8c49fd"
+    },
+    {
+      "package_or_module": "nim-skill@0.18.0",
+      "symbol": "createKnowledgeHelper",
+      "file_location": "/Users/phamdat/pqd/nim-skill/src/knowledge/index.ts",
+      "hash": "ab835fab09230333e36261123ff4e7b6ed2b075ca9e93629d4acbff4ea32818f"
+    },
+    {
+      "package_or_module": "nim-skill@0.18.0",
+      "symbol": "tokenizeIdentifier",
+      "file_location": "/Users/phamdat/pqd/nim-skill/src/search/bm25.ts",
+      "hash": "cc678c37bb0f73478f4feab4c19b86ef62781d34b5ac9c831a9c4fc0e80d48f2"
+    }
+  ],
+  "compiled": {
+    "valid": true,
+    "markdownPath": "/Users/phamdat/biz-team/bd-team/.nim/specs/SPEC-2026-100031.md",
+    "jsonPath": "/Users/phamdat/biz-team/bd-team/.nim/specs/SPEC-2026-100031.json",
+    "missingSymbols": []
+  }
+}

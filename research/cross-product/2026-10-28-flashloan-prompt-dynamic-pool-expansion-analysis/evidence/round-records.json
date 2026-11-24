@@ -1,0 +1,88 @@
+{
+  "status": "ARCHITECTURE_SPECIFIED",
+  "session": "flashloan-prompt-dynamic-pool-expansion-20261028",
+  "network": "cross-product",
+  "evidence_class": "SNAPSHOT_MODEL",
+  "mode": "research",
+  "spec_id": "SPEC-2026-102856",
+  "discovered_pools_count": 60,
+  "clusters_evaluated": 4,
+  "top_cluster": {
+    "pair": "0x4200000000000000000000000000000000000006:0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "pool_count": 27,
+    "priced_count": 27,
+    "tokens": [
+      "0x4200000000000000000000000000000000000006",
+      "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+    ],
+    "min_price_usd": 2335.7,
+    "max_price_usd": 2357.091,
+    "indicative_spread_bps": 91.5828,
+    "estimated_fee_toll_bps": 40.125,
+    "net_indicative_edge_bps": 51.4578,
+    "viable_at_rest": true,
+    "candidate_venues": [
+      "hydrex",
+      "deltaswap",
+      "aerodrome",
+      "sushiswap",
+      "iziswap",
+      "uniswap",
+      "pancakeswap",
+      "alien-base",
+      "quickswap",
+      "aero",
+      "infusion",
+      "0x0e5Ab24beBdA7e5Bb3961f7E9b3532a83aE86B48"
+    ],
+    "top_pools": [
+      {
+        "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "kind": "evm_contract",
+        "protocol": "uniswap",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "157594728.36",
+        "price_usd": "2340.71"
+      },
+      {
+        "address": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "kind": "evm_contract",
+        "protocol": "uniswap",
+        "labels": [
+          "v3"
+        ],
+        "liquidity_usd": "8433336.33",
+        "price_usd": "2337.36"
+      },
+      {
+        "address": "0x4a7af46bc8abc00048c6c7920a1488daf568366c",
+        "kind": "evm_contract",
+        "protocol": "aero",
+        "labels": [],
+        "liquidity_usd": "5347420.16",
+        "price_usd": "2336.65"
+      },
+      {
+        "address": "0xb2cc224c1c9fee385f8ad6a55b4d94e92359dc59",
+        "kind": "evm_contract",
+        "protocol": "aerodrome",
+        "labels": [],
+        "liquidity_usd": "4944639.01",
+        "price_usd": "2338.15"
+      }
+    ]
+  },
+  "top_cluster_net_edge_bps": 51.4578,
+  "dynamic_movers_acquired": 1,
+  "prompt_diff_ready": true,
+  "source_refs": [
+    "discovery-sample.json",
+    "token-movers-sample.json",
+    "cluster-ranking.json",
+    "spec-envelope.json",
+    "compiled-spec.json",
+    "memory-recall.json"
+  ]
+}

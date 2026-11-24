@@ -1,0 +1,83 @@
+{
+  "proposalId": "cad0c140991d8332bee63676a706aa2c2c2880886706eeb297efe3a100f8d224",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "flashloan-prompt-v5-upgrade-v1",
+    "expectedSequence": 443,
+    "sourceVersions": [
+      "e3fcf02da35fd5b1daf187492b38ffcafc81db6cb50da922750b25cee10e2151"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-aa1604325917782cca49f96b1fe0b98d",
+        "expectedUnits": 6,
+        "coveredUnits": 6,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "flashloan-prompt-v5-upgrade-defaults-and-trigger-watcher-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:34:44.824Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-aa1604325917782cca49f96b1fe0b98d",
+            "sourceVersionHash": "e3fcf02da35fd5b1daf187492b38ffcafc81db6cb50da922750b25cee10e2151",
+            "contentHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f",
+            "startLine": 1,
+            "endLine": 9,
+            "quoteHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Prompt v5 upgrade analysis establishes that verified environment defaults eliminate INPUT_BLOCKED halts, while continuous trigger watching (S_min >= $50k on Base) resolves the resting AMM fee deficit.",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "flashloan-prompt-v5-upgrade-closed-form-sizing-inference-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-28T12:34:44.824Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-aa1604325917782cca49f96b1fe0b98d",
+            "sourceVersionHash": "e3fcf02da35fd5b1daf187492b38ffcafc81db6cb50da922750b25cee10e2151",
+            "contentHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f",
+            "startLine": 1,
+            "endLine": 9,
+            "quoteHash": "63ab6529b965de5ed28cf1390d56aa2ae2cd83d6c816906a1d9739d9fa92e83f"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning: Closed-form analytical backrun sizing S*(T) supersedes iterative solver grid sweeps, providing deterministic single-step capital allocation. Procedural adoption requires owner approval and native execution verification.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

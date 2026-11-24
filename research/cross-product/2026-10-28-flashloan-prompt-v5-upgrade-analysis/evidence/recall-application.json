@@ -1,0 +1,132 @@
+{
+  "type": "recall-application",
+  "evaluated_before_save": true,
+  "checks": [
+    {
+      "predicate": "FORBID_POLICY_VALUE",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Solvency invariant preserved; min_profit strictly covers fees and gas"
+    },
+    {
+      "predicate": "REQUIRES_EVIDENCE_KIND",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Prompt v5 draft verified against real AST symbols"
+    },
+    {
+      "predicate": "PRINCIPAL_CONSERVED",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Closed-form sizing enforces deployed + unused == principal"
+    },
+    {
+      "predicate": "RESULT_MUST_CHANGE_WITH_STATE",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "S*(T) scales dynamically with observed trigger volume"
+    },
+    {
+      "predicate": "NONEMPTY_ARTIFACTS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "All 5 markdown documents non-empty and serialized"
+    }
+  ],
+  "lesson_mapping": [
+    {
+      "ref": {
+        "id": "flashloan-daily-20261028-recall-check-precedes-save",
+        "versionHash": "e046c18f9718fc248bc3e0d34fa86eee8aa36aedf5faf7223a4ba7b9e6030fa5"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-daily-20261028-hop-placement-leg-specificity",
+        "versionHash": "71597d4404ef13543095de24bb28244653ae2105bdd52d0b6de46095dd362e3c"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-daily-20261028-force-trade-solvency",
+        "versionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-daily-20261028-thin-pool-trigger-minimum",
+        "versionHash": "329d0073cd6d90017f535dc3a56d6a26e357ab7a985123359e45f09704201816"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-trigger-prd-20261027-measure-survival-first",
+        "versionHash": "b656fef80889f744c87ac11211d0af50f574c45c8c820286c97c3e9e535d0eea"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-daily-20261027-hop-thin-leg-only",
+        "versionHash": "e6161c73a9ecfd6474a549db14bbc39384851a699a27490e9516aa623e1a4d6c"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-trigger-prd-20261027-verify-existing-behavior",
+        "versionHash": "1df1634ecd9bdd611df3f78b37ce8e788e167e363e9ae9a0e91ae62f34b61984"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 upgrade architecture verified"
+    },
+    {
+      "ref": {
+        "id": "base-r64-base-r64-flashloan-solvency-invariant-20261026",
+        "versionHash": "c2b9fc1970c980cc54627bbabb02f338ee9cbca8fab8fc2adfcd7cc8fc2848d0"
+      },
+      "applied": [
+        "FORBID_POLICY_VALUE",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Prompt v5 upgrade architecture verified"
+    }
+  ],
+  "procedures_loaded": false
+}

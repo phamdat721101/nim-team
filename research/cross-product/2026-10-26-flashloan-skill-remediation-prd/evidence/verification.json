@@ -1,0 +1,443 @@
+{
+  "status": "VERIFIED_SPECIFICATION_CONTRACTS",
+  "passed": true,
+  "checksPassed": 72,
+  "checks": [
+    {
+      "name": "schema:ledger-positive",
+      "pass": true
+    },
+    {
+      "name": "schema:reject-principalRaw-1000",
+      "pass": true
+    },
+    {
+      "name": "schema:reject-principalRaw-1e9",
+      "pass": true
+    },
+    {
+      "name": "schema:reject-principalRaw--1",
+      "pass": true
+    },
+    {
+      "name": "schema:reject-principalRaw-01",
+      "pass": true
+    },
+    {
+      "name": "schema:reject-simulatedNetRaw--0",
+      "pass": true
+    },
+    {
+      "name": "schema:reject-unknown-field",
+      "pass": true
+    },
+    {
+      "name": "schema:unknown-requires-reason",
+      "pass": true
+    },
+    {
+      "name": "schema:decimals-bound",
+      "pass": true
+    },
+    {
+      "name": "semantic:ledger-8500000-net",
+      "pass": true
+    },
+    {
+      "name": "semantic:reject-unused-double-count",
+      "pass": true
+    },
+    {
+      "name": "semantic:reject-double-fee",
+      "pass": true
+    },
+    {
+      "name": "math:strict-10-dollar-bound",
+      "pass": true
+    },
+    {
+      "name": "math:strict-equality-atom",
+      "pass": true
+    },
+    {
+      "name": "math:nonintegral-valuation-rounding",
+      "pass": true
+    },
+    {
+      "name": "math:base-r64-unused-difference",
+      "pass": true
+    },
+    {
+      "name": "schema:inconclusive-solver",
+      "pass": true
+    },
+    {
+      "name": "semantic:bounded-inconclusive",
+      "pass": true
+    },
+    {
+      "name": "semantic:budget-not-negative-proof",
+      "pass": true
+    },
+    {
+      "name": "semantic:coverage-not-certificate",
+      "pass": true
+    },
+    {
+      "name": "semantic:attempt-cap",
+      "pass": true
+    },
+    {
+      "name": "semantic:candidate-requires-plan",
+      "pass": true
+    },
+    {
+      "name": "schema:policy",
+      "pass": true
+    },
+    {
+      "name": "schema:bps-limit",
+      "pass": true
+    },
+    {
+      "name": "schema:nullable-request",
+      "pass": true
+    },
+    {
+      "name": "schema:request-not-execution-authority",
+      "pass": true
+    },
+    {
+      "name": "schema:native-fixture-labeled",
+      "pass": true
+    },
+    {
+      "name": "semantic:fixture-not-actionable",
+      "pass": true
+    },
+    {
+      "name": "semantic:model-not-native-proof",
+      "pass": true
+    },
+    {
+      "name": "doc:all-requirements",
+      "pass": true
+    },
+    {
+      "name": "doc:all-acceptance-tests",
+      "pass": true
+    },
+    {
+      "name": "doc:exact-prompt-copy",
+      "pass": true
+    },
+    {
+      "name": "doc:prompt-hash",
+      "pass": true
+    },
+    {
+      "name": "prompt:min_deployment_bps: 0",
+      "pass": true
+    },
+    {
+      "name": "prompt:parallel_branch_min_weight_bps: 0",
+      "pass": true
+    },
+    {
+      "name": "prompt:min_principal_usd: null",
+      "pass": true
+    },
+    {
+      "name": "prompt:min_branch_usd: null",
+      "pass": true
+    },
+    {
+      "name": "prompt:max_evaluations: effectiveEvaluationBudget",
+      "pass": true
+    },
+    {
+      "name": "prompt:force trade",
+      "pass": true
+    },
+    {
+      "name": "prompt:INCONCLUSIVE",
+      "pass": true
+    },
+    {
+      "name": "prompt:unused principal",
+      "pass": true
+    },
+    {
+      "name": "prompt:no-live-execution-command",
+      "pass": true
+    },
+    {
+      "name": "doc:implementation-stays-draft",
+      "pass": true
+    },
+    {
+      "name": "source:src/adaptive-sizing.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/liquidity/sizing.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/liquidity/clmm.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/liquidity/state.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/liquidity/runtime.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/liquidity/l2-execution.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/liquidity/l2-ingestion.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/liquidity/l2-metrics.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/liquidity/l2-contracts.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/liquidity/l2-agent.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/liquidity/l2-prediction.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/liquidity/l2-sources.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/nim-memory.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/execution-outcome.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/config.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/dynamic.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/evm/discovery.ts",
+      "pass": true
+    },
+    {
+      "name": "source:src/evm/acceptance.ts",
+      "pass": true
+    },
+    {
+      "name": "source:skills/flashloan-agent/SKILL.md",
+      "pass": true
+    },
+    {
+      "name": "source:schemas/liquidity-analytics.schema.json",
+      "pass": true
+    },
+    {
+      "name": "source:schemas/level-2.schema.json",
+      "pass": true
+    },
+    {
+      "name": "source:schemas/execution-receipt.schema.json",
+      "pass": true
+    },
+    {
+      "name": "source:src/risk.ts",
+      "pass": true
+    },
+    {
+      "name": "doc:all-memory-records-accounted",
+      "pass": true
+    },
+    {
+      "name": "recall:query-before-hydrate",
+      "pass": true
+    },
+    {
+      "name": "problem:budget-defect-reproduced",
+      "pass": true
+    },
+    {
+      "name": "doc:json-fence-parse-69",
+      "pass": true
+    },
+    {
+      "name": "doc:json-fence-parse-70",
+      "pass": true
+    },
+    {
+      "name": "doc:json-fence-parse-71",
+      "pass": true
+    }
+  ],
+  "promptHash": "78ac492b8066a1635bb4620ab0c462d421b1db893f527f991666957fa53fdcbe",
+  "specHash": "c67b4caab6d66d6441396dd575cf2f1823f9115005891d7dc41ec8e9af7e4d54",
+  "schemaHash": "cfcd63b844edddc4912fd96b4150dba7416fd9d0ad6238be854f8b46c46bf522",
+  "scope": "Proposed schema/reference invariants, actual source lineage and bounded bug reproduction; not future runtime acceptance or production admission",
+  "runtimeImplementationVerified": false,
+  "fixtures": {
+    "ledger": {
+      "schemaVersion": "5.0",
+      "recordType": "cashflow-ledger",
+      "runId": "fixture-01",
+      "asset": {
+        "namespace": "eip155",
+        "networkId": "42161",
+        "assetId": "erc20:0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "decimals": 6
+      },
+      "principalRaw": "1000000000",
+      "deployedRaw": "950000000",
+      "unusedPrincipalRaw": "50000000",
+      "swapProceedsRaw": "960000000",
+      "terminalBeforeDebtRaw": "1010000000",
+      "flashFeeRaw": "500000",
+      "networkCostRaw": "1000000",
+      "otherExternalCostsRaw": "0",
+      "surplusAfterDebtRaw": "9500000",
+      "simulatedNetRaw": "8500000",
+      "operatorPrefundRaw": "0",
+      "executorOpeningBalanceRaw": "0",
+      "realizedNetRaw": {
+        "value": null,
+        "reason": "NO_RECEIPT"
+      },
+      "evidence": [
+        {
+          "kind": "configuration",
+          "contentHash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "sourceId": "local-fixture",
+          "locator": "fixture:no-live-claim",
+          "observedAtNs": "1",
+          "expiresAtNs": null
+        }
+      ]
+    },
+    "solver": {
+      "schemaVersion": "5.0",
+      "recordType": "solver-result",
+      "runId": "schema-fixture",
+      "status": "INCONCLUSIVE",
+      "stateDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "policyHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "search": {
+        "attempted": 100,
+        "accepted": 100,
+        "rejected": 0,
+        "uniqueAmounts": 100,
+        "retries": 0,
+        "maxAttempts": 100,
+        "elapsedMs": 100,
+        "deadlineMs": 5000,
+        "domainMinimumRaw": "1",
+        "domainMaximumRaw": "100000000000",
+        "quantumRaw": "1",
+        "evaluatedDomainHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "coverageComplete": true,
+        "termination": "attempt-budget",
+        "optimality": "best-found",
+        "rejections": []
+      },
+      "planRef": null,
+      "reasonCodes": [
+        "ATTEMPT_BUDGET"
+      ]
+    },
+    "policy": {
+      "schemaVersion": "5.0",
+      "recordType": "policy",
+      "runId": "schema-fixture",
+      "profileRef": {
+        "kind": "configuration",
+        "contentHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "sourceId": "local-fixture",
+        "locator": "fixture:no-live-claim",
+        "observedAtNs": "1",
+        "expiresAtNs": null
+      },
+      "policyHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "mode": "research",
+      "principalCapRaw": "100000000000",
+      "minimumPrincipalRaw": "1",
+      "minProfitRaw": "10000000",
+      "profitComparison": "gt",
+      "maxPriceImpactBps": 100,
+      "minDeploymentBps": 0,
+      "minBranchWeightBps": 0,
+      "maxHopsPerBranch": 3,
+      "maxBranches": 2,
+      "maxAttempts": 100,
+      "deadlineMs": 5000,
+      "maxStateAgeNs": "2000000000",
+      "maxDailyLossRaw": "1000000",
+      "executionAuthorizationRef": null
+    },
+    "request": {
+      "schemaVersion": "5.0",
+      "recordType": "run-request",
+      "runId": "schema-fixture",
+      "mode": "research",
+      "networkId": null,
+      "assetLocators": [],
+      "borrowAsset": null,
+      "riskProfileRef": null,
+      "principalCapRaw": null,
+      "requestedMinProfitUsd": null,
+      "requestedPriceImpactBps": null,
+      "networkCostEvidenceRef": null,
+      "valuationEvidenceRef": null,
+      "watchDurationMs": 0
+    },
+    "native": {
+      "schemaVersion": "5.0",
+      "recordType": "native-simulation-proof",
+      "runId": "schema-fixture",
+      "candidateHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "stateDigest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "policyHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "payloadHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "executorCodeOrPackageHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "adapterRevision": "fixture",
+      "fidelity": "fixture-native",
+      "success": true,
+      "repaymentProven": true,
+      "terminalBalanceBasis": "before-debt-with-unused",
+      "terminalBalanceRaw": {
+        "value": "1010000000",
+        "reason": null
+      },
+      "revertDataRef": null,
+      "overrideRefs": [],
+      "resultEvidence": {
+        "kind": "native-simulation",
+        "contentHash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "sourceId": "local-fixture",
+        "locator": "fixture:no-live-claim",
+        "observedAtNs": "1",
+        "expiresAtNs": null
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "observedAt": "2026-11-16T16:33:28.054Z",
+  "source": "https://sia.mayan.finance/v10/init",
+  "mayan": {
+    "chains": [
+      {
+        "nameId": "solana",
+        "mode": "SOLANA",
+        "wChainId": 1,
+        "originActive": true,
+        "destinationActive": true
+      },
+      {
+        "nameId": "sui",
+        "mode": "SUI",
+        "wChainId": 21,
+        "originActive": true,
+        "destinationActive": true
+      }
+    ],
+    "sdkInspectedCommit": "db95154f6a5793c0c3aaf59a209e69c901f3a6a2",
+    "sdkRepositoryVersion": "16.0.0",
+    "suiSourceSwiftDispatcher": "throws before builder return",
+    "suiSourceOtherBranches": [
+      "MCTP",
+      "FAST_MCTP",
+      "BLINK"
+    ],
+    "routeQuoteExecuted": false,
+    "mainnetTransactionExecuted": false
+  },
+  "near": {
+    "solanaListed": true,
+    "suiListed": true,
+    "suiBridgeListed": "POA",
+    "solanaBridgesListed": [
+      "Omni",
+      "POA"
+    ],
+    "nativeSuiVerifierSigningStandardVerified": false
+  },
+  "debridge": {
+    "solanaListed": true,
+    "suiListedInInspectedTable": false
+  },
+  "relay": {
+    "solanaListed": true,
+    "suiListedInInspectedTable": false
+  },
+  "circle": {
+    "solanaDomain": 5,
+    "suiDomain": 8,
+    "suiFastSourceColumn": "N/A",
+    "suiForwardingService": false,
+    "solanaForwardingService": true,
+    "versionAndRouteChecksRequired": true
+  }
+}

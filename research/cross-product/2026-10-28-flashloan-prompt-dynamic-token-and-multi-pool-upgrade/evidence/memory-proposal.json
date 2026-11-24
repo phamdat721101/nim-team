@@ -1,0 +1,83 @@
+{
+  "proposalId": "b66f5d609cbcf9ae8b9c01e9e6a0a68dd32980d422f1cb4e9ce9f61e8c2b98ef",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "flashloan-prompt-dynamic-token-and-multi-pool-upgrade-v1",
+    "expectedSequence": 493,
+    "sourceVersions": [
+      "1026873d4d1decc73449014f57004732940ac573ce89f233e913ec83f5ae9947"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-e9e3cf97cf360813a6fd9ff7c6bd8908",
+        "expectedUnits": 14,
+        "coveredUnits": 14,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "flashloan-prompt-dynamic-token-and-multi-pool-upgrade-dynamic-token-discovery-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T16:54:32.535Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-e9e3cf97cf360813a6fd9ff7c6bd8908",
+            "sourceVersionHash": "1026873d4d1decc73449014f57004732940ac573ce89f233e913ec83f5ae9947",
+            "contentHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2",
+            "startLine": 1,
+            "endLine": 21,
+            "quoteHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Flashloan prompt v5 upgrade establishes dynamic token selection via flashloan_get_token_movers, replacing static single-pair lock-in with volume/volatility-driven candidate discovery across multi-venue liquidity pools.",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "flashloan-prompt-dynamic-token-and-multi-pool-upgrade-multi-venue-execution-inference-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-28T16:54:32.535Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-e9e3cf97cf360813a6fd9ff7c6bd8908",
+            "sourceVersionHash": "1026873d4d1decc73449014f57004732940ac573ce89f233e913ec83f5ae9947",
+            "contentHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2",
+            "startLine": 1,
+            "endLine": 21,
+            "quoteHash": "3dd51b35b4ff4cd964c43ea9abd7a31ebc96a56385df41024bcdea253bbd8eb2"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning: 1-token multi-pool arbitrage across distinct venues (Aerodrome Slipstream + Uniswap v3) reduces fee hurdles from 40.13 bps to 6.00 bps, enabling atomic solver sizing and simulation to clear positive net profit hurdles at rest. Procedural adoption requires owner approval and live simulation proof.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

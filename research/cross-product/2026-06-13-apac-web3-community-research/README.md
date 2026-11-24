@@ -1,5 +1,8 @@
 # Session — APAC Web3 Community Research (13 surfaces + Gstack + 30-day action list)
 
+> **⚠ Superseded by [2026-11-24-web3-community-baseline-refresh](../2026-11-24-web3-community-baseline-refresh/README.md) — community status, sizes, programs and channels re-verified on 2026-11-24 (XRPL SEA dormant, XRPL Grants invite-only, new Team1 VN / XRP Asia). Keeping this session for history.**
+
+
 **Date:** 2026-06-13 (Saturday)
 **Topic:** [cross-product](../README.md)
 **Owner:** Pham

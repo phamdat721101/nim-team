@@ -1,0 +1,32 @@
+[
+  {
+    "edgeId": "EDGE-01",
+    "category": "network_drop",
+    "scenario": "Transport drops during payload transmission",
+    "seamId": "S1"
+  },
+  {
+    "edgeId": "EDGE-02",
+    "category": "timeout",
+    "scenario": "A downstream dependency exceeds its response deadline",
+    "seamId": "S2"
+  },
+  {
+    "edgeId": "EDGE-03",
+    "category": "state_desync",
+    "scenario": "Concurrent calls mutate the same state",
+    "seamId": "S3"
+  },
+  {
+    "edgeId": "EDGE-04",
+    "category": "boundary_input",
+    "scenario": "Input is malformed, empty, or oversized",
+    "seamId": "S4"
+  },
+  {
+    "edgeId": "EDGE-05",
+    "category": "rollback_failure",
+    "scenario": "A later step fails after an earlier mutation",
+    "seamId": "S5"
+  }
+]

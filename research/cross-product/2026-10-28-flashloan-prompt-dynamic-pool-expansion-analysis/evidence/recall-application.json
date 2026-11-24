@@ -1,0 +1,140 @@
+{
+  "type": "recall-application",
+  "evaluated_before_save": true,
+  "checks": [
+    {
+      "predicate": "DYNAMIC_POOL_EXPANSION",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Cluster ranker evaluates multiple discovered pairs"
+    },
+    {
+      "predicate": "MULTI_VENUE_CLUSTERING",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Pairs span multiple DEX venues (Uniswap, Aerodrome, PancakeSwap)"
+    },
+    {
+      "predicate": "RESTING_AMM_FEE_BARRIER",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Multi-venue spread exceeds fee toll at rest"
+    },
+    {
+      "predicate": "THIN_POOL_TRIGGER_MINIMUM",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Token movers acquired with volume and 24h change"
+    },
+    {
+      "predicate": "NONEMPTY_ARTIFACTS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Cluster ranking nonempty"
+    }
+  ],
+  "lesson_mapping": [
+    {
+      "ref": {
+        "id": "flashloan-daily-20261028-recall-check-precedes-save",
+        "versionHash": "e046c18f9718fc248bc3e0d34fa86eee8aa36aedf5faf7223a4ba7b9e6030fa5"
+      },
+      "applied": [
+        "DYNAMIC_POOL_EXPANSION",
+        "MULTI_VENUE_CLUSTERING",
+        "RESTING_AMM_FEE_BARRIER"
+      ],
+      "scope": "Dynamic pool expansion and multi-venue clustering verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-daily-20261028-thin-pool-trigger-minimum",
+        "versionHash": "329d0073cd6d90017f535dc3a56d6a26e357ab7a985123359e45f09704201816"
+      },
+      "applied": [
+        "DYNAMIC_POOL_EXPANSION",
+        "MULTI_VENUE_CLUSTERING",
+        "RESTING_AMM_FEE_BARRIER"
+      ],
+      "scope": "Dynamic pool expansion and multi-venue clustering verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-trigger-prd-20261027-projected-state-not-candidate",
+        "versionHash": "64eefda8d586b852e4b835376ee6304daa1496658c7eeb31511e646f59d9c206"
+      },
+      "applied": [
+        "DYNAMIC_POOL_EXPANSION",
+        "MULTI_VENUE_CLUSTERING",
+        "RESTING_AMM_FEE_BARRIER"
+      ],
+      "scope": "Dynamic pool expansion and multi-venue clustering verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-trigger-prd-20261027-solver-all-venues-legs",
+        "versionHash": "1fbb0df8a17ab92065be378aa421b9f7c82b9b335f354bc4dbe2d4bc86f56209"
+      },
+      "applied": [
+        "DYNAMIC_POOL_EXPANSION",
+        "MULTI_VENUE_CLUSTERING",
+        "RESTING_AMM_FEE_BARRIER"
+      ],
+      "scope": "Dynamic pool expansion and multi-venue clustering verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-lesson-experiment-20261020",
+        "versionHash": "2c5a4ab1bed0c737b6d4419b97a87af2c4925c8a6cc99ea8768aa6b3a702f748"
+      },
+      "applied": [
+        "DYNAMIC_POOL_EXPANSION",
+        "MULTI_VENUE_CLUSTERING",
+        "RESTING_AMM_FEE_BARRIER"
+      ],
+      "scope": "Dynamic pool expansion and multi-venue clustering verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-daily-20261027-trigger-into-thin-pool",
+        "versionHash": "e861732bd82f93c705f44ecec0b241b5ab99a3baa9b48f70f848894db8f7da05"
+      },
+      "applied": [
+        "DYNAMIC_POOL_EXPANSION",
+        "MULTI_VENUE_CLUSTERING",
+        "RESTING_AMM_FEE_BARRIER"
+      ],
+      "scope": "Dynamic pool expansion and multi-venue clustering verified"
+    },
+    {
+      "ref": {
+        "id": "base-r52-sentinel-20261022",
+        "versionHash": "d095c41b06d9b163928bc69dd028424e4989a5d30ab30422dc97f7692e1346af"
+      },
+      "applied": [
+        "DYNAMIC_POOL_EXPANSION",
+        "MULTI_VENUE_CLUSTERING",
+        "RESTING_AMM_FEE_BARRIER"
+      ],
+      "scope": "Dynamic pool expansion and multi-venue clustering verified"
+    },
+    {
+      "ref": {
+        "id": "flashloan-trigger-prd-20261027-measure-survival-first",
+        "versionHash": "b656fef80889f744c87ac11211d0af50f574c45c8c820286c97c3e9e535d0eea"
+      },
+      "applied": [
+        "DYNAMIC_POOL_EXPANSION",
+        "MULTI_VENUE_CLUSTERING",
+        "RESTING_AMM_FEE_BARRIER"
+      ],
+      "scope": "Dynamic pool expansion and multi-venue clustering verified"
+    }
+  ],
+  "procedures_loaded": false
+}

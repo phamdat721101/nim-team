@@ -1,0 +1,26 @@
+{
+  "status": "ARCHITECTURE_SPECIFIED",
+  "session": "flashloan-prompt-dynamic-token-and-multi-pool-upgrade",
+  "network": "cross-product",
+  "evidence_class": "SNAPSHOT_MODEL",
+  "mode": "research",
+  "spec_id": "SPEC-2026-102858",
+  "dynamic_token_discovery": true,
+  "mcp_tool_chain": [
+    "flashloan_get_token_movers",
+    "flashloan_discover_arbitrage_pools",
+    "flashloan_ingest_l2_tickmap_and_reserves",
+    "flashloan_solve_dynamic_route_split",
+    "flashloan_simulate_atomic_revm"
+  ],
+  "cross_venue_fee_reduction_bps": 34.1253,
+  "source_refs": [
+    "capabilities.json",
+    "token-movers-sample.json",
+    "discovery-sample.json",
+    "dynamic-token-pipeline.json",
+    "spec-envelope.json",
+    "compiled-spec.json",
+    "memory-recall.json"
+  ]
+}

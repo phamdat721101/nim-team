@@ -1,0 +1,56 @@
+{
+  "spec_id": "SPEC-2026-102857",
+  "feature_name": "Flashloan prompt v5 multi-pool dynamic routing and execution upgrade",
+  "dependencies": [
+    {
+      "package_or_module": "src/liquidity/l2-metrics.ts",
+      "symbol": "executableDepth",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-metrics.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/projection.ts",
+      "symbol": "projectPool",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/projection.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/projection.ts",
+      "symbol": "parsePoolState",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/projection.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "1-token multi-pool arbitrage routing with dynamic multi-venue ingestion, verified environment defaults, solver sizing, and atomic REVM simulation",
+    "isolation_boundaries": "Unsigned simulation segregated from execution adapter; force-trade mapped to hurdle minimization with invariant repayment verification",
+    "execution_flow": [
+      "Recall prior verified lessons and graph boundaries",
+      "Auto-bind verified environment defaults (borrow asset, principal cap, cost model)",
+      "Discover and rank candidate pools across multiple venues (Aerodrome, Pancake, Uniswap)",
+      "Form closed cycles and multi-hop paths for the borrowed asset",
+      "Solve dynamic route splits via flashloan_solve_dynamic_route_split",
+      "Simulate atomic execution with REVM against deployed multi-split executor",
+      "Reconcile balance after swaps >= principal + fee"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "packet": "dynamic-run-packet-v5",
+      "defaults": "verified-environment-defaults"
+    },
+    "outputs": {
+      "plan": "executable-route-split-plan",
+      "records": "round-records"
+    },
+    "error_states": [
+      "INSOLVENT_REPAYMENT",
+      "INSUFFICIENT_LIQUIDITY",
+      "EXCESSIVE_SLIPPAGE",
+      "ADAPTER_UNADMITTED"
+    ]
+  },
+  "test_criteria": [
+    "Borrow asset auto-anchors to native USDC/WETH when unspecified",
+    "Fee toll drops from 40.13 bps (same-DEX) to 6-10 bps (cross-venue)",
+    "Route solver executes with multi-pool parallel split allocations",
+    "Solvency invariant strictly guaranteed: balanceAfter >= principal + fee"
+  ]
+}

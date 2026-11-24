@@ -1,0 +1,38 @@
+# 01 — Architecture and chain analysis
+
+## Source evidence and local reuse
+
+Verified sources accessed 2026-10-29: [x402 MCP transport specification](https://github.com/x402-foundation/x402/blob/main/specs/transports-v2/mcp.md), [MCP Streamable HTTP SDK](https://ts.sdk.modelcontextprotocol.io/server), [Aave V3 flash loans](https://aave.com/docs/aave-v3/guides/flash-loans), [Morpho flash loans](https://docs.morpho.org/learn/concepts/flashloans/), [XRPL Batch](https://xrpl.org/docs/references/protocol/transactions/types/batch), and [XRPL Batch processing](https://xrpl.org/es-es/docs/concepts/transactions/batch-transactions). These define mechanisms; they do not verify current deployed addresses, capacity, enabled amendments, facilitator support or our service.
+
+The locally inspected HyperMove `docs/prd/flashloan-research-implementation.md` describes authenticated gateway -> loopback worker -> PostgreSQL queue -> block-pinned snapshots -> bounded solver -> Rust fork and reference `eth_call` -> artifacts. It documents ownership, strict schemas, idempotency, job limits, evidence, and explicitly limited chain-native fidelity. Its `src/lib/mcp/flashloan/contracts.ts` lists the existing operations and lender schema. `src/app/api/mcp/flashloan/route.ts` delegates to `publicMcpHandler`; no claim about how that handler currently charges is established by this inspection. The local `flashloan-agent` skill describes a separate runtime with explicit admission, executor code pins, no public-RPC fallback, and separate Base/Arbitrum deployment manifests. Those files are implementation leads, not proof that any address or execution path is currently safe.
+
+## Separation of concerns
+
+```text
+Agent + payment-capable MCP client
+  -> HTTPS Streamable HTTP /mcp: capabilities, schema, paid tools
+  -> payment verification + request/owner binding + idempotent admission
+  -> durable payment/job ledger -> bounded worker -> immutable evidence artifact
+  -> result and settlement receipt; skill validates evidence and presents decision
+  -> optional separate, explicitly authorized local signer/executor
+```
+
+Expose free `capabilities`, tool descriptions, prices, chain coverage, health and job status. Paid operations: discovery, snapshot, solve, exact simulation, XRPL route analysis; optionally bundle stages behind a quoted plan. Preserve existing tool names where feasible and publish JSON schemas, version, status codes, supported capabilities, limits and network/asset identity. A job result must distinguish `NO_OPPORTUNITY`, `INCONCLUSIVE`, `REJECTED`, and infrastructure failure; these cannot become a profit claim or execution permission.
+
+## x402 and accounting
+
+The MCP transport specification uses a tool result with `isError: true` and matching `PaymentRequired` objects in `structuredContent` and JSON text. The retry carries `params._meta["x402/payment"]`; settlement metadata returns in `_meta["x402/payment-response"]`. This is distinct from applying HTTP 402 to the entire `/mcp` connection: negotiate and test the exact client and transport, preserving free initialization and tool discovery. HTTP payment endpoints can separately follow the HTTP transport specification.
+
+At quote time bind service, tool, normalized inputs or a server-issued quote ID, payer/owner, amount, asset, payment network, recipient, expiry and policy version. The x402 standard payment payload does not automatically bind all application inputs: implement and test this binding as service-side accounting, without claiming it is built into the signature. Pin allowlisted facilitator, network, asset and receiver, authenticate facility communications, and verify amount, authorization lifetime and replay state. Limit advertised client spending **before signing**, including cumulative budgets; do not blindly trust a server-provided price. Treat a signed payment authorization as sensitive.
+
+Standard flow verifies, executes, then settles; expensive asynchronous work creates an explicit service-design tradeoff. Choose and disclose a reservation, prepayment or post-work settlement model with refund/credit rules, handling validity windows, facilitator outages and abuse. A payment signature is not a confirmed settlement. Use an atomic database state machine with unique payment identity, input hash, owner, idempotency key, job ID and settlement result. Persist transitions across retries/crashes; reconcile uncertain settlement by querying the authoritative facilitator/chain before retrying. Do not promise exactly-once effects across a database and blockchain. Deny artifact cross-tenant access, prevent duplicate jobs and double charges, and give clients a recovery path after disconnect. x402 payment alone does not establish authorization for arbitrary private job IDs; bind access to a verified payer or separately authenticated identity.
+
+## Chain mechanics
+
+Aave's receiver calls `flashLoanSimple` or `flashLoan`, handles `executeOperation`, and approves repayment. `flashLoan` can open debt in supported modes; enforce repayment-only mode if the product promises an atomic flash loan. Read live `FLASHLOAN_PREMIUM_TOTAL` and reserve configuration rather than hardcoding fees. Morpho calls `onMorphoFlashLoan` and pulls approved repayment. For each provider, pin network, factory/pool, bytecode/proxy implementation, ABI, lender capability, token and callback sender; verify liquidity and fee against the same state snapshot. Simulation must run exact calldata, sender, value, allowances, executor and route, with block hash and staleness deadline. Account for flash fee, swap fees, price impact, L2 execution and L1 data costs, priority/private relay costs, token behavior and failed transactions; report assumptions and units. Base and Arbitrum require separately verified chain-specific cost models and native execution environment. No cross-chain flash loan is atomic merely because both chains have a lender.
+
+For native XRPL, ledger identity includes issued currency and issuer, XRP in drops, and validated ledger hash. Include trust lines, freezes, authorization, reserves, funded order-book depth, AMM conditions, fees and path constraints. [Batch](https://xrpl.org/docs/references/protocol/transactions/types/batch) supports 2–8 inner transactions with different execution modes and excludes Loan/Vault types. The outer transaction can succeed even if inner processing fails; inspect inner metadata as described by [XRPL](https://xrpl.org/es-es/docs/concepts/transactions/batch-transactions). A lender-provided batch with prefunded transfers is only a hypothesis until a willing lender, repayment enforcement and enabled amendment are independently verified. Native simulation and a profitable route are not proof of atomic borrowing.
+
+## Skill and host boundaries
+
+Package a versioned skill with stable prompt prefix, capability negotiation, explicit host adapters for MCP/payment, network access and local execution; validate tool schemas and artifacts. It should present price and configured caps before payment, make bounded calls, poll by job ID, validate source hashes and staleness, and report assumptions. Memory is evidence: source ingestion -> cited proposal -> validation -> commit -> query -> hydrate; inference remains provisional and procedures require owner approval. Never pass private keys through MCP, prompts, artifacts or telemetry. Wallet-free analysis cannot authorize a signer; require an explicit user request, operator risk policy and independent execution gate for each transaction. Host-specific installation and MCP compatibility tests are required before claiming broad agent support.

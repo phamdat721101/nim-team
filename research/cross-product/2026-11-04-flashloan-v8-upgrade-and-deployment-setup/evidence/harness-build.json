@@ -1,0 +1,85 @@
+{
+  "skill": "flashloan-upgrade-deployment",
+  "output": {
+    "status": "PASS",
+    "phase": "build",
+    "checks": [
+      {
+        "command": [
+          "forge",
+          "build",
+          "--offline"
+        ],
+        "passed": true,
+        "originalChars": 90,
+        "compactedChars": 90
+      },
+      {
+        "command": [
+          "npm",
+          "run",
+          "build"
+        ],
+        "passed": true,
+        "originalChars": 61,
+        "compactedChars": 61
+      },
+      {
+        "command": [
+          "cargo",
+          "test",
+          "--workspace",
+          "--locked"
+        ],
+        "passed": true,
+        "originalChars": 2355,
+        "compactedChars": 2355
+      },
+      {
+        "command": [
+          "cargo",
+          "build",
+          "--release",
+          "--locked",
+          "-p",
+          "flashloan-daemon"
+        ],
+        "passed": true,
+        "originalChars": 0,
+        "compactedChars": 0
+      }
+    ],
+    "prefixStable": true,
+    "providerCacheSavingsMeasured": false
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status,phase,checks)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "flashloan-upgrade-deployment",
+    "traceId": "8f8308e2-20a9-4430-b0a5-f2593b071673",
+    "startedAt": "2026-11-04T05:58:05.976Z",
+    "durationMs": 31589,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0,
+    "logCompact": {
+      "text": "",
+      "originalChars": 2506,
+      "compactedChars": 2506,
+      "reductionPct": 0
+    }
+  }
+}

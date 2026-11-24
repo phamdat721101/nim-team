@@ -1,0 +1,56 @@
+{
+  "spec_id": "SPEC-2026-102855",
+  "feature_name": "Flashloan prompt v5 trigger-first upgrade and solver contract",
+  "dependencies": [
+    {
+      "package_or_module": "src/liquidity/l2-metrics.ts",
+      "symbol": "executableDepth",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-metrics.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/projection.ts",
+      "symbol": "projectPool",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/projection.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/projection.ts",
+      "symbol": "parsePoolState",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/projection.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Trigger-first watcher with analytic closed-form sizing, verified environment defaults, and leg-specific hop gates",
+    "isolation_boundaries": "Unsigned simulation segregated from execution adapter; force-trade directives mapped to positive hurdle minimization while strictly preserving atomic repayment solvency",
+    "execution_flow": [
+      "Recall prior verified lessons and graph boundaries",
+      "Ingest environment verified defaults if packet parameters omitted",
+      "Watch thin pool for canonical Swap >= S_min",
+      "Compute analytic S*(T) closed-form backrun",
+      "Apply leg-specific hop gate (extra hop admitted ONLY on thin exit leg)",
+      "Off-chain native simulation and preflight check",
+      "Atomic execution through admitted adapter if authorized"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "packet": "dynamic-run-packet-v5",
+      "fallback": "verified-environment-defaults"
+    },
+    "outputs": {
+      "candidate": "executable-backrun-plan",
+      "records": "round-records"
+    },
+    "error_states": [
+      "BELOW_SMIN",
+      "SOLVENCY_VIOLATION",
+      "NO_TRIGGER_IN_WINDOW",
+      "ADAPTER_UNADMITTED"
+    ]
+  },
+  "test_criteria": [
+    "Verified environment defaults eliminate INPUT_BLOCKED for known anchor pairs",
+    "Force trade translated to hurdle minimization without zeroing solvency margin",
+    "Analytic S* matches exact CLMM tick crossing within 1%",
+    "Hops restricted to 2 on Base; extra hop permitted on Arbitrum thin exit only"
+  ]
+}

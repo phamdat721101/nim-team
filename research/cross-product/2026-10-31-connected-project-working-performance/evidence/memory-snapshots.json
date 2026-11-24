@@ -1,0 +1,499 @@
+[
+  {
+    "root": "/Users/phamdat/biz-team/bd-team",
+    "projectId": "bd-team",
+    "sequence": 555,
+    "records": 1053,
+    "kinds": {
+      "source": 134,
+      "episode": 319,
+      "fact": 108,
+      "lesson": 220,
+      "procedure": 1,
+      "relationship": 265,
+      "reuse-outcome": 6
+    },
+    "status": {
+      "active": 953,
+      "provisional": 100
+    },
+    "approvedProcedures": 1,
+    "query": {
+      "schemaVersion": 1,
+      "snapshotSequence": 555,
+      "hits": [
+        {
+          "id": "ep-6b3e85f995f3bb17db1eece0ee916586:chunk:0",
+          "recordId": "ep-6b3e85f995f3bb17db1eece0ee916586",
+          "kind": "episode",
+          "status": "active",
+          "summary": "audit-and-report-r35 Capture observed failure and verified recovery FAILURE Public receipt acquisition failed HTTP 403; errors-only harness logging retained fai",
+          "score": 10.703528396957724,
+          "citations": [],
+          "conflictsWith": []
+        },
+        {
+          "id": "src-91d978b4486fd6c16330e0c09e39c2e4:chunk:1",
+          "recordId": "src-91d978b4486fd6c16330e0c09e39c2e4",
+          "kind": "source",
+          "status": "active",
+          "summary": "Deployment record still marks tradingAdmission not-admitted. No exact-route schema/math/simulation/canary admission bundle or acceptance config was found in the",
+          "score": 9.889622246896739,
+          "citations": [
+            {
+              "sourceId": "src-91d978b4486fd6c16330e0c09e39c2e4",
+              "sourceVersionHash": "614e13f566691a6372be16812b55461225962899a53f5b94664c9f8c6f430ca9",
+              "contentHash": "b362f9ea61ff2680f132e5a4cd53ce92a92e726d214a4213ae1ef34055a016c0",
+              "startLine": 11,
+              "endLine": 16,
+              "quoteHash": "2fc901bb0ea4416517d1a47ebd4cd3859d8ea1cb8beb77d9dafea2ebb8360696"
+            }
+          ],
+          "conflictsWith": []
+        },
+        {
+          "id": "src-6ab5eb12de0b9d251e681162ae554217:chunk:1",
+          "recordId": "src-6ab5eb12de0b9d251e681162ae554217",
+          "kind": "source",
+          "status": "active",
+          "summary": "Provisional reusable learning: repeated discovery sweeps across consecutive rounds on an unreviewed chain confirm provider inventory freshness without altering ",
+          "score": 9.863632449031535,
+          "citations": [
+            {
+              "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+              "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+              "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+              "startLine": 18,
+              "endLine": 21,
+              "quoteHash": "fce1a0a35722b4583d8e74a6e0d1dafd8a8bc6b63459476ecc8c228ae715ac43"
+            }
+          ],
+          "conflictsWith": []
+        }
+      ],
+      "omittedCount": 439,
+      "budget": {
+        "limit": 1200,
+        "used": 441,
+        "countingMode": "estimated"
+      },
+      "warnings": []
+    },
+    "hydrated": {
+      "snapshotSequence": 555,
+      "slices": [
+        {
+          "id": "ep-6b3e85f995f3bb17db1eece0ee916586:chunk:0",
+          "recordId": "ep-6b3e85f995f3bb17db1eece0ee916586",
+          "kind": "episode",
+          "status": "active",
+          "summary": "audit-and-report-r35 Capture observed failure and verified recovery FAILURE Public receipt acquisition failed HTTP 403; errors-only harness logging retained fai",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "audit-and-report-r35\nCapture observed failure and verified recovery\nFAILURE\nPublic receipt acquisition failed HTTP 403; errors-only harness logging retained failure. Matching working verifier User-Agent fixed acquisition, with TLS verification retained."
+        },
+        {
+          "id": "src-91d978b4486fd6c16330e0c09e39c2e4:chunk:1",
+          "recordId": "src-91d978b4486fd6c16330e0c09e39c2e4",
+          "kind": "source",
+          "status": "active",
+          "summary": "Deployment record still marks tradingAdmission not-admitted. No exact-route schema/math/simulation/canary admission bundle or acceptance config was found in the",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-91d978b4486fd6c16330e0c09e39c2e4",
+              "sourceVersionHash": "614e13f566691a6372be16812b55461225962899a53f5b94664c9f8c6f430ca9",
+              "contentHash": "b362f9ea61ff2680f132e5a4cd53ce92a92e726d214a4213ae1ef34055a016c0",
+              "startLine": 11,
+              "endLine": 16,
+              "quoteHash": "2fc901bb0ea4416517d1a47ebd4cd3859d8ea1cb8beb77d9dafea2ebb8360696"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Deployment record still marks tradingAdmission not-admitted. No exact-route schema/math/simulation/canary admission bundle or acceptance config was found in the inspected runtime directories. Status LOCAL_ADAPTER_COVERAGE_BLOCKED; zero simulations or transactions submitted. This is not a no-opportunity claim.\n\nNext dependencies: support canonical v4 PoolKey ingestion for MCP opaque IDs; use an admitted native-ETH-capable execution path or verify supported ERC20-only closed routes; bind deployment-specific artifacts and exact-route admission proofs before signing. Existing trade authorization remains recognized; no repeated authorization requested.\n\nReusable learning proposal, pending owner approval as procedure: bind contract verification to deployment-specific source/compiler provenance instead of whichever artifact the latest build produced. Scope public MCP limitations to the MCP; independently evaluate local adapter coverage.\n"
+        },
+        {
+          "id": "src-6ab5eb12de0b9d251e681162ae554217:chunk:1",
+          "recordId": "src-6ab5eb12de0b9d251e681162ae554217",
+          "kind": "source",
+          "status": "active",
+          "summary": "Provisional reusable learning: repeated discovery sweeps across consecutive rounds on an unreviewed chain confirm provider inventory freshness without altering ",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-6ab5eb12de0b9d251e681162ae554217",
+              "sourceVersionHash": "7498fe0a34b79a12a95f9ca3236fe75228b12fa61a885c759c26a410ea688fcf",
+              "contentHash": "2bfe932f36d5e833f4afef874d9a05443f64d4e896f065bd60870fbf10d32546",
+              "startLine": 18,
+              "endLine": 21,
+              "quoteHash": "fce1a0a35722b4583d8e74a6e0d1dafd8a8bc6b63459476ecc8c228ae715ac43"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Provisional reusable learning: repeated discovery sweeps across consecutive rounds on an unreviewed chain confirm provider inventory freshness without altering native deployment admission gates. A repeated 'force trade' instruction cannot override protocol-level solvency laws or eliminate fee deficits. Procedural adoption requires owner approval and verified native adapters.\n\nDurable query, per-ID hydration and identifier-aware BM25 ran before acquisition. AS-SCP graph/hydrate outcome and verified local-file fallback are retained in memory-recall.json.\n"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 878
+    }
+  },
+  {
+    "root": "/Users/phamdat/hypermove/hypermove-app",
+    "projectId": "hypermove-app",
+    "sequence": 94,
+    "records": 96,
+    "kinds": {
+      "source": 14,
+      "fact": 13,
+      "episode": 69
+    },
+    "status": {
+      "active": 86,
+      "provisional": 10
+    },
+    "approvedProcedures": 0,
+    "query": {
+      "schemaVersion": 1,
+      "snapshotSequence": 94,
+      "hits": [
+        {
+          "id": "ep-8a014e662c9fb297b70f43eabf2b1d27:chunk:0",
+          "recordId": "ep-8a014e662c9fb297b70f43eabf2b1d27",
+          "kind": "episode",
+          "status": "active",
+          "summary": "flashloan-commit-readme Updated usage guide and credential exclusions; committed and pushed verified implementation SUCCESS Clean working tree and matching orig",
+          "score": 4.076949470830858,
+          "citations": [],
+          "conflictsWith": []
+        },
+        {
+          "id": "ep-c90ba9e5e32c5d81d3a05c90913a5480:chunk:0",
+          "recordId": "ep-c90ba9e5e32c5d81d3a05c90913a5480",
+          "kind": "episode",
+          "status": "active",
+          "summary": "flashloan-v7-vps-deployment flashloan-v7-vps-deployment SUCCESS Task flashloan-v7-vps-deployment; verification passed",
+          "score": 3.9473553172284257,
+          "citations": [],
+          "conflictsWith": []
+        },
+        {
+          "id": "ep-894e5206d562e37c1aa9cdf7f9144971:chunk:0",
+          "recordId": "ep-894e5206d562e37c1aa9cdf7f9144971",
+          "kind": "episode",
+          "status": "active",
+          "summary": "cli.run cli.run FAILURE HarnessExecutionError: [permanent] Error: command exited 1: ERROR Unknown option: 'outputFile' For help, run: pnpm help test",
+          "score": 3.17806072147152,
+          "citations": [],
+          "conflictsWith": []
+        }
+      ],
+      "omittedCount": 56,
+      "budget": {
+        "limit": 1200,
+        "used": 264,
+        "countingMode": "estimated"
+      },
+      "warnings": [
+        "Lexical cache unavailable; query used canonical records"
+      ]
+    },
+    "hydrated": {
+      "snapshotSequence": 94,
+      "slices": [
+        {
+          "id": "ep-8a014e662c9fb297b70f43eabf2b1d27:chunk:0",
+          "recordId": "ep-8a014e662c9fb297b70f43eabf2b1d27",
+          "kind": "episode",
+          "status": "active",
+          "summary": "flashloan-commit-readme Updated usage guide and credential exclusions; committed and pushed verified implementation SUCCESS Clean working tree and matching orig",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "flashloan-commit-readme\nUpdated usage guide and credential exclusions; committed and pushed verified implementation\nSUCCESS\nClean working tree and matching origin main. Full/focused regression, TypeScript, production build, schema/link checks and staged secret gate passed. Existing authentication limitation remains documented. No procedure approvals."
+        },
+        {
+          "id": "ep-c90ba9e5e32c5d81d3a05c90913a5480:chunk:0",
+          "recordId": "ep-c90ba9e5e32c5d81d3a05c90913a5480",
+          "kind": "episode",
+          "status": "active",
+          "summary": "flashloan-v7-vps-deployment flashloan-v7-vps-deployment SUCCESS Task flashloan-v7-vps-deployment; verification passed",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "flashloan-v7-vps-deployment\nflashloan-v7-vps-deployment\nSUCCESS\nTask flashloan-v7-vps-deployment; verification passed"
+        },
+        {
+          "id": "ep-894e5206d562e37c1aa9cdf7f9144971:chunk:0",
+          "recordId": "ep-894e5206d562e37c1aa9cdf7f9144971",
+          "kind": "episode",
+          "status": "active",
+          "summary": "cli.run cli.run FAILURE HarnessExecutionError: [permanent] Error: command exited 1: ERROR Unknown option: 'outputFile' For help, run: pnpm help test",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "cli.run\ncli.run\nFAILURE\nHarnessExecutionError: [permanent] Error: command exited 1: ERROR  Unknown option: 'outputFile'\nFor help, run: pnpm help test"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 416
+    }
+  },
+  {
+    "root": "/Users/phamdat/liventy/claude.workspace.engineer",
+    "projectId": "liventy-engineer",
+    "sequence": 28,
+    "records": 15,
+    "kinds": {
+      "source": 2,
+      "episode": 12,
+      "procedure": 1
+    },
+    "status": {
+      "active": 15
+    },
+    "approvedProcedures": 1,
+    "query": {
+      "schemaVersion": 1,
+      "snapshotSequence": 28,
+      "hits": [
+        {
+          "id": "src-c6c85b2cbe5fbe34ebe9d64087a79575:chunk:28",
+          "recordId": "src-c6c85b2cbe5fbe34ebe9d64087a79575",
+          "kind": "source",
+          "status": "active",
+          "summary": "- **WR-01 (clean/SOLID)**: Comprehensive architecture and deployment analysis conducted; systematic cross-service comparison against `licus-partner-portal-backe",
+          "score": 8.573742893472549,
+          "citations": [
+            {
+              "sourceId": "src-c6c85b2cbe5fbe34ebe9d64087a79575",
+              "sourceVersionHash": "440d6c6e54af861d8eb060f4a8102128b3db90b7c0189dfd0d942c41d153370c",
+              "contentHash": "96dd23b73b9fccd9bffb7830b1feebb81642c6ab82831bdfc42892832a831f1d",
+              "startLine": 316,
+              "endLine": 324,
+              "quoteHash": "57c5ebb3109988e1039152402e25a55e62f4acaddddad526dee980d856efb9b1"
+            }
+          ],
+          "conflictsWith": []
+        },
+        {
+          "id": "src-c6c85b2cbe5fbe34ebe9d64087a79575:chunk:30",
+          "recordId": "src-c6c85b2cbe5fbe34ebe9d64087a79575",
+          "kind": "source",
+          "status": "active",
+          "summary": "**WR-06 (tracked memory)**: This entry + `.nim/lessons.jsonl` id `715ade47-0116-4ae3-82fd-089646516ed9`. **Result**: `./gradlew test` — full suite green (all 9 ",
+          "score": 8.570529908327497,
+          "citations": [
+            {
+              "sourceId": "src-c6c85b2cbe5fbe34ebe9d64087a79575",
+              "sourceVersionHash": "440d6c6e54af861d8eb060f4a8102128b3db90b7c0189dfd0d942c41d153370c",
+              "contentHash": "96dd23b73b9fccd9bffb7830b1feebb81642c6ab82831bdfc42892832a831f1d",
+              "startLine": 343,
+              "endLine": 364,
+              "quoteHash": "ff0aeb2bffecc6d6d3ec45abd38129dca7b761718f982503798946a88684b68e"
+            }
+          ],
+          "conflictsWith": []
+        },
+        {
+          "id": "src-c6c85b2cbe5fbe34ebe9d64087a79575:chunk:120",
+          "recordId": "src-c6c85b2cbe5fbe34ebe9d64087a79575",
+          "kind": "source",
+          "status": "active",
+          "summary": "| 2026-10-22T07:01:52.427Z | [MITIGATION] | nim-auditor | recorded 4 task-scoped failure shape(s) and prevented repeated actions when their threshold was reache",
+          "score": 7.958885069338049,
+          "citations": [
+            {
+              "sourceId": "src-c6c85b2cbe5fbe34ebe9d64087a79575",
+              "sourceVersionHash": "440d6c6e54af861d8eb060f4a8102128b3db90b7c0189dfd0d942c41d153370c",
+              "contentHash": "96dd23b73b9fccd9bffb7830b1feebb81642c6ab82831bdfc42892832a831f1d",
+              "startLine": 782,
+              "endLine": 784,
+              "quoteHash": "18c34c1c88025fdc0ba03d7d2b496a0467662dc2c79d0581fd76531b47d23b6c"
+            }
+          ],
+          "conflictsWith": []
+        }
+      ],
+      "omittedCount": 94,
+      "budget": {
+        "limit": 1200,
+        "used": 525,
+        "countingMode": "estimated"
+      },
+      "warnings": [
+        "Lexical cache unavailable; query used canonical records"
+      ]
+    },
+    "hydrated": {
+      "snapshotSequence": 28,
+      "slices": [
+        {
+          "id": "src-c6c85b2cbe5fbe34ebe9d64087a79575:chunk:28",
+          "recordId": "src-c6c85b2cbe5fbe34ebe9d64087a79575",
+          "kind": "source",
+          "status": "active",
+          "summary": "- **WR-01 (clean/SOLID)**: Comprehensive architecture and deployment analysis conducted; systematic cross-service comparison against `licus-partner-portal-backe",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-c6c85b2cbe5fbe34ebe9d64087a79575",
+              "sourceVersionHash": "440d6c6e54af861d8eb060f4a8102128b3db90b7c0189dfd0d942c41d153370c",
+              "contentHash": "96dd23b73b9fccd9bffb7830b1feebb81642c6ab82831bdfc42892832a831f1d",
+              "startLine": 316,
+              "endLine": 324,
+              "quoteHash": "57c5ebb3109988e1039152402e25a55e62f4acaddddad526dee980d856efb9b1"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "- **WR-01 (clean/SOLID)**: Comprehensive architecture and deployment analysis conducted; systematic cross-service comparison against `licus-partner-portal-backend`, `licus-claim-backend`, and `tools-banking-service` without modifying application codebase.\n- **WR-02 (no repeated mistakes)**: Verified secrets handling against Liventy's strict `secrets-in-aws-only` policy (exclusion of default Spring AI autoconfig, usage of `SecretsManagerClient` in Java config, and dynamic CI injection into ECS Task Definition).\n- **WR-03 (essential files only)**: Read-only audit of configuration, workflows, Dockerfile, and DB migrations across backend services; no extraneous file edits.\n- **WR-04 (partial reads, no new files unless essential)**: Targeted file reads of relevant workflows, Dockerfiles, and Spring configuration classes rather than scanning unneeded trees.\n- **WR-05 (simple/deployable)**: Verified full CI/CD deployment flow (test coverage gate at 90%, SpotBugs/FindSecBugs security gate, ECR build/push, ECS Fargate blue/green deployment via CodeDeploy, dynamic AWS Secrets Manager key injection, rollback on failure).\n- **WR-06 (tracked memory)**: This entry in `.nim/agent-support-log.md` and handoff recorded in `docs/state/active_session.md`.\n\n| 2026-08-24T04:50:19.388Z | [MITIGATION] | nim-context | analyzed onboarding architecture, tenant DB routing, schema validator, and function catalog |  |  |\n| 2026-08-24T04:52:29.759Z | [MITIGATION] | nim-context | analyzed product vs product group cloning flow and draft state machine |  |  |"
+        },
+        {
+          "id": "src-c6c85b2cbe5fbe34ebe9d64087a79575:chunk:30",
+          "recordId": "src-c6c85b2cbe5fbe34ebe9d64087a79575",
+          "kind": "source",
+          "status": "active",
+          "summary": "**WR-06 (tracked memory)**: This entry + `.nim/lessons.jsonl` id `715ade47-0116-4ae3-82fd-089646516ed9`. **Result**: `./gradlew test` — full suite green (all 9 ",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-c6c85b2cbe5fbe34ebe9d64087a79575",
+              "sourceVersionHash": "440d6c6e54af861d8eb060f4a8102128b3db90b7c0189dfd0d942c41d153370c",
+              "contentHash": "96dd23b73b9fccd9bffb7830b1feebb81642c6ab82831bdfc42892832a831f1d",
+              "startLine": 343,
+              "endLine": 364,
+              "quoteHash": "ff0aeb2bffecc6d6d3ec45abd38129dca7b761718f982503798946a88684b68e"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "**WR-06 (tracked memory)**: This entry + `.nim/lessons.jsonl` id `715ade47-0116-4ae3-82fd-089646516ed9`.\n\n**Result**: `./gradlew test` — full suite green (all 9 previously-failing tests now pass, no\nregressions). `./gradlew test jacocoTestCoverageVerification` (the exact CI command) surfaced a\nSECOND, previously hidden failure: coverage is 56% vs the repo's 90% gate (`build.gradle.kts`\n`jacocoTestCoverageVerification`), concentrated almost entirely in the new `timelog/*` packages\n(`repository` 2.5%, `jira` 11.5%, `tempo` 21%, `model` 37%, `controller` 38%, `service` 58%).\nThis is XL-scale per this workspace's effort-sizing rule — **declined to attempt it in this\ntask**, flagged as follow-up work requiring its own decomposition + ack. Did NOT push/open a PR\nyet pending user direction, since a PR right now would still show CI red (coverage step) for a\ndifferent reason than what was asked to be fixed.\n\n## 2026-08-24 — nim-workrule check (ECS deployment-error diagnosis, licus-admin-backend)\n\n**WR-01/03/04**: Yes — read-only AWS/GH investigation only, no code changes this task; targeted\n`aws ecs describe-services`/`describe-task-definition`/`aws deploy get-deployment` calls, no\nbroad log dumps beyond what was needed.\n**WR-02**: Cross-checked the user-provided CloudWatch log stream against live ECS service state\ninstead of trusting it as current — see lessons capture.\n**WR-05**: N/A — no code shipped.\n**WR-06**: This entry + `.nim/lessons.jsonl` (ecs-deployment-error-diagnosis lesson).\n"
+        }
+      ],
+      "omittedIds": [
+        "src-c6c85b2cbe5fbe34ebe9d64087a79575:chunk:120"
+      ],
+      "estimatedTokens": 1118
+    }
+  },
+  {
+    "root": "/Users/phamdat/openx/rollover-skill",
+    "projectId": "rollover-skill",
+    "sequence": 94,
+    "records": 102,
+    "kinds": {
+      "episode": 56,
+      "source": 17,
+      "fact": 27,
+      "procedure": 2
+    },
+    "status": {
+      "active": 93,
+      "provisional": 7,
+      "draft": 2
+    },
+    "approvedProcedures": 0,
+    "query": {
+      "schemaVersion": 1,
+      "snapshotSequence": 94,
+      "hits": [
+        {
+          "id": "src-260c0dc0270d1bed26f3b22dd094bbf4:chunk:2",
+          "recordId": "src-260c0dc0270d1bed26f3b22dd094bbf4",
+          "kind": "source",
+          "status": "active",
+          "summary": "- A replacement engine duplicates tested integer math and custody logic. - A permanent floating-USD compatibility optimizer leaves two admission semantics. The ",
+          "score": 7.448119231249828,
+          "citations": [
+            {
+              "sourceId": "src-260c0dc0270d1bed26f3b22dd094bbf4",
+              "sourceVersionHash": "94fb934be78266a4f75bfb35cc1fcd9e2debb30917628474cd2d00fe5a045837",
+              "contentHash": "01cfc5bb203bb2bf75febe00409d67237dae3280663999a823d56e6b284c5b1f",
+              "startLine": 28,
+              "endLine": 53,
+              "quoteHash": "2e9617698610a68bac8c87cc894706ee30fc8b2be53160fd003e910d7d304dae"
+            }
+          ],
+          "conflictsWith": []
+        },
+        {
+          "id": "ep-a8232f1547d4a4ee33989a2c571ced25:chunk:0",
+          "recordId": "ep-a8232f1547d4a4ee33989a2c571ced25",
+          "kind": "episode",
+          "status": "active",
+          "summary": "aero-implementation-deployment Recover quote and economic-admission failures FAILURE Fork initially rejected incomplete inclusive horizon and missed clone deleg",
+          "score": 6.547623438723768,
+          "citations": [],
+          "conflictsWith": []
+        },
+        {
+          "id": "ep-318bdcd4165285c245e5c3549dc5bf95:chunk:0",
+          "recordId": "ep-318bdcd4165285c245e5c3549dc5bf95",
+          "kind": "episode",
+          "status": "active",
+          "summary": "focused flashloan-implementation-focused FAILURE Task flashloan-implementation-focused; verification failed",
+          "score": 6.080791194605887,
+          "citations": [],
+          "conflictsWith": []
+        }
+      ],
+      "omittedCount": 102,
+      "budget": {
+        "limit": 1200,
+        "used": 346,
+        "countingMode": "estimated"
+      },
+      "warnings": [
+        "Lexical cache unavailable; query used canonical records"
+      ]
+    },
+    "hydrated": {
+      "snapshotSequence": 94,
+      "slices": [
+        {
+          "id": "src-260c0dc0270d1bed26f3b22dd094bbf4:chunk:2",
+          "recordId": "src-260c0dc0270d1bed26f3b22dd094bbf4",
+          "kind": "source",
+          "status": "active",
+          "summary": "- A replacement engine duplicates tested integer math and custody logic. - A permanent floating-USD compatibility optimizer leaves two admission semantics. The ",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-260c0dc0270d1bed26f3b22dd094bbf4",
+              "sourceVersionHash": "94fb934be78266a4f75bfb35cc1fcd9e2debb30917628474cd2d00fe5a045837",
+              "contentHash": "01cfc5bb203bb2bf75febe00409d67237dae3280663999a823d56e6b284c5b1f",
+              "startLine": 28,
+              "endLine": 53,
+              "quoteHash": "2e9617698610a68bac8c87cc894706ee30fc8b2be53160fd003e910d7d304dae"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "- A replacement engine duplicates tested integer math and custody logic.\n- A permanent floating-USD compatibility optimizer leaves two admission semantics. The owner selected migration of all its callers together.\n- Extending existing engines through explicit v5 boundaries preserves working modules while fixing demonstrated seams. Selected.\n\n## Selected approach and why\n\n```text\nrequest -> policy -> inventory -> canonical state -> exact quotes -> bounded search\n   |          |           |               |                            |\n   +----------+-----------+---------------+----------------------------+\n                             typed failure/report\nsearch -> plan -> exact payload -> native proof -> research report\n                                      |\n                         separate owner authorization\n                                      v\n                     existing admission/preflight/lock\n                                      v\n                       private submission -> receipt\n                                      v\n                          ledger -> report -> knowledge\n```\n\nMarket acquisition, protected evidence storage, admitted signing and cited memory are separate trust boundaries. Reuse `SnapshotStore`, `projectPool`, CLMM/native quote math, `sizeRoute`, conditional sizing, `LiquidityRuntime`, `AttemptJournal`, existing EVM/Sui adapters and prediction admission. Do not infer additional support from a shared ABI or address.\n\n### Public interfaces and compatibility\n"
+        },
+        {
+          "id": "ep-a8232f1547d4a4ee33989a2c571ced25:chunk:0",
+          "recordId": "ep-a8232f1547d4a4ee33989a2c571ced25",
+          "kind": "episode",
+          "status": "active",
+          "summary": "aero-implementation-deployment Recover quote and economic-admission failures FAILURE Fork initially rejected incomplete inclusive horizon and missed clone deleg",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "aero-implementation-deployment\nRecover quote and economic-admission failures\nFAILURE\nFork initially rejected incomplete inclusive horizon and missed clone delegate logs. Review found swallowed-failure certification and unverified valuation/freshness. Corrections and regression proofs resolved all identified issues."
+        },
+        {
+          "id": "ep-318bdcd4165285c245e5c3549dc5bf95:chunk:0",
+          "recordId": "ep-318bdcd4165285c245e5c3549dc5bf95",
+          "kind": "episode",
+          "status": "active",
+          "summary": "focused flashloan-implementation-focused FAILURE Task flashloan-implementation-focused; verification failed",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "focused\nflashloan-implementation-focused\nFAILURE\nTask flashloan-implementation-focused; verification failed"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 833
+    }
+  }
+]

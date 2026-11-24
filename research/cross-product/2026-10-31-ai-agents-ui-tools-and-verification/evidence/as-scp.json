@@ -1,0 +1,104 @@
+{
+  "overview": {
+    "query_hash": "q_f4e56756",
+    "total_candidates": 5,
+    "vfs_serp_path": "/Users/phamdat/biz-team/bd-team/research/cross-product/2026-10-31-ai-agents-ui-tools-and-verification/evidence/.nim/search_serp/q_f4e56756",
+    "candidates": [
+      {
+        "entity_id": "file::verify-research.mjs",
+        "entity_type": "CodeFile",
+        "title": "verify-research.mjs",
+        "uri": "file://verify-research.mjs",
+        "gist": "import fs from 'node:fs';",
+        "score": 8.715209193991296,
+        "token_cost": 7
+      },
+      {
+        "entity_id": "file::ui-lab-transcript.json",
+        "entity_type": "CodeFile",
+        "title": "ui-lab-transcript.json",
+        "uri": "file://ui-lab-transcript.json",
+        "gist": "[",
+        "score": 5.162511631772215,
+        "token_cost": 1
+      },
+      {
+        "entity_id": "file::ui-lab.py",
+        "entity_type": "CodeFile",
+        "title": "ui-lab.py",
+        "uri": "file://ui-lab.py",
+        "gist": "#!/usr/bin/env python3",
+        "score": 4.448812285604369,
+        "token_cost": 6
+      },
+      {
+        "entity_id": "file::verification.json",
+        "entity_type": "CodeFile",
+        "title": "verification.json",
+        "uri": "file://verification.json",
+        "gist": "{",
+        "score": 4.323338951922027,
+        "token_cost": 1
+      },
+      {
+        "entity_id": "file::primary-source-index.json",
+        "entity_type": "CodeFile",
+        "title": "primary-source-index.json",
+        "uri": "file://primary-source-index.json",
+        "gist": "{",
+        "score": 1.0868123777909722,
+        "token_cost": 1
+      }
+    ]
+  },
+  "graph": {
+    "origin_node_id": "file::verify-research.mjs",
+    "traversed_edges": [
+      {
+        "target_node_id": "symbol::verify-research.mjs::verifyUiEvidence",
+        "target_type": "Symbol",
+        "target_uri": "file://verify-research.mjs#L12-L12",
+        "relationship": "IMPLEMENTS",
+        "summary": "Symbol verifyUiEvidence",
+        "confidence_weight": 1
+      }
+    ]
+  },
+  "hydration": {
+    "vfs_hydrated_dir": "/Users/phamdat/biz-team/bd-team/research/cross-product/2026-10-31-ai-agents-ui-tools-and-verification/evidence/.nim/search_serp/q_f4e56756/hydrated",
+    "hydrated_nodes": [
+      {
+        "node_id": "symbol::verify-research.mjs::verifyUiEvidence",
+        "uri": "file://verify-research.mjs#L12-L12",
+        "token_count": 9
+      }
+    ],
+    "total_tokens_consumed": 9
+  },
+  "dependencies": [
+    {
+      "package_or_module": "verified-local-source",
+      "symbol": "verifyUiEvidence",
+      "file_location": "/Users/phamdat/biz-team/bd-team/research/cross-product/2026-10-31-ai-agents-ui-tools-and-verification/evidence/verify-research.mjs",
+      "sha256": "acb0604ad8e7980568ce0ecff82f18705562c9519f4e4bd191d29aa150ffa54b"
+    },
+    {
+      "package_or_module": "verified-local-source",
+      "symbol": "handleSnapshot",
+      "file_location": "/Users/phamdat/.agents/skills/gstack/browse/src/snapshot.ts",
+      "sha256": "e91b7d431a292cffeaf0b65c67f5c93346cc6480c8dd14dd31c15f72e331082d"
+    },
+    {
+      "package_or_module": "verified-local-source",
+      "symbol": "runHarnessed",
+      "file_location": "/Users/phamdat/pqd/nim-skill/src/harness/runtime.ts",
+      "sha256": "c069bf6ce3e3f589008f78d5aef73ff47933f6e70c1a2c715bd4551d2c8c49fd"
+    }
+  ],
+  "compiled": {
+    "valid": true,
+    "markdownPath": "/Users/phamdat/biz-team/bd-team/.nim/specs/SPEC-2026-100032.md",
+    "jsonPath": "/Users/phamdat/biz-team/bd-team/.nim/specs/SPEC-2026-100032.json",
+    "missingSymbols": []
+  }
+}

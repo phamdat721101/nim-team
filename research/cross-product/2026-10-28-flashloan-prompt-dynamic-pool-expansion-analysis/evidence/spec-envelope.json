@@ -1,0 +1,59 @@
+{
+  "spec_id": "SPEC-2026-102856",
+  "feature_name": "Flashloan prompt v5 dynamic pool expansion and cross-venue ranking engine",
+  "dependencies": [
+    {
+      "package_or_module": "src/liquidity/l2-metrics.ts",
+      "symbol": "executableDepth",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-metrics.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/projection.ts",
+      "symbol": "projectPool",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/projection.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/price-gap.ts",
+      "symbol": "composeCurves",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/price-gap.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Dynamic token movers ingestion + multi-venue pair clustering + pre-snapshot net edge ranking + 4-pool L2 tickmap batching",
+    "isolation_boundaries": "Off-chain DexScreener screening segregated from canonical on-chain L2 proof snapshots; unverified pools filtered via bytecode and liquidity gates; atomic repayment strictly enforced",
+    "execution_flow": [
+      "Recall prior verified lessons and graph boundaries",
+      "Ingest dynamic token movers via flashloan_get_token_movers (gainers/losers >=10%)",
+      "Discover multi-venue pools using movers + anchor tokens via flashloan_discover_arbitrage_pools",
+      "Cluster discovered pools by trading pair across venues (Uniswap v3, Aerodrome, PancakeSwap, Alien Base)",
+      "Compute indicative net spread score = indicative_spread - fee_toll",
+      "Batch top 4 candidate pools into flashloan_ingest_l2_tickmap_and_reserves",
+      "Compute exact rational spot and depth screen across all ingested venues",
+      "Simulate triangular or direct arbitrage if trigger >= S_min detected"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "packet": "dynamic-pool-packet-v5",
+      "movers": "token-movers-sample",
+      "discovery": "discovery-sample"
+    },
+    "outputs": {
+      "clusters": "cluster-ranking",
+      "selected_pools": "top-4-l2-descriptors",
+      "records": "round-records"
+    },
+    "error_states": [
+      "NO_MOVERS_ELIGIBLE",
+      "ALL_CLUSTERS_BELOW_TOLL",
+      "L2_SNAPSHOT_REJECTED",
+      "UNREVIEWED_ADAPTER_BLOCKED"
+    ]
+  },
+  "test_criteria": [
+    "Dynamic movers eliminate static WETH/USDC hardcoding",
+    "Multi-venue clustering captures Aerodrome and PancakeSwap alongside Uniswap",
+    "Pre-snapshot filter ranks clusters by net indicative spread and bounds L2 ingestion to 4 pools",
+    "All positive economic claims require canonical on-chain L2 snapshot with proof"
+  ]
+}

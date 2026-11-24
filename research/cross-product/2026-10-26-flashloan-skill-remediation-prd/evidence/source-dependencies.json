@@ -1,0 +1,772 @@
+{
+  "target": "/Users/phamdat/openx/rollover-skill",
+  "typescriptVersion": "5.9.3",
+  "modules": [
+    {
+      "file": "src/adaptive-sizing.ts",
+      "sha256": "f232d01f5284829b554b2ea4d7fe267c62360b6aa5d171ecebf9bf624cc10762",
+      "symbols": [
+        {
+          "name": "SizingBounds",
+          "line": 5
+        },
+        {
+          "name": "SizeQuote",
+          "line": 12
+        },
+        {
+          "name": "AdaptiveSizingResult",
+          "line": 19
+        },
+        {
+          "name": "SizeQuoter",
+          "line": 24
+        },
+        {
+          "name": "assertBounds",
+          "line": 26
+        },
+        {
+          "name": "interpolate",
+          "line": 32
+        },
+        {
+          "name": "optimizeTradeSize",
+          "line": 41
+        }
+      ]
+    },
+    {
+      "file": "src/liquidity/sizing.ts",
+      "sha256": "10195f5a45230564eb728be7cb03a39659ca4bf01825185181ce6869cb01c019",
+      "symbols": [
+        {
+          "name": "SizingRequest",
+          "line": 9
+        },
+        {
+          "name": "SizingResult",
+          "line": 17
+        },
+        {
+          "name": "RouteComparison",
+          "line": 24
+        },
+        {
+          "name": "compareRouteDirections",
+          "line": 31
+        },
+        {
+          "name": "parseSizingRequest",
+          "line": 55
+        },
+        {
+          "name": "sizeRoute",
+          "line": 68
+        },
+        {
+          "name": "sizingToCandidate",
+          "line": 155
+        },
+        {
+          "name": "ConditionalVenue",
+          "line": 168
+        },
+        {
+          "name": "ConditionalSizingResult",
+          "line": 173
+        },
+        {
+          "name": "sizeConditionalCycle",
+          "line": 182
+        }
+      ]
+    },
+    {
+      "file": "src/liquidity/clmm.ts",
+      "sha256": "39a885e137539406dcc6b9722785a92f6d89bce224974cdbe5a10e3b72c3d3ce",
+      "symbols": [
+        {
+          "name": "sqrtRatioAtTick",
+          "line": 23
+        },
+        {
+          "name": "tickAtRatio",
+          "line": 30
+        },
+        {
+          "name": "q96ExactInputStep",
+          "line": 39
+        },
+        {
+          "name": "delta0",
+          "line": 48
+        },
+        {
+          "name": "delta1",
+          "line": 52
+        },
+        {
+          "name": "nextPrice",
+          "line": 56
+        },
+        {
+          "name": "V3Quote",
+          "line": 65
+        },
+        {
+          "name": "quoteV3ExactInput",
+          "line": 74
+        },
+        {
+          "name": "quoteV4ExactInput",
+          "line": 126
+        }
+      ]
+    },
+    {
+      "file": "src/liquidity/state.ts",
+      "sha256": "48591e0d8d2ebdbd9ab6e89762f75e43e5e1ddc67e9175187fe754e29cc50136",
+      "symbols": [
+        {
+          "name": "Chain",
+          "line": 5
+        },
+        {
+          "name": "StateIdentity",
+          "line": 6
+        },
+        {
+          "name": "LiquiditySnapshot",
+          "line": 9
+        },
+        {
+          "name": "isSuiDigest",
+          "line": 21
+        },
+        {
+          "name": "uint",
+          "line": 25
+        },
+        {
+          "name": "digest",
+          "line": 31
+        },
+        {
+          "name": "canonical",
+          "line": 32
+        },
+        {
+          "name": "object",
+          "line": 40
+        },
+        {
+          "name": "keys",
+          "line": 44
+        },
+        {
+          "name": "parseStateIdentity",
+          "line": 47
+        },
+        {
+          "name": "parseSnapshot",
+          "line": 59
+        },
+        {
+          "name": "SnapshotStore",
+          "line": 73
+        }
+      ]
+    },
+    {
+      "file": "src/liquidity/runtime.ts",
+      "sha256": "f66a3ef6b0027a656b1be2981e979386808746c1fb17a64b48a6399bdc94a28a",
+      "symbols": [
+        {
+          "name": "RouteCandidate",
+          "line": 5
+        },
+        {
+          "name": "SimulationProof",
+          "line": 18
+        },
+        {
+          "name": "Admission",
+          "line": 26
+        },
+        {
+          "name": "LiquidityExecutionAdapter",
+          "line": 30
+        },
+        {
+          "name": "RuntimePolicy",
+          "line": 40
+        },
+        {
+          "name": "LiquidityDecision",
+          "line": 41
+        },
+        {
+          "name": "LiquidityRuntime",
+          "line": 44
+        },
+        {
+          "name": "errorCode",
+          "line": 135
+        }
+      ]
+    },
+    {
+      "file": "src/liquidity/l2-execution.ts",
+      "sha256": "e843862e5c2086a8e3cdf89951a4260aa11d608c95de80d2e5ec935eb1373a99",
+      "symbols": [
+        {
+          "name": "ExecutionContextBinding",
+          "line": 9
+        },
+        {
+          "name": "validatedPrediction",
+          "line": 14
+        },
+        {
+          "name": "runL2Candidates",
+          "line": 25
+        },
+        {
+          "name": "ReflectionEvent",
+          "line": 66
+        },
+        {
+          "name": "RiskReflection",
+          "line": 70
+        },
+        {
+          "name": "L2RiskJournal",
+          "line": 72
+        }
+      ]
+    },
+    {
+      "file": "src/liquidity/l2-ingestion.ts",
+      "sha256": "012aca5bc83448e1a5bcaa42a49dd903f07d21ee5390a699e2bf0b621b2142b4",
+      "symbols": [
+        {
+          "name": "EvidenceRecord",
+          "line": 10
+        },
+        {
+          "name": "observationDigest",
+          "line": 11
+        },
+        {
+          "name": "EvidenceTail",
+          "line": 19
+        },
+        {
+          "name": "EvidenceJournal",
+          "line": 49
+        },
+        {
+          "name": "durableAppend",
+          "line": 79
+        },
+        {
+          "name": "L2ContextEngine",
+          "line": 92
+        },
+        {
+          "name": "applyEvidence",
+          "line": 168
+        },
+        {
+          "name": "replayEvidence",
+          "line": 175
+        },
+        {
+          "name": "refreshEvidence",
+          "line": 179
+        },
+        {
+          "name": "materializeFrames",
+          "line": 186
+        }
+      ]
+    },
+    {
+      "file": "src/liquidity/l2-metrics.ts",
+      "sha256": "bfa013c86c872749d311833fd10164d0947990745a5e371dda4a18c8fadc9860",
+      "symbols": [
+        {
+          "name": "executableDepth",
+          "line": 13
+        },
+        {
+          "name": "median",
+          "line": 36
+        },
+        {
+          "name": "skew",
+          "line": 41
+        },
+        {
+          "name": "buildMicrostructureFrame",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "file": "src/liquidity/l2-contracts.ts",
+      "sha256": "76eef751f32a1e0422a89b9e7145d51d451bf30c11fbcc1d141db9bcf5990548",
+      "symbols": [
+        {
+          "name": "Availability",
+          "line": 8
+        },
+        {
+          "name": "EvidenceStatus",
+          "line": 11
+        },
+        {
+          "name": "MarketLevel",
+          "line": 12
+        },
+        {
+          "name": "ObservationPayload",
+          "line": 13
+        },
+        {
+          "name": "MarketObservation",
+          "line": 21
+        },
+        {
+          "name": "DepthPoint",
+          "line": 27
+        },
+        {
+          "name": "MicrostructureFrame",
+          "line": 31
+        },
+        {
+          "name": "Horizon",
+          "line": 48
+        },
+        {
+          "name": "PredictionRecord",
+          "line": 49
+        },
+        {
+          "name": "ForwardOutcome",
+          "line": 55
+        },
+        {
+          "name": "record",
+          "line": 60
+        },
+        {
+          "name": "fields",
+          "line": 64
+        },
+        {
+          "name": "text",
+          "line": 67
+        },
+        {
+          "name": "ns",
+          "line": 70
+        },
+        {
+          "name": "signedRatio",
+          "line": 71
+        },
+        {
+          "name": "ratioNumber",
+          "line": 75
+        },
+        {
+          "name": "parseObservation",
+          "line": 80
+        },
+        {
+          "name": "parseFrame",
+          "line": 135
+        }
+      ]
+    },
+    {
+      "file": "src/liquidity/l2-agent.ts",
+      "sha256": "686370bd70c423b04d9d665893b3900689b4a00bd4053f22a843622e31d0128d",
+      "symbols": [
+        {
+          "name": "frameNarrative",
+          "line": 13
+        },
+        {
+          "name": "L2AgentServer",
+          "line": 18
+        },
+        {
+          "name": "serveL2Stdio",
+          "line": 113
+        }
+      ]
+    },
+    {
+      "file": "src/liquidity/l2-prediction.ts",
+      "sha256": "1174009d612ac386d4e70e5da5394c406362c509ea7a3acfd89d646208a9aa73",
+      "symbols": [
+        {
+          "name": "TrainingExample",
+          "line": 6
+        },
+        {
+          "name": "L2Model",
+          "line": 10
+        },
+        {
+          "name": "EvaluationReport",
+          "line": 16
+        },
+        {
+          "name": "frameFeatures",
+          "line": 23
+        },
+        {
+          "name": "signed",
+          "line": 28
+        },
+        {
+          "name": "forwardOutcome",
+          "line": 32
+        },
+        {
+          "name": "validateExamples",
+          "line": 47
+        },
+        {
+          "name": "softmax",
+          "line": 64
+        },
+        {
+          "name": "probabilities",
+          "line": 68
+        },
+        {
+          "name": "trainL2Model",
+          "line": 72
+        },
+        {
+          "name": "predictL2",
+          "line": 91
+        },
+        {
+          "name": "bootstrap",
+          "line": 100
+        },
+        {
+          "name": "evaluateL2",
+          "line": 113
+        }
+      ]
+    },
+    {
+      "file": "src/liquidity/l2-sources.ts",
+      "sha256": "9dcd950a1d92e32462abaab29ac8c2aa95e1172b31b5d33ffd7c497640c4a23e",
+      "symbols": [
+        {
+          "name": "sequencerHints",
+          "line": 18
+        },
+        {
+          "name": "fastFeedObservations",
+          "line": 28
+        },
+        {
+          "name": "decodeCetusL2Swap",
+          "line": 54
+        },
+        {
+          "name": "secureEndpoint",
+          "line": 60
+        },
+        {
+          "name": "decodePoolSwap",
+          "line": 65
+        },
+        {
+          "name": "ArbitrumL2Capture",
+          "line": 74
+        },
+        {
+          "name": "captureSuiL2",
+          "line": 78
+        },
+        {
+          "name": "captureArbitrumL2",
+          "line": 111
+        },
+        {
+          "name": "decimalAtoms",
+          "line": 144
+        },
+        {
+          "name": "BinanceDepthBook",
+          "line": 150
+        },
+        {
+          "name": "hyperliquidBook",
+          "line": 185
+        },
+        {
+          "name": "streamMarketMessages",
+          "line": 198
+        }
+      ]
+    },
+    {
+      "file": "src/nim-memory.ts",
+      "sha256": "4324315e7a10b90c6323ba41b185a8ea1f88cbf7b974a477546cd48bff9b4d36",
+      "symbols": [
+        {
+          "name": "MemoryStage",
+          "line": 5
+        },
+        {
+          "name": "RuntimeMemoryEvent",
+          "line": 7
+        },
+        {
+          "name": "redact",
+          "line": 23
+        },
+        {
+          "name": "NimRuntimeMemory",
+          "line": 29
+        }
+      ]
+    },
+    {
+      "file": "src/execution-outcome.ts",
+      "sha256": "222a8e57dd0ed1f07a5d8ff54c75f346dbff1a9aaa9cd25e4e24bd02449ec493",
+      "symbols": [
+        {
+          "name": "executionOutcome",
+          "line": 5
+        }
+      ]
+    },
+    {
+      "file": "src/config.ts",
+      "sha256": "794256b43450160b61d2565deb9290844c5ea67494e25b2f8d3736ea5614d8b3",
+      "symbols": [
+        {
+          "name": "optionalAddress",
+          "line": 15
+        },
+        {
+          "name": "optionalPrivateKey",
+          "line": 21
+        },
+        {
+          "name": "positive",
+          "line": 27
+        },
+        {
+          "name": "minimumProfit",
+          "line": 34
+        },
+        {
+          "name": "optionalUrl",
+          "line": 40
+        },
+        {
+          "name": "tiers",
+          "line": 49
+        },
+        {
+          "name": "loadConfig",
+          "line": 58
+        },
+        {
+          "name": "canBroadcast",
+          "line": 85
+        }
+      ]
+    },
+    {
+      "file": "src/dynamic.ts",
+      "sha256": "3a62407bb96e233c0b34a0e1ffbe7613be2ade9acdea75f5defa8d61518e96f4",
+      "symbols": [
+        {
+          "name": "DynamicProtocol",
+          "line": 9
+        },
+        {
+          "name": "CandidateBase",
+          "line": 11
+        },
+        {
+          "name": "AaveLiquidationCandidate",
+          "line": 20
+        },
+        {
+          "name": "MorphoLiquidationCandidate",
+          "line": 31
+        },
+        {
+          "name": "ObservationCandidate",
+          "line": 44
+        },
+        {
+          "name": "DynamicCandidate",
+          "line": 50
+        },
+        {
+          "name": "RouteQuote",
+          "line": 52
+        },
+        {
+          "name": "DynamicSolverConfig",
+          "line": 66
+        },
+        {
+          "name": "QuoteRequest",
+          "line": 77
+        },
+        {
+          "name": "QuoteSource",
+          "line": 78
+        },
+        {
+          "name": "address",
+          "line": 80
+        },
+        {
+          "name": "positiveNumber",
+          "line": 85
+        },
+        {
+          "name": "parseDynamicSolverConfig",
+          "line": 91
+        },
+        {
+          "name": "validateDynamicCandidate",
+          "line": 107
+        },
+        {
+          "name": "closeFactorBps",
+          "line": 122
+        },
+        {
+          "name": "maxAaveRepay",
+          "line": 126
+        },
+        {
+          "name": "routeLegs",
+          "line": 130
+        },
+        {
+          "name": "capabilityFor",
+          "line": 144
+        },
+        {
+          "name": "validExpiry",
+          "line": 152
+        },
+        {
+          "name": "buildDynamicPlan",
+          "line": 157
+        },
+        {
+          "name": "candidateFingerprint",
+          "line": 219
+        },
+        {
+          "name": "dynamicOpportunity",
+          "line": 224
+        },
+        {
+          "name": "broadcastEvidence",
+          "line": 236
+        }
+      ]
+    },
+    {
+      "file": "src/evm/discovery.ts",
+      "sha256": "904d5de13eb6d1f241cac083d991967b80013bcf420da7607bf79b71cd688657",
+      "symbols": [
+        {
+          "name": "discoveryTickWindow",
+          "line": 8
+        },
+        {
+          "name": "isProfitAssetPool",
+          "line": 15
+        },
+        {
+          "name": "discoverEvmPools",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "file": "src/evm/acceptance.ts",
+      "sha256": "3736db25460c92080b86ccf14519380e211739d7cdacee645ec8bf9e29300e09",
+      "symbols": [
+        {
+          "name": "AcceptanceConfig",
+          "line": 17
+        },
+        {
+          "name": "AcceptanceState",
+          "line": 24
+        },
+        {
+          "name": "enumerateSimpleProfitCycles",
+          "line": 31
+        },
+        {
+          "name": "parseAcceptance",
+          "line": 54
+        },
+        {
+          "name": "loadAdmissionEvidence",
+          "line": 64
+        },
+        {
+          "name": "runAcceptance",
+          "line": 82
+        }
+      ]
+    },
+    {
+      "file": "skills/flashloan-agent/SKILL.md",
+      "sha256": "c5c34799d7bcdf1cb4d88d286b529c26255717061971dc2c732baed639b6bce1",
+      "symbols": []
+    },
+    {
+      "file": "schemas/liquidity-analytics.schema.json",
+      "sha256": "023ff7b036c534c00f268f0bb106973307662141ac64bca5fb7e6f04f66ba2a6",
+      "symbols": []
+    },
+    {
+      "file": "schemas/level-2.schema.json",
+      "sha256": "62be4e38a0bcbbb92c4653ef718a66f9ce211c6114243592e13b904a9a43801c",
+      "symbols": []
+    },
+    {
+      "file": "schemas/execution-receipt.schema.json",
+      "sha256": "3e9840e8b05d5ff70e32212e820e3b5869cc9020f423957526d70873784a4984",
+      "symbols": []
+    },
+    {
+      "file": "src/risk.ts",
+      "sha256": "c9e3363b798b8e2994d9a7b208b41d134b16550c61f1fd85b4e019b434dce1f3",
+      "symbols": [
+        {
+          "name": "evaluateRisk",
+          "line": 6
+        }
+      ]
+    }
+  ]
+}

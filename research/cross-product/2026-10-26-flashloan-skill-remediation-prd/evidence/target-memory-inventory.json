@@ -1,0 +1,157 @@
+{
+  "sequence": 36,
+  "inventory": [
+    {
+      "id": "fact-evm-profile-support-20261021",
+      "versionHash": "0142a4bba777d576a75f34a55816c71525a3380b4a85004848bcc8977f9a2123",
+      "kind": "fact",
+      "status": "active",
+      "claimType": "observation",
+      "statement": "The EVM registry explicitly supports Base chain 8453 with OP Stack publication fees and Robinhood chain 4663 with bundled fees. evmProfile rejects unsupported and non-safe-integer chain IDs.",
+      "provenance": [
+        {
+          "sourceId": "src-16c49f42cdd20567b780dc1bf55e6240",
+          "sourceVersionHash": "41db9fd6019df34dd934f39d42cb62290d7b0aade463d2cb5b844fd42b85d405",
+          "contentHash": "0474f3077c6ff5cc17002c1852700997ccab7660bc30d96899c99d4110ba7827",
+          "startLine": 1,
+          "endLine": 23,
+          "quoteHash": "4278bc69bd562c94080fcfbcedd122096e88a6844e8517892eb2f97405ec1e04"
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "fact-readme-base-robinhood-contract-20261021",
+      "versionHash": "a1af750111a10c0614ef2e1fb137693f1398bae05442503f0765ed037f7e1612",
+      "kind": "fact",
+      "status": "active",
+      "claimType": "observation",
+      "statement": "The README documents separate Base and Robinhood manifests and RPC variables, and states that discovery, acceptance, and signing require current exact-head simulation, artifact-bound proof evidence, and per-chain/signer budget checks.",
+      "provenance": [
+        {
+          "sourceId": "src-09d15a2cfc71219d6ae151587038be19",
+          "sourceVersionHash": "dddbcbe3235a1a9d3bbed48de45786978ea721a417fd4ea50c23be158e23f038",
+          "contentHash": "c145a0451789c28c111c15e0f92b239d97da395a38e5f0d43284ab5cceca9dc0",
+          "startLine": 30,
+          "endLine": 48,
+          "quoteHash": "7dde5360a6a62d3ca3520f668c2f7e71babe9e2cda77dd29971a180d87a19642"
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "aero-classic-native-fee",
+      "versionHash": "84b93c86884770d6787bc4c2d3c96ed8e4e80e262fd5cd8b526be0c11809d907",
+      "kind": "fact",
+      "status": "active",
+      "claimType": "observation",
+      "statement": "The pinned classic quote deducts floor(amountIn * factory fee / 10000) before the reserve quote.",
+      "provenance": [
+        {
+          "sourceId": "src-cc7cbc6c737b49064d5ebdbf996660a2",
+          "sourceVersionHash": "ed01483257118fcfc7395479dd16a7f86531a0b782a398456658ba494a463310",
+          "contentHash": "afc2a43ac5dec8625c0e474b681b54831eb918d3959b90d80a2ce50903968744",
+          "startLine": 1,
+          "endLine": 11,
+          "quoteHash": "afc2a43ac5dec8625c0e474b681b54831eb918d3959b90d80a2ce50903968744"
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "aero-cl-signed-crossing",
+      "versionHash": "eef603b7d4b701bb31df57cb51feaf8a583960cda94f483e8b72a898d2530226",
+      "kind": "fact",
+      "status": "active",
+      "claimType": "observation",
+      "statement": "The pinned CL excerpt negates nets.liquidityNet and later applies LiquidityMath.addDelta to active liquidity.",
+      "provenance": [
+        {
+          "sourceId": "src-ee600797b1bb67489afafc9131f79542",
+          "sourceVersionHash": "9ea0f1caf996848fb6fd12f3e0829a5b7744d60dafe94936d23c703d31e20525",
+          "contentHash": "b9e2da6ba610ca48aae8945936301e5481a6a1a9efad840b3737ef139a535378",
+          "startLine": 1,
+          "endLine": 11,
+          "quoteHash": "b9e2da6ba610ca48aae8945936301e5481a6a1a9efad840b3737ef139a535378"
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "aero-separate-projection-inference",
+      "versionHash": "3e8b21605f86e4b3ccb8a6ca9b842c3ac09d9e81a7ce803582dbdcbf95ed54e8",
+      "kind": "fact",
+      "status": "provisional",
+      "claimType": "inference",
+      "statement": "A separate Aero integer projection is preferable to reusing a generic retained-fee V2 projection; this is a design inference pending implementation parity proofs.",
+      "provenance": [
+        {
+          "sourceId": "src-cc7cbc6c737b49064d5ebdbf996660a2",
+          "sourceVersionHash": "ed01483257118fcfc7395479dd16a7f86531a0b782a398456658ba494a463310",
+          "contentHash": "afc2a43ac5dec8625c0e474b681b54831eb918d3959b90d80a2ce50903968744",
+          "startLine": 1,
+          "endLine": 11,
+          "quoteHash": "afc2a43ac5dec8625c0e474b681b54831eb918d3959b90d80a2ce50903968744"
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "aero-integer-oracle-procedure",
+      "versionHash": "8e8e4ee0482dd3ecfec8e4ff3d0b0cadc3056dfc8038ec93c68bdbc851b2ef9f",
+      "kind": "procedure",
+      "status": "draft",
+      "claimType": null,
+      "statement": "Draft; owner approval required.",
+      "provenance": [
+        {
+          "sourceId": "src-d347fb8e92c9bb126ca2f04dcbed6195",
+          "sourceVersionHash": "e0c5187a94e1f1e7b00b6997f4e691789ebbeee37dda139db75514e86eb0f799",
+          "contentHash": "eb8bbf18ff844b9796d453ad60078492e4ccd98ae86b5ab8c5da04ff562b0e24",
+          "startLine": 1,
+          "endLine": 9,
+          "quoteHash": "eb8bbf18ff844b9796d453ad60078492e4ccd98ae86b5ab8c5da04ff562b0e24"
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "aero-verified-implementation-20261022",
+      "versionHash": "9e85aad085ebe104ea92e56a96b7b1eaeacc68f1aeed7935df96e3afe679731f",
+      "kind": "fact",
+      "status": "active",
+      "claimType": "observation",
+      "statement": "Local and five pinned Base fork cases passed; the owner-only Base executor deployment has eleven confirmed canonical receipts. Fork profit is constructed.",
+      "provenance": [
+        {
+          "sourceId": "src-23e71aa864e902ef6cbcae21b6250cca",
+          "sourceVersionHash": "d132187bbe31da7e5381c6c35bb12b9fa56c2998fff39039c90c41953bbee748",
+          "contentHash": "fa33e4827258bf42927e653ab8104470ad3f8b8225d47bcfc81fc9b5315bcf7e",
+          "startLine": 1,
+          "endLine": 8,
+          "quoteHash": "fe35059e586a6419e6c925256ae6f31a43ad0b6868b43374a501b1fc2380e4f2"
+        }
+      ],
+      "approved": false
+    },
+    {
+      "id": "aero-uncertain-domain-procedure",
+      "versionHash": "fe00cb48ac9b4e18d06400e70bb84c743668ccb744eb6decda46fe132a9240e4",
+      "kind": "procedure",
+      "status": "draft",
+      "claimType": null,
+      "statement": "Draft; owner approval required.",
+      "provenance": [
+        {
+          "sourceId": "src-23e71aa864e902ef6cbcae21b6250cca",
+          "sourceVersionHash": "d132187bbe31da7e5381c6c35bb12b9fa56c2998fff39039c90c41953bbee748",
+          "contentHash": "fa33e4827258bf42927e653ab8104470ad3f8b8225d47bcfc81fc9b5315bcf7e",
+          "startLine": 1,
+          "endLine": 8,
+          "quoteHash": "fe35059e586a6419e6c925256ae6f31a43ad0b6868b43374a501b1fc2380e4f2"
+        }
+      ],
+      "approved": false
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+ "spec_id": "SPEC-2026-887501",
+ "feature_name": "Flashloan trigger-first execution and evidence-integrity upgrade (addendum R17-R22 to SPEC-2026-887434)",
+ "dependencies": [
+  {
+   "package_or_module": "src/liquidity/projection.ts",
+   "symbol": "projectPool",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/projection.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/sizing.ts",
+   "symbol": "sizeConditionalCycle",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/sizing.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/sizing.ts",
+   "symbol": "sizeRoute",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/sizing.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/sizing.ts",
+   "symbol": "compareRouteDirections",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/sizing.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/l2-metrics.ts",
+   "symbol": "executableDepth",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-metrics.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/l2-metrics.ts",
+   "symbol": "buildMicrostructureFrame",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-metrics.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/clmm.ts",
+   "symbol": "quoteV3ExactInput",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/clmm.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/l2-sources.ts",
+   "symbol": "captureArbitrumL2",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-sources.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/l2-sources.ts",
+   "symbol": "decodePoolSwap",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-sources.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/l2-prediction.ts",
+   "symbol": "forwardOutcome",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-prediction.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/journal.ts",
+   "symbol": "AttemptJournal",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/journal.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/runtime.ts",
+   "symbol": "LiquidityRuntime",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/runtime.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/state.ts",
+   "symbol": "SnapshotStore",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/state.ts"
+  },
+  {
+   "package_or_module": "src/nim-memory.ts",
+   "symbol": "NimRuntimeMemory",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/nim-memory.ts"
+  },
+  {
+   "package_or_module": "src/execution-outcome.ts",
+   "symbol": "executionOutcome",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/execution-outcome.ts"
+  },
+  {
+   "package_or_module": "src/evm/budget.ts",
+   "symbol": "EvmBudget",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/evm/budget.ts"
+  },
+  {
+   "package_or_module": "src/liquidity/l2-agent.ts",
+   "symbol": "L2AgentServer",
+   "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-agent.ts"
+  }
+ ],
+ "architecture": {
+  "pattern": "Additive v5.1 contracts on top of the v5 evidence spec; reuse projectPool + sizeConditionalCycle for post-trigger sizing; integrity and recall gates run before any round artifact is persisted",
+  "isolation_boundaries": "Specification and prompt delivery only; target runtime read-only; back-run after canonical inclusion only, no mempool front-running; no signing or broadcast authority",
+  "execution_flow": [
+   "Recall lessons + all-round issues",
+   "Verify target AST dependencies",
+   "Specify R17-R22 and T43-T66",
+   "Validate v5.1 schema and fixtures",
+   "Gstack engineering review",
+   "Revise prompt to v4",
+   "nim-deliver specification gate",
+   "Export one Markdown file to rollover-skill/docs"
+  ]
+ },
+ "data_contracts": {
+  "inputs": {
+   "issueSummary": "openx-flashloan/daily-reports/2026-10-27/01-history-strategy-routes-and-hops.md",
+   "lessons": "research/cross-product/2026-10-27-flashloan-trigger-first-upgrade-prd/evidence/memory-recall-lessons.json",
+   "baseSpec": "/Users/phamdat/openx/rollover-skill/docs/PRD-flashloan-evidence-driven-execution-upgrade-2026-10-26.md",
+   "v5Schema": "/Users/phamdat/openx/rollover-skill/schemas/flashloan-evidence-v5.schema.json"
+  },
+  "outputs": {
+   "spec": "research/cross-product/2026-10-27-flashloan-trigger-first-upgrade-prd/01-PRD-flashloan-trigger-first-execution-upgrade-2026-10-27.md",
+   "schema": "research/cross-product/2026-10-27-flashloan-trigger-first-upgrade-prd/evidence/flashloan-evidence-v5.1-additions.schema.json",
+   "prompt": "prompt/flashloan-prompt.md",
+   "targetDocument": "/Users/phamdat/openx/rollover-skill/docs/PRD-flashloan-trigger-first-execution-upgrade-2026-10-27.md"
+  },
+  "error_states": [
+   "UNVERIFIED_DEPENDENCY",
+   "SCHEMA_INVALID",
+   "FIXTURE_MISMATCH",
+   "PROMPT_DRIFT",
+   "OWNER_APPROVAL_REQUIRED",
+   "EXPORT_DIVERGENCE"
+  ]
+ },
+ "test_criteria": [
+  "every dependency symbol resolves in the target AST",
+  "v5.1 additions compile under draft 2020-12 strict validation and reference only existing v5 $defs",
+  "positive and negative fixtures behave as declared",
+  "every R17-R22 maps to tests and every all-round issue maps to a requirement",
+  "prompt v4 embedded byte-identical in the export",
+  "export equals the bd-team source byte-for-byte",
+  "Gstack review findings resolved or recorded as open decisions"
+ ]
+}

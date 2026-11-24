@@ -1,0 +1,54 @@
+{
+  "network": "base",
+  "chain_id": 8453,
+  "discovery_stage": {
+    "tool": "flashloan_get_token_movers",
+    "parameters": {
+      "networks": [
+        "base"
+      ],
+      "direction": "both",
+      "min_change_24h_pct": 10,
+      "limit_per_chain": 10,
+      "min_liquidity_usd": 15000
+    },
+    "top_movers_identified": [
+      {
+        "rank": 1,
+        "symbol": "ONECOIN",
+        "address": "0x456ac19c8a72aed16376d57c367640d69ff9e6ea",
+        "change_24h": 110,
+        "liquidity_usd": 27597.7,
+        "volume_24h": 97756.85
+      }
+    ]
+  },
+  "anchor_tokens": [
+    {
+      "symbol": "USDC",
+      "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "decimals": 6,
+      "role": "primary_borrow_and_settlement"
+    },
+    {
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006",
+      "decimals": 18,
+      "role": "primary_quote_and_routing"
+    }
+  ],
+  "cross_venue_pairing": {
+    "description": "Pairs discovered mover tokens and anchor assets across distinct venues to generate executable arbitrage routes",
+    "candidate_venues": [
+      "Aerodrome Slipstream (1 bp)",
+      "Uniswap v3 (5 bp)",
+      "PancakeSwap v3 (1 bp / 5 bp)",
+      "Alien Base (15 bp)"
+    ],
+    "fee_hurdle_comparison": {
+      "prompt_v4_intra_dex_uniswap_v3": 40.1253,
+      "prompt_v5_cross_venue_aerodrome_uniswap": 6,
+      "fee_advantage_bps": 34.1253
+    }
+  }
+}
