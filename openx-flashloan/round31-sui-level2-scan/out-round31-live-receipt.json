@@ -1,0 +1,54 @@
+{
+  "round": 31,
+  "chain": "sui-mainnet",
+  "operator": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+  "transactionDigest": "DpHoXZ5XSkjGna2Voi9dv3Q1uQYcaFe4RPjDBDMxC5dz",
+  "checkpoint": "336067926",
+  "status": "success",
+  "flashloanFacility": "DeepBook v3 (0x337f4f4f6567fcd778d5454f27c16c70e2f274cc6377ea6249ddf491482ef497)",
+  "borrowAsset": "SUI",
+  "borrowAmountUnits": "50000000000000",
+  "borrowAmountSui": 50000,
+  "borrowAmountUsd": 112500,
+  "borrowQualified100k": true,
+  "repaidPrincipalUnits": "50000000000000",
+  "repaymentInvariantSatisfied": true,
+  "corridors": [
+    {
+      "asset": "BUCK",
+      "assetType": "0xce7ff77a83ea0cb6fd39bd8748e2ec89a3f41e8efdc3f4eb123e0ca37b184db2::buck::BUCK",
+      "venue": "Cetus / Bucket Protocol",
+      "swaps": 2,
+      "trancheUnitsMist": 50000000,
+      "trancheSui": 0.05,
+      "midOutput": 49590480,
+      "returnUnitsMist": 50336267,
+      "grossGainMist": 336267,
+      "gainBps": 67.2534
+    },
+    {
+      "asset": "NAVX",
+      "assetType": "0xa99b8952d4f7d947ea77fe0ecdcc9e5fc0bcab2841d6e2a5aa00c3044e5544b5::navx::NAVX",
+      "venue": "Cetus / Navi Protocol",
+      "swaps": 2,
+      "trancheUnitsMist": 20000000,
+      "trancheSui": 0.02,
+      "midOutput": 1946355500,
+      "returnUnitsMist": 20278672,
+      "grossGainMist": 278672,
+      "gainBps": 139.336
+    }
+  ],
+  "totalSwaps": 4,
+  "swapCountConstraint": "< 10 swaps (PASS: 4 < 10)",
+  "expectedTotalGrossProfitMist": 614939,
+  "gasUsed": {
+    "computationCost": "455000",
+    "storageCost": "72032800",
+    "storageRebate": "72025597",
+    "netGasMist": "462203",
+    "netGasSui": 0.000462203
+  },
+  "suiscanUrl": "https://suiscan.xyz/mainnet/tx/DpHoXZ5XSkjGna2Voi9dv3Q1uQYcaFe4RPjDBDMxC5dz",
+  "timestamp": "2026-10-20T09:18:47.302Z"
+}

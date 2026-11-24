@@ -1,0 +1,24 @@
+{
+  "intent": "Review Base and Robinhood flashloan candidate execution capability quote failures liquidation evidence full costs and finalized receipts before the next trade",
+  "tool": "flashloan-agent",
+  "action": "scan",
+  "identifiers": [
+    "Base",
+    "Robinhood",
+    "EXECUTION_LABEL_WITHOUT_SEND",
+    "QUOTE_FAILURE_AS_NUMERIC_LOSS",
+    "ROUND_SCRIPT_VERSUS_INSTALLED_RUNTIME",
+    "FORMULA_WITHOUT_LIQUIDATION_POSITION",
+    "EXECUTION_CONTRACT_AND_FEE_SCOPE"
+  ],
+  "paths": [
+    "openx-flashloan/next-round.json"
+  ],
+  "stack": [
+    "web3"
+  ],
+  "topK": 10,
+  "budget": 6000,
+  "sequence": 111,
+  "includeProvisional": false
+}

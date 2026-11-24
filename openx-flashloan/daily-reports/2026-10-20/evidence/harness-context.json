@@ -1,0 +1,129 @@
+{
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 79,
+    "hits": [
+      {
+        "id": "src-c10521f4dfb1fd8a7328f5a5f4664c8f:chunk:0",
+        "recordId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+        "kind": "source",
+        "status": "active",
+        "summary": "# R22–R26 performance and route update This update extends the prior 31-receipt audit to **36 unique receipts**: 21 Arbitrum and 15 Sui. It covers all later rou",
+        "score": 16.32499266035908,
+        "citations": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 1,
+            "endLine": 16,
+            "quoteHash": "df98fc2c72233f9011f3cf2e94f9e860782e81238b54fd7fa6488f20d852802d"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-c10521f4dfb1fd8a7328f5a5f4664c8f:chunk:1",
+        "recordId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+        "kind": "source",
+        "status": "active",
+        "summary": "R24–R26 together lost **-18550570 MIST (0.018550570 SUI)**. The audited R18–R21 plus R24–R26 native deltas total **-22872059 MIST**. Earlier eight Sui rows have",
+        "score": 16.20732338243443,
+        "citations": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 17,
+            "endLine": 30,
+            "quoteHash": "955b94a7a609c97c73a06fa59f7e9f1813300f46f0a93b433368a7d90bf54c36"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-d039628e70ddf150eac81b30c0cbe646:chunk:0",
+        "recordId": "src-d039628e70ddf150eac81b30c0cbe646",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Current update — Sui R18–R20 receipt audit This update extends the earlier 27-receipt report to **30 unique flashloan receipts: 19 Arbitrum and 11 Sui**. Earl",
+        "score": 14.00557328129424,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 17,
+            "quoteHash": "0dfef2f8a2e426ca456e9da44468140f612e80adbe0a6153c9ea5564992340c0"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 129,
+    "budget": {
+      "limit": 1000,
+      "used": 522,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": {
+    "snapshotSequence": 79,
+    "slices": [
+      {
+        "id": "src-c10521f4dfb1fd8a7328f5a5f4664c8f:chunk:0",
+        "recordId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+        "kind": "source",
+        "status": "active",
+        "summary": "# R22–R26 performance and route update This update extends the prior 31-receipt audit to **36 unique receipts**: 21 Arbitrum and 15 Sui. It covers all later rou",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 1,
+            "endLine": 16,
+            "quoteHash": "df98fc2c72233f9011f3cf2e94f9e860782e81238b54fd7fa6488f20d852802d"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "# R22–R26 performance and route update\n\nThis update extends the prior 31-receipt audit to **36 unique receipts**: 21 Arbitrum and 15 Sui. It covers all later round directories found during this session, not exhaustive wallet history. Earlier chronology, strategy comparison and asset-selection rationale remain in the [history](../2026-10-18/01-history-strategy-and-routes.md).\n\n## Realized performance\n\n| Round | Trade surplus before gas | Gas | Economic result | Swaps |\n|---|---:|---:|---:|---:|\n| ARB-R22 | 2.70030166e-09 WETH | ~6.68e-06 ETH | ~-6.67729969834e-06 ETH equivalent | 2 |\n| ARB-R23 | 6.8286046283e-08 WETH | ~1.4044e-05 ETH | ~-1.39757139537e-05 ETH equivalent | 4 |\n| SUI-R24 | 225182 MIST | 7408546 MIST | **-7183364 MIST** | 16 |\n| SUI-R25 | 919345 MIST | 7317391 MIST | **-6398046 MIST** | 15 |\n| SUI-R26 | 551570 MIST | 5520730 MIST | **-4969160 MIST** | 14 |\n\nSources: [Arbitrum verification](./evidence/arb-r22-r23-verified.jsonl), [Sui decoded effects](./evidence/sui-round24-26-summary.json), [native raw R24](./evidence/sui-r24-native-raw.json), [R25](./evidence/sui-r25-native-raw.json), [R26](./evidence/sui-r26-native-raw.json). Native sender deltas include gas. WETH/ETH comparison uses their 1:1 denomination relationship; Arbitrum gas is rounded by the existing verifier. No prefund was found in its 2000-block inspection window; this is not a proof of all-time executor inventory. USD outputs from that verifier use a collection-time ETH mark and are not historical realized USD values.\n"
+      },
+      {
+        "id": "src-c10521f4dfb1fd8a7328f5a5f4664c8f:chunk:1",
+        "recordId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+        "kind": "source",
+        "status": "active",
+        "summary": "R24–R26 together lost **-18550570 MIST (0.018550570 SUI)**. The audited R18–R21 plus R24–R26 native deltas total **-22872059 MIST**. Earlier eight Sui rows have",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 17,
+            "endLine": 30,
+            "quoteHash": "955b94a7a609c97c73a06fa59f7e9f1813300f46f0a93b433368a7d90bf54c36"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "R24–R26 together lost **-18550570 MIST (0.018550570 SUI)**. The audited R18–R21 plus R24–R26 native deltas total **-22872059 MIST**. Earlier eight Sui rows have incomplete native accounting; a lifetime portfolio return is unknown.\n\nAll five transactions included successfully; the gas-adjusted economic win rate of this new five-transaction sample is 0/5. This is not an opportunity hit rate: eligible signals and rejected attempt counts are not complete. Latency, drawdown, Sharpe, opportunity frequency and predictive precision remain unmeasured.\n\n## Strategy and asset comparison\n\n| Round | Strategy and selection | Executed allocation | Interpretation |\n|---|---|---|---|\n| ARB-R22 | Small WETH/USDT0 cross-venue spread; fresh assets were scanned but absent from the actual route | 0.0001 / 45 WETH = 0.000222222% | Two swaps earn less than gas |\n| ARB-R23 | rETH fee-tier cycle plus WETH/USDT0 cycle; fresh rETH included | 0.000105 / 45 WETH = 0.000233333% | Four swaps; aggregate surplus masks the losing rETH branch |\n| SUI-R24 | Fresh wrapped USDC/USDT/BTC targets, aggregator-selected paths | 0.030 / 50000 SUI = 0.00006% | BTC cycle loses before gas; aggregate quotes overstate proceeds |\n| SUI-R25 | USDC, MUSD, SPRING_SUI target cycles; connectivity introduces OCEAN/CETUS/WAL/ALKIMI | 0.00006% | Target labels conceal long intermediate paths |\n| SUI-R26 | FLX, CERT and claimed TETH target; mixed AMM/CLMM venues | 0.00006% | Full type identity matters for generic COIN symbols |\n"
+      }
+    ],
+    "omittedIds": [],
+    "estimatedTokens": 1106
+  },
+  "prefixHash": "447cc732f6a6378815991acd23e2ce3a5cb313e1913b159facb5d70491717a25",
+  "prefixStable": true,
+  "verifyKey": "r35-report-bcc222c43dfcc99bbfcf4d4d49309123add0af67f298de42675851cb7ac58de0",
+  "priorVerify": null,
+  "providerCacheUsage": "unmeasured; no provider call",
+  "logCompact": {
+    "originalChars": 262,
+    "compactedChars": 262,
+    "reductionPct": 0
+  }
+}

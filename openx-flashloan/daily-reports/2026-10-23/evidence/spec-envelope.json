@@ -1,0 +1,44 @@
+{
+  "spec_id": "SPEC-2026-000065",
+  "feature_name": "Flashloan historical evidence and October 23 reporting packet",
+  "dependencies": [
+    {
+      "package_or_module": "./scripts/flashloan-report-sheet-validator.ts",
+      "symbol": "validateAgentReportSheet",
+      "file_location": "scripts/flashloan-report-sheet-validator.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Read-only evidence reconciliation and fillable reporting",
+    "isolation_boundaries": "No execution code edits, no signing, no owner-rule activation",
+    "execution_flow": [
+      "Recall and hydrate prior evidence",
+      "Index saved later sessions with distinct namespaces",
+      "Verify historical totals and classify new scenario outputs",
+      "Export fillable reports",
+      "Commit cited observations and retrieve graph lessons"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "sourceManifest": "openx-flashloan/daily-reports/2026-10-23/evidence/source-manifest.json"
+    },
+    "outputs": {
+      "report": "openx-flashloan/daily-reports/2026-10-23",
+      "newCanonicalReceiptsChecked": 0
+    },
+    "error_states": [
+      "UNKNOWN_ECONOMICS",
+      "MISSING_TICK_COVERAGE",
+      "NAMESPACE_COLLISION",
+      "SOURCE_HASH_CHANGED"
+    ]
+  },
+  "test_criteria": [
+    "register keys unique",
+    "historical native totals reconcile",
+    "source hashes match",
+    "unknown realized P&L remains null",
+    "relative links resolve"
+  ]
+}

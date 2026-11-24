@@ -1,0 +1,22 @@
+{
+  "spec_id": "SPEC-2026-000063",
+  "feature_name": "Flashloan daily evidence and next-round reporting through R35",
+  "dependencies": [
+    {
+      "package_or_module": "./openx-flashloan/round35-arbitrum-level2-scan/round35-arbitrum-scan-and-preflight.ts",
+      "symbol": "runRound35ScanAndPreflight",
+      "file_location": "openx-flashloan/round35-arbitrum-level2-scan/round35-arbitrum-scan-and-preflight.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Read-only canonical receipt audit with cited durable memory",
+    "isolation_boundaries": "Reporting only; no signer, executor modification or new procedure approval",
+    "execution_flow": ["Recall and hydrate", "Fetch six receipt/effect records", "Reconcile native operations and balances", "Export daily analysis and blank worksheets", "Verify then commit cited observations and provisional inference"]
+  },
+  "data_contracts": {
+    "inputs": {"prior_receipts": 36, "new_receipts": 6},
+    "outputs": {"unique_receipts": 42, "sui_router_conversions": [12, 12, 12], "sui_native_swaps": [11, 12, 12]},
+    "error_states": ["RPC_DENIED", "INCOMPLETE_PAGE", "UNKNOWN_EVENT_SEMANTICS", "INVALID_CITATION", "STALE_POOL_IDENTITY"]
+  },
+  "test_criteria": ["42_unique_identities", "native_balance_reconciliation", "semantic_operation_counts", "source_hashes", "relative_links", "compiled_dependency", "provisional_inference_no_rule_activation"]
+}

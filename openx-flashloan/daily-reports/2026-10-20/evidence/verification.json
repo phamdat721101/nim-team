@@ -1,0 +1,54 @@
+{
+  "skill": "flashloan-daily-evidence-r35",
+  "output": {
+    "status": "passed",
+    "source": "openx-flashloan/daily-reports/2026-10-20/evidence/new-rounds.json",
+    "fingerprint": "bcc222c43dfcc99bbfcf4d4d49309123add0af67f298de42675851cb7ac58de0",
+    "checkedAt": "2026-10-20T13:55:29.546Z",
+    "checks": [
+      "42_unique_identities",
+      "native_balances_and_gas",
+      "semantic_conversion_counts",
+      "48_route_legs",
+      "36_native_conversions",
+      "csv_structure",
+      "relative_links",
+      "source_hashes",
+      "compiled_dependency"
+    ]
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status,source,fingerprint)",
+      "pass": true
+    },
+    {
+      "strategy": "command(python3 .nim/flashloan-daily-20261020.py verify)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "flashloan-daily-evidence-r35",
+    "traceId": "c1d807f4-1194-436b-a6b1-e7049fcef0c1",
+    "startedAt": "2026-10-20T13:55:29.059Z",
+    "durationMs": 869,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0,
+    "logCompact": {
+      "text": "",
+      "originalChars": 262,
+      "compactedChars": 262,
+      "reductionPct": 0
+    }
+  }
+}

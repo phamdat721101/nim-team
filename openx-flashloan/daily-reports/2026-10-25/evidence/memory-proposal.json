@@ -1,0 +1,426 @@
+{
+  "proposalId": "30b89a33ffe6c5e4dac0284d88d1c25766533b03f36d01b7649e4e0b68fc8b6a",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "flashloan-daily-20261025-v1",
+    "expectedSequence": 270,
+    "sourceVersions": [
+      "be23edf80c339c811c3a05865923090bed55a7faa7841959c920769e888f3f68",
+      "4480d8553e7c5602381485bd151738bfecabacf66ced8f818b7639f7621b2d2d"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-6238ce42cbe0a872d6d043a9fdfe0adf",
+        "expectedUnits": 24,
+        "coveredUnits": 24,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-5a15831ee9402363b54d64fedb2db62b",
+        "expectedUnits": 10,
+        "coveredUnits": 10,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-report-cross-quote-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:25:22.125Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6238ce42cbe0a872d6d043a9fdfe0adf",
+            "sourceVersionHash": "be23edf80c339c811c3a05865923090bed55a7faa7841959c920769e888f3f68",
+            "contentHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28",
+            "startLine": 1,
+            "endLine": 42,
+            "quoteHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Arbitrum R18 saved USDe/WETH and USDe/USDC tick comparisons subtract ticks across quote assets; their displayed gap and derived optimal size do not establish executable arbitrage.",
+          "claimType": "observation",
+          "failureClass": "ARB_R18_CROSS_QUOTE_TICKS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "tick",
+              "approval",
+              "ARB_R18_CROSS_QUOTE_TICKS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "research/**",
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-f5db8d53c1a67b13aff8969163169956",
+              "versionHash": "89cb58976aebb835a6e379d1bf26e6a5d98fce10dcc815376dd0a46483e04a73"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-f5db8d53c1a67b13aff8969163169956",
+                "versionHash": "89cb58976aebb835a6e379d1bf26e6a5d98fce10dcc815376dd0a46483e04a73"
+              },
+              "receiptHash": "cca1d4952a06dc761bbd1bda9b48a3cb34914280345fd43b320f3f4da0c8c7f8"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-report-cross-quote-20261025-supports",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:25:22.125Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6238ce42cbe0a872d6d043a9fdfe0adf",
+            "sourceVersionHash": "be23edf80c339c811c3a05865923090bed55a7faa7841959c920769e888f3f68",
+            "contentHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28",
+            "startLine": 1,
+            "endLine": 42,
+            "quoteHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-6238ce42cbe0a872d6d043a9fdfe0adf",
+          "to": "flashloan-report-cross-quote-20261025",
+          "relation": "supports",
+          "fromVersionHash": "be23edf80c339c811c3a05865923090bed55a7faa7841959c920769e888f3f68",
+          "toVersionHash": "336b89b289c75201efe3aac79690877ca6a2c2f06f4248ccee6a8c76d2329c0b"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-report-depth-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:25:22.125Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6238ce42cbe0a872d6d043a9fdfe0adf",
+            "sourceVersionHash": "be23edf80c339c811c3a05865923090bed55a7faa7841959c920769e888f3f68",
+            "contentHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28",
+            "startLine": 1,
+            "endLine": 42,
+            "quoteHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Base R62 saved pool records lack a full tick map, contain a zero Aerodrome CLANKER pool address and zero active AEROBUD Uniswap liquidity. Executable entry ranges are unknown from those records.",
+          "claimType": "observation",
+          "failureClass": "BASE_R62_DEPTH_GAP",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "tick",
+              "approval",
+              "BASE_R62_DEPTH_GAP"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "research/**",
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-f5db8d53c1a67b13aff8969163169956",
+              "versionHash": "89cb58976aebb835a6e379d1bf26e6a5d98fce10dcc815376dd0a46483e04a73"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-f5db8d53c1a67b13aff8969163169956",
+                "versionHash": "89cb58976aebb835a6e379d1bf26e6a5d98fce10dcc815376dd0a46483e04a73"
+              },
+              "receiptHash": "cca1d4952a06dc761bbd1bda9b48a3cb34914280345fd43b320f3f4da0c8c7f8"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-report-depth-20261025-supports",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:25:22.125Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6238ce42cbe0a872d6d043a9fdfe0adf",
+            "sourceVersionHash": "be23edf80c339c811c3a05865923090bed55a7faa7841959c920769e888f3f68",
+            "contentHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28",
+            "startLine": 1,
+            "endLine": 42,
+            "quoteHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-6238ce42cbe0a872d6d043a9fdfe0adf",
+          "to": "flashloan-report-depth-20261025",
+          "relation": "supports",
+          "fromVersionHash": "be23edf80c339c811c3a05865923090bed55a7faa7841959c920769e888f3f68",
+          "toVersionHash": "3f07433976f1fe59212be4f94eb9cb6369ef8450eac4d98762a5fc00e212f7d0"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-report-sui-depth-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:25:22.126Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6238ce42cbe0a872d6d043a9fdfe0adf",
+            "sourceVersionHash": "be23edf80c339c811c3a05865923090bed55a7faa7841959c920769e888f3f68",
+            "contentHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28",
+            "startLine": 1,
+            "endLine": 42,
+            "quoteHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Sui R20 saved seven pool identity/version records without initialized-tick transitions or CLOB order levels; these records alone do not establish executable depth.",
+          "claimType": "observation",
+          "failureClass": "SUI_R20_IDENTITY_NOT_DEPTH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "tick",
+              "approval",
+              "SUI_R20_IDENTITY_NOT_DEPTH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "research/**",
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-f5db8d53c1a67b13aff8969163169956",
+              "versionHash": "89cb58976aebb835a6e379d1bf26e6a5d98fce10dcc815376dd0a46483e04a73"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-f5db8d53c1a67b13aff8969163169956",
+                "versionHash": "89cb58976aebb835a6e379d1bf26e6a5d98fce10dcc815376dd0a46483e04a73"
+              },
+              "receiptHash": "cca1d4952a06dc761bbd1bda9b48a3cb34914280345fd43b320f3f4da0c8c7f8"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-report-sui-depth-20261025-supports",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T15:25:22.126Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6238ce42cbe0a872d6d043a9fdfe0adf",
+            "sourceVersionHash": "be23edf80c339c811c3a05865923090bed55a7faa7841959c920769e888f3f68",
+            "contentHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28",
+            "startLine": 1,
+            "endLine": 42,
+            "quoteHash": "1d5f35fa285d0fab22354214e394c4736d0de40a42f6f4ff376f25f4ba7bdb28"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-6238ce42cbe0a872d6d043a9fdfe0adf",
+          "to": "flashloan-report-sui-depth-20261025",
+          "relation": "supports",
+          "fromVersionHash": "be23edf80c339c811c3a05865923090bed55a7faa7841959c920769e888f3f68",
+          "toVersionHash": "bc0d7f7b30ed1425697ac695723fa85cbce5a5b581ec5c5210047feeee7ab5d5"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-report-route-experiment-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-25T15:25:22.126Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5a15831ee9402363b54d64fedb2db62b",
+            "sourceVersionHash": "4480d8553e7c5602381485bd151738bfecabacf66ced8f818b7639f7621b2d2d",
+            "contentHash": "36d65934e36092f4e1c248bb40678755c197a99dbd9f4d68d8b59accd60ad0e8",
+            "startLine": 1,
+            "endLine": 20,
+            "quoteHash": "36d65934e36092f4e1c248bb40678755c197a99dbd9f4d68d8b59accd60ad0e8"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "A matched-state experiment comparing normalized, fully expanded routes may identify useful extra hops. No profitable route or causal advantage is established; procedural adoption needs owner approval.",
+          "claimType": "inference",
+          "failureClass": "MATCHED_ROUTE_NORMALIZATION_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "tick",
+              "approval",
+              "MATCHED_ROUTE_NORMALIZATION_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "research/**",
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-f5db8d53c1a67b13aff8969163169956",
+              "versionHash": "89cb58976aebb835a6e379d1bf26e6a5d98fce10dcc815376dd0a46483e04a73"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-f5db8d53c1a67b13aff8969163169956",
+                "versionHash": "89cb58976aebb835a6e379d1bf26e6a5d98fce10dcc815376dd0a46483e04a73"
+              },
+              "receiptHash": "cca1d4952a06dc761bbd1bda9b48a3cb34914280345fd43b320f3f4da0c8c7f8"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-report-route-experiment-20261025-supports",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-25T15:25:22.126Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5a15831ee9402363b54d64fedb2db62b",
+            "sourceVersionHash": "4480d8553e7c5602381485bd151738bfecabacf66ced8f818b7639f7621b2d2d",
+            "contentHash": "36d65934e36092f4e1c248bb40678755c197a99dbd9f4d68d8b59accd60ad0e8",
+            "startLine": 1,
+            "endLine": 20,
+            "quoteHash": "36d65934e36092f4e1c248bb40678755c197a99dbd9f4d68d8b59accd60ad0e8"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-5a15831ee9402363b54d64fedb2db62b",
+          "to": "flashloan-report-route-experiment-20261025",
+          "relation": "supports",
+          "fromVersionHash": "4480d8553e7c5602381485bd151738bfecabacf66ced8f818b7639f7621b2d2d",
+          "toVersionHash": "46026b10df50687e23cf46c13d988a6d6f3759248081e11684d84a369e1e9cd6"
+        }
+      }
+    ]
+  }
+}

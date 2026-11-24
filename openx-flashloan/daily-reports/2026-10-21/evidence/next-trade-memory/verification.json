@@ -1,0 +1,96 @@
+{
+  "skill": "flashloan-next-trade-retrieval-verification",
+  "output": {
+    "status": "passed",
+    "source": "openx-flashloan/daily-reports/2026-10-21/evidence/next-trade-memory/recall.json",
+    "checkedAt": "2026-10-21T14:03:32.417Z",
+    "tests": [
+      {
+        "action": "scan",
+        "id": "flashloan-next-trade-execution-label-20261021",
+        "pass": true
+      },
+      {
+        "action": "scan",
+        "id": "flashloan-next-trade-quote-failure-20261021",
+        "pass": true
+      },
+      {
+        "action": "scan",
+        "id": "flashloan-next-trade-runtime-distinction-20261021",
+        "pass": true
+      },
+      {
+        "action": "scan",
+        "id": "flashloan-next-trade-liquidation-scenario-20261021",
+        "pass": true
+      },
+      {
+        "action": "scan",
+        "id": "flashloan-next-trade-fee-scope-20261021",
+        "pass": true
+      },
+      {
+        "action": "execute",
+        "id": "flashloan-next-trade-execution-label-20261021",
+        "pass": true
+      },
+      {
+        "action": "execute",
+        "id": "flashloan-next-trade-quote-failure-20261021",
+        "pass": true
+      },
+      {
+        "action": "execute",
+        "id": "flashloan-next-trade-runtime-distinction-20261021",
+        "pass": true
+      },
+      {
+        "action": "execute",
+        "id": "flashloan-next-trade-liquidation-scenario-20261021",
+        "pass": true
+      },
+      {
+        "action": "execute",
+        "id": "flashloan-next-trade-fee-scope-20261021",
+        "pass": true
+      }
+    ],
+    "activeObservations": 5,
+    "provisionalHypotheses": 1,
+    "graphEdges": 8,
+    "hydratedLessons": 5,
+    "sourceGrounding": "immutable snapshots with exact line/quote hashes",
+    "runtimePolicyChanged": false
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status,source,tests,checkedAt)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "flashloan-next-trade-retrieval-verification",
+    "traceId": "2ccd05f7-e162-47d6-ba21-33dbe4d65154",
+    "startedAt": "2026-10-21T14:03:32.420Z",
+    "durationMs": 293,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0,
+    "logCompact": {
+      "text": "",
+      "originalChars": 1188,
+      "compactedChars": 1188,
+      "reductionPct": 0
+    }
+  }
+}

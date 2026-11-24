@@ -1,0 +1,55 @@
+{
+  "spec_id": "SPEC-2026-000060",
+  "feature_name": "Sui native-settlement report and route evidence refresh",
+  "dependencies": [
+    {
+      "package_or_module": "./openx-flashloan/round20-sui-level2-scan/round20-sui-scan-and-preflight.ts",
+      "symbol": "runRound20SuiScanAndExecution",
+      "file_location": "openx-flashloan/round20-sui-level2-scan/round20-sui-scan-and-preflight.ts"
+    },
+    {
+      "package_or_module": "./openx-flashloan/round19-sui-level2-scan/round19-sui-scan-and-preflight.ts",
+      "symbol": "runRound19SuiScanAndExecution",
+      "file_location": "openx-flashloan/round19-sui-level2-scan/round19-sui-scan-and-preflight.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Read-only evidence reconciliation and fillable reporting",
+    "isolation_boundaries": "No execution code edits, no signing, no owner-rule activation",
+    "execution_flow": [
+      "Recall and hydrate source evidence",
+      "Decode missing receipts",
+      "Deduplicate and reconcile cash flows",
+      "Record Level-2 coverage and unknowns",
+      "Verify report and propose cited learning"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "receipt_sources": [
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "fresh_receipts": 4
+    },
+    "outputs": {
+      "receipt_count": 30,
+      "new_rounds": 3,
+      "sender_net_sui_mist": -715137
+    },
+    "error_states": [
+      "RPC_UNAVAILABLE",
+      "INVALID_CITATION",
+      "UNKNOWN_INVENTORY",
+      "TICK_COVERAGE_EXHAUSTED"
+    ]
+  },
+  "test_criteria": [
+    "native_delta_reconciles_to_raw",
+    "swap_events_match_router_legs",
+    "actual_hops_6_10_10",
+    "complete_evidence_pages",
+    "no_double_gas_subtraction"
+  ]
+}

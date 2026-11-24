@@ -1,0 +1,414 @@
+{
+  "sourceCommit": {
+    "unchanged": true
+  },
+  "commit": {
+    "duplicate": true
+  },
+  "factId": "flashloan-r36-r48-evidence-classification-20261021",
+  "inferenceId": "flashloan-source-classification-improvement-20261021",
+  "inferenceStatus": "provisional",
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 97,
+    "hits": [
+      {
+        "id": "flashloan-r36-r48-evidence-classification-20261021:chunk:0",
+        "recordId": "flashloan-r36-r48-evidence-classification-20261021",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Review covers thirteen saved rounds R36 through R48 and 45 loop records across R40 through R48, without adding a verified transaction to the inherited 42. R46 t",
+        "score": 37.36422567697882,
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-d58806f6c39794103076261a0177b1ac:chunk:0",
+        "recordId": "src-d58806f6c39794103076261a0177b1ac",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Learning and changed-state handoff ## New observations 1. Thirteen saved rounds extend review coverage from R35 to R48. R40–R48 contain 45 loop records. No ad",
+        "score": 30.664750242029456,
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 1,
+            "endLine": 10,
+            "quoteHash": "f393f7db1db54f8c73bcfb868ea0d94243496e28e8696fc499098911b5446b93"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-4660d32681ccb7a720a32bf1f2695348:chunk:0",
+        "recordId": "ep-4660d32681ccb7a720a32bf1f2695348",
+        "kind": "episode",
+        "status": "active",
+        "summary": "audit-r36-r48 Classify saved economics and compare routes, ticks and approval evidence; verify report; commit cited observations and retrieve graph SUCCESS Thir",
+        "score": 20.40167325307355,
+        "citations": [],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-d58806f6c39794103076261a0177b1ac:chunk:1",
+        "recordId": "src-d58806f6c39794103076261a0177b1ac",
+        "kind": "source",
+        "status": "active",
+        "summary": "Sources: [new round register with file references](./05-round-register.md), [R45 source](../../round45-base-level2-scan/round45-base-autonomous-loop.ts), [R46 s",
+        "score": 12.030023342332393,
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 11,
+            "endLine": 18,
+            "quoteHash": "61b924d3c24bd9648437ff77a028992c726f267ac323f72139eac48b29b43df9"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-fc5a51333c7c64b23355f6b21ef79dee:chunk:0",
+        "recordId": "ep-fc5a51333c7c64b23355f6b21ef79dee",
+        "kind": "episode",
+        "status": "active",
+        "summary": "sui-r18-r20-audit Reconcile Sui native balances and actual router paths for three subsequent rounds SUCCESS Canonical balances reconcile to -715137 MIST after g",
+        "score": 9.357460497212157,
+        "citations": [],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-d58806f6c39794103076261a0177b1ac:chunk:3",
+        "recordId": "src-d58806f6c39794103076261a0177b1ac",
+        "kind": "source",
+        "status": "active",
+        "summary": "**Provisional hypothesis:** distinguishing raw observations, quotes, exact simulations, assumptions and fallback values before strategy ranking will reduce fals",
+        "score": 8.266489117830545,
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 27,
+            "endLine": 34,
+            "quoteHash": "6d916c57de0069438842e44e1061fdcee89ca41958cf5af9253a72da9876f568"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 90,
+    "budget": {
+      "limit": 1600,
+      "used": 890,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": [
+    {
+      "schemaVersion": 1,
+      "id": "flashloan-r36-r48-evidence-classification-20261021",
+      "projectId": "bd-team",
+      "revision": 1,
+      "status": "active",
+      "createdAt": "2026-10-21T13:42:50.706Z",
+      "origin": {
+        "actor": "codex",
+        "producer": "flashloan-daily-r48",
+        "recipe": "source-code-and-saved-output-audit"
+      },
+      "provenance": [
+        {
+          "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+          "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+          "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+          "startLine": 1,
+          "endLine": 15,
+          "quoteHash": "c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204"
+        }
+      ],
+      "kind": "fact",
+      "payload": {
+        "statement": "Review covers thirteen saved rounds R36 through R48 and 45 loop records across R40 through R48, without adding a verified transaction to the inherited 42. R46 through R48 encode economic outputs as constants; R48 broadcast-success branch assigns status without a send call. Base loops mix quotes with numeric fallback scenarios.",
+        "entities": [],
+        "claimType": "observation",
+        "conflictsWith": []
+      },
+      "versionHash": "5160ae09b81bccf6f0d753cc80b818efb61263c94ba242d7b07d24d76484a454"
+    }
+  ],
+  "hydrated": {
+    "snapshotSequence": 97,
+    "slices": [
+      {
+        "id": "flashloan-r36-r48-evidence-classification-20261021:chunk:0",
+        "recordId": "flashloan-r36-r48-evidence-classification-20261021",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Review covers thirteen saved rounds R36 through R48 and 45 loop records across R40 through R48, without adding a verified transaction to the inherited 42. R46 t",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "Review covers thirteen saved rounds R36 through R48 and 45 loop records across R40 through R48, without adding a verified transaction to the inherited 42. R46 through R48 encode economic outputs as constants; R48 broadcast-success branch assigns status without a send call. Base loops mix quotes with numeric fallback scenarios."
+      }
+    ],
+    "omittedIds": [],
+    "estimatedTokens": 261
+  },
+  "episode": {
+    "committed": true,
+    "duplicate": true,
+    "receipt": {
+      "transactionId": "9b248fe88a6bdc578fb4a50fe2effedeb3015fbee0a86f5ee75b086002546af3",
+      "sequence": 96,
+      "previousReceiptHash": "5c445225a4d10c4f97b4f257070ae96c1d455d9000429bc2d675502cd68e8d6c",
+      "proposalHash": "b8a2f3589f8cf4b5cf84040ae97acf552cd3b1ab168a0b445b7ba2aec37c8cd0",
+      "idempotencyKey": "ep-4660d32681ccb7a720a32bf1f2695348",
+      "recordsHash": "9fd7613d78256373ab5a011e02717d5733d0b753334675dddbc29fe6011bd4c7",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-21T13:43:44.015Z",
+      "receiptHash": "093f8dc7d6137b18e4976df582b0fb2b59f3913913851fd2b45a01d2ac537a80",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "warnings": []
+  },
+  "recovery": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "9ed3935f8c3ed2aa8f6ae03d0c80c957ad86989132081f1551bc50cb06f67364",
+      "sequence": 99,
+      "previousReceiptHash": "3a0ad09532330d44eb48d3f250ded9a9633b52e72a050075e60acca69c96f111",
+      "proposalHash": "7be1bc4990a667ee5311ef5fba174b1e8c22c4e9f55bc7d52cd72a5bcf35a013",
+      "idempotencyKey": "ep-b9119ed98f88d0092d95e6677e46d622",
+      "recordsHash": "60a4cc49ddeefd14f2f58fdbe6fed97ad6aa2331f38d8ee97a654cb1b49e4320",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-21T13:44:48.087Z",
+      "receiptHash": "bb4b34ca3a1993688999aabb051e6fbef0298e6bacffe2d2e064b9b621e0b848",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "lessonRecall": {
+    "schemaVersion": 2,
+    "snapshotSequence": 98,
+    "hits": [
+      {
+        "ref": {
+          "id": "flashloan-lesson-numeric-fallback-20261021",
+          "versionHash": "4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9"
+        },
+        "summary": "In saved R46-R48, economic deficits and liquidation returns are constants; R48 broadcast-success is a status assignment without a send. In Base R45 quote except",
+        "score": 17.42252314801883,
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 10,
+    "omittedCount": 9,
+    "budget": {
+      "limit": 1800,
+      "used": 252,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "lessonGraph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 98,
+    "nodes": [
+      {
+        "id": "flashloan-lesson-numeric-fallback-20261021",
+        "versionHash": "4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "In saved R46-R48, economic deficits and liquidation returns are constants; R48 broadcast-success is a status assignment without a send. In Base R45 quote except",
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204"
+          }
+        ]
+      },
+      {
+        "id": "src-d58806f6c39794103076261a0177b1ac",
+        "versionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-21/04-learning-and-changed-state.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "flashloan-lesson-numeric-source-edge-20261021",
+        "versionHash": "6255972c9c846dd8815c1c4215f09351311c008269fb0d160aabcf77c0bc50d2",
+        "from": "src-d58806f6c39794103076261a0177b1ac",
+        "to": "flashloan-lesson-numeric-fallback-20261021",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "flashloan-lesson-numeric-fallback-20261021",
+        "target": "src-d58806f6c39794103076261a0177b1ac",
+        "edgeIds": [
+          "flashloan-lesson-numeric-source-edge-20261021"
+        ]
+      }
+    ],
+    "inspectedEdges": 3,
+    "truncated": true,
+    "truncationReasons": [
+      "depth"
+    ],
+    "budget": {
+      "limit": 1800,
+      "used": 427,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "lessonHydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 98,
+    "slices": [
+      {
+        "id": "flashloan-lesson-numeric-fallback-20261021",
+        "versionHash": "4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "In saved R46-R48, economic deficits and liquidation returns are constants; R48 broadcast-success is a status assignment without a send. In Base R45 quote except",
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204"
+          }
+        ],
+        "ref": {
+          "id": "flashloan-lesson-numeric-fallback-20261021",
+          "versionHash": "4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9"
+        },
+        "body": {
+          "statement": "In saved R46-R48, economic deficits and liquidation returns are constants; R48 broadcast-success is a status assignment without a send. In Base R45 quote exceptions can retain numeric fallback deficits. Some Base calls perform real quotes; classify each numeric result separately. These historical outputs do not establish executable economics or included transactions.",
+          "claimType": "observation",
+          "failureClass": "ASSUMPTION_AND_FALLBACK_AS_MEASUREMENT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "ASSUMPTION_AND_FALLBACK_AS_MEASUREMENT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-4660d32681ccb7a720a32bf1f2695348",
+              "versionHash": "95894442974d1246676c015f7cdc745dc4d300c441ae16e9638d3b9d4f6b535b"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-4660d32681ccb7a720a32bf1f2695348",
+                "versionHash": "95894442974d1246676c015f7cdc745dc4d300c441ae16e9638d3b9d4f6b535b"
+              },
+              "receiptHash": "093f8dc7d6137b18e4976df582b0fb2b59f3913913851fd2b45a01d2ac537a80"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "budget": {
+      "limit": 1800,
+      "used": 1012,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"flashloan-lesson-numeric-fallback-20261021\" version=\"4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9\" status=\"active\">{&quot;statement&quot;:&quot;In saved R46-R48, economic deficits and liquidation returns are constants; R48 broadcast-success is a status assignment without a send. In Base R45 quote exceptions can retain numeric fallback deficits. Some Base calls perform real quotes; classify each numeric result separately. These historical outputs do not establish executable economics or included transactions.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ASSUMPTION_AND_FALLBACK_AS_MEASUREMENT&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;action&quot;:&quot;scan&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;ASSUMPTION_AND_FALLBACK_AS_MEASUREMENT&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-4660d32681ccb7a720a32bf1f2695348&quot;,&quot;versionHash&quot;:&quot;95894442974d1246676c015f7cdc745dc4d300c441ae16e9638d3b9d4f6b535b&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-4660d32681ccb7a720a32bf1f2695348&quot;,&quot;versionHash&quot;:&quot;95894442974d1246676c015f7cdc745dc4d300c441ae16e9638d3b9d4f6b535b&quot;},&quot;receiptHash&quot;:&quot;093f8dc7d6137b18e4976df582b0fb2b59f3913913851fd2b45a01d2ac537a80&quot;}]}<cite source=\"src-d58806f6c39794103076261a0177b1ac\" version=\"ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497\" lines=\"1-15\" hash=\"c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204\"/></memory></memory_context>"
+  },
+  "approval": "none created; no procedure activated",
+  "adapter": "explicit local UTF-8 and JSON; no remote adapter or provider call"
+}

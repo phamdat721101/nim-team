@@ -1,0 +1,542 @@
+{
+  "proposalId": "89ed029c5a68850286500605ad16141a01badd08e39ebe2a0299cb8be04599fd",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "flashloan-ops-review-20261026-v1",
+    "expectedSequence": 336,
+    "sourceVersions": [
+      "d4165af46d66682d4d11bb776db1e1bd58b01b9843dbcbafb76d2f76da8caa65",
+      "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+      "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+        "expectedUnits": 41,
+        "coveredUnits": 41,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+        "expectedUnits": 46,
+        "coveredUnits": 46,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+        "expectedUnits": 76,
+        "coveredUnits": 76,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-ops-unused-principal-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T15:05:31.303Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+            "sourceVersionHash": "d4165af46d66682d4d11bb776db1e1bd58b01b9843dbcbafb76d2f76da8caa65",
+            "contentHash": "8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118",
+            "startLine": 1,
+            "endLine": 61,
+            "quoteHash": "8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Base R64 stores principal 45 WETH, unused 1.8, and a gross swap-return field of 43.118208. If that output excludes unused principal, shortfall is 0.081792 WETH rather than reported 1.881792; terminal balance basis is unresolved. These are conditional ledger checks, not realized loss.",
+          "claimType": "observation",
+          "failureClass": "UNUSED_PRINCIPAL_BASIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "operational",
+              "principal",
+              "bounded",
+              "approval",
+              "UNUSED_PRINCIPAL_BASIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-2e45eea496181bab020b3fe143468e44",
+              "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-2e45eea496181bab020b3fe143468e44",
+                "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+              },
+              "receiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-ops-unused-principal-20261026-supports",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T15:05:31.303Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+            "sourceVersionHash": "d4165af46d66682d4d11bb776db1e1bd58b01b9843dbcbafb76d2f76da8caa65",
+            "contentHash": "8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118",
+            "startLine": 1,
+            "endLine": 61,
+            "quoteHash": "8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+          "to": "flashloan-ops-unused-principal-20261026",
+          "relation": "supports",
+          "fromVersionHash": "d4165af46d66682d4d11bb776db1e1bd58b01b9843dbcbafb76d2f76da8caa65",
+          "toVersionHash": "00dac4fcb7e4c6ab938c090bdf762e53b0e38683d851c73e56dcf6f7bdd7e9b7"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-ops-bounded-search-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T15:05:31.303Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "The refreshed Arbitrum MCP solver exhausted its 100-evaluation budget and returned INCONCLUSIVE. Base completed a bounded grid after 128 evaluations and returned NO_OPPORTUNITY. Neither proves a global optimum; zero network cost was a pre-gas screening assumption.",
+          "claimType": "observation",
+          "failureClass": "INCONCLUSIVE_NOT_NO_OPPORTUNITY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "operational",
+              "principal",
+              "bounded",
+              "approval",
+              "INCONCLUSIVE_NOT_NO_OPPORTUNITY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-2e45eea496181bab020b3fe143468e44",
+              "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-2e45eea496181bab020b3fe143468e44",
+                "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+              },
+              "receiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-ops-bounded-search-20261026-supports",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T15:05:31.303Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-21f597e24f0bbb958154c5a3e1457b8b",
+          "to": "flashloan-ops-bounded-search-20261026",
+          "relation": "supports",
+          "fromVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+          "toVersionHash": "9175fbe2aab3c280e96b7e1d0cd06406aa27d9d7ba149feb3ffd84dc96a09518"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-ops-approval-labels-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T15:05:31.303Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Saved Arbitrum approval study ending block 518382585 contains 660 swaps, zero swaps >=50000 USD assumed, and zero hits among 1085 scorable large/unlimited approvals. Recall and future predictive accuracy are not identified from this sample.",
+          "claimType": "observation",
+          "failureClass": "ZERO_POSITIVE_LABELS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "operational",
+              "principal",
+              "bounded",
+              "approval",
+              "ZERO_POSITIVE_LABELS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-2e45eea496181bab020b3fe143468e44",
+              "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-2e45eea496181bab020b3fe143468e44",
+                "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+              },
+              "receiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-ops-approval-labels-20261026-supports",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T15:05:31.303Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-21f597e24f0bbb958154c5a3e1457b8b",
+          "to": "flashloan-ops-approval-labels-20261026",
+          "relation": "supports",
+          "fromVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+          "toVersionHash": "9a4cb6a2b4269d58d81e52986c24af4db1c7f2451ee463e5cb075735f763b5ef"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-ops-moving-entry-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T15:05:31.303Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "The refreshed Base float tick-traversal model first finds a profitable sampled trigger at 250000 USD-equivalent, whereas the earlier same-day snapshot model sampled 100000. These are state-specific counterfactual grid results with assumed gas/valuation, not detected triggers or native integer quotes.",
+          "claimType": "observation",
+          "failureClass": "STATE_DEPENDENT_ENTRY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "operational",
+              "principal",
+              "bounded",
+              "approval",
+              "STATE_DEPENDENT_ENTRY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-2e45eea496181bab020b3fe143468e44",
+              "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-2e45eea496181bab020b3fe143468e44",
+                "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+              },
+              "receiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-ops-moving-entry-20261026-supports",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T15:05:31.303Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-21f597e24f0bbb958154c5a3e1457b8b",
+          "to": "flashloan-ops-moving-entry-20261026",
+          "relation": "supports",
+          "fromVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+          "toVersionHash": "27a87b320b5a4d7a3ce7c8d4616f33787bfa3c61c6d0dd6f2ada901ca86e24c4"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-ops-hop-control-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-26T15:05:31.304Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+            "sourceVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+            "contentHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a",
+            "startLine": 1,
+            "endLine": 96,
+            "quoteHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Proposed: choose extra hops or split branches only when matched-state, same-principal native quotes/simulations improve net output after incremental costs and coverage checks. The reporting controls are specified but no new execution workflow has been verified; owner approval is required before procedural adoption.",
+          "claimType": "inference",
+          "failureClass": "MATCHED_HOP_CONTROL",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "operational",
+              "principal",
+              "bounded",
+              "approval",
+              "MATCHED_HOP_CONTROL"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-2e45eea496181bab020b3fe143468e44",
+              "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-2e45eea496181bab020b3fe143468e44",
+                "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+              },
+              "receiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-ops-hop-control-20261026-supports",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-26T15:05:31.304Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+            "sourceVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+            "contentHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a",
+            "startLine": 1,
+            "endLine": 96,
+            "quoteHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+          "to": "flashloan-ops-hop-control-20261026",
+          "relation": "supports",
+          "fromVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+          "toVersionHash": "3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e"
+        }
+      }
+    ]
+  }
+}

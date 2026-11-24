@@ -1,0 +1,151 @@
+[
+  {
+    "chain": "base",
+    "round": 64,
+    "source": "research/base/2026-10-26-base-round64-force-execution-dynamic-split/evidence/forced-trade-simulation.json",
+    "spotGapBpsReported": 13.53,
+    "nativeSimulationPayloadSaved": false,
+    "realizedNetUsd": null,
+    "fixedSplit52_44": null,
+    "accountingFinding": "Returned-swap versus total terminal balance basis must be reconciled; do not promote the claimed shortfall to measured loss.",
+    "unusedPrincipalWeth": 1.8,
+    "reportedShortfallWeth": 1.8817920000000044,
+    "conditionalShortfallIfSwapOutputExcludesUnusedWeth": 0.08179200000000719
+  },
+  {
+    "chain": "base",
+    "round": 65,
+    "source": "research/base/2026-10-26-base-round65-force-execution-dynamic-split/evidence/forced-trade-simulation.json",
+    "spotGapBpsReported": 13.53,
+    "nativeSimulationPayloadSaved": false,
+    "realizedNetUsd": null,
+    "fixedSplit52_44": null,
+    "accountingFinding": "Returned-swap versus total terminal balance basis must be reconciled; do not promote the claimed shortfall to measured loss.",
+    "unusedPrincipalWeth": 1.8
+  },
+  {
+    "chain": "arbitrum",
+    "round": 19,
+    "source": "research/arbitrum/2026-10-26-arbitrum-round19-force-execution-dynamic-split/evidence/forced-trade-simulation.json",
+    "spotGapBpsReported": 4.7238,
+    "nativeSimulationPayloadSaved": false,
+    "realizedNetUsd": null,
+    "fixedSplit52_44": true,
+    "accountingFinding": "Terminal-balance claim and parametric sweep are different evidence; no native payload or receipt establishes either as execution performance.",
+    "terminalClaim": {
+      "terminal_weth_balance": 43.0761,
+      "required_repayment_weth_morpho": 45,
+      "required_repayment_weth_aave": 45.0225,
+      "net_atomic_deficit_morpho_weth": -1.9239,
+      "net_atomic_deficit_aave_weth": -1.9464,
+      "preflight_intercept": "PASSED_OFFCHAIN_BLOCK",
+      "operator_wallet": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+      "operator_wallet_balance_eth": "0.001955264809564405",
+      "capital_preserved_pct": 100,
+      "loss_usd": 0
+    },
+    "sweepLast": {
+      "principal_usd": 103920.36,
+      "active_usd": 99763.54,
+      "fee_toll_usd": -897.87,
+      "slippage_usd": -886.63,
+      "net_pnl_usd": -1784.5,
+      "margin_bps": -178.9,
+      "solver_verdict": "REJECTED_DEFICIT"
+    }
+  },
+  {
+    "chain": "arbitrum",
+    "round": 20,
+    "source": "research/arbitrum/2026-10-26-arbitrum-round20-force-execution-dynamic-split/evidence/forced-trade-simulation.json",
+    "spotGapBpsReported": 14.5395,
+    "nativeSimulationPayloadSaved": false,
+    "realizedNetUsd": null,
+    "fixedSplit52_44": true,
+    "accountingFinding": "Terminal-balance claim and parametric sweep are different evidence; no native payload or receipt establishes either as execution performance.",
+    "terminalClaim": {
+      "terminal_weth_balance": 43.1258,
+      "required_repayment_weth_morpho": 45,
+      "required_repayment_weth_aave": 45.0225,
+      "net_atomic_deficit_morpho_weth": -1.8742,
+      "net_atomic_deficit_aave_weth": -1.8967,
+      "preflight_intercept": "PASSED_OFFCHAIN_BLOCK",
+      "operator_wallet": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+      "operator_wallet_balance_eth": "0.001955264809564405",
+      "capital_preserved_pct": 100,
+      "loss_usd": 0
+    },
+    "sweepLast": {
+      "principal_usd": 103631.28,
+      "active_usd": 99486.03,
+      "fee_toll_usd": -875.48,
+      "slippage_usd": -853.4,
+      "net_pnl_usd": -1728.88,
+      "margin_bps": -173.8,
+      "solver_verdict": "REJECTED_DEFICIT"
+    }
+  },
+  {
+    "chain": "sui",
+    "round": 21,
+    "source": "research/sui/2026-10-26-sui-round21-force-execution-dynamic-split/evidence/forced-trade-simulation.json",
+    "spotGapBpsReported": 3.2581,
+    "nativeSimulationPayloadSaved": false,
+    "realizedNetUsd": null,
+    "fixedSplit52_44": true,
+    "accountingFinding": "Terminal-balance claim and parametric sweep are different evidence; no native payload or receipt establishes either as execution performance.",
+    "terminalClaim": {
+      "terminal_sui_balance": 47958.6,
+      "required_repayment_sui_deepbook": 50000,
+      "required_repayment_sui_scallop": 50025,
+      "net_atomic_deficit_deepbook_sui": -2041.4,
+      "net_atomic_deficit_scallop_sui": -2066.4,
+      "preflight_intercept": "PASSED_OFFCHAIN_BLOCK",
+      "operator_wallet": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+      "operator_wallet_balance_sui": "5.017895689",
+      "operator_wallet_balance_usdc": "1.050238",
+      "capital_preserved_pct": 100,
+      "loss_usd": 0
+    },
+    "sweepLast": {
+      "principal_usd": 107425,
+      "active_usd": 103128,
+      "fee_toll_usd": -257.82,
+      "slippage_usd": -862.45,
+      "net_pnl_usd": -1120.27,
+      "margin_bps": -108.6,
+      "solver_verdict": "REJECTED_DEFICIT"
+    }
+  },
+  {
+    "chain": "sui",
+    "round": 22,
+    "source": "research/sui/2026-10-26-sui-round22-force-execution-dynamic-split/evidence/forced-trade-simulation.json",
+    "spotGapBpsReported": 3.2581,
+    "nativeSimulationPayloadSaved": false,
+    "realizedNetUsd": null,
+    "fixedSplit52_44": true,
+    "accountingFinding": "Terminal-balance claim and parametric sweep are different evidence; no native payload or receipt establishes either as execution performance.",
+    "terminalClaim": {
+      "terminal_sui_balance": 47958.6,
+      "required_repayment_sui_deepbook": 50000,
+      "required_repayment_sui_scallop": 50025,
+      "net_atomic_deficit_deepbook_sui": -2041.4,
+      "net_atomic_deficit_scallop_sui": -2066.4,
+      "preflight_intercept": "PASSED_OFFCHAIN_BLOCK",
+      "operator_wallet": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+      "operator_wallet_balance_sui": "5.017895689",
+      "operator_wallet_balance_usdc": "1.050238",
+      "operator_capital_loss_usd": 0.0
+    },
+    "sweepLast": {
+      "principal_usd": 107425,
+      "active_usd": 103128,
+      "fee_toll_usd": -257.82,
+      "slippage_usd": -862.45,
+      "net_pnl_usd": -1120.27,
+      "margin_bps": -108.6,
+      "solver_verdict": "REJECTED_DEFICIT"
+    }
+  }
+]

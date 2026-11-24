@@ -1,0 +1,101 @@
+{
+  "round": 37,
+  "chain": "sui-mainnet",
+  "chainIdentifier": "4btiuiMPvEENsttpZC7CZ53DruC3MAgfznDbASZ7DR6S",
+  "operator": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+  "confirmedBalanceMist": "17007788",
+  "confirmedBalanceSui": "0.017008",
+  "checkpointSequence": "336166364",
+  "checkpointDigest": "C4Csj9C5hsYPpV7TVXVmQuzSVP3yy6H1GzLznNYbTQ7z",
+  "targetProfitHurdleUsd": 10,
+  "freshTokensEvaluated": [
+    "afSUI",
+    "AUSD",
+    "CETUS",
+    "haSUI"
+  ],
+  "evaluatedFundingTiers": [
+    {
+      "tier": 1,
+      "amountSui": 50000,
+      "usd": 112500,
+      "qualified": true
+    },
+    {
+      "tier": 2,
+      "amountSui": 52500,
+      "usd": 118125,
+      "qualified": true
+    },
+    {
+      "tier": 3,
+      "amountSui": 55000,
+      "usd": 123750,
+      "qualified": true
+    },
+    {
+      "tier": 4,
+      "amountSui": 60000,
+      "usd": 135000,
+      "qualified": true
+    },
+    {
+      "tier": 5,
+      "amountSui": 65000,
+      "usd": 146250,
+      "qualified": true
+    },
+    {
+      "tier": 6,
+      "amountSui": 70000,
+      "usd": 157500,
+      "qualified": true
+    },
+    {
+      "tier": 7,
+      "amountUsdc": 110000,
+      "usd": 110000,
+      "qualified": true
+    }
+  ],
+  "liquidMathParameters": {
+    "depthModel": "D = L * sqrt(P) / 2",
+    "slippagePenalty": "Delta x^2 / (2 * D)",
+    "formulaUpgrade": "Pi_liq(Q) = B_statutory * Q - f_flash - f_gas - Slippage(Q)",
+    "statutoryBonusBps": 500,
+    "modeledLiquidationProfitUsd": 49.64
+  },
+  "stressTests": {
+    "swap1kUsd": {
+      "amountSui": 444.44,
+      "mist": 444444444444,
+      "afsuiDeficitMist": -160202902,
+      "afsuiDeficitSui": -0.160202902,
+      "afsuiDeficitUsd": -0.3604565295,
+      "ausdDeficitMist": -52970711545,
+      "ausdDeficitSui": -52.970711545,
+      "ausdDeficitUsd": -119.18410097625,
+      "triangularDeficitMist": -53286596349,
+      "triangularDeficitSui": -53.286596349,
+      "triangularDeficitUsd": -119.89484178525,
+      "simAResult": "FAILED_MOVE_ABORT",
+      "simAError": null
+    },
+    "allocation95Pct": {
+      "amountSui": 47500,
+      "mist": 47500000000000,
+      "afsuiDeficitSui": -1789.308952732,
+      "afsuiDeficitUsd": -4025.9451436470004
+    }
+  },
+  "microTrancheSimulation": {
+    "simBResult": "SUCCESS",
+    "simBError": null,
+    "grossProfitMist": 285354,
+    "grossProfitUsd": 0.0006420464999999999,
+    "clearsHurdle": false
+  },
+  "enforcerDecision": "BLOCKED_BY_PROFIT_HURDLE_GATE",
+  "enforcerRule": "enforce-profit-hurdle-hard-stop-20261020",
+  "timestamp": "2026-10-20T15:49:43.138Z"
+}

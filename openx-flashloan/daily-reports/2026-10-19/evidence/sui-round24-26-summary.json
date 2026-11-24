@@ -1,0 +1,1070 @@
+[
+  {
+    "round_id": "SUI-R24",
+    "chain": "sui-mainnet",
+    "tx": "Gks3T1XMaan6TDQvR7EQk7oVGRTy8oVC1jW7KkNgaqYH",
+    "checkpoint": 335773159,
+    "status": "SUCCESS",
+    "sender": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+    "sender_sui_delta_mist": -7183364,
+    "non_sender_sui_delta_mist": 1000,
+    "all_balance_changes": [
+      {
+        "owner": {
+          "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+        },
+        "amount": "1000",
+        "coinType": {
+          "repr": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        }
+      },
+      {
+        "owner": {
+          "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+        },
+        "amount": "206",
+        "coinType": {
+          "repr": "0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP"
+        }
+      },
+      {
+        "owner": {
+          "address": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a"
+        },
+        "amount": "-7183364",
+        "coinType": {
+          "repr": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        }
+      }
+    ],
+    "net_gas_mist": 7408546,
+    "residual_before_gas_mist": 225182,
+    "actual_swap_surplus_mist": 225182,
+    "cycles": [
+      {
+        "labels": [
+          "SUI",
+          "USDC",
+          "DEEP",
+          "COIN@5d4b3025",
+          "USDC",
+          "DEEP",
+          "SUI"
+        ],
+        "hop_count": 6,
+        "input_mist": 10000000,
+        "output_mist": 10347622
+      },
+      {
+        "labels": [
+          "SUI",
+          "USDC",
+          "DEEP",
+          "COIN@c0600061",
+          "USDC",
+          "DEEP",
+          "SUI"
+        ],
+        "hop_count": 6,
+        "input_mist": 10000000,
+        "output_mist": 10106984
+      },
+      {
+        "labels": [
+          "SUI",
+          "COIN@027792d9",
+          "USDC",
+          "DEEP",
+          "SUI"
+        ],
+        "hop_count": 4,
+        "input_mist": 10000000,
+        "output_mist": 9770576
+      }
+    ],
+    "before_gas_interpretation": "Router cycle surplus reconciles to sender delta plus net gas; third-party balance rows are not operator income and are not deducted again",
+    "pool_swap_events": 16,
+    "router_leg_events": 16,
+    "distinct_pools": null,
+    "distinct_router_pool_ids": 8,
+    "distinct_pool_scope": "unresolved for FLOWX_AMM; router ID reused for unrelated coin pairs",
+    "flash_borrows": [
+      {
+        "pool_id": "0xe05dafb5133bcffb8d59f4e12465dc0e9faeaa05e3e342a08fe135800e3e4407",
+        "borrow_quantity": "50000000000000",
+        "type_name": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+      }
+    ],
+    "paths": [
+      {
+        "quote_id": "d707f5c7-125a-4c1a-b4b0-63ed4870800f",
+        "ordered_assets": [
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "deeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+          "5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN"
+        ],
+        "labels": [
+          "SUI",
+          "USDC",
+          "DEEP",
+          "COIN@5d4b3025"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0x272b73ec0b5d613d14c1872ac63c0468bd2a7fb9f78de9aa09e31dbc950d3e86",
+          "0xe22236b04fa2a4c2897f139609ede7da90acd2c7b181a5c876fc54375a69fd94",
+          "0x17544259f33f56b2d035cf516e18bf0ad09e0c6d174892980da648f623aa8832"
+        ],
+        "venues": [
+          "MAGMA",
+          "DIPCOIN",
+          "TURBOS"
+        ],
+        "input_raw": "10000000",
+        "output_raw": "10101"
+      },
+      {
+        "quote_id": "4022b051-2383-492a-9355-3c7be609a954",
+        "ordered_assets": [
+          "5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN",
+          "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "deeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        ],
+        "labels": [
+          "COIN@5d4b3025",
+          "USDC",
+          "DEEP",
+          "SUI"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0xf9cc1ec13370eadcbb2cbbae715d0b134fd12d4bbe1aa9e2effccb7ee9822e5f",
+          "0xe22236b04fa2a4c2897f139609ede7da90acd2c7b181a5c876fc54375a69fd94",
+          "0x52a0098bcf2c2df9ba6551fc569748f7ee5ad620213c4269bff6a708eff4237d"
+        ],
+        "venues": [
+          "FLOWX_CLMM",
+          "DIPCOIN",
+          "AFTERMATH"
+        ],
+        "input_raw": "10101",
+        "output_raw": "10347622"
+      },
+      {
+        "quote_id": "729f0eae-86c2-4b22-a319-9ef1e8f0288c",
+        "ordered_assets": [
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "deeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+          "c060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN"
+        ],
+        "labels": [
+          "SUI",
+          "USDC",
+          "DEEP",
+          "COIN@c0600061"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0x272b73ec0b5d613d14c1872ac63c0468bd2a7fb9f78de9aa09e31dbc950d3e86",
+          "0xe22236b04fa2a4c2897f139609ede7da90acd2c7b181a5c876fc54375a69fd94",
+          "0xca270fff911f03bcab1428eb2b678ad458099f1507b52327013b5985670a7e25"
+        ],
+        "venues": [
+          "MAGMA",
+          "DIPCOIN",
+          "AFTERMATH"
+        ],
+        "input_raw": "10000000",
+        "output_raw": "10054"
+      },
+      {
+        "quote_id": "7cb27eea-6c48-4979-8506-f2a402d2df7f",
+        "ordered_assets": [
+          "c060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN",
+          "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "deeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        ],
+        "labels": [
+          "COIN@c0600061",
+          "USDC",
+          "DEEP",
+          "SUI"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0xceb542ae6c21433dfd61fd9cf06a7edc0ea4cee699cf5de3388ff91571fda1e6",
+          "0xe22236b04fa2a4c2897f139609ede7da90acd2c7b181a5c876fc54375a69fd94",
+          "0x52a0098bcf2c2df9ba6551fc569748f7ee5ad620213c4269bff6a708eff4237d"
+        ],
+        "venues": [
+          "CETUSDLMM",
+          "DIPCOIN",
+          "AFTERMATH"
+        ],
+        "input_raw": "10054",
+        "output_raw": "10106984"
+      },
+      {
+        "quote_id": "85ce3786-ce7c-4095-b501-093483ebf5c9",
+        "ordered_assets": [
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "027792d9fed7f9844eb4839566001bb6f6cb4804f66aa2da6fe1ee242d896881::coin::COIN"
+        ],
+        "labels": [
+          "SUI",
+          "COIN@027792d9"
+        ],
+        "hop_count": 1,
+        "ordered_pools": [
+          "0xca270fff911f03bcab1428eb2b678ad458099f1507b52327013b5985670a7e25"
+        ],
+        "venues": [
+          "AFTERMATH"
+        ],
+        "input_raw": "10000000",
+        "output_raw": "12"
+      },
+      {
+        "quote_id": "9fc2c42c-559a-43b0-bc4c-ae8425dae675",
+        "ordered_assets": [
+          "027792d9fed7f9844eb4839566001bb6f6cb4804f66aa2da6fe1ee242d896881::coin::COIN",
+          "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "deeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        ],
+        "labels": [
+          "COIN@027792d9",
+          "USDC",
+          "DEEP",
+          "SUI"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0xb557980214f5efcccf047bbae5d6eaebd35cff941780de6304cda911034499c6",
+          "0xe22236b04fa2a4c2897f139609ede7da90acd2c7b181a5c876fc54375a69fd94",
+          "0x52a0098bcf2c2df9ba6551fc569748f7ee5ad620213c4269bff6a708eff4237d"
+        ],
+        "venues": [
+          "AFTERMATH",
+          "DIPCOIN",
+          "AFTERMATH"
+        ],
+        "input_raw": "12",
+        "output_raw": "9770576"
+      }
+    ],
+    "router_quotes": [
+      {
+        "quote_id": "d707f5c7-125a-4c1a-b4b0-63ed4870800f",
+        "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "target": "5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN",
+        "quote_amount_in": "10000000",
+        "quote_amount_out": "10101",
+        "slippage": "50000",
+        "amount_in": "10000000",
+        "amount_out": "10101",
+        "amount_out_limit": "9595",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "4022b051-2383-492a-9355-3c7be609a954",
+        "from": "5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN",
+        "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "quote_amount_in": "10101",
+        "quote_amount_out": "10352738",
+        "slippage": "50000",
+        "amount_in": "10101",
+        "amount_out": "10347622",
+        "amount_out_limit": "9835101",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "729f0eae-86c2-4b22-a319-9ef1e8f0288c",
+        "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "target": "c060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN",
+        "quote_amount_in": "10000000",
+        "quote_amount_out": "10153",
+        "slippage": "50000",
+        "amount_in": "10000000",
+        "amount_out": "10054",
+        "amount_out_limit": "9645",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "7cb27eea-6c48-4979-8506-f2a402d2df7f",
+        "from": "c060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN",
+        "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "quote_amount_in": "10153",
+        "quote_amount_out": "10401493",
+        "slippage": "50000",
+        "amount_in": "10054",
+        "amount_out": "10106984",
+        "amount_out_limit": "9785065",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "85ce3786-ce7c-4095-b501-093483ebf5c9",
+        "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "target": "027792d9fed7f9844eb4839566001bb6f6cb4804f66aa2da6fe1ee242d896881::coin::COIN",
+        "quote_amount_in": "10000000",
+        "quote_amount_out": "12",
+        "slippage": "50000",
+        "amount_in": "10000000",
+        "amount_out": "12",
+        "amount_out_limit": "11",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "9fc2c42c-559a-43b0-bc4c-ae8425dae675",
+        "from": "027792d9fed7f9844eb4839566001bb6f6cb4804f66aa2da6fe1ee242d896881::coin::COIN",
+        "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "quote_amount_in": "12",
+        "quote_amount_out": "10141445",
+        "slippage": "50000",
+        "amount_in": "12",
+        "amount_out": "9770576",
+        "amount_out_limit": "9634372",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ],
+    "flags": [
+      "NEGATIVE_NATIVE_ECONOMIC_PNL"
+    ],
+    "_source": "openx-flashloan/daily-reports/2026-10-19/evidence/sui-r24-native-raw.json"
+  },
+  {
+    "round_id": "SUI-R25",
+    "chain": "sui-mainnet",
+    "tx": "6Mm1rGA5pFaMJ8cCkDSJ7W7biFFvGj34iCWMw9zKkAxm",
+    "checkpoint": 335777325,
+    "status": "SUCCESS",
+    "sender": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+    "sender_sui_delta_mist": -6398046,
+    "non_sender_sui_delta_mist": 1000,
+    "all_balance_changes": [
+      {
+        "owner": {
+          "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+        },
+        "amount": "1000",
+        "coinType": {
+          "repr": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        }
+      },
+      {
+        "owner": {
+          "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+        },
+        "amount": "279",
+        "coinType": {
+          "repr": "0x0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN"
+        }
+      },
+      {
+        "owner": {
+          "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+        },
+        "amount": "945",
+        "coinType": {
+          "repr": "0x549e8b69270defbfafd4f94e17ec44cdbdd99820b33bda2278dea3b9a32d3f55::cert::CERT"
+        }
+      },
+      {
+        "owner": {
+          "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+        },
+        "amount": "972",
+        "coinType": {
+          "repr": "0x83556891f4a0f233ce7b05cfe7f957d4020492a34f5405b2cb9377d060bef4bf::spring_sui::SPRING_SUI"
+        }
+      },
+      {
+        "owner": {
+          "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+        },
+        "amount": "978",
+        "coinType": {
+          "repr": "0xe44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD"
+        }
+      },
+      {
+        "owner": {
+          "address": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a"
+        },
+        "amount": "-6398046",
+        "coinType": {
+          "repr": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        }
+      }
+    ],
+    "net_gas_mist": 7317391,
+    "residual_before_gas_mist": 919345,
+    "actual_swap_surplus_mist": 919345,
+    "cycles": [
+      {
+        "labels": [
+          "SUI",
+          "OCEAN",
+          "CETUS",
+          "USDC",
+          "WAL",
+          "ALKIMI",
+          "SUI"
+        ],
+        "hop_count": 6,
+        "input_mist": 10000000,
+        "output_mist": 10367964
+      },
+      {
+        "labels": [
+          "SUI",
+          "COIN@0ee60b25",
+          "MUSD",
+          "SUI"
+        ],
+        "hop_count": 3,
+        "input_mist": 10000000,
+        "output_mist": 10430478
+      },
+      {
+        "labels": [
+          "SUI",
+          "USDC",
+          "CERT",
+          "SPRING_SUI",
+          "STSUI",
+          "USDC",
+          "SUI"
+        ],
+        "hop_count": 6,
+        "input_mist": 10000000,
+        "output_mist": 10120903
+      }
+    ],
+    "before_gas_interpretation": "Router cycle surplus reconciles to sender delta plus net gas; third-party balance rows are not operator income and are not deducted again",
+    "pool_swap_events": 15,
+    "router_leg_events": 15,
+    "distinct_pools": null,
+    "distinct_router_pool_ids": 14,
+    "distinct_pool_scope": "unresolved for FLOWX_AMM; router ID reused for unrelated coin pairs",
+    "flash_borrows": [
+      {
+        "pool_id": "0xe05dafb5133bcffb8d59f4e12465dc0e9faeaa05e3e342a08fe135800e3e4407",
+        "borrow_quantity": "50000000000000",
+        "type_name": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+      }
+    ],
+    "paths": [
+      {
+        "quote_id": "1fd015e7-5a1a-49cb-b993-dfe51812a28b",
+        "ordered_assets": [
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "a8816d3a6e3136e86bc2873b1f94a15cadc8af2703c075f2d546c2ae367f4df9::ocean::OCEAN",
+          "06864a6f921804860930db6ddbe2e16acdf8504495ea7481637a1c8b9a8fe54b::cetus::CETUS",
+          "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC"
+        ],
+        "labels": [
+          "SUI",
+          "OCEAN",
+          "CETUS",
+          "USDC"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0x4767491ff9ff09f1dad6f0b1b4ecc2dc829329903975403d48834e496389583e",
+          "0x36fd10e7efaf5adf430fa6c439fc299abf470ffb371c707a6587e28fc1bdbf6d",
+          "0x272388eceeebad03d3e3d3d1e6e88a7257182301e65e864ea5e36fe82d1380d1"
+        ],
+        "venues": [
+          "FLOWX_CLMM",
+          "CETUS",
+          "CETUS"
+        ],
+        "input_raw": "10000000",
+        "output_raw": "10134"
+      },
+      {
+        "quote_id": "ec850659-662a-4a48-b58a-ce5b35704a3e",
+        "ordered_assets": [
+          "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "356a26eb9e012a68958082340d4c4116e7f55615cf27affcff209cf0ae544f59::wal::WAL",
+          "1a8f4bc33f8ef7fbc851f156857aa65d397a6a6fd27a7ac2ca717b51f2fd9489::alkimi::ALKIMI",
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        ],
+        "labels": [
+          "USDC",
+          "WAL",
+          "ALKIMI",
+          "SUI"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0x4f665396e49a6a9f233580eed6dfdeff9b5e1054094f27dbb2bd568bdc4e75d5",
+          "0xf94fb16850859acf4517e1f4f8cad9e5c8095bc8077ebb87ed9d569dc35285a4",
+          "0x5cf7e2ec9311d9057e43477a29bd457c51beeb1ddcd151c385a295dbb3c0fb18"
+        ],
+        "venues": [
+          "CETUS",
+          "CETUS",
+          "CETUS"
+        ],
+        "input_raw": "10134",
+        "output_raw": "10367964"
+      },
+      {
+        "quote_id": "5ec2d0bd-fd4e-4b5b-9c22-5353f9e869ba",
+        "ordered_assets": [
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN",
+          "e44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD"
+        ],
+        "labels": [
+          "SUI",
+          "COIN@0ee60b25",
+          "MUSD"
+        ],
+        "hop_count": 2,
+        "ordered_pools": [
+          "0x5c3d18ddf20870d7a2dd56b989531ade8e578e502964feaf5eb1fce0dea44d59",
+          "0x58dc873dcf637e3532c40c39accc38992a6b85e8a17c9182ae931d1f8401f493"
+        ],
+        "venues": [
+          "CETUS",
+          "AFTERMATH"
+        ],
+        "input_raw": "10000000",
+        "output_raw": "9789572"
+      },
+      {
+        "quote_id": "4c0a3c6e-2d92-4d01-b8ee-fc80ff2442ef",
+        "ordered_assets": [
+          "e44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD",
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        ],
+        "labels": [
+          "MUSD",
+          "SUI"
+        ],
+        "hop_count": 1,
+        "ordered_pools": [
+          "0x98327d7d07581bf78dfe277d8a88de39b4766962e8859b2050a1ca03e9fa2a16"
+        ],
+        "venues": [
+          "AFTERMATH"
+        ],
+        "input_raw": "9789572",
+        "output_raw": "10430478"
+      },
+      {
+        "quote_id": "6570ab0a-0f99-4420-837d-4e0fc68cae9c",
+        "ordered_assets": [
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "549e8b69270defbfafd4f94e17ec44cdbdd99820b33bda2278dea3b9a32d3f55::cert::CERT",
+          "83556891f4a0f233ce7b05cfe7f957d4020492a34f5405b2cb9377d060bef4bf::spring_sui::SPRING_SUI"
+        ],
+        "labels": [
+          "SUI",
+          "USDC",
+          "CERT",
+          "SPRING_SUI"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0x544be2f8ecfe6b6719542c21c89064afef792f1a7062cf14c80ca0cdd39e7550",
+          "0x3621c2726246bb60bf8de75292f7227d0d4af33d33db305610ec44e5290da197",
+          "0x52ac89ee8c446638930f53129803f026a04028d2c0deef314321f71c69ab7f78"
+        ],
+        "venues": [
+          "AFTERMATH",
+          "CETUS",
+          "AFTERMATH"
+        ],
+        "input_raw": "10000000",
+        "output_raw": "9729111"
+      },
+      {
+        "quote_id": "55beadca-bb28-42eb-bd5f-bd0182ad00a9",
+        "ordered_assets": [
+          "83556891f4a0f233ce7b05cfe7f957d4020492a34f5405b2cb9377d060bef4bf::spring_sui::SPRING_SUI",
+          "d1b72982e40348d069bb1ff701e634c117bb5f741f44dff91e472d3b01461e55::stsui::STSUI",
+          "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        ],
+        "labels": [
+          "SPRING_SUI",
+          "STSUI",
+          "USDC",
+          "SUI"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0x52ac89ee8c446638930f53129803f026a04028d2c0deef314321f71c69ab7f78",
+          "0x94bba65b79df597d954ff8357f3180d95371d3049c4b953c5d3f7b79c4c5b6c5",
+          "0xa6e2dcbce9dd338ba9d0709c22fa379a9a55b441ed9454494d4227710547e87d"
+        ],
+        "venues": [
+          "AFTERMATH",
+          "CETUS",
+          "MAGMA"
+        ],
+        "input_raw": "9729111",
+        "output_raw": "10120903"
+      }
+    ],
+    "router_quotes": [
+      {
+        "quote_id": "1fd015e7-5a1a-49cb-b993-dfe51812a28b",
+        "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "target": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+        "quote_amount_in": "10000000",
+        "quote_amount_out": "10134",
+        "slippage": "50000",
+        "amount_in": "10000000",
+        "amount_out": "10134",
+        "amount_out_limit": "9627",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "ec850659-662a-4a48-b58a-ce5b35704a3e",
+        "from": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+        "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "quote_amount_in": "10134",
+        "quote_amount_out": "10367964",
+        "slippage": "50000",
+        "amount_in": "10134",
+        "amount_out": "10367964",
+        "amount_out_limit": "9849565",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "5ec2d0bd-fd4e-4b5b-9c22-5353f9e869ba",
+        "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "target": "e44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD",
+        "quote_amount_in": "10000000",
+        "quote_amount_out": "9794397",
+        "slippage": "50000",
+        "amount_in": "10000000",
+        "amount_out": "9789572",
+        "amount_out_limit": "9304677",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "4c0a3c6e-2d92-4d01-b8ee-fc80ff2442ef",
+        "from": "e44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD",
+        "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "quote_amount_in": "9794397",
+        "quote_amount_out": "10440837",
+        "slippage": "50000",
+        "amount_in": "9789572",
+        "amount_out": "10430478",
+        "amount_out_limit": "9913908",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "6570ab0a-0f99-4420-837d-4e0fc68cae9c",
+        "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "target": "83556891f4a0f233ce7b05cfe7f957d4020492a34f5405b2cb9377d060bef4bf::spring_sui::SPRING_SUI",
+        "quote_amount_in": "10000000",
+        "quote_amount_out": "9738864",
+        "slippage": "50000",
+        "amount_in": "10000000",
+        "amount_out": "9729111",
+        "amount_out_limit": "9251920",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "55beadca-bb28-42eb-bd5f-bd0182ad00a9",
+        "from": "83556891f4a0f233ce7b05cfe7f957d4020492a34f5405b2cb9377d060bef4bf::spring_sui::SPRING_SUI",
+        "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "quote_amount_in": "9738864",
+        "quote_amount_out": "10136042",
+        "slippage": "50000",
+        "amount_in": "9729111",
+        "amount_out": "10120903",
+        "amount_out_limit": "9619596",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ],
+    "flags": [
+      "NEGATIVE_NATIVE_ECONOMIC_PNL"
+    ],
+    "_source": "openx-flashloan/daily-reports/2026-10-19/evidence/sui-r25-native-raw.json"
+  },
+  {
+    "round_id": "SUI-R26",
+    "chain": "sui-mainnet",
+    "tx": "5sjMvXgrqdmS32Ha19mUHfitsdcuG2HQTma9Km1V9Z3F",
+    "checkpoint": 335781248,
+    "status": "SUCCESS",
+    "sender": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+    "sender_sui_delta_mist": -4969160,
+    "non_sender_sui_delta_mist": 0,
+    "all_balance_changes": [
+      {
+        "owner": {
+          "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+        },
+        "amount": "279",
+        "coinType": {
+          "repr": "0x0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN"
+        }
+      },
+      {
+        "owner": {
+          "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+        },
+        "amount": "51",
+        "coinType": {
+          "repr": "0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP"
+        }
+      },
+      {
+        "owner": {
+          "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+        },
+        "amount": "952",
+        "coinType": {
+          "repr": "0xe44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD"
+        }
+      },
+      {
+        "owner": {
+          "address": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a"
+        },
+        "amount": "-4969160",
+        "coinType": {
+          "repr": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        }
+      }
+    ],
+    "net_gas_mist": 5520730,
+    "residual_before_gas_mist": 551570,
+    "actual_swap_surplus_mist": 551570,
+    "cycles": [
+      {
+        "labels": [
+          "SUI",
+          "BLUB",
+          "BEASTIES",
+          "FLX",
+          "USDC",
+          "DMC",
+          "SUI"
+        ],
+        "hop_count": 6,
+        "input_mist": 10000000,
+        "output_mist": 10260807
+      },
+      {
+        "labels": [
+          "SUI",
+          "COIN@c0600061",
+          "USDC",
+          "CERT",
+          "DEEP",
+          "SUI"
+        ],
+        "hop_count": 5,
+        "input_mist": 10000000,
+        "output_mist": 10137522
+      },
+      {
+        "labels": [
+          "SUI",
+          "COIN@0ee60b25",
+          "MUSD",
+          "SUI"
+        ],
+        "hop_count": 3,
+        "input_mist": 10000000,
+        "output_mist": 10153241
+      }
+    ],
+    "before_gas_interpretation": "Router cycle surplus reconciles to sender delta plus net gas; third-party balance rows are not operator income and are not deducted again",
+    "pool_swap_events": 14,
+    "router_leg_events": 14,
+    "distinct_pools": null,
+    "distinct_router_pool_ids": 12,
+    "distinct_pool_scope": "unresolved for FLOWX_AMM; router ID reused for unrelated coin pairs",
+    "flash_borrows": [
+      {
+        "pool_id": "0xe05dafb5133bcffb8d59f4e12465dc0e9faeaa05e3e342a08fe135800e3e4407",
+        "borrow_quantity": "50000000000000",
+        "type_name": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+      }
+    ],
+    "paths": [
+      {
+        "quote_id": "9d4c69d9-efde-4b59-ba47-4195703a4c40",
+        "ordered_assets": [
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "fa7ac3951fdca92c5200d468d31a365eb03b2be9936fde615e69f0c1274ad3a0::BLUB::BLUB",
+          "ae723a3b4509af4653e0e5b81863ba67afe35a30f00b810af3df896a76d8a29a::beasties::BEASTIES",
+          "6dae8ca14311574fdfe555524ea48558e3d1360d1607d1c7f98af867e3b7976c::flx::FLX"
+        ],
+        "labels": [
+          "SUI",
+          "BLUB",
+          "BEASTIES",
+          "FLX"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0xc30a02db9782ec04469d4a956e4e3620ee690675f662e9cec866acdd578c87a2",
+          "0xb65dcbf63fd3ad5d0ebfbf334780dc9f785eff38a4459e37ab08fa79576ee511",
+          "0xb65dcbf63fd3ad5d0ebfbf334780dc9f785eff38a4459e37ab08fa79576ee511"
+        ],
+        "venues": [
+          "CETUS",
+          "FLOWX_AMM",
+          "FLOWX_AMM"
+        ],
+        "input_raw": "10000000",
+        "output_raw": "13917009"
+      },
+      {
+        "quote_id": "20e57354-d09d-412b-a46b-32943f316c97",
+        "ordered_assets": [
+          "6dae8ca14311574fdfe555524ea48558e3d1360d1607d1c7f98af867e3b7976c::flx::FLX",
+          "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "4c981f3ff786cdb9e514da897ab8a953647dae2ace9679e8358eec1e3e8871ac::dmc::DMC",
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        ],
+        "labels": [
+          "FLX",
+          "USDC",
+          "DMC",
+          "SUI"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0xb65dcbf63fd3ad5d0ebfbf334780dc9f785eff38a4459e37ab08fa79576ee511",
+          "0xa288810f820498f7c2bca41cfadea3e99bd152b3dbeb2c282bb4b9c909f71c6d",
+          "0xfb0a121636b800163c2f94c53d54ad7d893f139bfdc083a29353cde7be17f99e"
+        ],
+        "venues": [
+          "FLOWX_AMM",
+          "CETUS",
+          "CETUS"
+        ],
+        "input_raw": "13917009",
+        "output_raw": "10260807"
+      },
+      {
+        "quote_id": "afdd119b-7787-436c-ad3f-70d27d72b38a",
+        "ordered_assets": [
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "c060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN",
+          "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+          "549e8b69270defbfafd4f94e17ec44cdbdd99820b33bda2278dea3b9a32d3f55::cert::CERT"
+        ],
+        "labels": [
+          "SUI",
+          "COIN@c0600061",
+          "USDC",
+          "CERT"
+        ],
+        "hop_count": 3,
+        "ordered_pools": [
+          "0xce376636a98742f64a81cee5297b29bf969032e273e4394951c313e617e57b8b",
+          "0xceb542ae6c21433dfd61fd9cf06a7edc0ea4cee699cf5de3388ff91571fda1e6",
+          "0x3621c2726246bb60bf8de75292f7227d0d4af33d33db305610ec44e5290da197"
+        ],
+        "venues": [
+          "KRIYA_AMM",
+          "CETUSDLMM",
+          "CETUS"
+        ],
+        "input_raw": "10000000",
+        "output_raw": "9445609"
+      },
+      {
+        "quote_id": "6b26f1e9-46e8-4b64-adb5-16b1d7a624bc",
+        "ordered_assets": [
+          "549e8b69270defbfafd4f94e17ec44cdbdd99820b33bda2278dea3b9a32d3f55::cert::CERT",
+          "deeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        ],
+        "labels": [
+          "CERT",
+          "DEEP",
+          "SUI"
+        ],
+        "hop_count": 2,
+        "ordered_pools": [
+          "0xcea2e05cd6f0c2e34167696ffa8784e0d27d3461e3d12862f1ecf221626cf932",
+          "0x2402822e204f11b2241507a60b6d2642635a13d9d0bd64c4d5d28b462aff3682"
+        ],
+        "venues": [
+          "BLUEFIN",
+          "AFTERMATH"
+        ],
+        "input_raw": "9445609",
+        "output_raw": "10137522"
+      },
+      {
+        "quote_id": "7a16fcf7-edd6-4050-98bb-feca89c0a432",
+        "ordered_assets": [
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+          "0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN"
+        ],
+        "labels": [
+          "SUI",
+          "COIN@0ee60b25"
+        ],
+        "hop_count": 1,
+        "ordered_pools": [
+          "0x5c3d18ddf20870d7a2dd56b989531ade8e578e502964feaf5eb1fce0dea44d59"
+        ],
+        "venues": [
+          "CETUS"
+        ],
+        "input_raw": "10000000",
+        "output_raw": "2791782"
+      },
+      {
+        "quote_id": "7c7045ff-9bef-4c0f-9877-0d6d9fe74eda",
+        "ordered_assets": [
+          "0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN",
+          "e44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD",
+          "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+        ],
+        "labels": [
+          "COIN@0ee60b25",
+          "MUSD",
+          "SUI"
+        ],
+        "hop_count": 2,
+        "ordered_pools": [
+          "0x58dc873dcf637e3532c40c39accc38992a6b85e8a17c9182ae931d1f8401f493",
+          "0x98327d7d07581bf78dfe277d8a88de39b4766962e8859b2050a1ca03e9fa2a16"
+        ],
+        "venues": [
+          "AFTERMATH",
+          "AFTERMATH"
+        ],
+        "input_raw": "2791782",
+        "output_raw": "10153241"
+      }
+    ],
+    "router_quotes": [
+      {
+        "quote_id": "9d4c69d9-efde-4b59-ba47-4195703a4c40",
+        "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "target": "6dae8ca14311574fdfe555524ea48558e3d1360d1607d1c7f98af867e3b7976c::flx::FLX",
+        "quote_amount_in": "10000000",
+        "quote_amount_out": "13917009",
+        "slippage": "50000",
+        "amount_in": "10000000",
+        "amount_out": "13917009",
+        "amount_out_limit": "13221158",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "20e57354-d09d-412b-a46b-32943f316c97",
+        "from": "6dae8ca14311574fdfe555524ea48558e3d1360d1607d1c7f98af867e3b7976c::flx::FLX",
+        "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "quote_amount_in": "13917009",
+        "quote_amount_out": "10260807",
+        "slippage": "50000",
+        "amount_in": "13917009",
+        "amount_out": "10260807",
+        "amount_out_limit": "9747766",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "afdd119b-7787-436c-ad3f-70d27d72b38a",
+        "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "target": "549e8b69270defbfafd4f94e17ec44cdbdd99820b33bda2278dea3b9a32d3f55::cert::CERT",
+        "quote_amount_in": "10000000",
+        "quote_amount_out": "9445609",
+        "slippage": "50000",
+        "amount_in": "10000000",
+        "amount_out": "9445609",
+        "amount_out_limit": "8973328",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "6b26f1e9-46e8-4b64-adb5-16b1d7a624bc",
+        "from": "549e8b69270defbfafd4f94e17ec44cdbdd99820b33bda2278dea3b9a32d3f55::cert::CERT",
+        "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "quote_amount_in": "9445609",
+        "quote_amount_out": "10142377",
+        "slippage": "50000",
+        "amount_in": "9445609",
+        "amount_out": "10137522",
+        "amount_out_limit": "9635258",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "7a16fcf7-edd6-4050-98bb-feca89c0a432",
+        "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "target": "0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN",
+        "quote_amount_in": "10000000",
+        "quote_amount_out": "2791782",
+        "slippage": "50000",
+        "amount_in": "10000000",
+        "amount_out": "2791782",
+        "amount_out_limit": "2652192",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "quote_id": "7c7045ff-9bef-4c0f-9877-0d6d9fe74eda",
+        "from": "0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN",
+        "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+        "quote_amount_in": "2791782",
+        "quote_amount_out": "10163326",
+        "slippage": "50000",
+        "amount_in": "2791782",
+        "amount_out": "10153241",
+        "amount_out_limit": "9655159",
+        "fee_amount": "0",
+        "fee_rate": 0,
+        "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    ],
+    "flags": [
+      "NEGATIVE_NATIVE_ECONOMIC_PNL"
+    ],
+    "_source": "openx-flashloan/daily-reports/2026-10-19/evidence/sui-r26-native-raw.json"
+  }
+]

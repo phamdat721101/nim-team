@@ -1,0 +1,33 @@
+{
+  "skill": "flashloan-next-trade-source-validation",
+  "output": {
+    "status": "passed",
+    "source": "openx-flashloan/daily-reports/2026-10-21/06-next-trade-memory-lessons.md",
+    "sourceCount": 5,
+    "checkedAt": "2026-10-21T14:02:09.169Z"
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status,source,checkedAt)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "flashloan-next-trade-source-validation",
+    "traceId": "667e5fc8-9495-4583-b9dd-50c8634ac3de",
+    "startedAt": "2026-10-21T14:02:09.163Z",
+    "durationMs": 209,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0
+  }
+}

@@ -1,0 +1,2 @@
+round,strategy,route,hops,notional_usd,trade_pnl_usd,gas_usd,flags,log_claim,verdict
+E-R9,S3 same-pool round trip x2,USDC>USD₮0>USDC (0xbe3ad6 UniV3 1bp) + USDC>ARB>USDC (0xb0f6ca UniV3 5bp),4,0.10,-0.059988,0.023,SAME_POOL_ROUNDTRIP|PREFUNDED_SWEEP|NEGATIVE_TRADE_PNL,"Level-2 approval overhang + tick-map audit; 1.162313 USDC net profit swept, >$0 profit PASSED",MISMATCH: profit was operator prefund; verified this session (2026-10-17) - previously unchecked by the 2026-10-16 audit

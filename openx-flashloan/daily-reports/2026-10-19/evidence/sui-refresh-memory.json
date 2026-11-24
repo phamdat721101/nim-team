@@ -1,0 +1,321 @@
+{
+  "status": "recorded",
+  "proposalId": "295cdf2b2ace74141da69e8a5b472c21614cd77362628d72061e913b3c4e30b6",
+  "receiptHash": "cc6fef6443b4cb67462d26de0d958a20fdade64ad9a8b233f83888a63ffbbd79",
+  "episodeId": "ep-461452c23db6ed1e6076869326386f0d",
+  "recordIds": [
+    "sui-r21-native-loss-20261019",
+    "sui-r21-route-metadata-20261019",
+    "sui-r21-allocation-evidence-20261019",
+    "lesson-sui-evidence-applied-not-recalled-20261019",
+    "sui-ordered-joint-simulation-hypothesis-20261019",
+    "sui-refresh-evidence-link-0-20261019",
+    "sui-refresh-evidence-link-1-20261019",
+    "sui-refresh-evidence-link-2-20261019"
+  ],
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 49,
+    "hits": [
+      {
+        "id": "src-d039628e70ddf150eac81b30c0cbe646:chunk:6",
+        "recordId": "src-d039628e70ddf150eac81b30c0cbe646",
+        "kind": "source",
+        "status": "active",
+        "summary": "Added three canonical Sui raw responses, full route and pool-event decoding, and an extended 30-receipt ledger. The previously latest ARB-R18 is no longer the l",
+        "score": 19.330708745712467,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 83,
+            "endLine": 90,
+            "quoteHash": "0248907546b241e885d9f34ebe81d03ec206c13e4e467bad6e1b5e405251db6c"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-d039628e70ddf150eac81b30c0cbe646:chunk:5",
+        "recordId": "src-d039628e70ddf150eac81b30c0cbe646",
+        "kind": "source",
+        "status": "active",
+        "summary": "ERC-20 Approval monitoring is not an applicable permission model for these Sui native-coin PTBs. Record Sui ownership, coin/object versions, capabilities and an",
+        "score": 11.158887950914902,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 62,
+            "endLine": 82,
+            "quoteHash": "207b6253e45d73492dde4c86fc456dd986b96d2d5d1d5aa094926502dcd3d088"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-0b59752924c5fa94eb22109f304db50e:chunk:3",
+        "recordId": "src-0b59752924c5fa94eb22109f304db50e",
+        "kind": "source",
+        "status": "active",
+        "summary": "Accordingly, the findings' approximately −597.39 SUI full-allocation deficit is a **reported extrapolation**, not independently verified realized loss or a comp",
+        "score": 11.037301026718614,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 52,
+            "endLine": 61,
+            "quoteHash": "4cb409ae950f6fba49794487eea1c40a1f6f6834007a106f7045b845ca7662ed"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 85,
+    "budget": {
+      "limit": 1200,
+      "used": 525,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrate": {
+    "snapshotSequence": 49,
+    "slices": [
+      {
+        "id": "sui-r21-native-loss-20261019:chunk:0",
+        "recordId": "sui-r21-native-loss-20261019",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R21 actual swap surplus is 1320059 MIST before 4926411 MIST gas. Sender native delta is -3606352 MIST; other recipients balance credits are not operator inc",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "Sui R21 actual swap surplus is 1320059 MIST before 4926411 MIST gas. Sender native delta is -3606352 MIST; other recipients balance credits are not operator income or a second deduction."
+      },
+      {
+        "id": "sui-r21-route-metadata-20261019:chunk:0",
+        "recordId": "sui-r21-route-metadata-20261019",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R21 has 18 protocol swaps and six high-level router calls. FLOWX_AMM router IDs repeat for incompatible pairs, so distinct physical pool count is unresolved",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "Sui R21 has 18 protocol swaps and six high-level router calls. FLOWX_AMM router IDs repeat for incompatible pairs, so distinct physical pool count is unresolved."
+      },
+      {
+        "id": "sui-r21-allocation-evidence-20261019:chunk:0",
+        "recordId": "sui-r21-allocation-evidence-20261019",
+        "kind": "fact",
+        "status": "active",
+        "summary": "R21 deploys 0.030 SUI of a 50000 SUI loan. Its 95-percent-allocation audit extrapolates two 10000 SUI quotes, rather than simulating a complete full-allocation ",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "R21 deploys 0.030 SUI of a 50000 SUI loan. Its 95-percent-allocation audit extrapolates two 10000 SUI quotes, rather than simulating a complete full-allocation PTB."
+      }
+    ],
+    "omittedIds": [],
+    "estimatedTokens": 638
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 49,
+    "nodes": [
+      {
+        "id": "sui-r21-native-loss-20261019",
+        "versionHash": "f6e1a060b8a9bae9ccc0df8dd7e3cddcfa4e27221af7d858a6732991500d33f3",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R21 actual swap surplus is 1320059 MIST before 4926411 MIST gas. Sender native delta is -3606352 MIST; other recipients balance credits are not operator inc",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      },
+      {
+        "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "id": "sui-refresh-evidence-link-0-20261019",
+        "versionHash": "3a91f7d1ccf51882c23ef8e8c6379ca1ac7eac2dadb7278ae48d8c65665e0de9",
+        "from": "sui-r21-native-loss-20261019",
+        "to": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "relation": "supports",
+        "binding": "snapshot"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "sui-r21-native-loss-20261019",
+        "target": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "edgeIds": [
+          "sui-refresh-evidence-link-0-20261019"
+        ]
+      }
+    ],
+    "inspectedEdges": 4,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 1500,
+      "used": 516,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "lessonRecall": {
+    "schemaVersion": 2,
+    "snapshotSequence": 49,
+    "hits": [
+      {
+        "ref": {
+          "id": "lesson-sui-native-router-accounting-20261018",
+          "versionHash": "7b51269dce536dc9e992ce9ae8c008ee8ad691bfbf522b72ec88e0f041565d7b"
+        },
+        "summary": "Use settlement-native effects and decoded protocol hops when auditing Sui flashloan reports. USDC-only deltas miss native losses; quote profit is not realized p",
+        "score": 5.212289049695107,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: uncertain",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+          "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+        },
+        "summary": "Recalled lessons, router metadata IDs and quote extrapolations do not prove applied receipt accounting, physical pool identity or full-allocation simulation. R2",
+        "score": 3.8556795053596127,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: uncertain",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 3,
+    "omittedCount": 1,
+    "budget": {
+      "limit": 1400,
+      "used": 491,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "ownerApproval": "No procedure or rule activated",
+  "priorLessonReuse": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "7adea37a82283a37d06b9b2aef371c35db5870385f3bd3e51785f7d2eec42e19",
+      "sequence": 50,
+      "previousReceiptHash": "cc6fef6443b4cb67462d26de0d958a20fdade64ad9a8b233f83888a63ffbbd79",
+      "proposalHash": "949579628b85a062b947dc27596504f48600eef94199b232676c1e60710a3737",
+      "idempotencyKey": "reuse-432702e47433889ced65ccc626bdc78d",
+      "recordsHash": "d129f91e4c8858c4224891aee3ac2a9cb69d899fdd62c82bd779a86f4a693ec1",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-18T17:05:18.347Z",
+      "receiptHash": "021a3d964d0eb47d7bfa3e70a3a273297630c6772ec1c796c8e5689ceac5c1e6",
+      "schemaVersion": 2,
+      "validator": "knowledge-v2"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "interventionEpisode": "b1dd1b0578429669a34886cba4805dbdea09c0545031da568362fd50daded96d"
+}

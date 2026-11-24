@@ -1,0 +1,48 @@
+{
+  "spec_id": "SPEC-2026-000062",
+  "feature_name": "Read-only flashloan report extension through R26",
+  "dependencies": [
+    {
+      "package_or_module": "./openx-flashloan/round26-sui-level2-scan/round26-sui-scan-and-preflight.ts",
+      "symbol": "runRound26SuiScanAndPreflight",
+      "file_location": "openx-flashloan/round26-sui-level2-scan/round26-sui-scan-and-preflight.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Read-only evidence reconciliation and fillable reporting",
+    "isolation_boundaries": "No execution code edits, no signing, no owner-rule activation",
+    "execution_flow": [
+      "Recall and hydrate source evidence",
+      "Decode missing receipts",
+      "Deduplicate and reconcile cash flows",
+      "Record Level-2 coverage and unknowns",
+      "Verify report and propose cited learning"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "prior_receipts": 31,
+      "new_receipts": 5
+    },
+    "outputs": {
+      "unique_receipts": 36,
+      "actual_sui_hops": [
+        16,
+        15,
+        14
+      ]
+    },
+    "error_states": [
+      "RPC_UNAVAILABLE",
+      "INVALID_CITATION",
+      "UNKNOWN_INVENTORY",
+      "TICK_COVERAGE_EXHAUSTED"
+    ]
+  },
+  "test_criteria": [
+    "unique_receipts_36",
+    "native_delta_reconciliation",
+    "actual_hops_16_15_14",
+    "source_hashes_and_links"
+  ]
+}

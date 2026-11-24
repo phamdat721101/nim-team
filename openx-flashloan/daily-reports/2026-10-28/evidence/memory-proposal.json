@@ -1,0 +1,1037 @@
+{
+  "proposalId": "6a2a04c571e8b281fe58e757153d57f81d1b5fd3d2cd4db0ca8d7c400e0ce2d9",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "flashloan-daily-20261028-lessons-1757",
+    "expectedSequence": 440,
+    "sourceVersions": [
+      "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+        "expectedUnits": 64,
+        "coveredUnits": 64,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-force-trade-solvency",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Operator directives such as force trade cannot override protocol repayment solvency invariants or software hurdle rules. In resting AMM pools, trading without an exogenous dislocation produces mathematically guaranteed reverts.",
+          "claimType": "observation",
+          "failureClass": "FORCE_TRADE_SOLVENCY_INVARIANT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Arbitrum",
+              "WETH/USDC",
+              "FORCE_TRADE_SOLVENCY_INVARIANT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+              "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+                "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+              },
+              "receiptHash": "665bdb6afcd7ccc96137a596a6596e5626d841f4ce05a89cac055852bc15c9df"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-force-trade-solvency-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-3c238c744eee927ccfd25aceb599ccd0",
+          "to": "flashloan-daily-20261028-force-trade-solvency",
+          "relation": "supports",
+          "fromVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+          "toVersionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-recall-check-precedes-save",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Recalling a lesson into memory without executing a deterministic pre-save predicate allows known errors to reoccur. Predicate checks must run before artifact serialization.",
+          "claimType": "observation",
+          "failureClass": "RECALL_CHECK_MUST_PRECEDE_SAVE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Arbitrum",
+              "WETH/USDC",
+              "RECALL_CHECK_MUST_PRECEDE_SAVE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+              "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+                "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+              },
+              "receiptHash": "665bdb6afcd7ccc96137a596a6596e5626d841f4ce05a89cac055852bc15c9df"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-recall-check-precedes-save-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-3c238c744eee927ccfd25aceb599ccd0",
+          "to": "flashloan-daily-20261028-recall-check-precedes-save",
+          "relation": "supports",
+          "fromVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+          "toVersionHash": "e046c18f9718fc248bc3e0d34fa86eee8aa36aedf5faf7223a4ba7b9e6030fa5"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-resting-amm-fee-barrier",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "At Base block 53199854, the resting WETH/USDC gap (22.95 bps) sits 17.18 bps below the 40.13 bps fee hurdle. Resting AMM equilibrium is maintained by arbitrageurs; no trade can clear without an external price dislocation.",
+          "claimType": "observation",
+          "failureClass": "RESTING_AMM_FEE_BARRIER",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Arbitrum",
+              "WETH/USDC",
+              "RESTING_AMM_FEE_BARRIER"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+              "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+                "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+              },
+              "receiptHash": "665bdb6afcd7ccc96137a596a6596e5626d841f4ce05a89cac055852bc15c9df"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-resting-amm-fee-barrier-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-3c238c744eee927ccfd25aceb599ccd0",
+          "to": "flashloan-daily-20261028-resting-amm-fee-barrier",
+          "relation": "supports",
+          "fromVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+          "toVersionHash": "4e6416b1d3f14a47e19c986e2defb9e5daffebcbb067f07d9ea879ad2008d26e"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-thin-pool-trigger-minimum",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "On Base, an exogenous sell must reach at least $50,000 in the 5 bp pool to widen the post-fee gap (45.06 bps) and yield an optimal back-run ($22,204, gross +$10.91). Sells into the deep 30 bp pool never open an edge.",
+          "claimType": "inference",
+          "failureClass": "THIN_POOL_TRIGGER_MINIMUM",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Arbitrum",
+              "WETH/USDC",
+              "THIN_POOL_TRIGGER_MINIMUM"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and native simulation evidence are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+              "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+                "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+              },
+              "receiptHash": "665bdb6afcd7ccc96137a596a6596e5626d841f4ce05a89cac055852bc15c9df"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-thin-pool-trigger-minimum-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-3c238c744eee927ccfd25aceb599ccd0",
+          "to": "flashloan-daily-20261028-thin-pool-trigger-minimum",
+          "relation": "supports",
+          "fromVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+          "toVersionHash": "329d0073cd6d90017f535dc3a56d6a26e357ab7a985123359e45f09704201816"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-hop-placement-leg-specificity",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Adding an intermediate hop or splitting routes can reduce slippage ONLY when the non-dislocated exit leg is illiquid (Arbitrum 30 bp pool). On Base, where the exit leg is 44x deeper than the entry leg, extra hops compound fee friction with zero slippage reduction.",
+          "claimType": "inference",
+          "failureClass": "HOP_PLACEMENT_LEG_SPECIFICITY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Arbitrum",
+              "WETH/USDC",
+              "HOP_PLACEMENT_LEG_SPECIFICITY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and native simulation evidence are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+              "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+                "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+              },
+              "receiptHash": "665bdb6afcd7ccc96137a596a6596e5626d841f4ce05a89cac055852bc15c9df"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-hop-placement-leg-specificity-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-3c238c744eee927ccfd25aceb599ccd0",
+          "to": "flashloan-daily-20261028-hop-placement-leg-specificity",
+          "relation": "supports",
+          "fromVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+          "toVersionHash": "71597d4404ef13543095de24bb28244653ae2105bdd52d0b6de46095dd362e3c"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-approval-prediction-invalidity",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "ERC-20 Approval events possess 0.0% precision (0/1,085) for predicting large swaps over 14,400 blocks. Allowances represent permissions rather than execution intent, and modern aggregators bypass on-chain approvals via Permit2. Approvals must remain descriptive.",
+          "claimType": "observation",
+          "failureClass": "APPROVAL_PREDICTION_INVALIDITY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Arbitrum",
+              "WETH/USDC",
+              "APPROVAL_PREDICTION_INVALIDITY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+              "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+                "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+              },
+              "receiptHash": "665bdb6afcd7ccc96137a596a6596e5626d841f4ce05a89cac055852bc15c9df"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-approval-prediction-invalidity-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-3c238c744eee927ccfd25aceb599ccd0",
+          "to": "flashloan-daily-20261028-approval-prediction-invalidity",
+          "relation": "supports",
+          "fromVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+          "toVersionHash": "aa74244642aef7feb093c8a04d96aca8ff88e662f4fa9023f057e7f01e4b453e"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-spec-ast-dependency-verification",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Specification envelopes must verify real AST export symbols against local workspace packages using SpecCompiler to prevent phantom symbol assumptions.",
+          "claimType": "observation",
+          "failureClass": "SPEC_AST_DEPENDENCY_VERIFICATION",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Arbitrum",
+              "WETH/USDC",
+              "SPEC_AST_DEPENDENCY_VERIFICATION"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+              "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a510c7d043dbcdc81d51f44d2569ebd0",
+                "versionHash": "063d7a43fee6a7794c0a191ce4a2f23698c8d418bac94a1809474433b35e80f1"
+              },
+              "receiptHash": "665bdb6afcd7ccc96137a596a6596e5626d841f4ce05a89cac055852bc15c9df"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-spec-ast-dependency-verification-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-3c238c744eee927ccfd25aceb599ccd0",
+          "to": "flashloan-daily-20261028-spec-ast-dependency-verification",
+          "relation": "supports",
+          "fromVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+          "toVersionHash": "c66fdd624f2c9dbae5d290e5c7d9d2229cc0d24386ca9e1fd0042bd50860105b"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-contradicts-base-r64-base-r64-preflight-simulation-shield-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-daily-20261028-force-trade-solvency",
+          "to": "base-r64-base-r64-preflight-simulation-shield-20261026",
+          "relation": "contradicts",
+          "fromVersionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+          "toVersionHash": "dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-contradicts-base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-daily-20261028-force-trade-solvency",
+          "to": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+          "relation": "contradicts",
+          "fromVersionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+          "toVersionHash": "e126c33cb315bf21a5457d6ba6ca63f2849e70e38a2ff18c5461e9a5224eedb8"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-contradicts-base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-daily-20261028-force-trade-solvency",
+          "to": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+          "relation": "contradicts",
+          "fromVersionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+          "toVersionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-contradicts-base-r65-base-r65-mandate-absorption-mismatch-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-daily-20261028-force-trade-solvency",
+          "to": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+          "relation": "contradicts",
+          "fromVersionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+          "toVersionHash": "1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-contradicts-base-r66-base-r66-preflight-shield-preserves-operator-gas-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-daily-20261028-force-trade-solvency",
+          "to": "base-r66-base-r66-preflight-shield-preserves-operator-gas-20261026",
+          "relation": "contradicts",
+          "fromVersionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+          "toVersionHash": "53e4332c3000e81de68a70b924f60e37b423a625960e6bcb26138575036a8f7f"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-contradicts-base-r66-base-r66-dual-lender-solvency-invariance-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-daily-20261028-force-trade-solvency",
+          "to": "base-r66-base-r66-dual-lender-solvency-invariance-20261026",
+          "relation": "contradicts",
+          "fromVersionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+          "toVersionHash": "b54688c9423ea7f9fa0a8af6d4a05c35cec41560b5e324392560af28a527b67b"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-contradicts-base-r66-base-r66-mandate-absorption-mismatch-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-daily-20261028-force-trade-solvency",
+          "to": "base-r66-base-r66-mandate-absorption-mismatch-20261026",
+          "relation": "contradicts",
+          "fromVersionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+          "toVersionHash": "07e7e069cb7c39f514efb7aba6c9fb905ed1320fe9bfa35bda5ac2cf55b41324"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-contradicts-base-r67-base-r67-preflight-shield-preserves-operator-gas-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-daily-20261028-force-trade-solvency",
+          "to": "base-r67-base-r67-preflight-shield-preserves-operator-gas-20261026",
+          "relation": "contradicts",
+          "fromVersionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+          "toVersionHash": "96bada588a96068ced511f3d92e9b24fc4cfeb97e8c16ed5ead95bd105909804"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-contradicts-base-r67-base-r67-dual-lender-solvency-invariance-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-daily-20261028-force-trade-solvency",
+          "to": "base-r67-base-r67-dual-lender-solvency-invariance-20261026",
+          "relation": "contradicts",
+          "fromVersionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+          "toVersionHash": "f4253a4b77359f3c02d4393018d36fb70845f383421600e369f7b20ce66caea1"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261028-contradicts-base-r67-base-r67-mandate-absorption-mismatch-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T12:23:53.499Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-daily-20261028-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3c238c744eee927ccfd25aceb599ccd0",
+            "sourceVersionHash": "e094465ca341aeb1bb0b973091e050daac4a70a3d1aa65bec2ae571005da5ef9",
+            "contentHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3",
+            "startLine": 1,
+            "endLine": 84,
+            "quoteHash": "99e3e77e2ae2a75e4f9d30c13397f5a3d6cb7a53de1d03a8a9fe1a9e2931d7d3"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-daily-20261028-force-trade-solvency",
+          "to": "base-r67-base-r67-mandate-absorption-mismatch-20261026",
+          "relation": "contradicts",
+          "fromVersionHash": "3bd087a5462e045b90a277c3f427ac7fb2f9add8624e3effd8fc477fd5a1ab42",
+          "toVersionHash": "04d20606d10b9f4bc5b33d65f6c38def90711c2e25271a7c5bb0087120f90b9b"
+        }
+      }
+    ]
+  }
+}

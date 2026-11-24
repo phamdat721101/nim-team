@@ -1,0 +1,79 @@
+{
+  "round": 32,
+  "chain": "sui-mainnet",
+  "operator": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+  "checkpointSequence": "336097408",
+  "checkpointDigest": "9Q5B9vts2MHANX8iPGB4Mr3ercvCdjsyqwaaRHceJkj8",
+  "targetProfitHurdleUsd": 10,
+  "evaluatedFundingTiers": [
+    {
+      "tier": 1,
+      "amountSui": 50000,
+      "usd": 112500,
+      "qualified": true
+    },
+    {
+      "tier": 2,
+      "amountSui": 55000,
+      "usd": 123750,
+      "qualified": true
+    },
+    {
+      "tier": 3,
+      "amountSui": 60000,
+      "usd": 135000,
+      "qualified": true
+    },
+    {
+      "tier": 4,
+      "amountSui": 65000,
+      "usd": 146250,
+      "qualified": true
+    },
+    {
+      "tier": 5,
+      "amountSui": 70000,
+      "usd": 157500,
+      "qualified": true
+    },
+    {
+      "tier": 6,
+      "amountUsdc": 105000,
+      "usd": 105000,
+      "qualified": true
+    },
+    {
+      "tier": 7,
+      "amountUsdc": 120000,
+      "usd": 120000,
+      "qualified": true
+    }
+  ],
+  "stressTests": {
+    "swap1kUsd": {
+      "amountSui": 444.44,
+      "mist": 444444444444,
+      "nsDeficitMist": -3176239755,
+      "nsDeficitSui": -3.176239755,
+      "sudengDeficitMist": -9076177063,
+      "sudengDeficitSui": -9.076177063,
+      "simAResult": "FAILED_MOVE_ABORT",
+      "simAError": null
+    },
+    "allocation95Pct": {
+      "amountSui": 47500,
+      "mist": 47500000000000,
+      "nsDeficitSui": -20583.628314061,
+      "nsDeficitUsd": -46313.16370663725
+    }
+  },
+  "microTrancheSimulation": {
+    "simBResult": "SUCCESS",
+    "grossProfitMist": 296275,
+    "grossProfitUsd": 0.0006666187499999999,
+    "clearsHurdle": false
+  },
+  "enforcerDecision": "BLOCKED_BY_PROFIT_HURDLE_GATE",
+  "enforcerRule": "enforce-profit-hurdle-hard-stop-20261020",
+  "timestamp": "2026-10-20T11:16:18.337Z"
+}

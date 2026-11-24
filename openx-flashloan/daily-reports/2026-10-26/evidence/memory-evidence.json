@@ -1,0 +1,803 @@
+{
+  "status": "COMMITTED_AND_RETRIEVED",
+  "proposalId": "1828b42b95336967fbd3d570f12cdb169dd12fac14dfdd34254cc9b95f03335c",
+  "commit": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "ce31723863448fb3eb4a1fe8f5d04a1a5b5bf8334b6d4d786bcb089824f7f22a",
+      "sequence": 299,
+      "previousReceiptHash": "8144a1e4677bee6f23d898e8dcc1c0b2a64d4674d89244606d5d672cee85a404",
+      "proposalHash": "1828b42b95336967fbd3d570f12cdb169dd12fac14dfdd34254cc9b95f03335c",
+      "idempotencyKey": "flashloan-daily-20261026-v1",
+      "recordsHash": "23e4feb1442b1cb96146cb86e2829a5579cd36cae91c46eeed763fd3db28f3fd",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-26T08:20:06.064Z",
+      "receiptHash": "5cfeff84b1e7d2ab6a8ddcca305b008e2abfcca87b7052da3b04156703ab8818",
+      "schemaVersion": 2,
+      "validator": "knowledge-v2"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "episode": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "dff1ac5bbcf89f4cb616a172702b32fbcde6619ea2698a677123e74fecfdb5fd",
+      "sequence": 298,
+      "previousReceiptHash": "17800d41af9892f7ba2842af4ecf133a03e1f063f572d5e73e5164da3592323d",
+      "proposalHash": "601319ffcc709e6bfd71a856a27acf327f5dd5ff291fdc70bb700e3ef20f4390",
+      "idempotencyKey": "ep-92dac01413ef9415f9e048082b6e51c3",
+      "recordsHash": "28eecf92b3e0e7b66ca9e02a9c12a767d1b1dc73c61a9b68c439c4b8afba10f0",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-26T08:20:05.288Z",
+      "receiptHash": "8144a1e4677bee6f23d898e8dcc1c0b2a64d4674d89244606d5d672cee85a404",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "failure": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "a46ac3adfd892ab65654f538ce8aa0feab032fffd62a79229e6457f5831c627b",
+      "sequence": 300,
+      "previousReceiptHash": "5cfeff84b1e7d2ab6a8ddcca305b008e2abfcca87b7052da3b04156703ab8818",
+      "proposalHash": "2a171b6d926d5af16f9e1fc2051501e1d8532f27ccf62adc81cb89c11f81049c",
+      "idempotencyKey": "ep-395f1d07992ae5d485682f4e3e8222d6",
+      "recordsHash": "20162d08ba18329041120c967d0a14351a02aa1864bdf4436ba431314140a279",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-26T08:20:08.835Z",
+      "receiptHash": "fcb2539a00d91813af06bfc59eb90c87df1c2fdb1111d8c5bac6a59916cae971",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 299,
+    "hits": [
+      {
+        "id": "src-2bd7abc3850d56c411fe65a8cc98249a:chunk:1",
+        "recordId": "src-2bd7abc3850d56c411fe65a8cc98249a",
+        "kind": "source",
+        "status": "active",
+        "summary": "| `flashloan-report-parametric-sim-20261026` | PARAMETRIC_FORCE_SIM | The Base R63 and Robinhood R56 \"force trade\" proofs are parametric sweeps: constant κ, no ",
+        "score": 51.637450467862756,
+        "citations": [
+          {
+            "sourceId": "src-2bd7abc3850d56c411fe65a8cc98249a",
+            "sourceVersionHash": "0eafeed47504286905683b536086ef5190bae1921b40a362dc04c2de9c971dca",
+            "contentHash": "a58465af812c34cd94d5aeecfb37d07a1d92c47c5a641af2719df5fb33d4fd81",
+            "startLine": 16,
+            "endLine": 34,
+            "quoteHash": "cc5c7584e170b57bd16eb9655c63f49b2ec61f494b79967e307d0a8348bb7267"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-2bd7abc3850d56c411fe65a8cc98249a:chunk:0",
+        "recordId": "src-2bd7abc3850d56c411fe65a8cc98249a",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Lessons, memory layer and changed-state handoff ## Changed state (delta only) - **New evidence:** two signed, block-pinned tick-map snapshots (Base 53,106,084",
+        "score": 25.210009755561238,
+        "citations": [
+          {
+            "sourceId": "src-2bd7abc3850d56c411fe65a8cc98249a",
+            "sourceVersionHash": "0eafeed47504286905683b536086ef5190bae1921b40a362dc04c2de9c971dca",
+            "contentHash": "a58465af812c34cd94d5aeecfb37d07a1d92c47c5a641af2719df5fb33d4fd81",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "bd5749d5210e543eeb569f6b746054236372d4a6f75c3a858d38e35d1f179d9c"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-a18119607334f4206087ea1b22f1d6e2:chunk:3",
+        "recordId": "src-a18119607334f4206087ea1b22f1d6e2",
+        "kind": "source",
+        "status": "active",
+        "summary": "| Precision: large approval → ≥ $50k swap from the same owner within 1,200 blocks | 0 / 1,085 | | Recall | undefined (0 positives) | **Conclusion:** in this win",
+        "score": 19.513702434092192,
+        "citations": [
+          {
+            "sourceId": "src-a18119607334f4206087ea1b22f1d6e2",
+            "sourceVersionHash": "06288218e5ad62776558e29a3ce67c79c7c13c262211d894eb241e3295e4b1da",
+            "contentHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33",
+            "startLine": 56,
+            "endLine": 73,
+            "quoteHash": "b7c9f28423baea49f4ccb924417e3fb6dadf5c001e49c99552b63b3c7243f414"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-74c437f74a661d98a693f2b1f8f0e7a9:chunk:1",
+        "recordId": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+        "kind": "source",
+        "status": "active",
+        "summary": "| Oct 21 – 25 (chain-local) | >$100k borrow, fixed 52%/44% split, 3–4-hop triangles, fresh-token rotation, meme anti-honeypot | Every saved round **halted or re",
+        "score": 15.058374784065103,
+        "citations": [
+          {
+            "sourceId": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+            "sourceVersionHash": "b0eaaffaa638f02e984232171c6e45223c7635c3288c2b25e53f20e82205df99",
+            "contentHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561",
+            "startLine": 13,
+            "endLine": 24,
+            "quoteHash": "378328f46c5f14440bc68ebba603aa5da6a7221c37c401258ce5d29ac54cb93e"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-2bd7abc3850d56c411fe65a8cc98249a:chunk:2",
+        "recordId": "src-2bd7abc3850d56c411fe65a8cc98249a",
+        "kind": "source",
+        "status": "active",
+        "summary": "2. The approval script imported `verify_round` from the wrong `sys.path` (script dir `.nim`). Running with `PYTHONPATH=_tools` fixed it. 3. A 6-hour widening of",
+        "score": 13.830122007145079,
+        "citations": [
+          {
+            "sourceId": "src-2bd7abc3850d56c411fe65a8cc98249a",
+            "sourceVersionHash": "0eafeed47504286905683b536086ef5190bae1921b40a362dc04c2de9c971dca",
+            "contentHash": "a58465af812c34cd94d5aeecfb37d07a1d92c47c5a641af2719df5fb33d4fd81",
+            "startLine": 35,
+            "endLine": 42,
+            "quoteHash": "3c93e57c68c2c8f27d6fdd1efc1d3773fc205c20bae1dd88470dca1d9365eaa6"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-a18119607334f4206087ea1b22f1d6e2:chunk:2",
+        "recordId": "src-a18119607334f4206087ea1b22f1d6e2",
+        "kind": "source",
+        "status": "active",
+        "summary": "| Base | 5 bp pool | **$100k** | 41.4 bps | $2.4k | +$0.17 (Aave) / +$4.03 at $13.3k (zero-fee) | | Base | 5 bp pool | $250k | 126 bps | $133k | +$581 | | Base ",
+        "score": 11.047148780213481,
+        "citations": [
+          {
+            "sourceId": "src-a18119607334f4206087ea1b22f1d6e2",
+            "sourceVersionHash": "06288218e5ad62776558e29a3ce67c79c7c13c262211d894eb241e3295e4b1da",
+            "contentHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33",
+            "startLine": 33,
+            "endLine": 55,
+            "quoteHash": "c4c59672fe32672c2b79f6bd4d8c0b8df0689858625e0d7aefe11a38ad4cb711"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-a18119607334f4206087ea1b22f1d6e2:chunk:4",
+        "recordId": "src-a18119607334f4206087ea1b22f1d6e2",
+        "kind": "source",
+        "status": "active",
+        "summary": "Real tick maps put break-even at a ~40-tick cross-pool gap that only a $50k–$100k+ trigger swap creates, and none occurred in the sampled hour. The engine's job",
+        "score": 10.904675472811071,
+        "citations": [
+          {
+            "sourceId": "src-a18119607334f4206087ea1b22f1d6e2",
+            "sourceVersionHash": "06288218e5ad62776558e29a3ce67c79c7c13c262211d894eb241e3295e4b1da",
+            "contentHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33",
+            "startLine": 74,
+            "endLine": 75,
+            "quoteHash": "68b9be432da49601942099ccb34e5a27a788d3428583e3f63d26ab9538daa8aa"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-9c1b00fbbb9d171ad9f8918f5b805bc2:chunk:1",
+        "recordId": "src-9c1b00fbbb9d171ad9f8918f5b805bc2",
+        "kind": "source",
+        "status": "active",
+        "summary": "| Quote versus realization | R24's 895,676 MIST saved claimed gain became 225,182 MIST actual surplus | Quote capture and source age need measurement; hypotheti",
+        "score": 10.806471745156525,
+        "citations": [
+          {
+            "sourceId": "src-9c1b00fbbb9d171ad9f8918f5b805bc2",
+            "sourceVersionHash": "4afa6e210c562a18689160b9df3909023b46c1be56388ce041bb8be38c84af83",
+            "contentHash": "28ff5ef3e0435ded7b9eaf30eba1de8175945bbfe1e0bcf8561a8b8570b48966",
+            "startLine": 16,
+            "endLine": 27,
+            "quoteHash": "030cd6ed70ce792bf91c87da88f81130a45f24aa915b91ed6d3cd089a6b99e7a"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 316,
+    "budget": {
+      "limit": 1800,
+      "used": 1399,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "recall": {
+    "schemaVersion": 2,
+    "snapshotSequence": 299,
+    "hits": [
+      {
+        "ref": {
+          "id": "flashloan-report-trigger-first-20261026",
+          "versionHash": "114dd388dc54a1129914da0c42569620b2802b50c72572b75f78e5e7dc6b39d6"
+        },
+        "summary": "On Uniswap v3 WETH/USDC 5+30 bp pools (Base block 53106084, Arbitrum block 518381491) break-even is a ~40-tick normalized cross-pool gap with Aave 5 bps flash (",
+        "score": 31.315366459417294,
+        "citations": [
+          {
+            "sourceId": "src-a18119607334f4206087ea1b22f1d6e2",
+            "sourceVersionHash": "06288218e5ad62776558e29a3ce67c79c7c13c262211d894eb241e3295e4b1da",
+            "contentHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33",
+            "startLine": 1,
+            "endLine": 75,
+            "quoteHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-report-parametric-sim-20261026",
+          "versionHash": "0ae20d34e71dcdc33817cdf848cd3d71850120497c36e0215724408f3c3a12a1"
+        },
+        "summary": "Base R63 and Robinhood R56 force-trade proofs are parametric sweeps (constant kappa, no calldata or eth_call payload, two shortfalls for the same 45 WETH case, ",
+        "score": 30.57429336878146,
+        "citations": [
+          {
+            "sourceId": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+            "sourceVersionHash": "b0eaaffaa638f02e984232171c6e45223c7635c3288c2b25e53f20e82205df99",
+            "contentHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561",
+            "startLine": 1,
+            "endLine": 81,
+            "quoteHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-report-approval-noise-20261026",
+          "versionHash": "9f5b3604a4ca64c8a874539eca81a5b000691681bad05fc1f187297d2ac14aed"
+        },
+        "summary": "Arbitrum 1h window ending block 518382585: 660 swaps on WETH/USDC 5/30 bp pools, 0 swaps >=$50k, 0 of 1085 scorable large or unlimited approvals followed by a l",
+        "score": 30.094217167650896,
+        "citations": [
+          {
+            "sourceId": "src-a18119607334f4206087ea1b22f1d6e2",
+            "sourceVersionHash": "06288218e5ad62776558e29a3ce67c79c7c13c262211d894eb241e3295e4b1da",
+            "contentHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33",
+            "startLine": 1,
+            "endLine": 75,
+            "quoteHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-report-fixed-split-20261026",
+          "versionHash": "fb5ad8c54e86f7258e046433a6ed9f870bf42dd1585342ece660a0d717e6a0e8"
+        },
+        "summary": "Base R62/R63 and Robinhood R55/R56 report identical 52/44 tranches, so the weights are not optimizer output; measured optimal fee-tier splits on Oct 26 tick map",
+        "score": 29.190416990203108,
+        "citations": [
+          {
+            "sourceId": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+            "sourceVersionHash": "b0eaaffaa638f02e984232171c6e45223c7635c3288c2b25e53f20e82205df99",
+            "contentHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561",
+            "startLine": 1,
+            "endLine": 81,
+            "quoteHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 121,
+    "omittedCount": 117,
+    "budget": {
+      "limit": 2600,
+      "used": 883,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 299,
+    "nodes": [
+      {
+        "id": "flashloan-report-approval-noise-20261026",
+        "versionHash": "9f5b3604a4ca64c8a874539eca81a5b000691681bad05fc1f187297d2ac14aed",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Arbitrum 1h window ending block 518382585: 660 swaps on WETH/USDC 5/30 bp pools, 0 swaps >=$50k, 0 of 1085 scorable large or unlimited approvals followed by a l",
+        "citations": [
+          {
+            "sourceId": "src-a18119607334f4206087ea1b22f1d6e2",
+            "sourceVersionHash": "06288218e5ad62776558e29a3ce67c79c7c13c262211d894eb241e3295e4b1da",
+            "contentHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33",
+            "startLine": 1,
+            "endLine": 75,
+            "quoteHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-report-fixed-split-20261026",
+        "versionHash": "fb5ad8c54e86f7258e046433a6ed9f870bf42dd1585342ece660a0d717e6a0e8",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Base R62/R63 and Robinhood R55/R56 report identical 52/44 tranches, so the weights are not optimizer output; measured optimal fee-tier splits on Oct 26 tick map",
+        "citations": [
+          {
+            "sourceId": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+            "sourceVersionHash": "b0eaaffaa638f02e984232171c6e45223c7635c3288c2b25e53f20e82205df99",
+            "contentHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561",
+            "startLine": 1,
+            "endLine": 81,
+            "quoteHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-report-parametric-sim-20261026",
+        "versionHash": "0ae20d34e71dcdc33817cdf848cd3d71850120497c36e0215724408f3c3a12a1",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Base R63 and Robinhood R56 force-trade proofs are parametric sweeps (constant kappa, no calldata or eth_call payload, two shortfalls for the same 45 WETH case, ",
+        "citations": [
+          {
+            "sourceId": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+            "sourceVersionHash": "b0eaaffaa638f02e984232171c6e45223c7635c3288c2b25e53f20e82205df99",
+            "contentHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561",
+            "startLine": 1,
+            "endLine": 81,
+            "quoteHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-report-trigger-first-20261026",
+        "versionHash": "114dd388dc54a1129914da0c42569620b2802b50c72572b75f78e5e7dc6b39d6",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "On Uniswap v3 WETH/USDC 5+30 bp pools (Base block 53106084, Arbitrum block 518381491) break-even is a ~40-tick normalized cross-pool gap with Aave 5 bps flash (",
+        "citations": [
+          {
+            "sourceId": "src-a18119607334f4206087ea1b22f1d6e2",
+            "sourceVersionHash": "06288218e5ad62776558e29a3ce67c79c7c13c262211d894eb241e3295e4b1da",
+            "contentHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33",
+            "startLine": 1,
+            "endLine": 75,
+            "quoteHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33"
+          }
+        ]
+      },
+      {
+        "id": "src-a18119607334f4206087ea1b22f1d6e2",
+        "versionHash": "06288218e5ad62776558e29a3ce67c79c7c13c262211d894eb241e3295e4b1da",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-26/02-level2-liquidity-ticks-and-approvals.md",
+        "citations": []
+      },
+      {
+        "id": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+        "versionHash": "b0eaaffaa638f02e984232171c6e45223c7635c3288c2b25e53f20e82205df99",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-26/01-history-strategy-and-routes.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "flashloan-report-approval-noise-20261026-supports",
+        "versionHash": "42335315ad90b0f7e66d84ecb0063d4fee392262d18c0a4d74707ecc55aced89",
+        "from": "src-a18119607334f4206087ea1b22f1d6e2",
+        "to": "flashloan-report-approval-noise-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-report-fixed-split-20261026-supports",
+        "versionHash": "6caa0247e1d2d04940a9f0c4944a7945d0207fd69431cd3eb1848407aa8d5aa9",
+        "from": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+        "to": "flashloan-report-fixed-split-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-report-parametric-sim-20261026-supports",
+        "versionHash": "cc9744986766d2ea77e6720e9300b20db776ec602a38758a1fbcd4e73f40ea86",
+        "from": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+        "to": "flashloan-report-parametric-sim-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-report-trigger-first-20261026-supports",
+        "versionHash": "c76cb1e7ccc97e67b6b13ae0813b9ad765cf0d9ac54ca2938bf49d5cd5b71db7",
+        "from": "src-a18119607334f4206087ea1b22f1d6e2",
+        "to": "flashloan-report-trigger-first-20261026",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "flashloan-report-approval-noise-20261026",
+        "target": "src-a18119607334f4206087ea1b22f1d6e2",
+        "edgeIds": [
+          "flashloan-report-approval-noise-20261026-supports"
+        ]
+      },
+      {
+        "origin": "flashloan-report-fixed-split-20261026",
+        "target": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+        "edgeIds": [
+          "flashloan-report-fixed-split-20261026-supports"
+        ]
+      }
+    ],
+    "inspectedEdges": 8,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2200,
+      "used": 1255,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "lessonHydrated": {
+    "slices": [
+      {
+        "id": "flashloan-report-trigger-first-20261026",
+        "versionHash": "114dd388dc54a1129914da0c42569620b2802b50c72572b75f78e5e7dc6b39d6",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "On Uniswap v3 WETH/USDC 5+30 bp pools (Base block 53106084, Arbitrum block 518381491) break-even is a ~40-tick normalized cross-pool gap with Aave 5 bps flash (",
+        "citations": [
+          {
+            "sourceId": "src-a18119607334f4206087ea1b22f1d6e2",
+            "sourceVersionHash": "06288218e5ad62776558e29a3ce67c79c7c13c262211d894eb241e3295e4b1da",
+            "contentHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33",
+            "startLine": 1,
+            "endLine": 75,
+            "quoteHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33"
+          }
+        ],
+        "ref": {
+          "id": "flashloan-report-trigger-first-20261026",
+          "versionHash": "114dd388dc54a1129914da0c42569620b2802b50c72572b75f78e5e7dc6b39d6"
+        },
+        "body": {
+          "statement": "On Uniswap v3 WETH/USDC 5+30 bp pools (Base block 53106084, Arbitrum block 518381491) break-even is a ~40-tick normalized cross-pool gap with Aave 5 bps flash (~35 zero-fee); spot gaps were 3-5 ticks; a >=$100k trigger sell is needed and the optimal back-run is then $2k-$42k, far below a $100k borrow mandate.",
+          "claimType": "observation",
+          "failureClass": "TRIGGER_FIRST_ENTRY",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "tick",
+              "trigger",
+              "split",
+              "approval",
+              "TRIGGER_FIRST_ENTRY"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "research/**",
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-92dac01413ef9415f9e048082b6e51c3",
+              "versionHash": "f5f5fb836d569a6f71ce6086e2184ff3b1d83fa5d11ca2365c1391ceb9db8a55"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-92dac01413ef9415f9e048082b6e51c3",
+                "versionHash": "f5f5fb836d569a6f71ce6086e2184ff3b1d83fa5d11ca2365c1391ceb9db8a55"
+              },
+              "receiptHash": "8144a1e4677bee6f23d898e8dcc1c0b2a64d4674d89244606d5d672cee85a404"
+            }
+          ]
+        }
+      },
+      {
+        "id": "flashloan-report-parametric-sim-20261026",
+        "versionHash": "0ae20d34e71dcdc33817cdf848cd3d71850120497c36e0215724408f3c3a12a1",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Base R63 and Robinhood R56 force-trade proofs are parametric sweeps (constant kappa, no calldata or eth_call payload, two shortfalls for the same 45 WETH case, ",
+        "citations": [
+          {
+            "sourceId": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+            "sourceVersionHash": "b0eaaffaa638f02e984232171c6e45223c7635c3288c2b25e53f20e82205df99",
+            "contentHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561",
+            "startLine": 1,
+            "endLine": 81,
+            "quoteHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561"
+          }
+        ],
+        "ref": {
+          "id": "flashloan-report-parametric-sim-20261026",
+          "versionHash": "0ae20d34e71dcdc33817cdf848cd3d71850120497c36e0215724408f3c3a12a1"
+        },
+        "body": {
+          "statement": "Base R63 and Robinhood R56 force-trade proofs are parametric sweeps (constant kappa, no calldata or eth_call payload, two shortfalls for the same 45 WETH case, model revert labels); they are not simulations and are not performance.",
+          "claimType": "observation",
+          "failureClass": "PARAMETRIC_FORCE_SIM",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "tick",
+              "trigger",
+              "split",
+              "approval",
+              "PARAMETRIC_FORCE_SIM"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "research/**",
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-92dac01413ef9415f9e048082b6e51c3",
+              "versionHash": "f5f5fb836d569a6f71ce6086e2184ff3b1d83fa5d11ca2365c1391ceb9db8a55"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-92dac01413ef9415f9e048082b6e51c3",
+                "versionHash": "f5f5fb836d569a6f71ce6086e2184ff3b1d83fa5d11ca2365c1391ceb9db8a55"
+              },
+              "receiptHash": "8144a1e4677bee6f23d898e8dcc1c0b2a64d4674d89244606d5d672cee85a404"
+            }
+          ]
+        }
+      },
+      {
+        "id": "flashloan-report-approval-noise-20261026",
+        "versionHash": "9f5b3604a4ca64c8a874539eca81a5b000691681bad05fc1f187297d2ac14aed",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Arbitrum 1h window ending block 518382585: 660 swaps on WETH/USDC 5/30 bp pools, 0 swaps >=$50k, 0 of 1085 scorable large or unlimited approvals followed by a l",
+        "citations": [
+          {
+            "sourceId": "src-a18119607334f4206087ea1b22f1d6e2",
+            "sourceVersionHash": "06288218e5ad62776558e29a3ce67c79c7c13c262211d894eb241e3295e4b1da",
+            "contentHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33",
+            "startLine": 1,
+            "endLine": 75,
+            "quoteHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33"
+          }
+        ],
+        "ref": {
+          "id": "flashloan-report-approval-noise-20261026",
+          "versionHash": "9f5b3604a4ca64c8a874539eca81a5b000691681bad05fc1f187297d2ac14aed"
+        },
+        "body": {
+          "statement": "Arbitrum 1h window ending block 518382585: 660 swaps on WETH/USDC 5/30 bp pools, 0 swaps >=$50k, 0 of 1085 scorable large or unlimited approvals followed by a large swap from the same owner; approvals are a watch flag, not a forecast.",
+          "claimType": "observation",
+          "failureClass": "APPROVAL_NOISE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "tick",
+              "trigger",
+              "split",
+              "approval",
+              "APPROVAL_NOISE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "research/**",
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-92dac01413ef9415f9e048082b6e51c3",
+              "versionHash": "f5f5fb836d569a6f71ce6086e2184ff3b1d83fa5d11ca2365c1391ceb9db8a55"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-92dac01413ef9415f9e048082b6e51c3",
+                "versionHash": "f5f5fb836d569a6f71ce6086e2184ff3b1d83fa5d11ca2365c1391ceb9db8a55"
+              },
+              "receiptHash": "8144a1e4677bee6f23d898e8dcc1c0b2a64d4674d89244606d5d672cee85a404"
+            }
+          ]
+        }
+      },
+      {
+        "id": "flashloan-report-fixed-split-20261026",
+        "versionHash": "fb5ad8c54e86f7258e046433a6ed9f870bf42dd1585342ece660a0d717e6a0e8",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Base R62/R63 and Robinhood R55/R56 report identical 52/44 tranches, so the weights are not optimizer output; measured optimal fee-tier splits on Oct 26 tick map",
+        "citations": [
+          {
+            "sourceId": "src-74c437f74a661d98a693f2b1f8f0e7a9",
+            "sourceVersionHash": "b0eaaffaa638f02e984232171c6e45223c7635c3288c2b25e53f20e82205df99",
+            "contentHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561",
+            "startLine": 1,
+            "endLine": 81,
+            "quoteHash": "d192cc1705074062bdb918ca6f45f0e0dee39287fcbf972b4607dca371550561"
+          }
+        ],
+        "ref": {
+          "id": "flashloan-report-fixed-split-20261026",
+          "versionHash": "fb5ad8c54e86f7258e046433a6ed9f870bf42dd1585342ece660a0d717e6a0e8"
+        },
+        "body": {
+          "statement": "Base R62/R63 and Robinhood R55/R56 report identical 52/44 tranches, so the weights are not optimizer output; measured optimal fee-tier splits on Oct 26 tick maps ranged 0/100 to 42/58 with 0-5 bps slippage gain.",
+          "claimType": "observation",
+          "failureClass": "FIXED_SPLIT_WEIGHTS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "tick",
+              "trigger",
+              "split",
+              "approval",
+              "FIXED_SPLIT_WEIGHTS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "research/**",
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-92dac01413ef9415f9e048082b6e51c3",
+              "versionHash": "f5f5fb836d569a6f71ce6086e2184ff3b1d83fa5d11ca2365c1391ceb9db8a55"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-92dac01413ef9415f9e048082b6e51c3",
+                "versionHash": "f5f5fb836d569a6f71ce6086e2184ff3b1d83fa5d11ca2365c1391ceb9db8a55"
+              },
+              "receiptHash": "8144a1e4677bee6f23d898e8dcc1c0b2a64d4674d89244606d5d672cee85a404"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "perRecordBudget": 1400
+  },
+  "inferenceStatus": "provisional",
+  "procedureActivated": false,
+  "ownerApprovalCreated": false,
+  "hostAdapters": [
+    "local UTF-8/JSON",
+    "explicit local subprocess",
+    "flashloan MCP (read-only, saved output)"
+  ],
+  "networkCalls": 0
+}

@@ -1,0 +1,544 @@
+{
+  "round_id": "SUI-R19",
+  "digest": "25pgChPhVgJHhHX2DgwBe6zT8zzz2RmeRkKpB71JomGP",
+  "collected_at_utc": "2026-10-18T16:06:22.079899+00:00",
+  "endpoint": "https://graphql.mainnet.sui.io/graphql",
+  "query": "query($digest:String!){transaction(digest:$digest){sender{address} effects{\nstatus checkpoint{sequenceNumber}\ngasEffects{gasSummary{computationCost storageCost storageRebate}}\nbalanceChanges(first:50){pageInfo{hasNextPage} nodes{owner{address} amount coinType{repr}}}\nevents(first:50){pageInfo{hasNextPage} nodes{contents{type{repr} json}}}\n}}}",
+  "response": {
+    "data": {
+      "transaction": {
+        "sender": {
+          "address": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a"
+        },
+        "effects": {
+          "status": "SUCCESS",
+          "checkpoint": {
+            "sequenceNumber": 335421839
+          },
+          "gasEffects": {
+            "gasSummary": {
+              "computationCost": 464000,
+              "storageCost": 51208800,
+              "storageRebate": 51203679
+            }
+          },
+          "balanceChanges": {
+            "pageInfo": {
+              "hasNextPage": false
+            },
+            "nodes": [
+              {
+                "owner": {
+                  "address": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a"
+                },
+                "amount": "-414611",
+                "coinType": {
+                  "repr": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+                }
+              }
+            ]
+          },
+          "events": {
+            "pageInfo": {
+              "hasNextPage": false
+            },
+            "nodes": [
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x2c8d603bc51326b8c13cef9dd07031a408a48dddb541963357661df5d3204809::vault::FlashLoanBorrowed"
+                  },
+                  "json": {
+                    "pool_id": "0xe05dafb5133bcffb8d59f4e12465dc0e9faeaa05e3e342a08fe135800e3e4407",
+                    "borrow_quantity": "50000000000000",
+                    "type_name": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x1eabed72c53feb3805120a081dc15963c204dc8d091542592abaf7a35689b2fb::pool::SwapEvent"
+                  },
+                  "json": {
+                    "atob": false,
+                    "pool": "0xd83b5ab680c7482c789110f10af27aa552d8b18557c739515154d5290b93cae7",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "1500000",
+                    "amount_out": "1793389",
+                    "ref_amount": "0",
+                    "fee_amount": "450",
+                    "vault_a_amount": "67534155",
+                    "vault_b_amount": "84878753",
+                    "before_sqrt_price": "16774013328982770417",
+                    "after_sqrt_price": "16962459296326771804",
+                    "steps": "1"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "db15aae4-407e-46ae-92b2-fc92d07093ff",
+                    "pool_id": "0xd83b5ab680c7482c789110f10af27aa552d8b18557c739515154d5290b93cae7",
+                    "dex": "CETUS",
+                    "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "target": "679e10cefe401da6e8469812f4dcd74b73a348d4090ca2089c7f17ff47ea0fad::tether_usdt_sui::TETHER_USDT_SUI",
+                    "amount_in": "1500000",
+                    "amount_out": "1793389",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x1eabed72c53feb3805120a081dc15963c204dc8d091542592abaf7a35689b2fb::pool::SwapEvent"
+                  },
+                  "json": {
+                    "atob": false,
+                    "pool": "0x71944612011b51df6c37524fa586298c14ea4049bcbc11094fdfb388619062ba",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "1793389",
+                    "amount_out": "1524",
+                    "ref_amount": "0",
+                    "fee_amount": "17934",
+                    "vault_a_amount": "302554",
+                    "vault_b_amount": "349136821",
+                    "before_sqrt_price": "627984977784298097203",
+                    "after_sqrt_price": "631227687091168195417",
+                    "steps": "1"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "db15aae4-407e-46ae-92b2-fc92d07093ff",
+                    "pool_id": "0x71944612011b51df6c37524fa586298c14ea4049bcbc11094fdfb388619062ba",
+                    "dex": "CETUS",
+                    "from": "679e10cefe401da6e8469812f4dcd74b73a348d4090ca2089c7f17ff47ea0fad::tether_usdt_sui::TETHER_USDT_SUI",
+                    "target": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+                    "amount_in": "1793389",
+                    "amount_out": "1524",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x1eabed72c53feb3805120a081dc15963c204dc8d091542592abaf7a35689b2fb::pool::SwapEvent"
+                  },
+                  "json": {
+                    "atob": false,
+                    "pool": "0x49e9b68a0355d8f9c8f78436b1fe0af0ee5a637737d7ecadd0a886b6a130349d",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "1524",
+                    "amount_out": "30135045",
+                    "ref_amount": "0",
+                    "fee_amount": "1",
+                    "vault_a_amount": "17271575373",
+                    "vault_b_amount": "641986",
+                    "before_sqrt_price": "130753073855158907",
+                    "after_sqrt_price": "131527202972009572",
+                    "steps": "1"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "db15aae4-407e-46ae-92b2-fc92d07093ff",
+                    "pool_id": "0x49e9b68a0355d8f9c8f78436b1fe0af0ee5a637737d7ecadd0a886b6a130349d",
+                    "dex": "CETUS",
+                    "from": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+                    "target": "fa7ac3951fdca92c5200d468d31a365eb03b2be9936fde615e69f0c1274ad3a0::BLUB::BLUB",
+                    "amount_in": "1524",
+                    "amount_out": "30135045",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xffd4058af7d6f6d66c335930cced8c91e38ec943e2392232aee27e8127e684e9::router::ConfirmSwapEventV3"
+                  },
+                  "json": {
+                    "quote_id": "db15aae4-407e-46ae-92b2-fc92d07093ff",
+                    "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "target": "fa7ac3951fdca92c5200d468d31a365eb03b2be9936fde615e69f0c1274ad3a0::BLUB::BLUB",
+                    "quote_amount_in": "1500000",
+                    "quote_amount_out": "30135045",
+                    "slippage": "50000",
+                    "amount_in": "1500000",
+                    "amount_out": "30135045",
+                    "amount_out_limit": "28628292",
+                    "fee_amount": "0",
+                    "fee_rate": 0,
+                    "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x91bfbc386a41afcfd9b2533058d7e915a1d3829089cc268ff4333d54d6339ca1::pool::SwapEvent"
+                  },
+                  "json": {
+                    "pool": "0x028d16e4a03a4bb05e59f00a0b93949362997b1880410c1d066b0a23695bf73e",
+                    "recipient": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+                    "amount_a": "30135045",
+                    "amount_b": "14425972772",
+                    "liquidity": "21324237011527",
+                    "tick_current_index": {
+                      "bits": 61799
+                    },
+                    "tick_pre_index": {
+                      "bits": 61873
+                    },
+                    "sqrt_price": "405335430036228197066",
+                    "protocol_fee": "90404",
+                    "fee_amount": "301351",
+                    "a_to_b": true,
+                    "is_exact_in": true
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "f208eab8-b6db-4b34-8d8b-9c48b19c1e18",
+                    "pool_id": "0x028d16e4a03a4bb05e59f00a0b93949362997b1880410c1d066b0a23695bf73e",
+                    "dex": "TURBOS",
+                    "from": "fa7ac3951fdca92c5200d468d31a365eb03b2be9936fde615e69f0c1274ad3a0::BLUB::BLUB",
+                    "target": "5d1f47ea69bb0de31c313d7acf89b890dbb8991ea8e03c6c355171f84bb1ba4a::turbos::TURBOS",
+                    "amount_in": "30135045",
+                    "amount_out": "14425972772",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x91bfbc386a41afcfd9b2533058d7e915a1d3829089cc268ff4333d54d6339ca1::pool::SwapEvent"
+                  },
+                  "json": {
+                    "pool": "0xcbb3f54d1e83decddf5f0b12d239d32f7d430e873f15635f22ede47366600a9f",
+                    "recipient": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+                    "amount_a": "17071752052740",
+                    "amount_b": "14425972772",
+                    "liquidity": "228084934158526",
+                    "tick_current_index": {
+                      "bits": 4294896452
+                    },
+                    "tick_pre_index": {
+                      "bits": 4294896408
+                    },
+                    "sqrt_price": "534122561281517267",
+                    "protocol_fee": "43277918",
+                    "fee_amount": "144259728",
+                    "a_to_b": false,
+                    "is_exact_in": true
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "f208eab8-b6db-4b34-8d8b-9c48b19c1e18",
+                    "pool_id": "0xcbb3f54d1e83decddf5f0b12d239d32f7d430e873f15635f22ede47366600a9f",
+                    "dex": "TURBOS",
+                    "from": "5d1f47ea69bb0de31c313d7acf89b890dbb8991ea8e03c6c355171f84bb1ba4a::turbos::TURBOS",
+                    "target": "8067076d1f2e6e0159af0bd37c7931c82b2e473fedde86f26b57ad3c4ac3f343::brics::BRICS",
+                    "amount_in": "14425972772",
+                    "amount_out": "17071752052740",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x91bfbc386a41afcfd9b2533058d7e915a1d3829089cc268ff4333d54d6339ca1::pool::SwapEvent"
+                  },
+                  "json": {
+                    "pool": "0x18bfa70e23e57a786b5d2d1c356d431680e295cbf3ab0ce105ad65d92769e46f",
+                    "recipient": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+                    "amount_a": "17071752052740",
+                    "amount_b": "1558998",
+                    "liquidity": "899025616964",
+                    "tick_current_index": {
+                      "bits": 4294805242
+                    },
+                    "tick_pre_index": {
+                      "bits": 4294805356
+                    },
+                    "sqrt_price": "5586581321509032",
+                    "protocol_fee": "51215256158",
+                    "fee_amount": "170717520528",
+                    "a_to_b": true,
+                    "is_exact_in": true
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "f208eab8-b6db-4b34-8d8b-9c48b19c1e18",
+                    "pool_id": "0x18bfa70e23e57a786b5d2d1c356d431680e295cbf3ab0ce105ad65d92769e46f",
+                    "dex": "TURBOS",
+                    "from": "8067076d1f2e6e0159af0bd37c7931c82b2e473fedde86f26b57ad3c4ac3f343::brics::BRICS",
+                    "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "amount_in": "17071752052740",
+                    "amount_out": "1558998",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xffd4058af7d6f6d66c335930cced8c91e38ec943e2392232aee27e8127e684e9::router::ConfirmSwapEventV3"
+                  },
+                  "json": {
+                    "quote_id": "f208eab8-b6db-4b34-8d8b-9c48b19c1e18",
+                    "from": "fa7ac3951fdca92c5200d468d31a365eb03b2be9936fde615e69f0c1274ad3a0::BLUB::BLUB",
+                    "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "quote_amount_in": "30135045",
+                    "quote_amount_out": "1558998",
+                    "slippage": "50000",
+                    "amount_in": "30135045",
+                    "amount_out": "1558998",
+                    "amount_out_limit": "1481048",
+                    "fee_amount": "0",
+                    "fee_rate": 0,
+                    "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x1eabed72c53feb3805120a081dc15963c204dc8d091542592abaf7a35689b2fb::pool::SwapEvent"
+                  },
+                  "json": {
+                    "atob": false,
+                    "pool": "0xd83b5ab680c7482c789110f10af27aa552d8b18557c739515154d5290b93cae7",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "1500000",
+                    "amount_out": "1743016",
+                    "ref_amount": "0",
+                    "fee_amount": "451",
+                    "vault_a_amount": "65740766",
+                    "vault_b_amount": "86378753",
+                    "before_sqrt_price": "16962459296326771804",
+                    "after_sqrt_price": "17323120778293333867",
+                    "steps": "2"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "5a466291-8c3b-459f-99ea-a72240753e24",
+                    "pool_id": "0xd83b5ab680c7482c789110f10af27aa552d8b18557c739515154d5290b93cae7",
+                    "dex": "CETUS",
+                    "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "target": "679e10cefe401da6e8469812f4dcd74b73a348d4090ca2089c7f17ff47ea0fad::tether_usdt_sui::TETHER_USDT_SUI",
+                    "amount_in": "1500000",
+                    "amount_out": "1743016",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x1eabed72c53feb3805120a081dc15963c204dc8d091542592abaf7a35689b2fb::pool::SwapEvent"
+                  },
+                  "json": {
+                    "atob": false,
+                    "pool": "0x71944612011b51df6c37524fa586298c14ea4049bcbc11094fdfb388619062ba",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "1743016",
+                    "amount_out": "1466",
+                    "ref_amount": "0",
+                    "fee_amount": "17431",
+                    "vault_a_amount": "301030",
+                    "vault_b_amount": "350930210",
+                    "before_sqrt_price": "631227687091168195417",
+                    "after_sqrt_price": "634379313316161472310",
+                    "steps": "1"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "5a466291-8c3b-459f-99ea-a72240753e24",
+                    "pool_id": "0x71944612011b51df6c37524fa586298c14ea4049bcbc11094fdfb388619062ba",
+                    "dex": "CETUS",
+                    "from": "679e10cefe401da6e8469812f4dcd74b73a348d4090ca2089c7f17ff47ea0fad::tether_usdt_sui::TETHER_USDT_SUI",
+                    "target": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+                    "amount_in": "1743016",
+                    "amount_out": "1466",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x1eabed72c53feb3805120a081dc15963c204dc8d091542592abaf7a35689b2fb::pool::SwapEvent"
+                  },
+                  "json": {
+                    "atob": false,
+                    "pool": "0xa8d1a6ce2fcc2b5eda70394eb41cd58cfaf3d006dac066496c2d70dab47b9943",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "1466",
+                    "amount_out": "187654376",
+                    "ref_amount": "0",
+                    "fee_amount": "9",
+                    "vault_a_amount": "81679326175094",
+                    "vault_b_amount": "268100674",
+                    "before_sqrt_price": "51400790038621774",
+                    "after_sqrt_price": "51400874153574140",
+                    "steps": "1"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "5a466291-8c3b-459f-99ea-a72240753e24",
+                    "pool_id": "0xa8d1a6ce2fcc2b5eda70394eb41cd58cfaf3d006dac066496c2d70dab47b9943",
+                    "dex": "CETUS",
+                    "from": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+                    "target": "f22da9a24ad027cccb5f2d496cbe91de953d363513db08a3a734d361c7c17503::LOFI::LOFI",
+                    "amount_in": "1466",
+                    "amount_out": "187654376",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xffd4058af7d6f6d66c335930cced8c91e38ec943e2392232aee27e8127e684e9::router::ConfirmSwapEventV3"
+                  },
+                  "json": {
+                    "quote_id": "5a466291-8c3b-459f-99ea-a72240753e24",
+                    "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "target": "f22da9a24ad027cccb5f2d496cbe91de953d363513db08a3a734d361c7c17503::LOFI::LOFI",
+                    "quote_amount_in": "1500000",
+                    "quote_amount_out": "194995681",
+                    "slippage": "50000",
+                    "amount_in": "1500000",
+                    "amount_out": "187654376",
+                    "amount_out_limit": "185245896",
+                    "fee_amount": "0",
+                    "fee_rate": 0,
+                    "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x91bfbc386a41afcfd9b2533058d7e915a1d3829089cc268ff4333d54d6339ca1::pool::SwapEvent"
+                  },
+                  "json": {
+                    "pool": "0xd6147f5f50e2f9f593557e497c9ee0f2387652e2a4ad73ee28bd0bdef5e3f51d",
+                    "recipient": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+                    "amount_a": "187654376",
+                    "amount_b": "1495512",
+                    "liquidity": "1462750791465322",
+                    "tick_current_index": {
+                      "bits": 4294919072
+                    },
+                    "tick_pre_index": {
+                      "bits": 4294919072
+                    },
+                    "sqrt_price": "1655075636297780411",
+                    "protocol_fee": "562963",
+                    "fee_amount": "1876544",
+                    "a_to_b": true,
+                    "is_exact_in": true
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "5d5ff861-155f-48a6-8595-babb22be79af",
+                    "pool_id": "0xd6147f5f50e2f9f593557e497c9ee0f2387652e2a4ad73ee28bd0bdef5e3f51d",
+                    "dex": "TURBOS",
+                    "from": "f22da9a24ad027cccb5f2d496cbe91de953d363513db08a3a734d361c7c17503::LOFI::LOFI",
+                    "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "amount_in": "187654376",
+                    "amount_out": "1495512",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xffd4058af7d6f6d66c335930cced8c91e38ec943e2392232aee27e8127e684e9::router::ConfirmSwapEventV3"
+                  },
+                  "json": {
+                    "quote_id": "5d5ff861-155f-48a6-8595-babb22be79af",
+                    "from": "f22da9a24ad027cccb5f2d496cbe91de953d363513db08a3a734d361c7c17503::LOFI::LOFI",
+                    "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "quote_amount_in": "194995681",
+                    "quote_amount_out": "1554019",
+                    "slippage": "50000",
+                    "amount_in": "187654376",
+                    "amount_out": "1495512",
+                    "amount_out_limit": "1420736",
+                    "fee_amount": "0",
+                    "fee_rate": 0,
+                    "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

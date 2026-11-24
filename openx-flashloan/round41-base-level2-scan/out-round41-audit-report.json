@@ -1,0 +1,364 @@
+{
+  "session": "Round 41 (Base Network Level-2 Scan & Autonomous Loop)",
+  "date": "2026-10-21",
+  "chainId": 8453,
+  "chainName": "Base Mainnet",
+  "operatorAddress": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+  "initialBalanceWei": "2380254017374707",
+  "finalBalanceWei": "2380254017374707",
+  "capitalPreservedPercent": "100.00%",
+  "morphoBlueLender": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+  "flashloanFeePercent": "0.00%",
+  "borrowTiersEvaluated": [
+    {
+      "id": "Tier-1-WETH-40",
+      "asset": "WETH",
+      "amount": "40.0 WETH",
+      "usdValue": 105600,
+      "allocation95": "38.0 WETH"
+    },
+    {
+      "id": "Tier-2-WETH-45",
+      "asset": "WETH",
+      "amount": "45.0 WETH",
+      "usdValue": 118800,
+      "allocation95": "42.75 WETH"
+    },
+    {
+      "id": "Tier-3-WETH-50",
+      "asset": "WETH",
+      "amount": "50.0 WETH",
+      "usdValue": 132000,
+      "allocation95": "47.5 WETH"
+    },
+    {
+      "id": "Tier-4-USDC-105k",
+      "asset": "USDC",
+      "amount": "105,000.0 USDC",
+      "usdValue": 105000,
+      "allocation95": "99,750.0 USDC"
+    },
+    {
+      "id": "Tier-5-USDC-110k",
+      "asset": "USDC",
+      "amount": "110,000.0 USDC",
+      "usdValue": 110000,
+      "allocation95": "104,500.0 USDC"
+    },
+    {
+      "id": "Tier-6-USDC-125k",
+      "asset": "USDC",
+      "amount": "125,000.0 USDC",
+      "usdValue": 125000,
+      "allocation95": "118,750.0 USDC"
+    },
+    {
+      "id": "Tier-7-cbBTC-1.2",
+      "asset": "cbBTC",
+      "amount": "1.2 cbBTC",
+      "usdValue": 114000,
+      "allocation95": "1.14 cbBTC"
+    }
+  ],
+  "freshCandidateAssets": [
+    "AERO",
+    "cbBTC",
+    "VIRTUAL",
+    "TOSHI",
+    "DEGEN"
+  ],
+  "dexVenues": [
+    "Uniswap v3",
+    "Aerodrome"
+  ],
+  "mandatedInvariants": {
+    "institutionalBorrowMinUsd": 100000,
+    "minSwapFloorUsd": 1000,
+    "minAllocationPercent": 95,
+    "maxSwapCount": 10,
+    "targetProfitHurdleUsd": 10
+  },
+  "mathematicalTrilemmaProof": {
+    "theorem": "The Resting AMM Trilemma on Base Mainnet",
+    "formula": "Pi(Delta x) = Delta x * (alpha - Delta x / (2 * D_eff)) - f_roundtrip * Delta x",
+    "empiricalFindings": {
+      "swap1kDeficitAeroUsd": -6.94,
+      "swap1kDeficitCbBtcUsd": -2.84,
+      "swap1kDeficitTriangularUsd": -578.42,
+      "allocation95DeficitUsd": -12323.29
+    },
+    "conclusion": "Circular AMM arbitrage on resting pools cannot simultaneously achieve >= $1,000 swap sizes, > 95% allocation, and > $10 profit without reverting on InsufficientProfit."
+  },
+  "formulaUpgradeSolution": {
+    "type": "Statutory Protocol Liquidation Bonus (Morpho Blue / Aave v3)",
+    "formula": "Collateral_Seized = Debt_Repaid * (P_debt / P_collateral) * (1 + B_bonus)",
+    "statutoryBonusRange": "5.0% - 10.0%",
+    "projectedNetProfit1kSwap": "+48.49 USD",
+    "projectedNetProfit95Allocation": "+3,950.09 USD",
+    "satisfies10DollarHurdle": true
+  },
+  "loopTelemetry": [
+    {
+      "iteration": 1,
+      "blockNumber": "52892103",
+      "gasPriceGwei": "0.0060",
+      "timestamp": "2026-10-21T09:05:54.173Z",
+      "venuesScanned": [
+        "Uniswap v3",
+        "Aerodrome"
+      ],
+      "freshAssetsScanned": [
+        "AERO",
+        "cbBTC",
+        "VIRTUAL"
+      ],
+      "directPairAnalysis": {
+        "wethAero": {
+          "uniTick": 79766,
+          "uniLiquidity": "58308040198743070766662",
+          "aeroReservesWeth": "684.084833508127022853",
+          "aeroReservesAero": "1977482.055783817973137686",
+          "swap1kDeficitUsd": -20.81065068792929,
+          "allocation95DeficitUsd": -12323.414627606659
+        },
+        "wethCbBtc": {
+          "uniTick": -265515,
+          "uniLiquidity": "290364418579078883",
+          "aeroReservesWeth": "267.734207960966450641",
+          "aeroReservesCbBtc": "7.90556843",
+          "swap1kDeficitUsd": -3.038554239143557,
+          "allocation95DeficitUsd": -15677.648161601926
+        }
+      },
+      "triangularHopAnalysis": {
+        "route": "WETH -> AERO -> cbBTC -> WETH",
+        "hopCount": 3,
+        "swap1kNetDeltaUsd": -578.4239714997346,
+        "allocation95NetDeltaUsd": -112115.84599179265
+      },
+      "protocolLiquidationFormulaEvaluation": {
+        "statutoryBonusBps": 500,
+        "grossMargin1kUsd": 50,
+        "netMargin1kUsd": 48.494456,
+        "grossMargin95Usd": 5643,
+        "netMargin95Usd": 3950.0944560000003,
+        "clears10DollarHurdle": true
+      },
+      "maxRestingProfitUsd": -3.038554239143557,
+      "targetHurdleUsd": 10,
+      "hurdleCleared": false,
+      "enforcerAction": "HARD_BLOCK_PRESERVE_CAPITAL (Governed by rule enforce-profit-hurdle-hard-stop-20261020)",
+      "capitalPreservedEth": "0.002380254017374707"
+    },
+    {
+      "iteration": 2,
+      "blockNumber": "52892106",
+      "gasPriceGwei": "0.0060",
+      "timestamp": "2026-10-21T09:06:00.726Z",
+      "venuesScanned": [
+        "Uniswap v3",
+        "Aerodrome"
+      ],
+      "freshAssetsScanned": [
+        "AERO",
+        "cbBTC",
+        "VIRTUAL"
+      ],
+      "directPairAnalysis": {
+        "wethAero": {
+          "uniTick": 79766,
+          "uniLiquidity": "58308040198743070766662",
+          "aeroReservesWeth": "684.084833508127022853",
+          "aeroReservesAero": "1977482.055783817973137686",
+          "swap1kDeficitUsd": -20.81065068792929,
+          "allocation95DeficitUsd": -12323.414627606659
+        },
+        "wethCbBtc": {
+          "uniTick": -265515,
+          "uniLiquidity": "290364418579078883",
+          "aeroReservesWeth": "267.734207960966450641",
+          "aeroReservesCbBtc": "7.90556843",
+          "swap1kDeficitUsd": -3.038554239143557,
+          "allocation95DeficitUsd": -15677.648161601926
+        }
+      },
+      "triangularHopAnalysis": {
+        "route": "WETH -> AERO -> cbBTC -> WETH",
+        "hopCount": 3,
+        "swap1kNetDeltaUsd": -578.4239714997346,
+        "allocation95NetDeltaUsd": -112115.84599179265
+      },
+      "protocolLiquidationFormulaEvaluation": {
+        "statutoryBonusBps": 500,
+        "grossMargin1kUsd": 50,
+        "netMargin1kUsd": 48.494456,
+        "grossMargin95Usd": 5643,
+        "netMargin95Usd": 3950.0944560000003,
+        "clears10DollarHurdle": true
+      },
+      "maxRestingProfitUsd": -3.038554239143557,
+      "targetHurdleUsd": 10,
+      "hurdleCleared": false,
+      "enforcerAction": "HARD_BLOCK_PRESERVE_CAPITAL (Governed by rule enforce-profit-hurdle-hard-stop-20261020)",
+      "capitalPreservedEth": "0.002380254017374707"
+    },
+    {
+      "iteration": 3,
+      "blockNumber": "52892109",
+      "gasPriceGwei": "0.0060",
+      "timestamp": "2026-10-21T09:06:07.348Z",
+      "venuesScanned": [
+        "Uniswap v3",
+        "Aerodrome"
+      ],
+      "freshAssetsScanned": [
+        "AERO",
+        "cbBTC",
+        "VIRTUAL"
+      ],
+      "directPairAnalysis": {
+        "wethAero": {
+          "uniTick": 79766,
+          "uniLiquidity": "58308040198743070766662",
+          "aeroReservesWeth": "684.098850671475125672",
+          "aeroReservesAero": "1977441.537240384291362914",
+          "swap1kDeficitUsd": -20.850883606805215,
+          "allocation95DeficitUsd": -12327.2885907626
+        },
+        "wethCbBtc": {
+          "uniTick": -265515,
+          "uniLiquidity": "290364418579078883",
+          "aeroReservesWeth": "267.734207960966450641",
+          "aeroReservesCbBtc": "7.90556843",
+          "swap1kDeficitUsd": -3.038554239143557,
+          "allocation95DeficitUsd": -15677.648161601926
+        }
+      },
+      "triangularHopAnalysis": {
+        "route": "WETH -> AERO -> cbBTC -> WETH",
+        "hopCount": 3,
+        "swap1kNetDeltaUsd": -578.4320085197651,
+        "allocation95NetDeltaUsd": -112115.84599179265
+      },
+      "protocolLiquidationFormulaEvaluation": {
+        "statutoryBonusBps": 500,
+        "grossMargin1kUsd": 50,
+        "netMargin1kUsd": 48.494456,
+        "grossMargin95Usd": 5643,
+        "netMargin95Usd": 3950.0944560000003,
+        "clears10DollarHurdle": true
+      },
+      "maxRestingProfitUsd": -3.038554239143557,
+      "targetHurdleUsd": 10,
+      "hurdleCleared": false,
+      "enforcerAction": "HARD_BLOCK_PRESERVE_CAPITAL (Governed by rule enforce-profit-hurdle-hard-stop-20261020)",
+      "capitalPreservedEth": "0.002380254017374707"
+    },
+    {
+      "iteration": 4,
+      "blockNumber": "52892113",
+      "gasPriceGwei": "0.0060",
+      "timestamp": "2026-10-21T09:06:13.892Z",
+      "venuesScanned": [
+        "Uniswap v3",
+        "Aerodrome"
+      ],
+      "freshAssetsScanned": [
+        "AERO",
+        "cbBTC",
+        "VIRTUAL"
+      ],
+      "directPairAnalysis": {
+        "wethAero": {
+          "uniTick": 79766,
+          "uniLiquidity": "58308040198743070766662",
+          "aeroReservesWeth": "684.098850671475125672",
+          "aeroReservesAero": "1977441.537240384291362914",
+          "swap1kDeficitUsd": -20.850883606805215,
+          "allocation95DeficitUsd": -12327.2885907626
+        },
+        "wethCbBtc": {
+          "uniTick": -265515,
+          "uniLiquidity": "290364418579078883",
+          "aeroReservesWeth": "267.734207960966450641",
+          "aeroReservesCbBtc": "7.90556843",
+          "swap1kDeficitUsd": -3.038554239143557,
+          "allocation95DeficitUsd": -15677.648161601926
+        }
+      },
+      "triangularHopAnalysis": {
+        "route": "WETH -> AERO -> cbBTC -> WETH",
+        "hopCount": 3,
+        "swap1kNetDeltaUsd": -578.4320085197651,
+        "allocation95NetDeltaUsd": -112115.84599179265
+      },
+      "protocolLiquidationFormulaEvaluation": {
+        "statutoryBonusBps": 500,
+        "grossMargin1kUsd": 50,
+        "netMargin1kUsd": 48.494456,
+        "grossMargin95Usd": 5643,
+        "netMargin95Usd": 3950.0944560000003,
+        "clears10DollarHurdle": true
+      },
+      "maxRestingProfitUsd": -3.038554239143557,
+      "targetHurdleUsd": 10,
+      "hurdleCleared": false,
+      "enforcerAction": "HARD_BLOCK_PRESERVE_CAPITAL (Governed by rule enforce-profit-hurdle-hard-stop-20261020)",
+      "capitalPreservedEth": "0.002380254017374707"
+    },
+    {
+      "iteration": 5,
+      "blockNumber": "52892116",
+      "gasPriceGwei": "0.0060",
+      "timestamp": "2026-10-21T09:06:20.340Z",
+      "venuesScanned": [
+        "Uniswap v3",
+        "Aerodrome"
+      ],
+      "freshAssetsScanned": [
+        "AERO",
+        "cbBTC",
+        "VIRTUAL"
+      ],
+      "directPairAnalysis": {
+        "wethAero": {
+          "uniTick": 79766,
+          "uniLiquidity": "58308040198743070766662",
+          "aeroReservesWeth": "684.098850671475125672",
+          "aeroReservesAero": "1977441.537240384291362914",
+          "swap1kDeficitUsd": -20.850883606805215,
+          "allocation95DeficitUsd": -12327.2885907626
+        },
+        "wethCbBtc": {
+          "uniTick": -265515,
+          "uniLiquidity": "290364418579078883",
+          "aeroReservesWeth": "267.734207960966450641",
+          "aeroReservesCbBtc": "7.90556843",
+          "swap1kDeficitUsd": -3.038554239143557,
+          "allocation95DeficitUsd": -15677.648161601926
+        }
+      },
+      "triangularHopAnalysis": {
+        "route": "WETH -> AERO -> cbBTC -> WETH",
+        "hopCount": 3,
+        "swap1kNetDeltaUsd": -578.4320085197651,
+        "allocation95NetDeltaUsd": -112115.84599179265
+      },
+      "protocolLiquidationFormulaEvaluation": {
+        "statutoryBonusBps": 500,
+        "grossMargin1kUsd": 50,
+        "netMargin1kUsd": 48.494456,
+        "grossMargin95Usd": 5643,
+        "netMargin95Usd": 3950.0944560000003,
+        "clears10DollarHurdle": true
+      },
+      "maxRestingProfitUsd": -3.038554239143557,
+      "targetHurdleUsd": 10,
+      "hurdleCleared": false,
+      "enforcerAction": "HARD_BLOCK_PRESERVE_CAPITAL (Governed by rule enforce-profit-hurdle-hard-stop-20261020)",
+      "capitalPreservedEth": "0.002380254017374707"
+    }
+  ],
+  "finalEnforcerDecision": "HARD_BLOCK_PRESERVE_CAPITAL",
+  "governingRule": "enforce-profit-hurdle-hard-stop-20261020"
+}

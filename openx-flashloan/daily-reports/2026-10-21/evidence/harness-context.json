@@ -1,0 +1,121 @@
+{
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 99,
+    "hits": [
+      {
+        "id": "src-9c1b00fbbb9d171ad9f8918f5b805bc2:chunk:0",
+        "recordId": "src-9c1b00fbbb9d171ad9f8918f5b805bc2",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Flashloan lesson graph and next-scan decision support ## Purpose and authority This extends today's [42-receipt audit](./01-history-performance-and-routes.md)",
+        "score": 7.906686491966486,
+        "citations": [
+          {
+            "sourceId": "src-9c1b00fbbb9d171ad9f8918f5b805bc2",
+            "sourceVersionHash": "4afa6e210c562a18689160b9df3909023b46c1be56388ce041bb8be38c84af83",
+            "contentHash": "28ff5ef3e0435ded7b9eaf30eba1de8175945bbfe1e0bcf8561a8b8570b48966",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "27f81fc12f8813b48838bbb728741ed3d85c815acbea3531fdcf51a25d32d3e8"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-0f07b948b863f42f4dc0b75511899c88:chunk:0",
+        "recordId": "src-0f07b948b863f42f4dc0b75511899c88",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Working-history retrospective, performance and route selection ## Scope and evidence This report indexes the available round artifacts, prior daily reports, a",
+        "score": 7.141052858720402,
+        "citations": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "baa9e2c26b8c47791be7e6478cbf648e055187b724b021bc7fec3154620c1859"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-b196dca2907bd2ac558ff2837a665457:chunk:0",
+        "recordId": "ep-b196dca2907bd2ac558ff2837a665457",
+        "kind": "episode",
+        "status": "active",
+        "summary": "audit-and-report-r35 Verify six receipts, reconcile operation expansion and net gas, commit cited observations, retrieve support graph SUCCESS 42 checked identi",
+        "score": 7.139675173841871,
+        "citations": [],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 120,
+    "budget": {
+      "limit": 1000,
+      "used": 441,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": {
+    "snapshotSequence": 99,
+    "slices": [
+      {
+        "id": "src-9c1b00fbbb9d171ad9f8918f5b805bc2:chunk:0",
+        "recordId": "src-9c1b00fbbb9d171ad9f8918f5b805bc2",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Flashloan lesson graph and next-scan decision support ## Purpose and authority This extends today's [42-receipt audit](./01-history-performance-and-routes.md)",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-9c1b00fbbb9d171ad9f8918f5b805bc2",
+            "sourceVersionHash": "4afa6e210c562a18689160b9df3909023b46c1be56388ce041bb8be38c84af83",
+            "contentHash": "28ff5ef3e0435ded7b9eaf30eba1de8175945bbfe1e0bcf8561a8b8570b48966",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "27f81fc12f8813b48838bbb728741ed3d85c815acbea3531fdcf51a25d32d3e8"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "# Flashloan lesson graph and next-scan decision support\n\n## Purpose and authority\n\nThis extends today's [42-receipt audit](./01-history-performance-and-routes.md) with structured nim-memory lessons and a bounded read-only Arbitrum scan. Historical observations can be retrieved as evidence. Suggested selection changes remain provisional, and no new trading procedure or execution rule is activated. The user authorized read-only scanning; this session does not sign or broadcast.\n\n## Lessons extracted from the trade history\n\n| Lesson | Cited observation | Relevance when reviewing a new signal |\n|---|---|---|\n| Gas-adjusted economics | ARB-R28/R29/R34 all swept WETH but lost after gas | Positive token output alone cannot establish positive operator economics |\n| Borrow utilization | Each new Arbitrum trade borrowed 45 WETH and initially deployed only 0.0001 WETH | Financing notional is different from liquidity consumed and expected dollar profit |\n| Native operation expansion | SUI-R27/R30/R31 each had twelve router conversions; R27 includes a redemption | Aggregator calls, native swaps and redemptions are different counts |\n| State freshness and warm-up | The saved R22 journal has 20 warm-up frames and predates R34 by 362,831 blocks | Historical tick/label evidence cannot supply a current entry state |\n| Negative marginal branches | R23's rETH branch lost before gas despite positive aggregate WETH surplus | A positive combined route can contain a harmful branch |"
+      },
+      {
+        "id": "src-0f07b948b863f42f4dc0b75511899c88:chunk:0",
+        "recordId": "src-0f07b948b863f42f4dc0b75511899c88",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Working-history retrospective, performance and route selection ## Scope and evidence This report indexes the available round artifacts, prior daily reports, a",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "baa9e2c26b8c47791be7e6478cbf648e055187b724b021bc7fec3154620c1859"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "# Working-history retrospective, performance and route selection\n\n## Scope and evidence\n\nThis report indexes the available round artifacts, prior daily reports, and root/scripts nim working logs in the [hashed manifest](./evidence/source-manifest.json). It hydrates relevant findings and independently fetches six later receipts/effects. Indexing does not mean every byte was manually reviewed. Private or absent working sessions and complete wallet history are outside the evidence. Round IDs are namespaced by chain; “R35” is not a lifetime attempt denominator. This reporting agent audited prior agents' work; it did not execute those trades.\n\nThe [previous ledger](../2026-10-19/evidence/all-verified-rounds-through-r26.jsonl) supplies 36 checked identities. The [new effects summary](./evidence/new-rounds.json) adds six distinct identities, reaching 42. Earlier results retain their original accounting limitations; a lifetime combined USD P&L is not available.\n\n## What happened from the first working rounds\n\n| Phase | Strategy and route development | What the evidence supports |\n|---|---|---|\n| Sep 30–Oct 1 | Third-party flashloan forensics, lending health factors, DEX gaps, Pendle monitoring | Third-party outcomes are not operator earnings |\n| Oct 2 | Morpho-funded two-venue ARB/USDC and WETH/USDT0 micro cycles | Small token gains, exceeded by gas |\n| Oct 4–9 | Runtime packaging and liquidation scans | No captured operator liquidation revenue established |"
+      }
+    ],
+    "omittedIds": [],
+    "estimatedTokens": 1092
+  },
+  "prefixStable": true,
+  "prefixHash": "7f17097387528ba725558bb362e44ebccfc7b27a8e4751a6f8e03ded9ef83ade",
+  "prior": {
+    "fingerprint": "9141f07c34ff5a4de916ce7b1fcdfcc72a2e195a8ac13cb1d49b88d3667c5734"
+  },
+  "providerUsage": "unmeasured; no provider request",
+  "logCompact": {
+    "originalChars": 138,
+    "compactedChars": 138,
+    "reductionPct": 0
+  }
+}

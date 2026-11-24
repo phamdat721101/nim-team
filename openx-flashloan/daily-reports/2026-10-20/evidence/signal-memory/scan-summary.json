@@ -1,0 +1,36 @@
+{
+  "status": "read_only_scan_complete",
+  "collectedAt": "2026-10-20T14:09:22.259Z",
+  "chainId": 42161,
+  "blockNumber": "516619549",
+  "blockHash": "0xe516c1a3de12afa527f327c620f6d8dcf973da053cbc1127924d9d8f3f4224e5",
+  "blockTimestamp": "2026-10-20T14:09:04.000Z",
+  "recentFromBlock": "516618350",
+  "recentToBlock": "516619549",
+  "installedScannerObservedBlock": {
+    "number": "516619560",
+    "hash": "0x8bc11b39a799bc3b7fb21564006a8acbdf59206ca0ddf70f464634376f52815d",
+    "timestamp": "2026-10-20T14:09:07.000Z"
+  },
+  "installedScannerCandidates": 5,
+  "installedScannerDiagnostics": [],
+  "installedScannerStatus": "completed",
+  "pools": 3,
+  "poolsRead": 3,
+  "recentSwapEvents": 211,
+  "routeSizeCases": 36,
+  "grossPositive": 0,
+  "grossNonpositive": 13,
+  "coverageBlocked": 23,
+  "executableSignals": 0,
+  "authorization": "read-only scan; no signing or broadcast",
+  "limitations": [
+    "Arbitrum only; three historical watchlist pools",
+    "1200-block recent discovery, not all borrowers or markets",
+    "No continuing monitor",
+    "Single-block snapshot cannot validate predictive labels",
+    "One-active-range exact arithmetic; tick-crossing candidates blocked",
+    "Protocol scanner entity reads may use latest rather than envelope block; not executor state proof",
+    "Executable signal count zero reflects missing admission evidence, not a claim of no market-wide opportunity"
+  ]
+}

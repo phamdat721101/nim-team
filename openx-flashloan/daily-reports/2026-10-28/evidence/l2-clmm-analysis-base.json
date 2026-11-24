@@ -1,0 +1,222 @@
+[
+ {
+  "network": "base",
+  "block": 53199854,
+  "issued_at": "2026-10-28T12:04:25.776Z",
+  "content_hash": "4bfaf3348ab30007e8b8afae0928c6cadf5f9456205ed979d8900145a08e2bcf",
+  "execution": false,
+  "spot_gap_ticks": 23,
+  "spot_gap_bps": 22.95,
+  "round_trip_fee_bps": 35.0,
+  "net_at_rest_bps": -12.05,
+  "pools": [
+   {
+    "address": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "fee_bps": 5.0,
+    "tick": -198686,
+    "price_usdc": 2353.0773,
+    "active_liquidity": "922932119215410272",
+    "initialized_ticks": 761,
+    "coverage_ticks": [
+     -202240,
+     -194561
+    ],
+    "buy_depth_usd": {
+     "5bp": 11191,
+     "10bp": 22392,
+     "25bp": 55979,
+     "50bp": 113491,
+     "100bp": 228565
+    }
+   },
+   {
+    "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "fee_bps": 30.0,
+    "tick": -198663,
+    "price_usdc": 2358.4774,
+    "active_liquidity": "40760990800776815652",
+    "initialized_ticks": 477,
+    "coverage_ticks": [
+     -215040,
+     -168961
+    ],
+    "buy_depth_usd": {
+     "5bp": 495371,
+     "10bp": 991140,
+     "25bp": 2477703,
+     "50bp": 4952839,
+     "100bp": 9881241
+    }
+   }
+  ],
+  "impact": [
+   {
+    "size_usd": 1000,
+    "cheap_fee": {
+     "status": "OK",
+     "cost_vs_best_spot_bps": 5.23,
+     "impact_only_bps": 0.23
+    },
+    "deep_liq": {
+     "status": "OK",
+     "cost_vs_best_spot_bps": 53.11,
+     "impact_only_bps": 0.1
+    }
+   },
+   {
+    "size_usd": 10000,
+    "cheap_fee": {
+     "status": "OK",
+     "cost_vs_best_spot_bps": 7.24,
+     "impact_only_bps": 2.24
+    },
+    "deep_liq": {
+     "status": "OK",
+     "cost_vs_best_spot_bps": 53.16,
+     "impact_only_bps": 0.14
+    }
+   },
+   {
+    "size_usd": 50000,
+    "cheap_fee": {
+     "status": "OK",
+     "cost_vs_best_spot_bps": 16.16,
+     "impact_only_bps": 11.16
+    },
+    "deep_liq": {
+     "status": "OK",
+     "cost_vs_best_spot_bps": 53.36,
+     "impact_only_bps": 0.34
+    }
+   },
+   {
+    "size_usd": 100000,
+    "cheap_fee": {
+     "status": "OK",
+     "cost_vs_best_spot_bps": 27.29,
+     "impact_only_bps": 22.29
+    },
+    "deep_liq": {
+     "status": "OK",
+     "cost_vs_best_spot_bps": 53.61,
+     "impact_only_bps": 0.6
+    }
+   },
+   {
+    "size_usd": 250000,
+    "cheap_fee": {
+     "status": "OK",
+     "cost_vs_best_spot_bps": 59.73,
+     "impact_only_bps": 54.73
+    },
+    "deep_liq": {
+     "status": "OK",
+     "cost_vs_best_spot_bps": 54.37,
+     "impact_only_bps": 1.35
+    }
+   }
+  ],
+  "split_vs_single": [
+   {
+    "size_usd": 10000,
+    "best_cheap_fee_pct": 100,
+    "split_weth": 4.246681,
+    "best_single_weth": 4.246681,
+    "split_gain_bps": 0.0
+   },
+   {
+    "size_usd": 50000,
+    "best_cheap_fee_pct": 100,
+    "split_weth": 21.214482,
+    "best_single_weth": 21.214482,
+    "split_gain_bps": 0.0
+   },
+   {
+    "size_usd": 100000,
+    "best_cheap_fee_pct": 100,
+    "split_weth": 42.381898,
+    "best_single_weth": 42.381898,
+    "split_gain_bps": 0.0
+   },
+   {
+    "size_usd": 250000,
+    "best_cheap_fee_pct": 44,
+    "split_weth": 105.788,
+    "best_single_weth": 105.669286,
+    "split_gain_bps": 11.23
+   }
+  ],
+  "trigger_backrun": [
+   {
+    "trigger_pool_fee_bps": 5.0,
+    "trigger_usd": 25000,
+    "gap_after_bps": 34.03,
+    "optimal_backrun_usd": 0,
+    "gross_profit_usd": 0.0
+   },
+   {
+    "trigger_pool_fee_bps": 5.0,
+    "trigger_usd": 50000,
+    "gap_after_bps": 45.06,
+    "optimal_backrun_usd": 22204,
+    "gross_profit_usd": 10.91
+   },
+   {
+    "trigger_pool_fee_bps": 5.0,
+    "trigger_usd": 100000,
+    "gap_after_bps": 67.35,
+    "optimal_backrun_usd": 67763,
+    "gross_profit_usd": 112.82
+   },
+   {
+    "trigger_pool_fee_bps": 5.0,
+    "trigger_usd": 250000,
+    "gap_after_bps": 137.01,
+    "optimal_backrun_usd": 206795,
+    "gross_profit_usd": 1077.11
+   },
+   {
+    "trigger_pool_fee_bps": 5.0,
+    "trigger_usd": 500000,
+    "gap_after_bps": 258.16,
+    "optimal_backrun_usd": 504871,
+    "gross_profit_usd": 4887.24
+   },
+   {
+    "trigger_pool_fee_bps": 30.0,
+    "trigger_usd": 25000,
+    "gap_after_bps": -22.64,
+    "optimal_backrun_usd": 0,
+    "gross_profit_usd": 0.0
+   },
+   {
+    "trigger_pool_fee_bps": 30.0,
+    "trigger_usd": 50000,
+    "gap_after_bps": -22.39,
+    "optimal_backrun_usd": 0,
+    "gross_profit_usd": 0.0
+   },
+   {
+    "trigger_pool_fee_bps": 30.0,
+    "trigger_usd": 100000,
+    "gap_after_bps": -21.89,
+    "optimal_backrun_usd": 0,
+    "gross_profit_usd": 0.0
+   },
+   {
+    "trigger_pool_fee_bps": 30.0,
+    "trigger_usd": 250000,
+    "gap_after_bps": -20.38,
+    "optimal_backrun_usd": 0,
+    "gross_profit_usd": 0.0
+   },
+   {
+    "trigger_pool_fee_bps": 30.0,
+    "trigger_usd": 500000,
+    "gap_after_bps": -17.86,
+    "optimal_backrun_usd": 0,
+    "gross_profit_usd": 0.0
+   }
+  ]
+ }
+]

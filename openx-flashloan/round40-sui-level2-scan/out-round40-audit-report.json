@@ -1,0 +1,147 @@
+{
+  "round": 40,
+  "chain": "sui-mainnet",
+  "chainIdentifier": "4btiuiMPvEENsttpZC7CZ53DruC3MAgfznDbASZ7DR6S",
+  "operator": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+  "confirmedBalanceMist": "17007788",
+  "confirmedBalanceSui": "0.017008",
+  "targetProfitHurdleUsd": 10,
+  "evaluatedFundingTiers": [
+    {
+      "tier": 1,
+      "amountSui": 50000,
+      "usd": 112500,
+      "alloc95Sui": 47500,
+      "qualified": true
+    },
+    {
+      "tier": 2,
+      "amountSui": 52500,
+      "usd": 118125,
+      "alloc95Sui": 49875,
+      "qualified": true
+    },
+    {
+      "tier": 3,
+      "amountSui": 55000,
+      "usd": 123750,
+      "alloc95Sui": 52250,
+      "qualified": true
+    },
+    {
+      "tier": 4,
+      "amountSui": 60000,
+      "usd": 135000,
+      "alloc95Sui": 57000,
+      "qualified": true
+    },
+    {
+      "tier": 5,
+      "amountSui": 65000,
+      "usd": 146250,
+      "alloc95Sui": 61750,
+      "qualified": true
+    },
+    {
+      "tier": 6,
+      "amountSui": 70000,
+      "usd": 157500,
+      "alloc95Sui": 66500,
+      "qualified": true
+    },
+    {
+      "tier": 7,
+      "amountUsdc": 110000,
+      "usd": 110000,
+      "alloc95Usdc": 104500,
+      "qualified": true
+    }
+  ],
+  "loopTelemetry": {
+    "maxIterations": 5,
+    "records": [
+      {
+        "iteration": 1,
+        "checkpoint": "336182841",
+        "digest": "64rdTeUD2yRFGocdqPQMn4cetGoeWRtvk1r25ewL64aC",
+        "afDiffUsd": -0.07279967025,
+        "usdtDiffUsd": -0.6063334785000001,
+        "triDiffUsd": -0.6857160615,
+        "splitDiffUsd": -1079.35512602625,
+        "maxSpreadUsd": -0.07279967025,
+        "timestamp": "2026-10-20T16:54:59.235Z"
+      },
+      {
+        "iteration": 2,
+        "checkpoint": "336182857",
+        "digest": "DKmam92sVNHbjxe268zEio8txnARPzCEDRmJ7jkm3ygD",
+        "afDiffUsd": -0.074370132,
+        "usdtDiffUsd": -0.40363918875000004,
+        "triDiffUsd": -0.47783159775,
+        "splitDiffUsd": -1108.910935791,
+        "maxSpreadUsd": -0.074370132,
+        "timestamp": "2026-10-20T16:55:02.756Z"
+      },
+      {
+        "iteration": 3,
+        "checkpoint": "336182869",
+        "digest": "z2GvAvfA9E1WWnuG9ceh1gkqFnP1SARsChjJ7abJmfS",
+        "afDiffUsd": -0.08998977375,
+        "usdtDiffUsd": -0.8697709485,
+        "triDiffUsd": -0.692656083,
+        "splitDiffUsd": -1102.7033160255,
+        "maxSpreadUsd": -0.08998977375,
+        "timestamp": "2026-10-20T16:55:07.739Z"
+      },
+      {
+        "iteration": 4,
+        "checkpoint": "336182893",
+        "digest": "EWtmSdzdhiGZH8zpCZZXKKTNn2rFcYC1ka2h7y5Hznxm",
+        "afDiffUsd": -0.08998977375,
+        "usdtDiffUsd": -0.73995512625,
+        "triDiffUsd": -0.89272395225,
+        "splitDiffUsd": -1099.69249061475,
+        "maxSpreadUsd": -0.08998977375,
+        "timestamp": "2026-10-20T16:55:12.166Z"
+      },
+      {
+        "iteration": 5,
+        "checkpoint": "336182913",
+        "digest": "2LqVpt48Qjr1ijhBZ7NvTgssiev9MiK7JTNqXWUM3tUg",
+        "afDiffUsd": -0.08998977375,
+        "usdtDiffUsd": -0.65054975625,
+        "triDiffUsd": -0.77947398,
+        "splitDiffUsd": -1108.57791951225,
+        "maxSpreadUsd": -0.08998977375,
+        "timestamp": "2026-10-20T16:55:16.234Z"
+      }
+    ],
+    "profitableOpportunityFound": false,
+    "executedTxDigest": null
+  },
+  "stressTests": {
+    "swap1kUsd": {
+      "simAResult": "FAILED_MOVE_ABORT",
+      "note": "Move VM aborts on InsufficientCoinBalance at flashloan repayment due to resting pool quadratic slippage"
+    },
+    "allocation95Pct": {
+      "simBResult": "FAILED_MOVE_ABORT",
+      "note": "2-pool split of 47,500 SUI suffers -$1,119.19 USD deficit on resting CLMM pools, aborting repayment"
+    }
+  },
+  "microTrancheSimulation": {
+    "simCResult": "SUCCESS",
+    "grossProfitMist": 711651,
+    "grossProfitUsd": 0.00160121475,
+    "clearsHurdle": false
+  },
+  "liquidationFormulaUpgrade": {
+    "statutoryBonusBps": 500,
+    "modeled1kNetProfitUsd": 49.894999999999996,
+    "modeled95PctNetProfitUsd": 4224.539999999999,
+    "clearsHurdle": true
+  },
+  "enforcerDecision": "BLOCKED_BY_PROFIT_HURDLE_GATE",
+  "enforcerRule": "enforce-profit-hurdle-hard-stop-20261020",
+  "timestamp": "2026-10-20T16:55:19.864Z"
+}

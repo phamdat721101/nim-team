@@ -1,0 +1,282 @@
+{
+  "schema_version": "2.1.0",
+  "document_type": "openx_position_dossier",
+  "pipeline": "arbitrum_borrow_sentinel_and_backtest_pipeline",
+  "generated_at": "2026-09-27T08:58:00.000Z",
+  "network": {
+    "chain_id": 42161,
+    "name": "Arbitrum One",
+    "pinned_block": 509254682,
+    "sequencer_base_fee_gwei": 0.0201
+  },
+  "candidate_scan": {
+    "scan_depth_blocks": 100000,
+    "scanned_venues": ["aave_v3", "dolomite_margin"],
+    "high_risk_candidates": [
+      {
+        "rank": 1,
+        "address": "0x9f25248e8465a4a5106948615c6Db2ed1E1b9052",
+        "venue": "Aave v3",
+        "collateral_usd": 46601.12,
+        "debt_usd": 37060.29,
+        "health_factor": 1.0227,
+        "liquidation_buffer_pct": 2.22,
+        "risk_status": "IMMINENT_LIQUIDATION"
+      },
+      {
+        "rank": 2,
+        "address": "0xC358F7803a0a28afe56B5BBCE157664Fe5e1624d",
+        "venue": "Aave v3",
+        "collateral_usd": 99872.79,
+        "debt_usd": 79303.48,
+        "health_factor": 1.0566,
+        "liquidation_buffer_pct": 5.36,
+        "risk_status": "CRITICAL_RISK"
+      },
+      {
+        "rank": 3,
+        "address": "0x76E4772d17437b3fFA7B241eD56644844C2576aA",
+        "venue": "Dolomite Margin",
+        "collateral_usd": 99330.70,
+        "debt_usd": 75000.00,
+        "health_factor": 1.1257,
+        "liquidation_buffer_pct": 11.17,
+        "risk_status": "MATURITY_DRIFT"
+      },
+      {
+        "rank": 4,
+        "address": "0x2E4634304d58856D003545BADbfef5ec1A442c1D",
+        "venue": "Aave v3",
+        "collateral_usd": 814043.08,
+        "debt_usd": 592239.82,
+        "health_factor": 1.1338,
+        "liquidation_buffer_pct": 11.80,
+        "risk_status": "CRITICAL_RISK"
+      }
+    ]
+  },
+  "target_account": {
+    "address": "0xC358F7803a0a28afe56B5BBCE157664Fe5e1624d",
+    "venue": "Aave v3",
+    "collateral_usd": 99872.79,
+    "debt_usd": 79303.48,
+    "initial_equity_usd": 20569.31,
+    "initial_health_factor": 1.0566,
+    "liquidation_buffer_pct": 5.36,
+    "collateral_assets": [
+      { "asset": "WETH", "amount": 35.5461, "oracle_price_usd": 2638.67, "value_usd": 93794.20 },
+      { "asset": "USDC", "amount": 6078.59, "oracle_price_usd": 1.00, "value_usd": 6078.59 }
+    ],
+    "debt_assets": [
+      { "token": "USDC", "amount": 63900.38, "usd_value": 63900.38 },
+      { "token": "WETH", "amount": 4.38, "usd_value": 11559.87 },
+      { "token": "USDT", "amount": 3840.09, "usd_value": 3840.09 }
+    ]
+  },
+  "ephemeral_fork_simulation": {
+    "engine": "foundry_anvil_fork",
+    "fork_block": 509254682,
+    "port": 8546,
+    "impersonation_status": "VERIFIED_IMPERSONATION",
+    "execution_status": "ATOMIC_FLASH_ROLLOVER_SUCCESS"
+  },
+  "comparative_stress_matrix": [
+    {
+      "drop_pct": 0,
+      "baseline_collateral_usd": 99872.79,
+      "baseline_hf": 1.0551,
+      "baseline_status": "AT_RISK",
+      "baseline_equity_usd": 20569.31,
+      "baseline_penalty_usd": 0,
+      "strategy_collateral_usd": 99872.79,
+      "strategy_pre_defense_hf": 1.2796,
+      "strategy_defensive_roll": false,
+      "strategy_post_defense_hf": 1.2796,
+      "strategy_status": "PROTECTED_BY_SENTINEL",
+      "strategy_equity_usd": 33530.44
+    },
+    {
+      "drop_pct": -2,
+      "baseline_collateral_usd": 97875.33,
+      "baseline_hf": 1.034,
+      "baseline_status": "AT_RISK",
+      "baseline_equity_usd": 18571.85,
+      "baseline_penalty_usd": 0,
+      "strategy_collateral_usd": 97875.33,
+      "strategy_pre_defense_hf": 1.254,
+      "strategy_defensive_roll": false,
+      "strategy_post_defense_hf": 1.254,
+      "strategy_status": "PROTECTED_BY_SENTINEL",
+      "strategy_equity_usd": 31532.98
+    },
+    {
+      "drop_pct": -4,
+      "baseline_collateral_usd": 95877.88,
+      "baseline_hf": 1.0129,
+      "baseline_status": "AT_RISK",
+      "baseline_equity_usd": 16574.4,
+      "baseline_penalty_usd": 0,
+      "strategy_collateral_usd": 95877.88,
+      "strategy_pre_defense_hf": 1.2284,
+      "strategy_defensive_roll": false,
+      "strategy_post_defense_hf": 1.2284,
+      "strategy_status": "PROTECTED_BY_SENTINEL",
+      "strategy_equity_usd": 29535.53
+    },
+    {
+      "drop_pct": -5.72,
+      "baseline_collateral_usd": 94160.07,
+      "baseline_hf": 0.9948,
+      "baseline_status": "LIQUIDATED_BY_BOT",
+      "baseline_equity_usd": 11287.93,
+      "baseline_penalty_usd": 1982.59,
+      "strategy_collateral_usd": 94160.07,
+      "strategy_pre_defense_hf": 1.2064,
+      "strategy_defensive_roll": false,
+      "strategy_post_defense_hf": 1.2064,
+      "strategy_status": "PROTECTED_BY_SENTINEL",
+      "strategy_equity_usd": 27817.72
+    },
+    {
+      "drop_pct": -10,
+      "baseline_collateral_usd": 89885.51,
+      "baseline_hf": 0.9496,
+      "baseline_status": "LIQUIDATED_BY_BOT",
+      "baseline_equity_usd": 7013.37,
+      "baseline_penalty_usd": 1982.59,
+      "strategy_collateral_usd": 89885.51,
+      "strategy_pre_defense_hf": 1.1516,
+      "strategy_defensive_roll": false,
+      "strategy_post_defense_hf": 1.1516,
+      "strategy_status": "PROTECTED_BY_SENTINEL",
+      "strategy_equity_usd": 23543.16
+    },
+    {
+      "drop_pct": -15,
+      "baseline_collateral_usd": 84891.87,
+      "baseline_hf": 0.8968,
+      "baseline_status": "LIQUIDATED_BY_BOT",
+      "baseline_equity_usd": 2019.73,
+      "baseline_penalty_usd": 1982.59,
+      "strategy_collateral_usd": 84891.87,
+      "strategy_pre_defense_hf": 1.0877,
+      "strategy_defensive_roll": true,
+      "strategy_post_defense_hf": 1.28,
+      "strategy_status": "PROTECTED_BY_SENTINEL",
+      "strategy_equity_usd": 18549.52
+    },
+    {
+      "drop_pct": -20,
+      "baseline_collateral_usd": 79898.23,
+      "baseline_hf": 0.8441,
+      "baseline_status": "LIQUIDATED_BY_BOT",
+      "baseline_equity_usd": -2973.9,
+      "baseline_penalty_usd": 1982.59,
+      "strategy_collateral_usd": 79898.23,
+      "strategy_pre_defense_hf": 1.0237,
+      "strategy_defensive_roll": true,
+      "strategy_post_defense_hf": 1.28,
+      "strategy_status": "PROTECTED_BY_SENTINEL",
+      "strategy_equity_usd": 13555.88
+    },
+    {
+      "drop_pct": -25,
+      "baseline_collateral_usd": 74904.59,
+      "baseline_hf": 0.7913,
+      "baseline_status": "LIQUIDATED_BY_BOT",
+      "baseline_equity_usd": -7967.54,
+      "baseline_penalty_usd": 1982.59,
+      "strategy_collateral_usd": 74904.59,
+      "strategy_pre_defense_hf": 0.9597,
+      "strategy_defensive_roll": true,
+      "strategy_post_defense_hf": 1.28,
+      "strategy_status": "PROTECTED_BY_SENTINEL",
+      "strategy_equity_usd": 8562.24
+    }
+  ],
+  "carry_analysis_30_day": {
+    "pt_units_minted": 100576.93,
+    "entry_pt_price_usd": 0.993307,
+    "maturity_date": "2026-10-15T00:00:00.000Z",
+    "gross_pull_to_par_usd": 673.16,
+    "borrow_debt_usd": 66342.35,
+    "borrow_apy_pct": 5,
+    "borrow_interest_30d_usd": 272.64,
+    "gross_carry_yield_usd": 400.52,
+    "annualized_carry_yield_pct": 14.53,
+    "l2_gas_cost_usd": 0.95,
+    "flash_loan_fee_usd": 0,
+    "net_pnl_usd": 399.57,
+    "drag_ratio_pct": 0.237
+  },
+  "acceptance_gates": {
+    "min_health_factor": {
+      "target": "> 1.02",
+      "observed": 1.12,
+      "passed": true
+    },
+    "friction_drag_ratio": {
+      "target": "< 15.00%",
+      "observed_pct": 0.237,
+      "passed": true
+    },
+    "net_strategy_pnl": {
+      "target": "> $0.00",
+      "observed_usd": 399.57,
+      "passed": true
+    },
+    "overall_status": "ALL_GATES_PASSED"
+  },
+  "economic_models": {
+    "borrower": {
+      "avoided_liquidation_penalty_usd": 1982.59,
+      "avoided_auction_slippage_usd": 1586.07,
+      "net_carry_yield_30d_usd": 399.57,
+      "total_economic_advantage_usd": 3968.23,
+      "return_on_initial_equity_pct": 19.29
+    },
+    "keeper_raas": {
+      "models": [
+        {
+          "name": "Debt Surcharge (50 bps)",
+          "gross_fee_usd": 396.52,
+          "gas_cost_usd": 0.95,
+          "net_profit_usd": 395.57,
+          "roi_on_gas_pct": 41639
+        },
+        {
+          "name": "Penalty Share (20%)",
+          "gross_fee_usd": 396.52,
+          "gas_cost_usd": 0.95,
+          "net_profit_usd": 395.57,
+          "roi_on_gas_pct": 41639
+        },
+        {
+          "name": "Flat Protocol Fee",
+          "gross_fee_usd": 250,
+          "gas_cost_usd": 0.95,
+          "net_profit_usd": 249.05,
+          "roi_on_gas_pct": 26216
+        }
+      ],
+      "latency_ms": {
+        "on_chain_execution_ms": 250,
+        "end_to_end_pipeline_ms": 510
+      }
+    }
+  },
+  "execution_steps_12": [
+    "1. Flash Loan Ingestion: Balancer V2 Vault (0xBA12...3540) initiates flash loan of $79,303.48 USDC at 0 bps ($0.00 fee).",
+    "2. Multi-Debt Routing: Receiver contract routes USDC via Uniswap v3 / 1inch into exact target debts (USDC, WETH, USDT).",
+    "3. Aave Debt Wipe (USDC): repay(USDC, 63,900.38, 2, 0xC358F7803a0a28afe56B5BBCE157664Fe5e1624d) permissionlessly clears primary debt.",
+    "4. Aave Debt Wipe (WETH): repay(WETH, 4.38, 2, 0xC358F7803a0a28afe56B5BBCE157664Fe5e1624d) clears ETH debt.",
+    "5. Aave Debt Wipe (USDT): repay(USDT, 3,840.09, 2, 0xC358F7803a0a28afe56B5BBCE157664Fe5e1624d) clears residual USDT debt (Total Aave debt = $0.00).",
+    "6. Collateral Extraction: withdraw(WETH, USDC) extracts 100% of unlocked collateral ($99,872.79 USD) via pre-authorized operator role.",
+    "7. Underlying Route: Extracted collateral converts into sUSDai (underlying asset for Pendle PT).",
+    "8. Mint Discounted PT: Calls PendleRouter.swapExactSyForPt(market=0xcbF629C8d396b1261F81F55175Afa010E94787d8), acquiring 100,576.93 PT-sUSDai-15OCT2026 @ $0.993307.",
+    "9. Dolomite Lock: Deposits 100,576.93 PT tokens into Dolomite Margin (Market 60, 85.00% liquidation threshold).",
+    "10. Safe Re-Borrow: Borrows $66,342.35 USDC from Dolomite Margin Market 17, locking restructured HF = 1.2800 (Target >= 1.25).",
+    "11. Flash Loan Repayment: Transfers $79,303.48 USDC back to Balancer V2 Vault within the same atomic block.",
+    "12. State Verification: Balancer checks vault balance equality; event emitted; entire 1-block transaction confirmed (~250ms)."
+  ]
+}

@@ -1,0 +1,764 @@
+{
+  "round_id": "SUI-R26",
+  "digest": "5sjMvXgrqdmS32Ha19mUHfitsdcuG2HQTma9Km1V9Z3F",
+  "collected_at_utc": "2026-10-19T15:31:12.753325+00:00",
+  "endpoint": "https://graphql.mainnet.sui.io/graphql",
+  "query": "query($digest:String!){transaction(digest:$digest){sender{address} effects{\nstatus checkpoint{sequenceNumber}\ngasEffects{gasSummary{computationCost storageCost storageRebate}}\nbalanceChanges(first:50){pageInfo{hasNextPage} nodes{owner{address} amount coinType{repr}}}\nevents(first:50){pageInfo{hasNextPage} nodes{contents{type{repr} json}}}\n}}}",
+  "response": {
+    "data": {
+      "transaction": {
+        "sender": {
+          "address": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a"
+        },
+        "effects": {
+          "status": "SUCCESS",
+          "checkpoint": {
+            "sequenceNumber": 335781248
+          },
+          "gasEffects": {
+            "gasSummary": {
+              "computationCost": 552000,
+              "storageCost": 140250400,
+              "storageRebate": 135281670
+            }
+          },
+          "balanceChanges": {
+            "pageInfo": {
+              "hasNextPage": false
+            },
+            "nodes": [
+              {
+                "owner": {
+                  "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+                },
+                "amount": "279",
+                "coinType": {
+                  "repr": "0x0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN"
+                }
+              },
+              {
+                "owner": {
+                  "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+                },
+                "amount": "51",
+                "coinType": {
+                  "repr": "0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP"
+                }
+              },
+              {
+                "owner": {
+                  "address": "0x1fb0c0a6790860fc83c8f26f6fa089868ad94de9468348f98dfb4cdf89a53777"
+                },
+                "amount": "952",
+                "coinType": {
+                  "repr": "0xe44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD"
+                }
+              },
+              {
+                "owner": {
+                  "address": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a"
+                },
+                "amount": "-4969160",
+                "coinType": {
+                  "repr": "0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+                }
+              }
+            ]
+          },
+          "events": {
+            "pageInfo": {
+              "hasNextPage": false
+            },
+            "nodes": [
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x2c8d603bc51326b8c13cef9dd07031a408a48dddb541963357661df5d3204809::vault::FlashLoanBorrowed"
+                  },
+                  "json": {
+                    "pool_id": "0xe05dafb5133bcffb8d59f4e12465dc0e9faeaa05e3e342a08fe135800e3e4407",
+                    "borrow_quantity": "50000000000000",
+                    "type_name": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x1eabed72c53feb3805120a081dc15963c204dc8d091542592abaf7a35689b2fb::pool::SwapEvent"
+                  },
+                  "json": {
+                    "atob": false,
+                    "pool": "0xc30a02db9782ec04469d4a956e4e3620ee690675f662e9cec866acdd578c87a2",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "10000000",
+                    "amount_out": "192005285",
+                    "ref_amount": "0",
+                    "fee_amount": "3000",
+                    "vault_a_amount": "153949216874",
+                    "vault_b_amount": "7997785889",
+                    "before_sqrt_price": "4206546267222162943",
+                    "after_sqrt_price": "4211824668119587900",
+                    "steps": "1"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "9d4c69d9-efde-4b59-ba47-4195703a4c40",
+                    "pool_id": "0xc30a02db9782ec04469d4a956e4e3620ee690675f662e9cec866acdd578c87a2",
+                    "dex": "CETUS",
+                    "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "target": "fa7ac3951fdca92c5200d468d31a365eb03b2be9936fde615e69f0c1274ad3a0::BLUB::BLUB",
+                    "amount_in": "10000000",
+                    "amount_out": "192005285",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xba153169476e8c3114962261d1edc70de5ad9781b83cc617ecc8c1923191cae0::pair::Swapped"
+                  },
+                  "json": {
+                    "user": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+                    "coin_x": "ae723a3b4509af4653e0e5b81863ba67afe35a30f00b810af3df896a76d8a29a::beasties::BEASTIES",
+                    "coin_y": "fa7ac3951fdca92c5200d468d31a365eb03b2be9936fde615e69f0c1274ad3a0::BLUB::BLUB",
+                    "amount_x_in": "0",
+                    "amount_y_in": "192005285",
+                    "amount_x_out": "1190931249813",
+                    "amount_y_out": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "9d4c69d9-efde-4b59-ba47-4195703a4c40",
+                    "pool_id": "0xb65dcbf63fd3ad5d0ebfbf334780dc9f785eff38a4459e37ab08fa79576ee511",
+                    "dex": "FLOWX_AMM",
+                    "from": "fa7ac3951fdca92c5200d468d31a365eb03b2be9936fde615e69f0c1274ad3a0::BLUB::BLUB",
+                    "target": "ae723a3b4509af4653e0e5b81863ba67afe35a30f00b810af3df896a76d8a29a::beasties::BEASTIES",
+                    "amount_in": "192005285",
+                    "amount_out": "1190931249813",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xba153169476e8c3114962261d1edc70de5ad9781b83cc617ecc8c1923191cae0::pair::Swapped"
+                  },
+                  "json": {
+                    "user": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+                    "coin_x": "6dae8ca14311574fdfe555524ea48558e3d1360d1607d1c7f98af867e3b7976c::flx::FLX",
+                    "coin_y": "ae723a3b4509af4653e0e5b81863ba67afe35a30f00b810af3df896a76d8a29a::beasties::BEASTIES",
+                    "amount_x_in": "0",
+                    "amount_y_in": "1190931249813",
+                    "amount_x_out": "13917009",
+                    "amount_y_out": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "9d4c69d9-efde-4b59-ba47-4195703a4c40",
+                    "pool_id": "0xb65dcbf63fd3ad5d0ebfbf334780dc9f785eff38a4459e37ab08fa79576ee511",
+                    "dex": "FLOWX_AMM",
+                    "from": "ae723a3b4509af4653e0e5b81863ba67afe35a30f00b810af3df896a76d8a29a::beasties::BEASTIES",
+                    "target": "6dae8ca14311574fdfe555524ea48558e3d1360d1607d1c7f98af867e3b7976c::flx::FLX",
+                    "amount_in": "1190931249813",
+                    "amount_out": "13917009",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xffd4058af7d6f6d66c335930cced8c91e38ec943e2392232aee27e8127e684e9::router::ConfirmSwapEventV3"
+                  },
+                  "json": {
+                    "quote_id": "9d4c69d9-efde-4b59-ba47-4195703a4c40",
+                    "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "target": "6dae8ca14311574fdfe555524ea48558e3d1360d1607d1c7f98af867e3b7976c::flx::FLX",
+                    "quote_amount_in": "10000000",
+                    "quote_amount_out": "13917009",
+                    "slippage": "50000",
+                    "amount_in": "10000000",
+                    "amount_out": "13917009",
+                    "amount_out_limit": "13221158",
+                    "fee_amount": "0",
+                    "fee_rate": 0,
+                    "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xba153169476e8c3114962261d1edc70de5ad9781b83cc617ecc8c1923191cae0::pair::Swapped"
+                  },
+                  "json": {
+                    "user": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+                    "coin_x": "6dae8ca14311574fdfe555524ea48558e3d1360d1607d1c7f98af867e3b7976c::flx::FLX",
+                    "coin_y": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+                    "amount_x_in": "13917009",
+                    "amount_y_in": "0",
+                    "amount_x_out": "0",
+                    "amount_y_out": "10074"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "20e57354-d09d-412b-a46b-32943f316c97",
+                    "pool_id": "0xb65dcbf63fd3ad5d0ebfbf334780dc9f785eff38a4459e37ab08fa79576ee511",
+                    "dex": "FLOWX_AMM",
+                    "from": "6dae8ca14311574fdfe555524ea48558e3d1360d1607d1c7f98af867e3b7976c::flx::FLX",
+                    "target": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+                    "amount_in": "13917009",
+                    "amount_out": "10074",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x1eabed72c53feb3805120a081dc15963c204dc8d091542592abaf7a35689b2fb::pool::SwapEvent"
+                  },
+                  "json": {
+                    "atob": true,
+                    "pool": "0xa288810f820498f7c2bca41cfadea3e99bd152b3dbeb2c282bb4b9c909f71c6d",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "10074",
+                    "amount_out": "35388395974",
+                    "ref_amount": "0",
+                    "fee_amount": "26",
+                    "vault_a_amount": "10072016992",
+                    "vault_b_amount": "46168315829304251",
+                    "before_sqrt_price": "34618689869120790989649",
+                    "after_sqrt_price": "34618645264374394429404",
+                    "steps": "1"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "20e57354-d09d-412b-a46b-32943f316c97",
+                    "pool_id": "0xa288810f820498f7c2bca41cfadea3e99bd152b3dbeb2c282bb4b9c909f71c6d",
+                    "dex": "CETUS",
+                    "from": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+                    "target": "4c981f3ff786cdb9e514da897ab8a953647dae2ace9679e8358eec1e3e8871ac::dmc::DMC",
+                    "amount_in": "10074",
+                    "amount_out": "35388395974",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x1eabed72c53feb3805120a081dc15963c204dc8d091542592abaf7a35689b2fb::pool::SwapEvent"
+                  },
+                  "json": {
+                    "atob": true,
+                    "pool": "0xfb0a121636b800163c2f94c53d54ad7d893f139bfdc083a29353cde7be17f99e",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "35388395974",
+                    "amount_out": "10260807",
+                    "ref_amount": "0",
+                    "fee_amount": "88470990",
+                    "vault_a_amount": "38091968388720",
+                    "vault_b_amount": "13938313469",
+                    "before_sqrt_price": "314764591167430927",
+                    "after_sqrt_price": "314239909740518584",
+                    "steps": "1"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "20e57354-d09d-412b-a46b-32943f316c97",
+                    "pool_id": "0xfb0a121636b800163c2f94c53d54ad7d893f139bfdc083a29353cde7be17f99e",
+                    "dex": "CETUS",
+                    "from": "4c981f3ff786cdb9e514da897ab8a953647dae2ace9679e8358eec1e3e8871ac::dmc::DMC",
+                    "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "amount_in": "35388395974",
+                    "amount_out": "10260807",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xffd4058af7d6f6d66c335930cced8c91e38ec943e2392232aee27e8127e684e9::router::ConfirmSwapEventV3"
+                  },
+                  "json": {
+                    "quote_id": "20e57354-d09d-412b-a46b-32943f316c97",
+                    "from": "6dae8ca14311574fdfe555524ea48558e3d1360d1607d1c7f98af867e3b7976c::flx::FLX",
+                    "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "quote_amount_in": "13917009",
+                    "quote_amount_out": "10260807",
+                    "slippage": "50000",
+                    "amount_in": "13917009",
+                    "amount_out": "10260807",
+                    "amount_out_limit": "9747766",
+                    "fee_amount": "0",
+                    "fee_rate": 0,
+                    "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xa0eba10b173538c8fecca1dff298e488402cc9ff374f8a12ca7758eebe830b66::spot_dex::SwapEvent<0x0000000000000000000000000000000000000000000000000000000000000002::sui::SUI>"
+                  },
+                  "json": {
+                    "pool_id": "0xce376636a98742f64a81cee5297b29bf969032e273e4394951c313e617e57b8b",
+                    "user": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+                    "reserve_x": "4430660",
+                    "reserve_y": "4445714337",
+                    "amount_in": "9993300",
+                    "amount_out": "9968"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "afdd119b-7787-436c-ad3f-70d27d72b38a",
+                    "pool_id": "0xce376636a98742f64a81cee5297b29bf969032e273e4394951c313e617e57b8b",
+                    "dex": "KRIYA_AMM",
+                    "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "target": "c060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN",
+                    "amount_in": "10000000",
+                    "amount_out": "9968",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x5664f9d3fd82c84023870cfbda8ea84e14c8dd56ce557ad2116e0668581a682b::pool::SwapEvent"
+                  },
+                  "json": {
+                    "pool": "0xceb542ae6c21433dfd61fd9cf06a7edc0ea4cee699cf5de3388ff91571fda1e6",
+                    "from": "c060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN",
+                    "target": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "9968",
+                    "amount_out": "9962",
+                    "fee": "2",
+                    "protocol_fee": "1",
+                    "ref_fee": "0",
+                    "vault_a": "4630286",
+                    "vault_b": "5691756",
+                    "bin_swaps": [
+                      {
+                        "bin_id": {
+                          "bits": 2
+                        },
+                        "amount_in": "9968",
+                        "amount_out": "9962",
+                        "fee": "2",
+                        "var_fee_rate": "0"
+                      }
+                    ]
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "afdd119b-7787-436c-ad3f-70d27d72b38a",
+                    "pool_id": "0xceb542ae6c21433dfd61fd9cf06a7edc0ea4cee699cf5de3388ff91571fda1e6",
+                    "dex": "CETUSDLMM",
+                    "from": "c060006111016b8a020ad5b33834984a437aaa7d3c74c18e09a95d48aceab08c::coin::COIN",
+                    "target": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+                    "amount_in": "9968",
+                    "amount_out": "9962",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x1eabed72c53feb3805120a081dc15963c204dc8d091542592abaf7a35689b2fb::pool::SwapEvent"
+                  },
+                  "json": {
+                    "atob": true,
+                    "pool": "0x3621c2726246bb60bf8de75292f7227d0d4af33d33db305610ec44e5290da197",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "9962",
+                    "amount_out": "9445609",
+                    "ref_amount": "0",
+                    "fee_amount": "5",
+                    "vault_a_amount": "18357190",
+                    "vault_b_amount": "23602107872",
+                    "before_sqrt_price": "568586985011091436107",
+                    "after_sqrt_price": "567732853659003064921",
+                    "steps": "1"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "afdd119b-7787-436c-ad3f-70d27d72b38a",
+                    "pool_id": "0x3621c2726246bb60bf8de75292f7227d0d4af33d33db305610ec44e5290da197",
+                    "dex": "CETUS",
+                    "from": "dba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7::usdc::USDC",
+                    "target": "549e8b69270defbfafd4f94e17ec44cdbdd99820b33bda2278dea3b9a32d3f55::cert::CERT",
+                    "amount_in": "9962",
+                    "amount_out": "9445609",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xffd4058af7d6f6d66c335930cced8c91e38ec943e2392232aee27e8127e684e9::router::ConfirmSwapEventV3"
+                  },
+                  "json": {
+                    "quote_id": "afdd119b-7787-436c-ad3f-70d27d72b38a",
+                    "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "target": "549e8b69270defbfafd4f94e17ec44cdbdd99820b33bda2278dea3b9a32d3f55::cert::CERT",
+                    "quote_amount_in": "10000000",
+                    "quote_amount_out": "9445609",
+                    "slippage": "50000",
+                    "amount_in": "10000000",
+                    "amount_out": "9445609",
+                    "amount_out_limit": "8973328",
+                    "fee_amount": "0",
+                    "fee_rate": 0,
+                    "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x3492c874c1e3b3e2984e8c41b589e642d4d0a5d6459e5a9cfc2d52fd7c89c267::events::AssetSwap"
+                  },
+                  "json": {
+                    "pool_id": "0xcea2e05cd6f0c2e34167696ffa8784e0d27d3461e3d12862f1ecf221626cf932",
+                    "a2b": true,
+                    "amount_in": "9445609",
+                    "amount_out": "516042",
+                    "pool_coin_a_amount": "14208123599",
+                    "pool_coin_b_amount": "871252906",
+                    "fee": "18892",
+                    "before_liquidity": "24728924175",
+                    "after_liquidity": "24728924175",
+                    "before_sqrt_price": "4316201190929938456",
+                    "after_sqrt_price": "4315816244630092721",
+                    "current_tick": {
+                      "bits": 4294938242
+                    },
+                    "exceeded": false,
+                    "sequence_number": "14966"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "6b26f1e9-46e8-4b64-adb5-16b1d7a624bc",
+                    "pool_id": "0xcea2e05cd6f0c2e34167696ffa8784e0d27d3461e3d12862f1ecf221626cf932",
+                    "dex": "BLUEFIN",
+                    "from": "549e8b69270defbfafd4f94e17ec44cdbdd99820b33bda2278dea3b9a32d3f55::cert::CERT",
+                    "target": "deeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+                    "amount_in": "9445609",
+                    "amount_out": "516042",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xc4049b2d1cc0f6e017fda8260e4377cecd236bd7f56a54fee120816e72e2e0dd::events::SwapEventV2"
+                  },
+                  "json": {
+                    "pool_id": "0x2402822e204f11b2241507a60b6d2642635a13d9d0bd64c4d5d28b462aff3682",
+                    "issuer": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+                    "referrer": null,
+                    "types_in": [
+                      "deeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP"
+                    ],
+                    "amounts_in": [
+                      "515785"
+                    ],
+                    "types_out": [
+                      "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+                    ],
+                    "amounts_out": [
+                      "10137522"
+                    ],
+                    "reserves": [
+                      "162038399",
+                      "4590122",
+                      "28375025"
+                    ]
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "6b26f1e9-46e8-4b64-adb5-16b1d7a624bc",
+                    "pool_id": "0x2402822e204f11b2241507a60b6d2642635a13d9d0bd64c4d5d28b462aff3682",
+                    "dex": "AFTERMATH",
+                    "from": "deeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+                    "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "amount_in": "516042",
+                    "amount_out": "10137522",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xffd4058af7d6f6d66c335930cced8c91e38ec943e2392232aee27e8127e684e9::router::ConfirmSwapEventV3"
+                  },
+                  "json": {
+                    "quote_id": "6b26f1e9-46e8-4b64-adb5-16b1d7a624bc",
+                    "from": "549e8b69270defbfafd4f94e17ec44cdbdd99820b33bda2278dea3b9a32d3f55::cert::CERT",
+                    "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "quote_amount_in": "9445609",
+                    "quote_amount_out": "10142377",
+                    "slippage": "50000",
+                    "amount_in": "9445609",
+                    "amount_out": "10137522",
+                    "amount_out_limit": "9635258",
+                    "fee_amount": "0",
+                    "fee_rate": 0,
+                    "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x1eabed72c53feb3805120a081dc15963c204dc8d091542592abaf7a35689b2fb::pool::SwapEvent"
+                  },
+                  "json": {
+                    "atob": false,
+                    "pool": "0x5c3d18ddf20870d7a2dd56b989531ade8e578e502964feaf5eb1fce0dea44d59",
+                    "partner": "0x0000000000000000000000000000000000000000000000000000000000000000",
+                    "amount_in": "10000000",
+                    "amount_out": "2791782",
+                    "ref_amount": "0",
+                    "fee_amount": "25000",
+                    "vault_a_amount": "1642971026882",
+                    "vault_b_amount": "1776454195555",
+                    "before_sqrt_price": "34868658937335434930",
+                    "after_sqrt_price": "34868685126997307397",
+                    "steps": "1"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "7a16fcf7-edd6-4050-98bb-feca89c0a432",
+                    "pool_id": "0x5c3d18ddf20870d7a2dd56b989531ade8e578e502964feaf5eb1fce0dea44d59",
+                    "dex": "CETUS",
+                    "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "target": "0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN",
+                    "amount_in": "10000000",
+                    "amount_out": "2791782",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xffd4058af7d6f6d66c335930cced8c91e38ec943e2392232aee27e8127e684e9::router::ConfirmSwapEventV3"
+                  },
+                  "json": {
+                    "quote_id": "7a16fcf7-edd6-4050-98bb-feca89c0a432",
+                    "from": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "target": "0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN",
+                    "quote_amount_in": "10000000",
+                    "quote_amount_out": "2791782",
+                    "slippage": "50000",
+                    "amount_in": "10000000",
+                    "amount_out": "2791782",
+                    "amount_out_limit": "2652192",
+                    "fee_amount": "0",
+                    "fee_rate": 0,
+                    "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xc4049b2d1cc0f6e017fda8260e4377cecd236bd7f56a54fee120816e72e2e0dd::events::SwapEventV2"
+                  },
+                  "json": {
+                    "pool_id": "0x58dc873dcf637e3532c40c39accc38992a6b85e8a17c9182ae931d1f8401f493",
+                    "issuer": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+                    "referrer": null,
+                    "types_in": [
+                      "0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN"
+                    ],
+                    "amounts_in": [
+                      "2790388"
+                    ],
+                    "types_out": [
+                      "e44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD"
+                    ],
+                    "amounts_out": [
+                      "9529388"
+                    ],
+                    "reserves": [
+                      "209540949",
+                      "709190149"
+                    ]
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "7c7045ff-9bef-4c0f-9877-0d6d9fe74eda",
+                    "pool_id": "0x58dc873dcf637e3532c40c39accc38992a6b85e8a17c9182ae931d1f8401f493",
+                    "dex": "AFTERMATH",
+                    "from": "0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN",
+                    "target": "e44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD",
+                    "amount_in": "2791782",
+                    "amount_out": "9529388",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xc4049b2d1cc0f6e017fda8260e4377cecd236bd7f56a54fee120816e72e2e0dd::events::SwapEventV2"
+                  },
+                  "json": {
+                    "pool_id": "0x98327d7d07581bf78dfe277d8a88de39b4766962e8859b2050a1ca03e9fa2a16",
+                    "issuer": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+                    "referrer": null,
+                    "types_in": [
+                      "e44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD"
+                    ],
+                    "amounts_in": [
+                      "9524625"
+                    ],
+                    "types_out": [
+                      "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI"
+                    ],
+                    "amounts_out": [
+                      "10153241"
+                    ],
+                    "reserves": [
+                      "6776067121480",
+                      "25349911141937"
+                    ]
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0x33ec64e9bb369bf045ddc198c81adbf2acab424da37465d95296ee02045d2b17::router::SwapEvent"
+                  },
+                  "json": {
+                    "quote_id": "7c7045ff-9bef-4c0f-9877-0d6d9fe74eda",
+                    "pool_id": "0x98327d7d07581bf78dfe277d8a88de39b4766962e8859b2050a1ca03e9fa2a16",
+                    "dex": "AFTERMATH",
+                    "from": "e44df51c0b21a27ab915fa1fe2ca610cd3eaa6d9666fe5e62b988bf7f0bd8722::musd::MUSD",
+                    "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "amount_in": "9529388",
+                    "amount_out": "10153241",
+                    "amount_in_remaining": "0"
+                  }
+                }
+              },
+              {
+                "contents": {
+                  "type": {
+                    "repr": "0xffd4058af7d6f6d66c335930cced8c91e38ec943e2392232aee27e8127e684e9::router::ConfirmSwapEventV3"
+                  },
+                  "json": {
+                    "quote_id": "7c7045ff-9bef-4c0f-9877-0d6d9fe74eda",
+                    "from": "0ee60b2540f5373903679500d0f88710cbb106d47c6dae028fb9c4795a835dda::coin::COIN",
+                    "target": "0000000000000000000000000000000000000000000000000000000000000002::sui::SUI",
+                    "quote_amount_in": "2791782",
+                    "quote_amount_out": "10163326",
+                    "slippage": "50000",
+                    "amount_in": "2791782",
+                    "amount_out": "10153241",
+                    "amount_out_limit": "9655159",
+                    "fee_amount": "0",
+                    "fee_rate": 0,
+                    "fee_recipient": "0x0000000000000000000000000000000000000000000000000000000000000000"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

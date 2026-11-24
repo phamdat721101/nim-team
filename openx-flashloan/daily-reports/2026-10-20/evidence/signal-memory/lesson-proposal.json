@@ -1,0 +1,1299 @@
+{
+  "proposalId": "a90fe9aec011a022216b5f6d742218ca71923263c43cb9bdbeeeb71ba650ebae",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "flashloan-structured-lessons-v2-20261020",
+    "expectedSequence": 88,
+    "sourceVersions": [
+      "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+      "1058d0ce08207fa6748ec23482430adc3bab01968ea68e8e933f3940824ce1ae",
+      "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+      "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+      "c9fd9e7d5dab64c780d609e01c196d1c47ad7799867cc77a3f4487653b5d22d7",
+      "4afa6e210c562a18689160b9df3909023b46c1be56388ce041bb8be38c84af83"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+        "expectedUnits": 63,
+        "coveredUnits": 63,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-370e465639118663a37adcc7d79f6639",
+        "expectedUnits": 23,
+        "coveredUnits": 23,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+        "expectedUnits": 46,
+        "coveredUnits": 46,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-756ac33d45f2da97150d0d8b32797c55",
+        "expectedUnits": 26,
+        "coveredUnits": 26,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-3188d54ea21e6d0ac571c38348a20a90",
+        "expectedUnits": 30,
+        "coveredUnits": 30,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-9c1b00fbbb9d171ad9f8918f5b805bc2",
+        "expectedUnits": 43,
+        "coveredUnits": 43,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-gas-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.189Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "cited-observation-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Arbitrum R28/R29/R34 had positive WETH sweeps but all lost after transaction gas; R31 on Sui is a counterexample to claiming every tiny trade loses.",
+          "claimType": "observation",
+          "failureClass": "GROSS_NET_CONFUSION",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "GROSS_NET_CONFUSION"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7482de52b672d22bd90518c303116181",
+              "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7482de52b672d22bd90518c303116181",
+                "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+              },
+              "receiptHash": "b334aaee087c471f5b15c8946d7702130e8d22693cda3a95682057c1ba44b515"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-utilization-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.189Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "cited-observation-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Each audited Arbitrum R28/R29/R34 trade borrowed 45 WETH but initially deployed only 0.0001 WETH; financing notional did not represent liquidity consumed.",
+          "claimType": "observation",
+          "failureClass": "IDLE_BORROW_NOTIONAL",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "IDLE_BORROW_NOTIONAL"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7482de52b672d22bd90518c303116181",
+              "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7482de52b672d22bd90518c303116181",
+                "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+              },
+              "receiptHash": "b334aaee087c471f5b15c8946d7702130e8d22693cda3a95682057c1ba44b515"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-topology-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.189Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "cited-observation-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Sui R27/R30/R31 expanded four aggregator calls into twelve conversion legs each. R27 has eleven swaps plus redemption; repayment settlement events are not extra swaps.",
+          "claimType": "observation",
+          "failureClass": "NATIVE_OPERATION_UNDERCOUNT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "NATIVE_OPERATION_UNDERCOUNT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7482de52b672d22bd90518c303116181",
+              "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7482de52b672d22bd90518c303116181",
+                "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+              },
+              "receiptHash": "b334aaee087c471f5b15c8946d7702130e8d22693cda3a95682057c1ba44b515"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-freshness-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.189Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "cited-observation-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-370e465639118663a37adcc7d79f6639",
+            "sourceVersionHash": "1058d0ce08207fa6748ec23482430adc3bab01968ea68e8e933f3940824ce1ae",
+            "contentHash": "c07c8735db7fbc412645dcd7b9121d42d7682c5c56967967d209b2a509f79f9d",
+            "startLine": 1,
+            "endLine": 43,
+            "quoteHash": "c07c8735db7fbc412645dcd7b9121d42d7682c5c56967967d209b2a509f79f9d"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "The R22 pool journal had twenty WINDOW_WARMUP frames and was 362831 blocks before R34. Its labels and ticks did not establish R34 execution state or predictive accuracy.",
+          "claimType": "observation",
+          "failureClass": "STALE_WARMUP_STATE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "STALE_WARMUP_STATE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7482de52b672d22bd90518c303116181",
+              "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7482de52b672d22bd90518c303116181",
+                "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+              },
+              "receiptHash": "b334aaee087c471f5b15c8946d7702130e8d22693cda3a95682057c1ba44b515"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-branch-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.189Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "cited-observation-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 1,
+            "endLine": 66,
+            "quoteHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Arbitrum R23 rETH branch lost 337740799 wei before gas although the combined transaction returned a positive WETH surplus.",
+          "claimType": "observation",
+          "failureClass": "NEGATIVE_MARGINAL_BRANCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "NEGATIVE_MARGINAL_BRANCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7482de52b672d22bd90518c303116181",
+              "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7482de52b672d22bd90518c303116181",
+                "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+              },
+              "receiptHash": "b334aaee087c471f5b15c8946d7702130e8d22693cda3a95682057c1ba44b515"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-quote-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.189Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "cited-observation-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 1,
+            "endLine": 66,
+            "quoteHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Sui R24 saved claimed gain was 895676 MIST while actual swap surplus was 225182 MIST; matched-block causal quote drift was not established.",
+          "claimType": "observation",
+          "failureClass": "QUOTE_REALIZATION_DRIFT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "QUOTE_REALIZATION_DRIFT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7482de52b672d22bd90518c303116181",
+              "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7482de52b672d22bd90518c303116181",
+                "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+              },
+              "receiptHash": "b334aaee087c471f5b15c8946d7702130e8d22693cda3a95682057c1ba44b515"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-permission-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.189Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "cited-observation-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-756ac33d45f2da97150d0d8b32797c55",
+            "sourceVersionHash": "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+            "contentHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82",
+            "startLine": 1,
+            "endLine": 48,
+            "quoteHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "R22 forty allowance observations were permission snapshots, not forty Approval events; no attributed prospective allowance-to-swap outcome sample was established.",
+          "claimType": "observation",
+          "failureClass": "APPROVAL_AS_FLOW",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "APPROVAL_AS_FLOW"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7482de52b672d22bd90518c303116181",
+              "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7482de52b672d22bd90518c303116181",
+                "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+              },
+              "receiptHash": "b334aaee087c471f5b15c8946d7702130e8d22693cda3a95682057c1ba44b515"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-novelty-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.189Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "cited-observation-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Fresh target selections still reused intermediate assets and produced gas-adjusted losses; the audited history did not show asset novelty causing profitable edge.",
+          "claimType": "observation",
+          "failureClass": "NOVELTY_AS_EDGE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "NOVELTY_AS_EDGE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7482de52b672d22bd90518c303116181",
+              "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7482de52b672d22bd90518c303116181",
+                "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+              },
+              "receiptHash": "b334aaee087c471f5b15c8946d7702130e8d22693cda3a95682057c1ba44b515"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-watch-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.189Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "cited-observation-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3188d54ea21e6d0ac571c38348a20a90",
+            "sourceVersionHash": "c9fd9e7d5dab64c780d609e01c196d1c47ad7799867cc77a3f4487653b5d22d7",
+            "contentHash": "9cc85aa62f2744fd2a0392bbf3688a05d1566aafff172fef838bf54a4754a144",
+            "startLine": 1,
+            "endLine": 50,
+            "quoteHash": "9cc85aa62f2744fd2a0392bbf3688a05d1566aafff172fef838bf54a4754a144"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "The 2026-10-20 14:09 UTC scan produced five Aave observations for three unique borrowers, all with reported health factors above one; none was shown liquidation-eligible. Of 36 bounded DEX cases, thirteen were gross-negative and twenty-three lacked crossing coverage.",
+          "claimType": "observation",
+          "failureClass": "WATCHLIST_AS_EXECUTABLE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "WATCHLIST_AS_EXECUTABLE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7482de52b672d22bd90518c303116181",
+              "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7482de52b672d22bd90518c303116181",
+                "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+              },
+              "receiptHash": "b334aaee087c471f5b15c8946d7702130e8d22693cda3a95682057c1ba44b515"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-experiment-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "cited-observation-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-9c1b00fbbb9d171ad9f8918f5b805bc2",
+            "sourceVersionHash": "4afa6e210c562a18689160b9df3909023b46c1be56388ce041bb8be38c84af83",
+            "contentHash": "28ff5ef3e0435ded7b9eaf30eba1de8175945bbfe1e0bcf8561a8b8570b48966",
+            "startLine": 1,
+            "endLine": 67,
+            "quoteHash": "28ff5ef3e0435ded7b9eaf30eba1de8175945bbfe1e0bcf8561a8b8570b48966"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional hypothesis: event-triggered scanning, native route expansion and matched-state deployed-size optimization against complete external costs may improve candidate rejection over resting-gap or novelty-only searches. Future trading profit is unverified; execution procedures require owner approval.",
+          "claimType": "inference",
+          "failureClass": "UNVERIFIED_SIGNAL_SELECTION",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "scan",
+            "identifiers": [
+              "flashloan",
+              "UNVERIFIED_SIGNAL_SELECTION"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "A prospective matched-state experiment with full execution cost and owner-approved execution policy is required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-7482de52b672d22bd90518c303116181",
+              "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-7482de52b672d22bd90518c303116181",
+                "versionHash": "d900238016a758b838cb9589617fe36e7955787f8cfd0c0fb3890d9c305fa41a"
+              },
+              "receiptHash": "b334aaee087c471f5b15c8946d7702130e8d22693cda3a95682057c1ba44b515"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-1-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-0f07b948b863f42f4dc0b75511899c88",
+          "to": "flashloan-lesson-gas-20261020",
+          "relation": "supports",
+          "fromVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+          "toVersionHash": "d9bea1ee78dd12ab8016efbdf01f816ce6883c8d4e9ec0f2c783817f275b5391"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-2-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-0f07b948b863f42f4dc0b75511899c88",
+          "to": "flashloan-lesson-utilization-20261020",
+          "relation": "supports",
+          "fromVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+          "toVersionHash": "ab03b0ce9c0cdfd31cb4988adf5b90d330660c880b55f0766c4d229fa9b2d62c"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-3-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-lesson-gas-20261020",
+          "to": "flashloan-lesson-utilization-20261020",
+          "relation": "related",
+          "fromVersionHash": "d9bea1ee78dd12ab8016efbdf01f816ce6883c8d4e9ec0f2c783817f275b5391",
+          "toVersionHash": "ab03b0ce9c0cdfd31cb4988adf5b90d330660c880b55f0766c4d229fa9b2d62c"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-4-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-0f07b948b863f42f4dc0b75511899c88",
+          "to": "flashloan-lesson-topology-20261020",
+          "relation": "supports",
+          "fromVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+          "toVersionHash": "0a7e6b9ca1c93038f5a9931b49246d8fa1e8d1172455a9ba83e1d8d4269bab73"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-5-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-lesson-gas-20261020",
+          "to": "flashloan-lesson-topology-20261020",
+          "relation": "related",
+          "fromVersionHash": "d9bea1ee78dd12ab8016efbdf01f816ce6883c8d4e9ec0f2c783817f275b5391",
+          "toVersionHash": "0a7e6b9ca1c93038f5a9931b49246d8fa1e8d1172455a9ba83e1d8d4269bab73"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-6-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-370e465639118663a37adcc7d79f6639",
+            "sourceVersionHash": "1058d0ce08207fa6748ec23482430adc3bab01968ea68e8e933f3940824ce1ae",
+            "contentHash": "c07c8735db7fbc412645dcd7b9121d42d7682c5c56967967d209b2a509f79f9d",
+            "startLine": 1,
+            "endLine": 43,
+            "quoteHash": "c07c8735db7fbc412645dcd7b9121d42d7682c5c56967967d209b2a509f79f9d"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-370e465639118663a37adcc7d79f6639",
+          "to": "flashloan-lesson-freshness-20261020",
+          "relation": "supports",
+          "fromVersionHash": "1058d0ce08207fa6748ec23482430adc3bab01968ea68e8e933f3940824ce1ae",
+          "toVersionHash": "ff0884a6797188401d7483a03fab52240f03fee768408ddc8b2ec79fe05c9dee"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-7-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-370e465639118663a37adcc7d79f6639",
+            "sourceVersionHash": "1058d0ce08207fa6748ec23482430adc3bab01968ea68e8e933f3940824ce1ae",
+            "contentHash": "c07c8735db7fbc412645dcd7b9121d42d7682c5c56967967d209b2a509f79f9d",
+            "startLine": 1,
+            "endLine": 43,
+            "quoteHash": "c07c8735db7fbc412645dcd7b9121d42d7682c5c56967967d209b2a509f79f9d"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-lesson-gas-20261020",
+          "to": "flashloan-lesson-freshness-20261020",
+          "relation": "related",
+          "fromVersionHash": "d9bea1ee78dd12ab8016efbdf01f816ce6883c8d4e9ec0f2c783817f275b5391",
+          "toVersionHash": "ff0884a6797188401d7483a03fab52240f03fee768408ddc8b2ec79fe05c9dee"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-8-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 1,
+            "endLine": 66,
+            "quoteHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+          "to": "flashloan-lesson-branch-20261020",
+          "relation": "supports",
+          "fromVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+          "toVersionHash": "48090748ded4df41bbfc1f8cac598cb8b2c2d6f003350da9eb33c73abf3bf635"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-9-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 1,
+            "endLine": 66,
+            "quoteHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-lesson-gas-20261020",
+          "to": "flashloan-lesson-branch-20261020",
+          "relation": "related",
+          "fromVersionHash": "d9bea1ee78dd12ab8016efbdf01f816ce6883c8d4e9ec0f2c783817f275b5391",
+          "toVersionHash": "48090748ded4df41bbfc1f8cac598cb8b2c2d6f003350da9eb33c73abf3bf635"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-10-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 1,
+            "endLine": 66,
+            "quoteHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+          "to": "flashloan-lesson-quote-20261020",
+          "relation": "supports",
+          "fromVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+          "toVersionHash": "bcf12397ff2e5943fc20cd0ce8d42e7962194d8d9f11e2eefd2f524302a5961f"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-11-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-c10521f4dfb1fd8a7328f5a5f4664c8f",
+            "sourceVersionHash": "0505d648234b5179030b16b6297553a526f0707fab8aad138e95875cd2018a55",
+            "contentHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6",
+            "startLine": 1,
+            "endLine": 66,
+            "quoteHash": "393613ee7a3ccaf6fc8cab9377525a7755e25b0825513c1eb77eaf0799bdb2e6"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-lesson-gas-20261020",
+          "to": "flashloan-lesson-quote-20261020",
+          "relation": "related",
+          "fromVersionHash": "d9bea1ee78dd12ab8016efbdf01f816ce6883c8d4e9ec0f2c783817f275b5391",
+          "toVersionHash": "bcf12397ff2e5943fc20cd0ce8d42e7962194d8d9f11e2eefd2f524302a5961f"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-12-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-756ac33d45f2da97150d0d8b32797c55",
+            "sourceVersionHash": "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+            "contentHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82",
+            "startLine": 1,
+            "endLine": 48,
+            "quoteHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-756ac33d45f2da97150d0d8b32797c55",
+          "to": "flashloan-lesson-permission-20261020",
+          "relation": "supports",
+          "fromVersionHash": "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+          "toVersionHash": "35c8e4bf56114044fe2ef88fe750d3b2cac6ec2ceb819e7f2746aee95320c49b"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-13-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-756ac33d45f2da97150d0d8b32797c55",
+            "sourceVersionHash": "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+            "contentHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82",
+            "startLine": 1,
+            "endLine": 48,
+            "quoteHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-lesson-gas-20261020",
+          "to": "flashloan-lesson-permission-20261020",
+          "relation": "related",
+          "fromVersionHash": "d9bea1ee78dd12ab8016efbdf01f816ce6883c8d4e9ec0f2c783817f275b5391",
+          "toVersionHash": "35c8e4bf56114044fe2ef88fe750d3b2cac6ec2ceb819e7f2746aee95320c49b"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-14-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-0f07b948b863f42f4dc0b75511899c88",
+          "to": "flashloan-lesson-novelty-20261020",
+          "relation": "supports",
+          "fromVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+          "toVersionHash": "aec9919009ddf922b4d5aaf5f7c3e5eb58b7659414f701fadb07b3cfd4ec61ec"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-15-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 87,
+            "quoteHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-lesson-gas-20261020",
+          "to": "flashloan-lesson-novelty-20261020",
+          "relation": "related",
+          "fromVersionHash": "d9bea1ee78dd12ab8016efbdf01f816ce6883c8d4e9ec0f2c783817f275b5391",
+          "toVersionHash": "aec9919009ddf922b4d5aaf5f7c3e5eb58b7659414f701fadb07b3cfd4ec61ec"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-16-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3188d54ea21e6d0ac571c38348a20a90",
+            "sourceVersionHash": "c9fd9e7d5dab64c780d609e01c196d1c47ad7799867cc77a3f4487653b5d22d7",
+            "contentHash": "9cc85aa62f2744fd2a0392bbf3688a05d1566aafff172fef838bf54a4754a144",
+            "startLine": 1,
+            "endLine": 50,
+            "quoteHash": "9cc85aa62f2744fd2a0392bbf3688a05d1566aafff172fef838bf54a4754a144"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-3188d54ea21e6d0ac571c38348a20a90",
+          "to": "flashloan-lesson-watch-20261020",
+          "relation": "supports",
+          "fromVersionHash": "c9fd9e7d5dab64c780d609e01c196d1c47ad7799867cc77a3f4487653b5d22d7",
+          "toVersionHash": "f40216206a2935bcea156480b42eba6aab3ece5376d08b598e80bc15aca300f8"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-17-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-3188d54ea21e6d0ac571c38348a20a90",
+            "sourceVersionHash": "c9fd9e7d5dab64c780d609e01c196d1c47ad7799867cc77a3f4487653b5d22d7",
+            "contentHash": "9cc85aa62f2744fd2a0392bbf3688a05d1566aafff172fef838bf54a4754a144",
+            "startLine": 1,
+            "endLine": 50,
+            "quoteHash": "9cc85aa62f2744fd2a0392bbf3688a05d1566aafff172fef838bf54a4754a144"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-lesson-gas-20261020",
+          "to": "flashloan-lesson-watch-20261020",
+          "relation": "related",
+          "fromVersionHash": "d9bea1ee78dd12ab8016efbdf01f816ce6883c8d4e9ec0f2c783817f275b5391",
+          "toVersionHash": "f40216206a2935bcea156480b42eba6aab3ece5376d08b598e80bc15aca300f8"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-18-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-9c1b00fbbb9d171ad9f8918f5b805bc2",
+            "sourceVersionHash": "4afa6e210c562a18689160b9df3909023b46c1be56388ce041bb8be38c84af83",
+            "contentHash": "28ff5ef3e0435ded7b9eaf30eba1de8175945bbfe1e0bcf8561a8b8570b48966",
+            "startLine": 1,
+            "endLine": 67,
+            "quoteHash": "28ff5ef3e0435ded7b9eaf30eba1de8175945bbfe1e0bcf8561a8b8570b48966"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-9c1b00fbbb9d171ad9f8918f5b805bc2",
+          "to": "flashloan-lesson-experiment-20261020",
+          "relation": "supports",
+          "fromVersionHash": "4afa6e210c562a18689160b9df3909023b46c1be56388ce041bb8be38c84af83",
+          "toVersionHash": "2c5a4ab1bed0c737b6d4419b97a87af2c4925c8a6cc99ea8768aa6b3a702f748"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-lesson-edge-19-20261020",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-20T14:13:47.190Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-signal-memory",
+          "recipe": "version-pinned-support"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-9c1b00fbbb9d171ad9f8918f5b805bc2",
+            "sourceVersionHash": "4afa6e210c562a18689160b9df3909023b46c1be56388ce041bb8be38c84af83",
+            "contentHash": "28ff5ef3e0435ded7b9eaf30eba1de8175945bbfe1e0bcf8561a8b8570b48966",
+            "startLine": 1,
+            "endLine": 67,
+            "quoteHash": "28ff5ef3e0435ded7b9eaf30eba1de8175945bbfe1e0bcf8561a8b8570b48966"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-lesson-gas-20261020",
+          "to": "flashloan-lesson-experiment-20261020",
+          "relation": "supports",
+          "fromVersionHash": "d9bea1ee78dd12ab8016efbdf01f816ce6883c8d4e9ec0f2c783817f275b5391",
+          "toVersionHash": "2c5a4ab1bed0c737b6d4419b97a87af2c4925c8a6cc99ea8768aa6b3a702f748"
+        }
+      }
+    ]
+  }
+}

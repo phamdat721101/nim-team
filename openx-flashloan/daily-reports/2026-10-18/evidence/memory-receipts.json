@@ -1,0 +1,425 @@
+{
+  "status": "recorded",
+  "sourceReceipts": [],
+  "recordIds": [
+    "flashloan-r18-gas-loss-20261018",
+    "flashloan-r11-r13-no-swaps-20261018",
+    "flashloan-r12-prefund-loss-20261018",
+    "flashloan-gas-aware-gate-hypothesis-20261018",
+    "lesson-flashloan-token-profit-vs-gas-20261018",
+    "procedure-flashloan-economic-audit-draft-20261018",
+    "flashloan-evidence-link-0-20261018",
+    "flashloan-evidence-link-1-20261018",
+    "flashloan-evidence-link-2-20261018",
+    "flashloan-gas-lesson-link-20261018",
+    "flashloan-gas-inference-link-20261018"
+  ],
+  "approval": "No owner approval asserted; procedures remain draft and inferences provisional",
+  "proposalId": "6dc27c428e0629b2b3d4deed9750e2ece87a7e88dbf0a9ab5239434ea8af1b2b",
+  "receiptHash": "9b0f18be5c3f3b92c2303d869f4147791e693dcbb33a55981d60dc8cf5acf299",
+  "episodeId": "ep-2bcb84e58165c4d1df46e3eeb96eb0f4",
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 41,
+    "hits": [
+      {
+        "id": "src-664077ec9595827d71872dd82d0cda77:chunk:1",
+        "recordId": "src-664077ec9595827d71872dd82d0cda77",
+        "kind": "source",
+        "status": "active",
+        "summary": " - **Leg 2 (TURBOS Corridor):** Cross-venue CLMM execution across **Cetus** and **Turbos** (SUI $\\to$ TURBOS via Cetus $\\to$ SUI via Turbos). 3. **Fresh Asset U",
+        "score": 9.780818836276776,
+        "citations": [
+          {
+            "sourceId": "src-664077ec9595827d71872dd82d0cda77",
+            "sourceVersionHash": "bc3e9d70d694151471e01f9d42b279565b2c0c22fe96a7986e85733c156b5c0e",
+            "contentHash": "20fbc73fe72fa7b90c9117945d5982e1e5391e8b72977beb2129c1661b5b6e54",
+            "startLine": 20,
+            "endLine": 32,
+            "quoteHash": "8a5726d2a6b9be1e8e8c6954bddddac0fe3f93e0ea83c8c05a1773d8752de620"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-f50a3491d69477d1c6b364e49f9ef13b:chunk:1",
+        "recordId": "src-f50a3491d69477d1c6b364e49f9ef13b",
+        "kind": "source",
+        "status": "active",
+        "summary": "| **Multi-Pool Dynamic Tranche** | Non-fixed position size derived from liquid math | **$3,000,000$ MIST** total ($1.5\\text{M}$ BLUB + $1.5\\text{M}$ LOFI) | **P",
+        "score": 9.59526779762422,
+        "citations": [
+          {
+            "sourceId": "src-f50a3491d69477d1c6b364e49f9ef13b",
+            "sourceVersionHash": "77024fba489602b1e8e6bdc8c7506bff5546fc5d0c09237a364cfbf8a3ef61aa",
+            "contentHash": "0d8fddcf11ff24d9cdb5dab5b8658673d3e1235657da95da1b668538fe9e2759",
+            "startLine": 21,
+            "endLine": 34,
+            "quoteHash": "8ae00b31a66274b8396c6f51d744d2c9ca13dd7598be6cbcc024544dbbc6f40d"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-4dd8e1fbf2721586bda6486b1b9edbcd:chunk:1",
+        "recordId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+        "kind": "source",
+        "status": "active",
+        "summary": "| ARB-R18 | 515980848 | 45 WETH | 2 / 2 | +0.000407 | 0.0177 | −0.017285 | Positive token gain, loss after gas | Source: [fresh verifier output](./evidence/onch",
+        "score": 8.809556912687993,
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 27,
+            "endLine": 41,
+            "quoteHash": "5a1ba1f87a775433b5b9c51738ddbd2919bae793987aaffde9e3051ef5ca45b9"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 64,
+    "budget": {
+      "limit": 1300,
+      "used": 524,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": {
+    "snapshotSequence": 24,
+    "slices": [
+      {
+        "id": "flashloan-r18-gas-loss-20261018:chunk:0",
+        "recordId": "flashloan-r18-gas-loss-20261018",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Receipt at block 515980848 contains two distinct-pool swaps, 170232510258 wei WETH gain, 7.395e-6 ETH gas and negative gas-adjusted net at the audit mark.",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "Receipt at block 515980848 contains two distinct-pool swaps, 170232510258 wei WETH gain, 7.395e-6 ETH gas and negative gas-adjusted net at the audit mark."
+      },
+      {
+        "id": "flashloan-r11-r13-no-swaps-20261018:chunk:0",
+        "recordId": "flashloan-r11-r13-no-swaps-20261018",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Receipts at blocks 515660831 and 515673996 borrow and repay with zero swap legs; they are lender tests rather than arbitrage fills.",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "Receipts at blocks 515660831 and 515673996 borrow and repay with zero swap legs; they are lender tests rather than arbitrage fills."
+      },
+      {
+        "id": "flashloan-r12-prefund-loss-20261018:chunk:0",
+        "recordId": "flashloan-r12-prefund-loss-20261018",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Receipt at block 515665337 has four swaps and four distinct pools, a 0.15 USDC prefund and a 0.088484 USDC sweep, producing -0.061516 USDC trade P&L.",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "Receipt at block 515665337 has four swaps and four distinct pools, a 0.15 USDC prefund and a 0.088484 USDC sweep, producing -0.061516 USDC trade P&L."
+      }
+    ],
+    "omittedIds": [],
+    "estimatedTokens": 610
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 24,
+    "nodes": [
+      {
+        "id": "flashloan-r18-gas-loss-20261018",
+        "versionHash": "b79446ca59173caef37067603aaa494081482f74bfb4b28292259e6edd0dab4a",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Receipt at block 515980848 contains two distinct-pool swaps, 170232510258 wei WETH gain, 7.395e-6 ETH gas and negative gas-adjusted net at the audit mark.",
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ]
+      },
+      {
+        "id": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+        "versionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-18/03-daily-performance-sheet.md",
+        "citations": []
+      },
+      {
+        "id": "flashloan-gas-aware-gate-hypothesis-20261018",
+        "versionHash": "787db3a8bb7c2b35c49ab4562d97294f07697e3b7903df6afdac04cadca7a394",
+        "kind": "fact",
+        "status": "provisional",
+        "summary": "A gas-adjusted expected-value gate may prevent token-positive but economically negative micro-trades; prospective effectiveness and safe thresholds remain unval",
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ]
+      },
+      {
+        "id": "lesson-flashloan-token-profit-vs-gas-20261018",
+        "versionHash": "bd2812349fcf8bde138c1f8a41374fd4e9d8fa79cd68ec7c879b483076704ffd",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Positive callback token profit and distinct-pool swaps do not prove positive operator economic P&L; R18 lost after gas and R12 lost even before gas.",
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-r11-r13-no-swaps-20261018",
+        "versionHash": "982496b4a9b580166c8c2dce3c6cc5660ccf66e0afb6f7c2ab088f59b92bb3a7",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Receipts at blocks 515660831 and 515673996 borrow and repay with zero swap legs; they are lender tests rather than arbitrage fills.",
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-r12-prefund-loss-20261018",
+        "versionHash": "e60e2939fd2b5ddf378f923de5dd8db48a26b32470b7b25771b5a83b78963344",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Receipt at block 515665337 has four swaps and four distinct pools, a 0.15 USDC prefund and a 0.088484 USDC sweep, producing -0.061516 USDC trade P&L.",
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "id": "flashloan-evidence-link-0-20261018",
+        "versionHash": "a4b173a921bd565168da3896ed1777219f2a813d9a2de2fc6297d63c89b6e3b7",
+        "from": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+        "to": "flashloan-r18-gas-loss-20261018",
+        "relation": "supports",
+        "binding": "snapshot"
+      },
+      {
+        "id": "flashloan-gas-inference-link-20261018",
+        "versionHash": "23a93c146dc23785beb38d37256da2dbf1890f86234cf69cb52ca77e2e486fbb",
+        "from": "flashloan-r18-gas-loss-20261018",
+        "to": "flashloan-gas-aware-gate-hypothesis-20261018",
+        "relation": "supports",
+        "binding": "snapshot"
+      },
+      {
+        "id": "flashloan-gas-lesson-link-20261018",
+        "versionHash": "1d68e53fedf5534f15dede8341872240de96e4adcf9eedbdd7e6c762f21faefc",
+        "from": "flashloan-r18-gas-loss-20261018",
+        "to": "lesson-flashloan-token-profit-vs-gas-20261018",
+        "relation": "supports",
+        "binding": "snapshot"
+      },
+      {
+        "id": "flashloan-evidence-link-1-20261018",
+        "versionHash": "d2395bfadcddbcdba2c9045cffa4b1680237f1a17f00a33243970bb12bd18c33",
+        "from": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+        "to": "flashloan-r11-r13-no-swaps-20261018",
+        "relation": "supports",
+        "binding": "snapshot"
+      },
+      {
+        "id": "flashloan-evidence-link-2-20261018",
+        "versionHash": "f5a7faf0aded63fe96007d2bd1e026e5599c270ff819c38d15f8c13f8d8f92cf",
+        "from": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+        "to": "flashloan-r12-prefund-loss-20261018",
+        "relation": "supports",
+        "binding": "snapshot"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "flashloan-r18-gas-loss-20261018",
+        "target": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+        "edgeIds": [
+          "flashloan-evidence-link-0-20261018"
+        ]
+      },
+      {
+        "origin": "flashloan-r18-gas-loss-20261018",
+        "target": "flashloan-gas-aware-gate-hypothesis-20261018",
+        "edgeIds": [
+          "flashloan-gas-inference-link-20261018"
+        ]
+      },
+      {
+        "origin": "flashloan-r18-gas-loss-20261018",
+        "target": "lesson-flashloan-token-profit-vs-gas-20261018",
+        "edgeIds": [
+          "flashloan-gas-lesson-link-20261018"
+        ]
+      },
+      {
+        "origin": "flashloan-r18-gas-loss-20261018",
+        "target": "flashloan-r11-r13-no-swaps-20261018",
+        "edgeIds": [
+          "flashloan-evidence-link-0-20261018",
+          "flashloan-evidence-link-1-20261018"
+        ]
+      },
+      {
+        "origin": "flashloan-r18-gas-loss-20261018",
+        "target": "flashloan-r12-prefund-loss-20261018",
+        "edgeIds": [
+          "flashloan-evidence-link-0-20261018",
+          "flashloan-evidence-link-2-20261018"
+        ]
+      }
+    ],
+    "inspectedEdges": 10,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 1800,
+      "used": 1480,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "unapprovedProcedureLoad": "blocked",
+  "lessonRecall": {
+    "schemaVersion": 2,
+    "snapshotSequence": 24,
+    "hits": [
+      {
+        "ref": {
+          "id": "lesson-flashloan-token-profit-vs-gas-20261018",
+          "versionHash": "bd2812349fcf8bde138c1f8a41374fd4e9d8fa79cd68ec7c879b483076704ffd"
+        },
+        "summary": "Positive callback token profit and distinct-pool swaps do not prove positive operator economic P&L; R18 lost after gas and R12 lost even before gas.",
+        "score": 3.867110935457592,
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 1,
+    "omittedCount": 0,
+    "budget": {
+      "limit": 1500,
+      "used": 263,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "reuse": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "925748537bfb508843ae8fe25b4449db2f754c0dfa7b0cafc1a211c55a04ee10",
+      "sequence": 25,
+      "previousReceiptHash": "9b0f18be5c3f3b92c2303d869f4147791e693dcbb33a55981d60dc8cf5acf299",
+      "proposalHash": "360f34ce0d9481c9669d0f6d1887f9474d8cb1f11b5a6377440461f95ac408ea",
+      "idempotencyKey": "reuse-2012379252b185614a7a36a4a586c685",
+      "recordsHash": "df1c4ada154ce2b79e8e825f9d025e8227dd52bbda8de7b9ee59e4cf377426b6",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-18T14:15:46.605Z",
+      "receiptHash": "e89bf0919df9ce83601bc014653d2e18867cb81092f897fa82963daabd202723",
+      "schemaVersion": 2,
+      "validator": "knowledge-v2"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "failureEpisodes": [
+    "f1e4f4c533ee4df3ee8b3a59ae018224b5aa871d4d6a74ea49c7288b9647493e",
+    "7a149a02d7993d87f3b41dc67b5f046a16f320e9ad88edd370946536cf476cbc",
+    "ae845bd281f9fd17f0cc82d2b1e45b22ad05ad95b0591ecfba4f5d612af62b12",
+    "2b0d7c6f8e7e4b3849de451e95c7e388218b14903e0aa1b0bae6e1e7614ba7ca",
+    "1ff932a4d33f1af6258b2d2ed42814ace07e3eb457a669a175240892bec887b6"
+  ],
+  "queryRefreshedAtUtc": "2026-10-18T16:14:33.928Z",
+  "queryRepair": "Earlier export serialized an unawaited Promise as an empty object; committed observation records unchanged."
+}

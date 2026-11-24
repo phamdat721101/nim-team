@@ -1,0 +1,678 @@
+{
+  "status": "COMMITTED_AND_RETRIEVED",
+  "proposalId": "4b1fc7b3fd9861b3c7ea3d84474d4ba7793f4b71131954491709ca0d737134dc",
+  "commit": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "b7877c33d9faac405909a9a74412c203d4ebf0db387b9ff8fd6080dc27e75a04",
+      "sequence": 196,
+      "previousReceiptHash": "34fa4f7c6d222348d13db1217a10d02aa6b78e83ec4066f26a0e01488678d8b2",
+      "proposalHash": "4b1fc7b3fd9861b3c7ea3d84474d4ba7793f4b71131954491709ca0d737134dc",
+      "idempotencyKey": "flashloan-report-daily-20261023-v1",
+      "recordsHash": "9022af1ebde5f61b78ffe7a23befddb789ddd9cfba5b67d0ae591eb9b5758b4d",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-23T11:50:11.224Z",
+      "receiptHash": "8a88c6ff01202b58116832de69f6bc38d1dea5a74c60fdce08263df11f601dca",
+      "schemaVersion": 2,
+      "validator": "knowledge-v2"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "episode": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "573f8780d2177c91109f4fe26c781d7047aecd3bd9825036c718f16e3eb7b5bc",
+      "sequence": 195,
+      "previousReceiptHash": "7eda1b1b6938541fe6d10bc67166fc223119f9a960045566d202033526b2b844",
+      "proposalHash": "37b21e92bb30314afaa8c78f22e56e676c81e0212e673bb9b43388f65c2a834a",
+      "idempotencyKey": "ep-b721b950fe5055f38b2fc6868b8dc250",
+      "recordsHash": "155110f404da3a54c610be30ffdb84736fa76aef79cf1b5553f67537d32ceb81",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-23T11:50:10.618Z",
+      "receiptHash": "34fa4f7c6d222348d13db1217a10d02aa6b78e83ec4066f26a0e01488678d8b2",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "failure": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "bfde2ab0c6014d3f1a1bbac9a2bba61dfc1593f4782843a532e053afec82b945",
+      "sequence": 197,
+      "previousReceiptHash": "8a88c6ff01202b58116832de69f6bc38d1dea5a74c60fdce08263df11f601dca",
+      "proposalHash": "a68433f9a81b86fcf0ecc9f117e8303c1c7f0a0367ae2dc04f8b3d11b3dee15c",
+      "idempotencyKey": "ep-c90fcdcaf0240ee569a5c2b3c4eb11e7",
+      "recordsHash": "237d93d061a25d8e49977bf4e4d4c85d5d928f29f349b856deb2f9aa917f1a5c",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-23T11:50:13.366Z",
+      "receiptHash": "c030075c2b987b719530553cee0e82138394d9e0df335099c681dd61b6b1baf9",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 196,
+    "hits": [
+      {
+        "id": "src-a6b1b641b67293824a9766ac29ed544c:chunk:1",
+        "recordId": "src-a6b1b641b67293824a9766ac29ed544c",
+        "kind": "source",
+        "status": "active",
+        "summary": "Memory ingestion snapshots this report, proposes exact-line/hash-cited observations, validates the proposal and commits it. Provisional hypotheses stay provisio",
+        "score": 17.314838719485373,
+        "citations": [
+          {
+            "sourceId": "src-a6b1b641b67293824a9766ac29ed544c",
+            "sourceVersionHash": "40201a280e817bcca19812a5633439220c72497ce702ed4ba8c48f51701fbd5f",
+            "contentHash": "87865e15104d45a25054837bfc84fc0c5b54d9a1206c99a340de915b6d3fd07b",
+            "startLine": 9,
+            "endLine": 14,
+            "quoteHash": "ec2cd0373db79ebfeaca609439096bd01b2a41d606970178161f7d8dd03a99b4"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-c8c356128546da8c544fe27d038ff615:chunk:4",
+        "recordId": "src-c8c356128546da8c544fe27d038ff615",
+        "kind": "source",
+        "status": "active",
+        "summary": "No matched-state strategy winner, lifetime opportunity hit rate, Sharpe ratio or causal benefit of longer routes is established. Historical initial deployed cap",
+        "score": 14.103060332639373,
+        "citations": [
+          {
+            "sourceId": "src-c8c356128546da8c544fe27d038ff615",
+            "sourceVersionHash": "5aa8a06834642bf8ae6ae2cc773dd47ca88a149792e1529d66af191bb360c854",
+            "contentHash": "6911911cf3e35d1e3744ef7b192c2ad5bd1f9eabbf56b7a3981bf5a771080850",
+            "startLine": 48,
+            "endLine": 60,
+            "quoteHash": "d59fd19dcb5f2644880924f309519e62802ecafa908a1dff09a6510bd650bbee"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-f50a3491d69477d1c6b364e49f9ef13b:chunk:6",
+        "recordId": "src-f50a3491d69477d1c6b364e49f9ef13b",
+        "kind": "source",
+        "status": "active",
+        "summary": "1. **Simulation 1 (Oversized Allocation):** Attempting to route the full $50,000$ SUI loan directly through the BLUB/LOFI pools. Intercepted off-chain by the Pr",
+        "score": 9.146516599507422,
+        "citations": [
+          {
+            "sourceId": "src-f50a3491d69477d1c6b364e49f9ef13b",
+            "sourceVersionHash": "77024fba489602b1e8e6bdc8c7506bff5546fc5d0c09237a364cfbf8a3ef61aa",
+            "contentHash": "0d8fddcf11ff24d9cdb5dab5b8658673d3e1235657da95da1b668538fe9e2759",
+            "startLine": 160,
+            "endLine": 184,
+            "quoteHash": "3a0fb899e354f45afd61d92213cec2e7193c72a3d175f46317d4c9774dc76d60"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-112074cdaee07d556b5a8828618f7c26:chunk:2",
+        "recordId": "src-112074cdaee07d556b5a8828618f7c26",
+        "kind": "source",
+        "status": "active",
+        "summary": "The existing numeric-fallback lesson is reused and related to these observations, rather than replaced. Selected non-secret source excerpts, exact line citation",
+        "score": 9.07874965089325,
+        "citations": [
+          {
+            "sourceId": "src-112074cdaee07d556b5a8828618f7c26",
+            "sourceVersionHash": "e9083d2eee5a713cee0c05a067b2e616dfd2add79eaaf5786780e57717ce6817",
+            "contentHash": "39ee40a17d21f45392e4435245e8386e559e6ed56fbf91365f55e5eb35e1220b",
+            "startLine": 18,
+            "endLine": 33,
+            "quoteHash": "f40e3e9bf26f5ce68fc90071743db2e1b61ef553131a332d8afc0feb3ebff8af"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-04e596c9ffc6dda6e05af894316c5fb1:chunk:1",
+        "recordId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "kind": "source",
+        "status": "active",
+        "summary": "3. For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, final settlement output cannot exceed the captured s",
+        "score": 7.942149511284314,
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 9,
+            "endLine": 16,
+            "quoteHash": "cd9e4a82b4d89fbfd5f3cb957c71de6f930461a1795f4780e4315fda2c0243f1"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-c6b066d30ed4a8dc4bd31411d85525ef:chunk:4",
+        "recordId": "src-c6b066d30ed4a8dc4bd31411d85525ef",
+        "kind": "source",
+        "status": "active",
+        "summary": " participant Cetus as Cetus CLMM (FUD/SUI) Operator->>PTB: Submit PTB Execution PTB->>DB: borrow_flashloan_base(50,000 SUI) DB-->>PTB: Returns (borrowedCoin, lo",
+        "score": 7.568670670974718,
+        "citations": [
+          {
+            "sourceId": "src-c6b066d30ed4a8dc4bd31411d85525ef",
+            "sourceVersionHash": "e8554fd1aab1cd0fb111bcdfcb92e63518c3226cf98444a3067a9adff428404f",
+            "contentHash": "9dde3808dd58b633421087703f49393ebe007c093c6c631c77fb59d606fcdd20",
+            "startLine": 101,
+            "endLine": 138,
+            "quoteHash": "c4c54a02af683a929d2fa905876be2574b4f18f76b2566b6816c0d0c7544362a"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 207,
+    "budget": {
+      "limit": 1800,
+      "used": 1047,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": {
+    "snapshotSequence": 196,
+    "slices": [
+      {
+        "id": "src-a6b1b641b67293824a9766ac29ed544c:chunk:1",
+        "recordId": "src-a6b1b641b67293824a9766ac29ed544c",
+        "kind": "source",
+        "status": "active",
+        "summary": "Memory ingestion snapshots this report, proposes exact-line/hash-cited observations, validates the proposal and commits it. Provisional hypotheses stay provisio",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-a6b1b641b67293824a9766ac29ed544c",
+            "sourceVersionHash": "40201a280e817bcca19812a5633439220c72497ce702ed4ba8c48f51701fbd5f",
+            "contentHash": "87865e15104d45a25054837bfc84fc0c5b54d9a1206c99a340de915b6d3fd07b",
+            "startLine": 9,
+            "endLine": 14,
+            "quoteHash": "ec2cd0373db79ebfeaca609439096bd01b2a41d606970178161f7d8dd03a99b4"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "Memory ingestion snapshots this report, proposes exact-line/hash-cited observations, validates the proposal and commits it. Provisional hypotheses stay provisional. No procedure/rule is activated; any future reusable trading procedure requires owner approval and successful verification evidence. Query examples: `flashloan round namespace principal valuation split weights`; `flashloan approval tick coverage native swap accounting`.\n\nActual interventions: BM25 recalled the prior prefund/P&L error before interpreting logs; source inspection exposed the Robinhood scenario-as-simulation issue; constraint arithmetic exposed the Base 40-WETH tier mismatch. The memory secret-shape gate rejected a public price formula because its variable name resembled a credential assignment; rewriting that mathematical phrase in prose preserved the formula and passed the unchanged gate. Tool failures included AS-SCP file hydration and browser localhost binding, handled by explicit source fallback and the required escalation path. Stable prefix equality is measured by the harness; no provider cache-hit/token savings are claimed without usage telemetry.\n\nProposed reusable learning, advisory only: retain a source class on every economic number and independently recompute constraint predicates before using a saved verification label. Verify a future implementation against real returned responses, negative fixtures, missing coverage and owner constraints before requesting procedure approval.\n"
+      },
+      {
+        "id": "src-c8c356128546da8c544fe27d038ff615:chunk:4",
+        "recordId": "src-c8c356128546da8c544fe27d038ff615",
+        "kind": "source",
+        "status": "active",
+        "summary": "No matched-state strategy winner, lifetime opportunity hit rate, Sharpe ratio or causal benefit of longer routes is established. Historical initial deployed cap",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-c8c356128546da8c544fe27d038ff615",
+            "sourceVersionHash": "5aa8a06834642bf8ae6ae2cc773dd47ca88a149792e1529d66af191bb360c854",
+            "contentHash": "6911911cf3e35d1e3744ef7b192c2ad5bd1f9eabbf56b7a3981bf5a771080850",
+            "startLine": 48,
+            "endLine": 60,
+            "quoteHash": "d59fd19dcb5f2644880924f309519e62802ecafa908a1dff09a6510bd650bbee"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "No matched-state strategy winner, lifetime opportunity hit rate, Sharpe ratio or causal benefit of longer routes is established. Historical initial deployed capital was 0.012/50,000 SUI in R27, 0.020/50,000 in R30, 0.070/50,000 in R31 and 0.0001/45 WETH in audited Arbitrum rounds. Borrow size did not establish >95% execution.\n\n## Latest saved register\n\nDollar columns below are reported scenario/summary values, never realized P&L.\n\n| Namespace / chain round | Saved state | Reported pools | Best reported USD | Source |\n|---|---|---:|---:|---|\n| research-chain-local / arbitrum R14 | 517427173 | 18 | None | [source](../../../research/arbitrum/2026-10-23-arbitrum-round14-level2-dynamic-split/evidence/scan-results.json) |\n| research-chain-local / arbitrum R15 | 517430815 | 18 | None | [source](../../../research/arbitrum/2026-10-23-arbitrum-round15-level2-multihop-dynamic-split/evidence/scan-results.json) |\n| research-chain-local / base R54 | 52967483 | 13 | -466.57 | [source](../../../research/base/2026-10-23-base-aerodrome-l2-split-flashloan/evidence/scan-summary.json) |\n| research-chain-local / base R55 | 52968261 | 10 | -488.62 | [source](../../../research/base/2026-10-23-base-r55-level2-dynamic-split/evidence/scan-summary.json) |\n| research-chain-local / robinhood R50 | 95671850 | 3 | None | [source](../../../research/robinhood/2026-10-23-robinhood-round50-level2-multihop-dynamic-split/evidence/scan-results.json) |"
+      },
+      {
+        "id": "src-f50a3491d69477d1c6b364e49f9ef13b:chunk:6",
+        "recordId": "src-f50a3491d69477d1c6b364e49f9ef13b",
+        "kind": "source",
+        "status": "active",
+        "summary": "1. **Simulation 1 (Oversized Allocation):** Attempting to route the full $50,000$ SUI loan directly through the BLUB/LOFI pools. Intercepted off-chain by the Pr",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-f50a3491d69477d1c6b364e49f9ef13b",
+            "sourceVersionHash": "77024fba489602b1e8e6bdc8c7506bff5546fc5d0c09237a364cfbf8a3ef61aa",
+            "contentHash": "0d8fddcf11ff24d9cdb5dab5b8658673d3e1235657da95da1b668538fe9e2759",
+            "startLine": 160,
+            "endLine": 184,
+            "quoteHash": "3a0fb899e354f45afd61d92213cec2e7193c72a3d175f46317d4c9774dc76d60"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "1. **Simulation 1 (Oversized Allocation):** Attempting to route the full $50,000$ SUI loan directly through the BLUB/LOFI pools. Intercepted off-chain by the Preflight Simulation Shield due to tick liquidity exhaustion.\n2. **Simulation 2 (Multi-Pool Dynamic Split PTB):**\n   - Borrow: $50,000$ SUI from DeepBook v3.\n   - Dynamic Tranche 1: $1,500,000$ MIST split for Cetus $\\to$ Turbos (BLUB).\n   - Dynamic Tranche 2: $1,500,000$ MIST split for Cetus $\\to$ Turbos (LOFI).\n   - Repayment: $50,000$ SUI principal repaid 100% atomically.\n   - Result: `status: { success: true, error: null }`.\n\n---\n\n## 8. Live On-Chain Execution Proof\n\nThe transaction was signed and broadcast directly to the Sui Mainnet DAG:\n\n- **Transaction Digest:** [`25pgChPhVgJHhHX2DgwBe6zT8zzz2RmeRkKpB71JomGP`](https://suiscan.xyz/mainnet/tx/25pgChPhVgJHhHX2DgwBe6zT8zzz2RmeRkKpB71JomGP)\n- **Execution Status:** `success`\n- **Checkpoint:** `#335421823`\n- **Flashloan Borrow:** `50,000.00 SUI` ($50,000,000,000,000$ MIST $\\approx \\$112,500$ USD $> \\$100,000$)\n- **Flashloan Repaid:** `50,000.00 SUI` (100% atomic repayment, 0.00% fee)\n- **Dynamic Trade Tranches:** $1,500,000$ MIST (BLUB) + $1,500,000$ MIST (LOFI) = $3,000,000$ MIST ($0.003$ SUI)\n- **Realized Net Profit:** `+113,017 MIST` ($+376.72$ bps $> 0$)\n- **Net Gas Consumed:** `0.000469121 SUI` ($\\approx \\$0.0011$ USD)\n  - Computation Cost: $465,000$ MIST\n  - Storage Cost: $2,006,400$ MIST\n  - Storage Rebate: $2,002,279$ MIST"
+      },
+      {
+        "id": "src-112074cdaee07d556b5a8828618f7c26:chunk:2",
+        "recordId": "src-112074cdaee07d556b5a8828618f7c26",
+        "kind": "source",
+        "status": "active",
+        "summary": "The existing numeric-fallback lesson is reused and related to these observations, rather than replaced. Selected non-secret source excerpts, exact line citation",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-112074cdaee07d556b5a8828618f7c26",
+            "sourceVersionHash": "e9083d2eee5a713cee0c05a067b2e616dfd2add79eaaf5786780e57717ce6817",
+            "contentHash": "39ee40a17d21f45392e4435245e8386e559e6ed56fbf91365f55e5eb35e1220b",
+            "startLine": 18,
+            "endLine": 33,
+            "quoteHash": "f40e3e9bf26f5ce68fc90071743db2e1b61ef553131a332d8afc0feb3ebff8af"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "The existing numeric-fallback lesson is reused and related to these observations, rather than replaced. Selected non-secret source excerpts, exact line citations, quote hashes and verification episodes support the graph. Original file hashes and line mappings are retained; environment-loading sections are omitted after full-file ingestion was rejected by the memory secret filter. Future runtime changes require checking applicability.\n\n## Provisional improvement hypothesis\n\nReplacing scenario-driven decisions with fresh pinned candidate discovery, matched-size route comparisons, exact complete-transaction simulation and receipt reconciliation may improve candidate assessment. A prospective trial must measure eligible opportunities, failed quotes, simulated net return and realized net return. No improvement in future trading profit has been demonstrated. More hops help only if executable net output improves after all costs.\n\nThis hypothesis remains provisional. No trading procedure, threshold, budget, submission policy or signing permission is activated by storing or retrieving it. Historical documentation does not replace current owner authorization.\n\n## Recall before the next round\n\nFrom the repository root, run:\n\n```sh\nnode .nim/flashloan-next-trade-lessons.mjs recall\n```\n"
+      }
+    ],
+    "omittedIds": [
+      "src-04e596c9ffc6dda6e05af894316c5fb1:chunk:1",
+      "src-c6b066d30ed4a8dc4bd31411d85525ef:chunk:4"
+    ],
+    "estimatedTokens": 2127
+  },
+  "recall": {
+    "schemaVersion": 2,
+    "snapshotSequence": 196,
+    "hits": [
+      {
+        "ref": {
+          "id": "flashloan-report-scenario-20261023",
+          "versionHash": "e0788c559eddd9602e4cbcdf025430520ae2ef1cc2dc9210d91927e3f74a8eaa"
+        },
+        "summary": "Robinhood R51 source assigns liquidation profit 48.54 USD and generates failed size-sweep errors with a fixed formula. Those source constants do not establish r",
+        "score": 25.83254465918623,
+        "citations": [
+          {
+            "sourceId": "src-2c3b1945e7b4e0986dcebb2b71022782",
+            "sourceVersionHash": "f0e0c16ab4578bfc1697f19cd37285daa9a753c12a3c69616d64984312db2bc8",
+            "contentHash": "4d0129fe3e5527be95bdb3569866716c17dc52db68b5359e3933f0ecc132b95c",
+            "startLine": 1,
+            "endLine": 40,
+            "quoteHash": "4d0129fe3e5527be95bdb3569866716c17dc52db68b5359e3933f0ecc132b95c"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-report-namespace-20261023",
+          "versionHash": "8a825a7e108e9b2f3e8ecaff95a27ab4653c8afbab660311f7ec661403cb3244"
+        },
+        "summary": "Global openx and chain-local October 23 sessions reuse round numbers. The report uses namespace, chain, round and source directory to distinguish eleven later s",
+        "score": 25.59238056805544,
+        "citations": [
+          {
+            "sourceId": "src-c8c356128546da8c544fe27d038ff615",
+            "sourceVersionHash": "5aa8a06834642bf8ae6ae2cc773dd47ca88a149792e1529d66af191bb360c854",
+            "contentHash": "6911911cf3e35d1e3744ef7b192c2ad5bd1f9eabbf56b7a3981bf5a771080850",
+            "startLine": 1,
+            "endLine": 71,
+            "quoteHash": "6911911cf3e35d1e3744ef7b192c2ad5bd1f9eabbf56b7a3981bf5a771080850"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-report-principal-split-20261023",
+          "versionHash": "6e79b5eac28b99e8363e35d6b2c0bef5a51b27eee7287e3ef0c654eb537ca612"
+        },
+        "summary": "Base R55 saved best evaluation values 40 WETH at 96271.02 USD, below its stated greater-than-100000 USD requirement; branch weights are 49.92 and 46.08 percent ",
+        "score": 19.52505114923694,
+        "citations": [
+          {
+            "sourceId": "src-2c3b1945e7b4e0986dcebb2b71022782",
+            "sourceVersionHash": "f0e0c16ab4578bfc1697f19cd37285daa9a753c12a3c69616d64984312db2bc8",
+            "contentHash": "4d0129fe3e5527be95bdb3569866716c17dc52db68b5359e3933f0ecc132b95c",
+            "startLine": 1,
+            "endLine": 40,
+            "quoteHash": "4d0129fe3e5527be95bdb3569866716c17dc52db68b5359e3933f0ecc132b95c"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 48,
+    "omittedCount": 45,
+    "budget": {
+      "limit": 2400,
+      "used": 670,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 196,
+    "nodes": [
+      {
+        "id": "flashloan-report-namespace-20261023",
+        "versionHash": "8a825a7e108e9b2f3e8ecaff95a27ab4653c8afbab660311f7ec661403cb3244",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Global openx and chain-local October 23 sessions reuse round numbers. The report uses namespace, chain, round and source directory to distinguish eleven later s",
+        "citations": [
+          {
+            "sourceId": "src-c8c356128546da8c544fe27d038ff615",
+            "sourceVersionHash": "5aa8a06834642bf8ae6ae2cc773dd47ca88a149792e1529d66af191bb360c854",
+            "contentHash": "6911911cf3e35d1e3744ef7b192c2ad5bd1f9eabbf56b7a3981bf5a771080850",
+            "startLine": 1,
+            "endLine": 71,
+            "quoteHash": "6911911cf3e35d1e3744ef7b192c2ad5bd1f9eabbf56b7a3981bf5a771080850"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-report-principal-split-20261023",
+        "versionHash": "6e79b5eac28b99e8363e35d6b2c0bef5a51b27eee7287e3ef0c654eb537ca612",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Base R55 saved best evaluation values 40 WETH at 96271.02 USD, below its stated greater-than-100000 USD requirement; branch weights are 49.92 and 46.08 percent ",
+        "citations": [
+          {
+            "sourceId": "src-2c3b1945e7b4e0986dcebb2b71022782",
+            "sourceVersionHash": "f0e0c16ab4578bfc1697f19cd37285daa9a753c12a3c69616d64984312db2bc8",
+            "contentHash": "4d0129fe3e5527be95bdb3569866716c17dc52db68b5359e3933f0ecc132b95c",
+            "startLine": 1,
+            "endLine": 40,
+            "quoteHash": "4d0129fe3e5527be95bdb3569866716c17dc52db68b5359e3933f0ecc132b95c"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-report-scenario-20261023",
+        "versionHash": "e0788c559eddd9602e4cbcdf025430520ae2ef1cc2dc9210d91927e3f74a8eaa",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Robinhood R51 source assigns liquidation profit 48.54 USD and generates failed size-sweep errors with a fixed formula. Those source constants do not establish r",
+        "citations": [
+          {
+            "sourceId": "src-2c3b1945e7b4e0986dcebb2b71022782",
+            "sourceVersionHash": "f0e0c16ab4578bfc1697f19cd37285daa9a753c12a3c69616d64984312db2bc8",
+            "contentHash": "4d0129fe3e5527be95bdb3569866716c17dc52db68b5359e3933f0ecc132b95c",
+            "startLine": 1,
+            "endLine": 40,
+            "quoteHash": "4d0129fe3e5527be95bdb3569866716c17dc52db68b5359e3933f0ecc132b95c"
+          }
+        ]
+      },
+      {
+        "id": "src-c8c356128546da8c544fe27d038ff615",
+        "versionHash": "5aa8a06834642bf8ae6ae2cc773dd47ca88a149792e1529d66af191bb360c854",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-23/01-history-strategy-and-routes.md",
+        "citations": []
+      },
+      {
+        "id": "src-2c3b1945e7b4e0986dcebb2b71022782",
+        "versionHash": "f0e0c16ab4578bfc1697f19cd37285daa9a753c12a3c69616d64984312db2bc8",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-23/02-level2-liquidity-ticks-and-approvals.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "flashloan-report-namespace-20261023-supports",
+        "versionHash": "6211b49c6d5e6e7760e7385f008750e0f2155fd1c71df1a2f7151c677062edb8",
+        "from": "src-c8c356128546da8c544fe27d038ff615",
+        "to": "flashloan-report-namespace-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-report-principal-split-20261023-supports",
+        "versionHash": "572f5a7e117849eaa5c5bccb58f21731b1572da671f02acbc72ad2dca6b1dbf5",
+        "from": "src-2c3b1945e7b4e0986dcebb2b71022782",
+        "to": "flashloan-report-principal-split-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-report-scenario-20261023-supports",
+        "versionHash": "d7f149210fc15d3df803486d230cf1c3487c7c3070fcf8e70c40680e3cd40bc4",
+        "from": "src-2c3b1945e7b4e0986dcebb2b71022782",
+        "to": "flashloan-report-scenario-20261023",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "flashloan-report-namespace-20261023",
+        "target": "src-c8c356128546da8c544fe27d038ff615",
+        "edgeIds": [
+          "flashloan-report-namespace-20261023-supports"
+        ]
+      },
+      {
+        "origin": "flashloan-report-principal-split-20261023",
+        "target": "src-2c3b1945e7b4e0986dcebb2b71022782",
+        "edgeIds": [
+          "flashloan-report-principal-split-20261023-supports"
+        ]
+      }
+    ],
+    "inspectedEdges": 6,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2000,
+      "used": 1012,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "lessonHydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 196,
+    "slices": [
+      {
+        "id": "flashloan-report-scenario-20261023",
+        "versionHash": "e0788c559eddd9602e4cbcdf025430520ae2ef1cc2dc9210d91927e3f74a8eaa",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Robinhood R51 source assigns liquidation profit 48.54 USD and generates failed size-sweep errors with a fixed formula. Those source constants do not establish r",
+        "citations": [
+          {
+            "sourceId": "src-2c3b1945e7b4e0986dcebb2b71022782",
+            "sourceVersionHash": "f0e0c16ab4578bfc1697f19cd37285daa9a753c12a3c69616d64984312db2bc8",
+            "contentHash": "4d0129fe3e5527be95bdb3569866716c17dc52db68b5359e3933f0ecc132b95c",
+            "startLine": 1,
+            "endLine": 40,
+            "quoteHash": "4d0129fe3e5527be95bdb3569866716c17dc52db68b5359e3933f0ecc132b95c"
+          }
+        ],
+        "ref": {
+          "id": "flashloan-report-scenario-20261023",
+          "versionHash": "e0788c559eddd9602e4cbcdf025430520ae2ef1cc2dc9210d91927e3f74a8eaa"
+        },
+        "body": {
+          "statement": "Robinhood R51 source assigns liquidation profit 48.54 USD and generates failed size-sweep errors with a fixed formula. Those source constants do not establish returned simulation results or realized economics.",
+          "claimType": "observation",
+          "failureClass": "SCENARIO_ERROR_AS_SIMULATION",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "round",
+              "tick",
+              "approval",
+              "SCENARIO_ERROR_AS_SIMULATION"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-b721b950fe5055f38b2fc6868b8dc250",
+              "versionHash": "79b929fc4a05ab385a9e57a7af882e12cf3981ab9c7dc6eef2ade7721fd44b21"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-b721b950fe5055f38b2fc6868b8dc250",
+                "versionHash": "79b929fc4a05ab385a9e57a7af882e12cf3981ab9c7dc6eef2ade7721fd44b21"
+              },
+              "receiptHash": "34fa4f7c6d222348d13db1217a10d02aa6b78e83ec4066f26a0e01488678d8b2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "flashloan-report-namespace-20261023",
+        "versionHash": "8a825a7e108e9b2f3e8ecaff95a27ab4653c8afbab660311f7ec661403cb3244",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Global openx and chain-local October 23 sessions reuse round numbers. The report uses namespace, chain, round and source directory to distinguish eleven later s",
+        "citations": [
+          {
+            "sourceId": "src-c8c356128546da8c544fe27d038ff615",
+            "sourceVersionHash": "5aa8a06834642bf8ae6ae2cc773dd47ca88a149792e1529d66af191bb360c854",
+            "contentHash": "6911911cf3e35d1e3744ef7b192c2ad5bd1f9eabbf56b7a3981bf5a771080850",
+            "startLine": 1,
+            "endLine": 71,
+            "quoteHash": "6911911cf3e35d1e3744ef7b192c2ad5bd1f9eabbf56b7a3981bf5a771080850"
+          }
+        ],
+        "ref": {
+          "id": "flashloan-report-namespace-20261023",
+          "versionHash": "8a825a7e108e9b2f3e8ecaff95a27ab4653c8afbab660311f7ec661403cb3244"
+        },
+        "body": {
+          "statement": "Global openx and chain-local October 23 sessions reuse round numbers. The report uses namespace, chain, round and source directory to distinguish eleven later saved artifacts.",
+          "claimType": "observation",
+          "failureClass": "ROUND_NAMESPACE_COLLISION",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "action": "report",
+            "identifiers": [
+              "flashloan",
+              "round",
+              "tick",
+              "approval",
+              "ROUND_NAMESPACE_COLLISION"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-b721b950fe5055f38b2fc6868b8dc250",
+              "versionHash": "79b929fc4a05ab385a9e57a7af882e12cf3981ab9c7dc6eef2ade7721fd44b21"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-b721b950fe5055f38b2fc6868b8dc250",
+                "versionHash": "79b929fc4a05ab385a9e57a7af882e12cf3981ab9c7dc6eef2ade7721fd44b21"
+              },
+              "receiptHash": "34fa4f7c6d222348d13db1217a10d02aa6b78e83ec4066f26a0e01488678d8b2"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "flashloan-report-principal-split-20261023",
+        "versionHash": "6e79b5eac28b99e8363e35d6b2c0bef5a51b27eee7287e3ef0c654eb537ca612"
+      }
+    ],
+    "budget": {
+      "limit": 2400,
+      "used": 1861,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"flashloan-report-scenario-20261023\" version=\"e0788c559eddd9602e4cbcdf025430520ae2ef1cc2dc9210d91927e3f74a8eaa\" status=\"active\">{&quot;statement&quot;:&quot;Robinhood R51 source assigns liquidation profit 48.54 USD and generates failed size-sweep errors with a fixed formula. Those source constants do not establish returned simulation results or realized economics.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;SCENARIO_ERROR_AS_SIMULATION&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;action&quot;:&quot;report&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;round&quot;,&quot;tick&quot;,&quot;approval&quot;,&quot;SCENARIO_ERROR_AS_SIMULATION&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-b721b950fe5055f38b2fc6868b8dc250&quot;,&quot;versionHash&quot;:&quot;79b929fc4a05ab385a9e57a7af882e12cf3981ab9c7dc6eef2ade7721fd44b21&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-b721b950fe5055f38b2fc6868b8dc250&quot;,&quot;versionHash&quot;:&quot;79b929fc4a05ab385a9e57a7af882e12cf3981ab9c7dc6eef2ade7721fd44b21&quot;},&quot;receiptHash&quot;:&quot;34fa4f7c6d222348d13db1217a10d02aa6b78e83ec4066f26a0e01488678d8b2&quot;}]}<cite source=\"src-2c3b1945e7b4e0986dcebb2b71022782\" version=\"f0e0c16ab4578bfc1697f19cd37285daa9a753c12a3c69616d64984312db2bc8\" lines=\"1-40\" hash=\"4d0129fe3e5527be95bdb3569866716c17dc52db68b5359e3933f0ecc132b95c\"/></memory><memory id=\"flashloan-report-namespace-20261023\" version=\"8a825a7e108e9b2f3e8ecaff95a27ab4653c8afbab660311f7ec661403cb3244\" status=\"active\">{&quot;statement&quot;:&quot;Global openx and chain-local October 23 sessions reuse round numbers. The report uses namespace, chain, round and source directory to distinguish eleven later saved artifacts.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ROUND_NAMESPACE_COLLISION&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;action&quot;:&quot;report&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;round&quot;,&quot;tick&quot;,&quot;approval&quot;,&quot;ROUND_NAMESPACE_COLLISION&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-b721b950fe5055f38b2fc6868b8dc250&quot;,&quot;versionHash&quot;:&quot;79b929fc4a05ab385a9e57a7af882e12cf3981ab9c7dc6eef2ade7721fd44b21&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-b721b950fe5055f38b2fc6868b8dc250&quot;,&quot;versionHash&quot;:&quot;79b929fc4a05ab385a9e57a7af882e12cf3981ab9c7dc6eef2ade7721fd44b21&quot;},&quot;receiptHash&quot;:&quot;34fa4f7c6d222348d13db1217a10d02aa6b78e83ec4066f26a0e01488678d8b2&quot;}]}<cite source=\"src-c8c356128546da8c544fe27d038ff615\" version=\"5aa8a06834642bf8ae6ae2cc773dd47ca88a149792e1529d66af191bb360c854\" lines=\"1-71\" hash=\"6911911cf3e35d1e3744ef7b192c2ad5bd1f9eabbf56b7a3981bf5a771080850\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false,
+  "hostAdapters": [
+    "local UTF-8/JSON",
+    "official web reference read"
+  ],
+  "networkTradingCalls": 0
+}

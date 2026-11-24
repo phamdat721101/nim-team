@@ -1,0 +1,64 @@
+{
+  "spec_id": "SPEC-2026-887433",
+  "feature_name": "Flashloan daily history Level-2 audit and next-round packet",
+  "dependencies": [
+    {
+      "package_or_module": ".nim/flashloan-daily-20261026-l2.py",
+      "symbol": "Pool",
+      "file_location": ".nim/flashloan-daily-20261026-l2.py"
+    },
+    {
+      "package_or_module": ".nim/flashloan-daily-20261026-l2.py",
+      "symbol": "analyse",
+      "file_location": ".nim/flashloan-daily-20261026-l2.py"
+    },
+    {
+      "package_or_module": ".nim/flashloan-operational-review.py",
+      "symbol": "price",
+      "file_location": ".nim/flashloan-operational-review.py"
+    }
+  ],
+  "architecture": {
+    "pattern": "Evidence inventory, bounded native MCP research, reproducible float modeling and reporting",
+    "isolation_boundaries": "No runtime/risk changes, signing, receipt-performance promotion or owner-rule activation",
+    "execution_flow": [
+      "Recall",
+      "Inventory history",
+      "Refresh canonical state",
+      "Bounded solver",
+      "Model with coverage limits",
+      "Export nullable sheets",
+      "Verify",
+      "Commit cited graph lessons"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "stateSnapshots": [
+        "openx-flashloan/daily-reports/2026-10-26/operational-review/evidence/l2-snapshot-base.json",
+        "openx-flashloan/daily-reports/2026-10-26/operational-review/evidence/l2-snapshot-arbitrum.json"
+      ],
+      "symbolAdapter": "Python ast.parse through explicit local subprocess adapter; MCP contracts are external, not local symbols"
+    },
+    "outputs": {
+      "day": "openx-flashloan/daily-reports/2026-10-26/operational-review",
+      "session": "research/cross-product/2026-10-26-flashloan-round-history-and-l2-audit"
+    },
+    "error_states": [
+      "INCONCLUSIVE",
+      "NO_OPPORTUNITY",
+      "UNKNOWN_NET",
+      "NATIVE_EVIDENCE_MISSING",
+      "COVERAGE_BLOCKED"
+    ]
+  },
+  "test_criteria": [
+    "all local dependencies verified against parsed source AST",
+    "canonical token identity and spot math reproduce",
+    "solver outcomes and budget reasons preserved",
+    "conditional unused-principal reconciliation reproduces",
+    "CSV fields and null template preserve unknown state",
+    "source lineage, Markdown links and memory graph resolve",
+    "inference stays provisional"
+  ]
+}

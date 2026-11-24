@@ -1,0 +1,324 @@
+{
+  "status": "recorded",
+  "proposalId": "a348a8f38f1a9e713b0aa6a433930b07dca4a53bb1d9a4defbf71cbfa8828e0d",
+  "receiptHash": "139c00eb852145ac85d25b8130e2d3454b24ecfc91010f498a82a7b3684e90e4",
+  "episodeId": "ep-fc5a51333c7c64b23355f6b21ef79dee",
+  "recordIds": [
+    "sui-r18-r20-native-loss-20261018",
+    "sui-r18-r20-real-hops-20261018",
+    "sui-quote-versus-receipt-20261018",
+    "lesson-sui-native-router-accounting-20261018",
+    "sui-ordered-joint-simulation-hypothesis-20261018",
+    "sui-refresh-evidence-link-0-20261018",
+    "sui-refresh-evidence-link-1-20261018",
+    "sui-refresh-evidence-link-2-20261018"
+  ],
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 40,
+    "hits": [
+      {
+        "id": "src-d039628e70ddf150eac81b30c0cbe646:chunk:6",
+        "recordId": "src-d039628e70ddf150eac81b30c0cbe646",
+        "kind": "source",
+        "status": "active",
+        "summary": "Added three canonical Sui raw responses, full route and pool-event decoding, and an extended 30-receipt ledger. The previously latest ARB-R18 is no longer the l",
+        "score": 20.85011739375131,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 83,
+            "endLine": 90,
+            "quoteHash": "0248907546b241e885d9f34ebe81d03ec206c13e4e467bad6e1b5e405251db6c"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-d039628e70ddf150eac81b30c0cbe646:chunk:5",
+        "recordId": "src-d039628e70ddf150eac81b30c0cbe646",
+        "kind": "source",
+        "status": "active",
+        "summary": "ERC-20 Approval monitoring is not an applicable permission model for these Sui native-coin PTBs. Record Sui ownership, coin/object versions, capabilities and an",
+        "score": 11.961456733117874,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 62,
+            "endLine": 82,
+            "quoteHash": "207b6253e45d73492dde4c86fc456dd986b96d2d5d1d5aa094926502dcd3d088"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "sui-quote-versus-receipt-20261018:chunk:0",
+        "recordId": "sui-quote-versus-receipt-20261018",
+        "kind": "fact",
+        "status": "active",
+        "summary": "R19 and R20 scripts print expectedTotalProfit from router quotes as realized profit. Receipt-derived R19 swap surplus is 54510 MIST, versus the 113017 MIST quot",
+        "score": 10.49741217494331,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 64,
+    "budget": {
+      "limit": 1200,
+      "used": 521,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrate": {
+    "snapshotSequence": 40,
+    "slices": [
+      {
+        "id": "sui-r18-r20-native-loss-20261018:chunk:0",
+        "recordId": "sui-r18-r20-native-loss-20261018",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R18, R19 and R20 canonical sender SUI deltas are -212278, -414611 and -88248 MIST, totaling -715137 MIST after gas.",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "Sui R18, R19 and R20 canonical sender SUI deltas are -212278, -414611 and -88248 MIST, totaling -715137 MIST after gas."
+      },
+      {
+        "id": "sui-r18-r20-real-hops-20261018:chunk:0",
+        "recordId": "sui-r18-r20-real-hops-20261018",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Router and protocol events reconcile to 6, 10 and 10 actual pool swaps for Sui R18, R19 and R20. R19 has 8 distinct pools with a shared two-pool prefix across c",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "Router and protocol events reconcile to 6, 10 and 10 actual pool swaps for Sui R18, R19 and R20. R19 has 8 distinct pools with a shared two-pool prefix across cycles."
+      },
+      {
+        "id": "sui-quote-versus-receipt-20261018:chunk:0",
+        "recordId": "sui-quote-versus-receipt-20261018",
+        "kind": "fact",
+        "status": "active",
+        "summary": "R19 and R20 scripts print expectedTotalProfit from router quotes as realized profit. Receipt-derived R19 swap surplus is 54510 MIST, versus the 113017 MIST quot",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "R19 and R20 scripts print expectedTotalProfit from router quotes as realized profit. Receipt-derived R19 swap surplus is 54510 MIST, versus the 113017 MIST quote claim."
+      }
+    ],
+    "omittedIds": [],
+    "estimatedTokens": 614
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 40,
+    "nodes": [
+      {
+        "id": "sui-r18-r20-native-loss-20261018",
+        "versionHash": "7a1fc78aeddf56ccc67190d5d659af7432d00cbdb93fb8ad6fd3dce58912e681",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R18, R19 and R20 canonical sender SUI deltas are -212278, -414611 and -88248 MIST, totaling -715137 MIST after gas.",
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97"
+          }
+        ]
+      },
+      {
+        "id": "lesson-sui-native-router-accounting-20261018",
+        "versionHash": "7b51269dce536dc9e992ce9ae8c008ee8ad691bfbf522b72ec88e0f041565d7b",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Use settlement-native effects and decoded protocol hops when auditing Sui flashloan reports. USDC-only deltas miss native losses; quote profit is not realized p",
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97"
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "id": "sui-refresh-evidence-link-0-20261018",
+        "versionHash": "037ea5e93a9845402963cd202784388f5077883f393cb6637e0a252216b08b26",
+        "from": "sui-r18-r20-native-loss-20261018",
+        "to": "lesson-sui-native-router-accounting-20261018",
+        "relation": "supports",
+        "binding": "snapshot"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "sui-r18-r20-native-loss-20261018",
+        "target": "lesson-sui-native-router-accounting-20261018",
+        "edgeIds": [
+          "sui-refresh-evidence-link-0-20261018"
+        ]
+      }
+    ],
+    "inspectedEdges": 4,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 1500,
+      "used": 505,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "lessonRecall": {
+    "schemaVersion": 2,
+    "snapshotSequence": 40,
+    "hits": [
+      {
+        "ref": {
+          "id": "lesson-sui-native-router-accounting-20261018",
+          "versionHash": "7b51269dce536dc9e992ce9ae8c008ee8ad691bfbf522b72ec88e0f041565d7b"
+        },
+        "summary": "Use settlement-native effects and decoded protocol hops when auditing Sui flashloan reports. USDC-only deltas miss native losses; quote profit is not realized p",
+        "score": 6.230117463784407,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: uncertain",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "lesson-flashloan-token-profit-vs-gas-20261018",
+          "versionHash": "bd2812349fcf8bde138c1f8a41374fd4e9d8fa79cd68ec7c879b483076704ffd"
+        },
+        "summary": "Positive callback token profit and distinct-pool swaps do not prove positive operator economic P&L; R18 lost after gas and R12 lost even before gas.",
+        "score": 3.242315707400624,
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: applicable",
+          "identifier: rejected",
+          "path: applicable",
+          "stack: uncertain",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 2,
+    "omittedCount": 0,
+    "budget": {
+      "limit": 1400,
+      "used": 487,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "ownerApproval": "No procedure or rule activated",
+  "priorLessonReuse": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "5ae6c2557758aedaec72b54a85b01d0522e7574475380762c8dd04f6ee1e1592",
+      "sequence": 41,
+      "previousReceiptHash": "139c00eb852145ac85d25b8130e2d3454b24ecfc91010f498a82a7b3684e90e4",
+      "proposalHash": "730f95f3f10c3658c7ea62cd032361665463eae2d3f1fe7ec393c70587b9a665",
+      "idempotencyKey": "reuse-2f5645be4fd4a00b2d21dfa1ffa04690",
+      "recordsHash": "46fd3949b5196886867efe44e093b42d9ab954899a745707638219631bf64fbe",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-18T16:13:06.691Z",
+      "receiptHash": "58f914d50ad5dd4905a8b213af6c40b54a80d5eef5fbf4a9f16f9ae6747668f1",
+      "schemaVersion": 2,
+      "validator": "knowledge-v2"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "adapterFailureEpisodes": [
+    "151657761deb30a385d65f555a455e82ee8eca778b49c8e078f7ea69ad5990fc",
+    "634ab3fbbf5f6aac475dcfbb507936aeaa83a8e4cadf8d322e6095308050c356"
+  ]
+}

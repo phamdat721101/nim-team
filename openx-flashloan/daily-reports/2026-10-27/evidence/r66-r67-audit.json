@@ -1,0 +1,92 @@
+{
+ "audited_at": "2026-10-27",
+ "method": "read saved evidence only; no RPC, no send",
+ "rounds": [
+  {
+   "round": "base-R66",
+   "block": 53120605,
+   "route_pools": [
+    "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "0x6c561b446416e1a00e8e93e221854d6ea4171372"
+   ],
+   "route_pair": "WETH/USDC",
+   "fresh_candidates_reported": [
+    "MORPHO",
+    "CRV",
+    "OLAS",
+    "AXIS",
+    "SOL"
+   ],
+   "fresh_candidates_in_route": false,
+   "tick_gap": 15,
+   "spot_gap_bps": 15.49,
+   "shortfall_weth_balancer": 1.8817920000000044,
+   "unused_principal_weth": 1.8,
+   "shortfall_minus_unused_bps_of_active": 18.9333,
+   "has_calldata_or_eth_call_payload": false,
+   "pool_discovery_sha256_16": "ebd106283a7a0137",
+   "backrun_range_field": ",000 to ,000 USD",
+   "split_pct_read": [
+    52,
+    44
+   ],
+   "allocation_pct": 96
+  },
+  {
+   "round": "base-R67",
+   "block": 53120934,
+   "route_pools": [
+    "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "0x6c561b446416e1a00e8e93e221854d6ea4171372"
+   ],
+   "route_pair": "WETH/USDC",
+   "fresh_candidates_reported": [
+    "ALB",
+    "cbXRP",
+    "BTCB",
+    "axlUSDC",
+    "AYB"
+   ],
+   "fresh_candidates_in_route": false,
+   "tick_gap": 24,
+   "spot_gap_bps": 24.47,
+   "shortfall_weth_balancer": 1.8817920000000044,
+   "unused_principal_weth": 1.8,
+   "shortfall_minus_unused_bps_of_active": 18.9333,
+   "has_calldata_or_eth_call_payload": false,
+   "pool_discovery_sha256_16": "ebd106283a7a0137",
+   "backrun_range_field": ",000 to ,000 USD",
+   "split_pct_read": [
+    52,
+    44
+   ],
+   "allocation_pct": 96
+  }
+ ],
+ "findings": [
+  {
+   "flag": "PARAMETRIC_FORCE_SIM_REPEATED",
+   "evidence": "shortfall identical (1.8817920000000044) while tick gap moved 15->24; no calldata/eth_call payload; same lesson committed 2026-10-26 (flashloan-report-parametric-sim-20261026) and recalled"
+  },
+  {
+   "flag": "UNUSED_PRINCIPAL_BOOKED_AS_SHORTFALL",
+   "evidence": "shortfall = 1.8 WETH unused principal + constant 18.93 bps of active volume; unused principal is still held, not lost"
+  },
+  {
+   "flag": "ARTIFACT_REUSED_ACROSS_ROUNDS",
+   "evidence": "pool-discovery.json byte-identical in R66 and R67 (same request_id), observed_at 16:02Z, before R67's block"
+  },
+  {
+   "flag": "SHELL_INTERPOLATION_CORRUPTED_FIELD",
+   "evidence": "optimalBackrunSizeRangeUsd = ',000 to ,000 USD' ($-prefixed numbers eaten)"
+  },
+  {
+   "flag": "ASSET_ROTATION_DECOUPLED_FROM_ROUTE",
+   "evidence": "fresh tokens listed each round but the evaluated route is always WETH/USDC 5+30 bp"
+  },
+  {
+   "flag": "FIXED_SPLIT_52_44",
+   "evidence": "tranche weights 52/44 identical to R55-R65; not solved from state"
+  }
+ ]
+}

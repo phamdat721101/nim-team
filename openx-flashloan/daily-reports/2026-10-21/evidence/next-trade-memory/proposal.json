@@ -1,0 +1,776 @@
+{
+  "proposalId": "ba00cd095ccb43751216402eaf16cdf7f5a3aa791a7a003061221491771bd0cd",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "flashloan-next-trade-source-lessons-20261021",
+    "expectedSequence": 107,
+    "sourceVersions": [
+      "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+      "288a9b187e495438c73a382ee89c0359582d6e511ed5c1ea23d1ab86f6c37c69",
+      "c2ea51932aeedef0154f9580dcd4e0f4ab7702ebdb731ddea59915fae1d7fe81",
+      "240599f0430e7265d977d3d0384ffe62a24bc2e12a2a30ae8d8e1b6ef9965975",
+      "e9083d2eee5a713cee0c05a067b2e616dfd2add79eaaf5786780e57717ce6817"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+        "expectedUnits": 43,
+        "coveredUnits": 43,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-9dceb33fd61f69886893e3e82bac5052",
+        "expectedUnits": 46,
+        "coveredUnits": 46,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-695d119f3ad725015ed2b9667d6d82b3",
+        "expectedUnits": 21,
+        "coveredUnits": 21,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-8adf988051bbd8e9e1af3cebddf83127",
+        "expectedUnits": 16,
+        "coveredUnits": 16,
+        "omittedUnits": 0
+      },
+      {
+        "sourceId": "src-112074cdaee07d556b5a8828618f7c26",
+        "expectedUnits": 28,
+        "coveredUnits": 28,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-execution-label-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 39,
+            "endLine": 52,
+            "quoteHash": "2007544d93cb5b763165ccbb77e273d246fc82a41edc96d06a49321875c26a69"
+          },
+          {
+            "sourceId": "src-9dceb33fd61f69886893e3e82bac5052",
+            "sourceVersionHash": "288a9b187e495438c73a382ee89c0359582d6e511ed5c1ea23d1ab86f6c37c69",
+            "contentHash": "aad0b9c1112afb80305a9d507810cf70728fa59a627350832150690916f38176",
+            "startLine": 41,
+            "endLine": 53,
+            "quoteHash": "a07a2ae391dcf451107fc70d6f40cedd22e57bd540932e86363964dba8a5f8fc"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "R45 and R48 positive decision branches assign broadcast status labels without sending or reconciling a transaction in those branches. A status label alone does not establish submission.",
+          "claimType": "observation",
+          "failureClass": "EXECUTION_LABEL_WITHOUT_SEND",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Robinhood",
+              "EXECUTION_LABEL_WITHOUT_SEND"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+              "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+                "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+              },
+              "receiptHash": "b32d809dc20ca7063b3390f09ab50be4b79b520b36b396f177e7f233490b0519"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-edge-execution-label-0-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 39,
+            "endLine": 52,
+            "quoteHash": "2007544d93cb5b763165ccbb77e273d246fc82a41edc96d06a49321875c26a69"
+          },
+          {
+            "sourceId": "src-9dceb33fd61f69886893e3e82bac5052",
+            "sourceVersionHash": "288a9b187e495438c73a382ee89c0359582d6e511ed5c1ea23d1ab86f6c37c69",
+            "contentHash": "aad0b9c1112afb80305a9d507810cf70728fa59a627350832150690916f38176",
+            "startLine": 41,
+            "endLine": 53,
+            "quoteHash": "a07a2ae391dcf451107fc70d6f40cedd22e57bd540932e86363964dba8a5f8fc"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-5679cbfd0f049a4817fb2ea192dce105",
+          "to": "flashloan-next-trade-execution-label-20261021",
+          "relation": "supports",
+          "fromVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+          "toVersionHash": "7f1f49f7a2ec77256c6edaedef4e4b811ec51c76dfa843726d2fd7cafac85f8b"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-edge-execution-label-1-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 39,
+            "endLine": 52,
+            "quoteHash": "2007544d93cb5b763165ccbb77e273d246fc82a41edc96d06a49321875c26a69"
+          },
+          {
+            "sourceId": "src-9dceb33fd61f69886893e3e82bac5052",
+            "sourceVersionHash": "288a9b187e495438c73a382ee89c0359582d6e511ed5c1ea23d1ab86f6c37c69",
+            "contentHash": "aad0b9c1112afb80305a9d507810cf70728fa59a627350832150690916f38176",
+            "startLine": 41,
+            "endLine": 53,
+            "quoteHash": "a07a2ae391dcf451107fc70d6f40cedd22e57bd540932e86363964dba8a5f8fc"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-9dceb33fd61f69886893e3e82bac5052",
+          "to": "flashloan-next-trade-execution-label-20261021",
+          "relation": "supports",
+          "fromVersionHash": "288a9b187e495438c73a382ee89c0359582d6e511ed5c1ea23d1ab86f6c37c69",
+          "toVersionHash": "7f1f49f7a2ec77256c6edaedef4e4b811ec51c76dfa843726d2fd7cafac85f8b"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-quote-failure-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 6,
+            "endLine": 27,
+            "quoteHash": "ad7d4c1530762164c55838e19aad15f2797fefa943f92cee89d30a5d257b5864"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "R45 quote exceptions return fixed negative values (-14.20/-19.80 USD); its triangle is fixed at -520 USD. These are not successful measured quote outputs.",
+          "claimType": "observation",
+          "failureClass": "QUOTE_FAILURE_AS_NUMERIC_LOSS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Robinhood",
+              "QUOTE_FAILURE_AS_NUMERIC_LOSS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+              "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+                "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+              },
+              "receiptHash": "b32d809dc20ca7063b3390f09ab50be4b79b520b36b396f177e7f233490b0519"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-edge-quote-failure-0-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 6,
+            "endLine": 27,
+            "quoteHash": "ad7d4c1530762164c55838e19aad15f2797fefa943f92cee89d30a5d257b5864"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-5679cbfd0f049a4817fb2ea192dce105",
+          "to": "flashloan-next-trade-quote-failure-20261021",
+          "relation": "supports",
+          "fromVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+          "toVersionHash": "5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-runtime-distinction-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-8adf988051bbd8e9e1af3cebddf83127",
+            "sourceVersionHash": "240599f0430e7265d977d3d0384ffe62a24bc2e12a2a30ae8d8e1b6ef9965975",
+            "contentHash": "7cf6924dc0cf2f19ad101594534ca4b8abbfea36cc6be882d393100791abf81a",
+            "startLine": 6,
+            "endLine": 17,
+            "quoteHash": "20cc1ca891db2e4c122b8e9124472a87a3e1668c5ad40a4f7c15e8b9fa36f948"
+          },
+          {
+            "sourceId": "src-695d119f3ad725015ed2b9667d6d82b3",
+            "sourceVersionHash": "c2ea51932aeedef0154f9580dcd4e0f4ab7702ebdb731ddea59915fae1d7fe81",
+            "contentHash": "b2481b96b47dfb02a48e3fc0a5fad13fb41511bef16b6ef5efa8e03e465621be",
+            "startLine": 6,
+            "endLine": 37,
+            "quoteHash": "74d9b871002fe39f2694a9b8eb332495371896d0c366b70e04f902f6f530e29f"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "The inspected installed EVM CLI includes Base 8453 and Robinhood 4663 and acceptance/reconciliation dispatch. The operating document states code/deployment implemented and live profitable acceptance incomplete. Round-script gaps cannot establish that the installed runtime lacks those chain capabilities; fresh deployed state is still unverified here.",
+          "claimType": "observation",
+          "failureClass": "ROUND_SCRIPT_VERSUS_INSTALLED_RUNTIME",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Robinhood",
+              "ROUND_SCRIPT_VERSUS_INSTALLED_RUNTIME"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+              "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+                "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+              },
+              "receiptHash": "b32d809dc20ca7063b3390f09ab50be4b79b520b36b396f177e7f233490b0519"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-edge-runtime-distinction-0-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-8adf988051bbd8e9e1af3cebddf83127",
+            "sourceVersionHash": "240599f0430e7265d977d3d0384ffe62a24bc2e12a2a30ae8d8e1b6ef9965975",
+            "contentHash": "7cf6924dc0cf2f19ad101594534ca4b8abbfea36cc6be882d393100791abf81a",
+            "startLine": 6,
+            "endLine": 17,
+            "quoteHash": "20cc1ca891db2e4c122b8e9124472a87a3e1668c5ad40a4f7c15e8b9fa36f948"
+          },
+          {
+            "sourceId": "src-695d119f3ad725015ed2b9667d6d82b3",
+            "sourceVersionHash": "c2ea51932aeedef0154f9580dcd4e0f4ab7702ebdb731ddea59915fae1d7fe81",
+            "contentHash": "b2481b96b47dfb02a48e3fc0a5fad13fb41511bef16b6ef5efa8e03e465621be",
+            "startLine": 6,
+            "endLine": 37,
+            "quoteHash": "74d9b871002fe39f2694a9b8eb332495371896d0c366b70e04f902f6f530e29f"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-8adf988051bbd8e9e1af3cebddf83127",
+          "to": "flashloan-next-trade-runtime-distinction-20261021",
+          "relation": "supports",
+          "fromVersionHash": "240599f0430e7265d977d3d0384ffe62a24bc2e12a2a30ae8d8e1b6ef9965975",
+          "toVersionHash": "22c222df358985de5b7bb7f5338135a254857bb62fa044928329602ceb7b327c"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-edge-runtime-distinction-1-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-8adf988051bbd8e9e1af3cebddf83127",
+            "sourceVersionHash": "240599f0430e7265d977d3d0384ffe62a24bc2e12a2a30ae8d8e1b6ef9965975",
+            "contentHash": "7cf6924dc0cf2f19ad101594534ca4b8abbfea36cc6be882d393100791abf81a",
+            "startLine": 6,
+            "endLine": 17,
+            "quoteHash": "20cc1ca891db2e4c122b8e9124472a87a3e1668c5ad40a4f7c15e8b9fa36f948"
+          },
+          {
+            "sourceId": "src-695d119f3ad725015ed2b9667d6d82b3",
+            "sourceVersionHash": "c2ea51932aeedef0154f9580dcd4e0f4ab7702ebdb731ddea59915fae1d7fe81",
+            "contentHash": "b2481b96b47dfb02a48e3fc0a5fad13fb41511bef16b6ef5efa8e03e465621be",
+            "startLine": 6,
+            "endLine": 37,
+            "quoteHash": "74d9b871002fe39f2694a9b8eb332495371896d0c366b70e04f902f6f530e29f"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-695d119f3ad725015ed2b9667d6d82b3",
+          "to": "flashloan-next-trade-runtime-distinction-20261021",
+          "relation": "supports",
+          "fromVersionHash": "c2ea51932aeedef0154f9580dcd4e0f4ab7702ebdb731ddea59915fae1d7fe81",
+          "toVersionHash": "22c222df358985de5b7bb7f5338135a254857bb62fa044928329602ceb7b327c"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-liquidation-scenario-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 28,
+            "endLine": 37,
+            "quoteHash": "6be79bd25691501736c86975c7ef4c623e348222c90a41edb31dbbc29adc2fc2"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "R45 liquidation-return calculations use assumed bonus and unwind costs without binding an eligible borrower or executable collateral exit within those calculations. They are scenarios rather than realized liquidation revenue.",
+          "claimType": "observation",
+          "failureClass": "FORMULA_WITHOUT_LIQUIDATION_POSITION",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Robinhood",
+              "FORMULA_WITHOUT_LIQUIDATION_POSITION"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+              "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+                "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+              },
+              "receiptHash": "b32d809dc20ca7063b3390f09ab50be4b79b520b36b396f177e7f233490b0519"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-edge-liquidation-scenario-0-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 28,
+            "endLine": 37,
+            "quoteHash": "6be79bd25691501736c86975c7ef4c623e348222c90a41edb31dbbc29adc2fc2"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-5679cbfd0f049a4817fb2ea192dce105",
+          "to": "flashloan-next-trade-liquidation-scenario-20261021",
+          "relation": "supports",
+          "fromVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+          "toVersionHash": "8bf49d7a7727ffed3f3b139325c142346bda5d0d1c3ceb22017e28560c02e511"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-fee-scope-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-695d119f3ad725015ed2b9667d6d82b3",
+            "sourceVersionHash": "c2ea51932aeedef0154f9580dcd4e0f4ab7702ebdb731ddea59915fae1d7fe81",
+            "contentHash": "b2481b96b47dfb02a48e3fc0a5fad13fb41511bef16b6ef5efa8e03e465621be",
+            "startLine": 21,
+            "endLine": 37,
+            "quoteHash": "71993e473f89c35fa910c6055ae04bf8611a7abce5877160ece31faf2e1cd96a"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "The inspected operating document describes fresh head-bound simulation, chain/signer budgets and receipt accounting, with Base publication fees separate and Robinhood/Nitro data costs bundled. This records the dated contract description, not new authorization or proof of current deployment readiness.",
+          "claimType": "observation",
+          "failureClass": "EXECUTION_CONTRACT_AND_FEE_SCOPE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Robinhood",
+              "EXECUTION_CONTRACT_AND_FEE_SCOPE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+              "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+                "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+              },
+              "receiptHash": "b32d809dc20ca7063b3390f09ab50be4b79b520b36b396f177e7f233490b0519"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-edge-fee-scope-0-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-695d119f3ad725015ed2b9667d6d82b3",
+            "sourceVersionHash": "c2ea51932aeedef0154f9580dcd4e0f4ab7702ebdb731ddea59915fae1d7fe81",
+            "contentHash": "b2481b96b47dfb02a48e3fc0a5fad13fb41511bef16b6ef5efa8e03e465621be",
+            "startLine": 21,
+            "endLine": 37,
+            "quoteHash": "71993e473f89c35fa910c6055ae04bf8611a7abce5877160ece31faf2e1cd96a"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-695d119f3ad725015ed2b9667d6d82b3",
+          "to": "flashloan-next-trade-fee-scope-20261021",
+          "relation": "supports",
+          "fromVersionHash": "c2ea51932aeedef0154f9580dcd4e0f4ab7702ebdb731ddea59915fae1d7fe81",
+          "toVersionHash": "784b660c132373671118e65b0ce72c2757a67120f5148b937028ea88d750ec9d"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-candidate-hypothesis-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-112074cdaee07d556b5a8828618f7c26",
+            "sourceVersionHash": "e9083d2eee5a713cee0c05a067b2e616dfd2add79eaaf5786780e57717ce6817",
+            "contentHash": "39ee40a17d21f45392e4435245e8386e559e6ed56fbf91365f55e5eb35e1220b",
+            "startLine": 22,
+            "endLine": 30,
+            "quoteHash": "59268e97f22d38e00838f40fea315b10fe6840c4c20301af486ccca8f08bdbea"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: fresh pinned discovery, matched-size routing, exact full-transaction simulation and receipt reconciliation may improve candidate assessment. No prospective return improvement is measured; procedure activation requires owner approval.",
+          "claimType": "inference",
+          "failureClass": "MATCHED_CANDIDATE_TO_RECEIPT_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Robinhood",
+              "MATCHED_CANDIDATE_TO_RECEIPT_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Prospective outcomes and explicit owner approval are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+              "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+                "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+              },
+              "receiptHash": "b32d809dc20ca7063b3390f09ab50be4b79b520b36b396f177e7f233490b0519"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-edge-candidate-hypothesis-0-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-112074cdaee07d556b5a8828618f7c26",
+            "sourceVersionHash": "e9083d2eee5a713cee0c05a067b2e616dfd2add79eaaf5786780e57717ce6817",
+            "contentHash": "39ee40a17d21f45392e4435245e8386e559e6ed56fbf91365f55e5eb35e1220b",
+            "startLine": 22,
+            "endLine": 30,
+            "quoteHash": "59268e97f22d38e00838f40fea315b10fe6840c4c20301af486ccca8f08bdbea"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-112074cdaee07d556b5a8828618f7c26",
+          "to": "flashloan-next-trade-candidate-hypothesis-20261021",
+          "relation": "supports",
+          "fromVersionHash": "e9083d2eee5a713cee0c05a067b2e616dfd2add79eaaf5786780e57717ce6817",
+          "toVersionHash": "f476599e16bc7513ed8d6d6244a373c01a44612884f21af3a99b443c70f50f14"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-next-trade-prior-related-20261021",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-21T14:02:09.869Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "flashloan-next-trade-memory",
+          "recipe": "raw-source-grounded-v2"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 6,
+            "endLine": 27,
+            "quoteHash": "ad7d4c1530762164c55838e19aad15f2797fefa943f92cee89d30a5d257b5864"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-lesson-numeric-fallback-20261021",
+          "to": "flashloan-next-trade-quote-failure-20261021",
+          "relation": "related",
+          "fromVersionHash": "4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9",
+          "toVersionHash": "5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679"
+        }
+      }
+    ]
+  }
+}

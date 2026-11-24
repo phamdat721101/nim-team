@@ -1,0 +1,47 @@
+{
+  "spec_id": "SPEC-2026-000064",
+  "feature_name": "Flashloan evidence report through R48",
+  "dependencies": [
+    {
+      "package_or_module": "./openx-flashloan/round48-robinhood-level2-scan/round48-robinhood-autonomous-loop.ts",
+      "symbol": "runRound48AutonomousLoop",
+      "file_location": "openx-flashloan/round48-robinhood-level2-scan/round48-robinhood-autonomous-loop.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Local evidence audit and cited knowledge",
+    "isolation_boundaries": "Reporting only; inspected dependency never imported or executed",
+    "execution_flow": [
+      "Recall and hydrate",
+      "Classify saved evidence",
+      "Compare route and pool limitations",
+      "Verify current artifacts",
+      "Commit cited observations and provisional learning"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "priorCheckedIdentities": 42,
+      "newRoundFolders": 13
+    },
+    "outputs": {
+      "loopRecords": 45,
+      "newVerifiedIdentities": 0
+    },
+    "error_states": [
+      "SOURCE_CHANGED",
+      "MISSING_LINK",
+      "ASSUMPTION_AS_MEASUREMENT",
+      "UNKNOWN_OUTCOME"
+    ]
+  },
+  "test_criteria": [
+    "unique_identity_count",
+    "round_coverage",
+    "source_hashes",
+    "pool_price_math",
+    "relative_links",
+    "verified_dependency",
+    "provisional_inference"
+  ]
+}

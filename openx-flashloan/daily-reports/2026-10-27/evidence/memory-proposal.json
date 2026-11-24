@@ -1,0 +1,156 @@
+{
+  "proposalId": "8573e3bdca6a2dc35602529e661e1b9d90c2ec7f86819bf22cdc2755bd4857f1",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "flashloan-daily-20261027-lessons-158",
+    "expectedSequence": 361,
+    "sourceVersions": [
+      "12b2152114d9d438c0d0d24922dc16a80a0b7f6998057cb9a31cf62eda5cc300"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+        "expectedUnits": 32,
+        "coveredUnits": 32,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261027-trigger-into-thin-pool",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T03:23:45.392Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-daily-20261027-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "12b2152114d9d438c0d0d24922dc16a80a0b7f6998057cb9a31cf62eda5cc300",
+            "contentHash": "cb61e78df6ca38b50ff0d406b3313e84d09323c974a39254ced2ba5935e3e703",
+            "startLine": 1,
+            "endLine": 45,
+            "quoteHash": "cb61e78df6ca38b50ff0d406b3313e84d09323c974a39254ced2ba5935e3e703"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional (supersedes trigger-entry-band): on 2026-10-27 tick maps the back-run trigger to watch is an exogenous WETH sell into the thin pool of the pair: Base 5 bp at about $50k or more; Arbitrum 30 bp at about $250k or more ($627 net of Aave fee vs $11 for the same trigger into the deep 5 bp pool). Sells into a deep pool never opened a tradeable gap. Cross-checked against an independent CLMM implementation within about 1 percent. Gas not measured.",
+          "claimType": "inference",
+          "failureClass": "TRIGGER_INTO_THIN_POOL",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Arbitrum",
+              "WETH/USDC",
+              "TRIGGER_INTO_THIN_POOL"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**",
+              "research/arbitrum/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and native simulation evidence are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-f6dbfdca5661f4810ae1330c44053107",
+              "versionHash": "b5a1380d861b0ca128fa572cdae5ebba790437297a0655ec79579f511d5db173"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-f6dbfdca5661f4810ae1330c44053107",
+                "versionHash": "b5a1380d861b0ca128fa572cdae5ebba790437297a0655ec79579f511d5db173"
+              },
+              "receiptHash": "9790488cc0a82d64128aab22f2ce8d4f182c1940b5bc1dce1380b05ff044c8f1"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261027-trigger-into-thin-pool-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T03:23:45.392Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-daily-20261027-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "12b2152114d9d438c0d0d24922dc16a80a0b7f6998057cb9a31cf62eda5cc300",
+            "contentHash": "cb61e78df6ca38b50ff0d406b3313e84d09323c974a39254ced2ba5935e3e703",
+            "startLine": 1,
+            "endLine": 45,
+            "quoteHash": "cb61e78df6ca38b50ff0d406b3313e84d09323c974a39254ced2ba5935e3e703"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+          "to": "flashloan-daily-20261027-trigger-into-thin-pool",
+          "relation": "supports",
+          "fromVersionHash": "12b2152114d9d438c0d0d24922dc16a80a0b7f6998057cb9a31cf62eda5cc300",
+          "toVersionHash": "e861732bd82f93c705f44ecec0b241b5ab99a3baa9b48f70f848894db8f7da05"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "flashloan-daily-20261027-supersedes-trigger-entry-band",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T03:23:45.392Z",
+        "origin": {
+          "actor": "claude-code",
+          "producer": "flashloan-daily-20261027-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6ee4dde4f40800448c5aeccd21cb3e0f",
+            "sourceVersionHash": "12b2152114d9d438c0d0d24922dc16a80a0b7f6998057cb9a31cf62eda5cc300",
+            "contentHash": "cb61e78df6ca38b50ff0d406b3313e84d09323c974a39254ced2ba5935e3e703",
+            "startLine": 1,
+            "endLine": 45,
+            "quoteHash": "cb61e78df6ca38b50ff0d406b3313e84d09323c974a39254ced2ba5935e3e703"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "flashloan-daily-20261027-trigger-into-thin-pool",
+          "to": "flashloan-daily-20261027-trigger-entry-band",
+          "relation": "supersedes",
+          "fromVersionHash": "e861732bd82f93c705f44ecec0b241b5ab99a3baa9b48f70f848894db8f7da05",
+          "toVersionHash": "d4eaec964de07874514f71814572bd2913bb7ed0f6f1a6fa11b3550daf1aaf21"
+        }
+      }
+    ]
+  }
+}

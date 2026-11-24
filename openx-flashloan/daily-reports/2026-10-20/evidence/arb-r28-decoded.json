@@ -1,0 +1,55 @@
+{
+  "chain": "arbitrum-one",
+  "tx": "0x440d9373423bae844ae9160e28564aed221ec8d6842d6709b1567ce413fbd96c",
+  "block": 516339670,
+  "status": "success",
+  "operator": "0xc75aaebd1f395cfc9e7c7f291ea32d5c9d4c270a",
+  "executor": "0xb1aac2079c52fd31e038ec348505a0f55859d60f",
+  "borrow": [
+    {
+      "lender": "morpho-blue",
+      "token": "WETH",
+      "amount": 45.0
+    }
+  ],
+  "swap_legs": 4,
+  "distinct_pools": 4,
+  "same_pool_roundtrips": [],
+  "legs": [
+    {
+      "pool": "0xc31e54c7a869b9fcbecc14363cf510d1c41fa443",
+      "token_in": "WETH",
+      "amount_in": 0.0001
+    },
+    {
+      "pool": "0x521aa84ab3fcc4c05cabac24dc3682339887b126",
+      "token_in": "USDC",
+      "amount_in": 0.240003
+    },
+    {
+      "pool": "0x11d53ec50bc8f54b9357fbfe2a7de034fc00f8b3",
+      "token_in": "WETH",
+      "amount_in": 0.0001
+    },
+    {
+      "pool": "0xe51635ae8136abac44906a8f230c2d235e9c195f",
+      "token_in": "ARB",
+      "amount_in": 1.221731355502199
+    }
+  ],
+  "sweeps": [
+    {
+      "token": "WETH",
+      "swept": 6.2015346865e-07,
+      "prefund": 0.0,
+      "trade_pnl": 6.2015346865e-07
+    }
+  ],
+  "prefunds": [],
+  "trade_pnl_usd": 0.001486,
+  "gas_eth": 1.6775e-05,
+  "gas_usd": 0.0402,
+  "net_usd": -0.038708,
+  "eth_usd_used": 2396.05,
+  "flags": []
+}

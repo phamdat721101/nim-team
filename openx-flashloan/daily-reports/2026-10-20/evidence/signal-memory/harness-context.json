@@ -1,0 +1,106 @@
+{
+  "recalled": {
+    "schemaVersion": 1,
+    "snapshotSequence": 83,
+    "hits": [
+      {
+        "id": "flashloan-r27-r35-actual-operations-and-net-20261020:chunk:0",
+        "recordId": "flashloan-r27-r35-actual-operations-and-net-20261020",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Six new checked receipts extend audited coverage from 36 to 42. R27/R30/R31 each have twelve router conversion legs; R27 has eleven swaps and one staking redemp",
+        "score": 16.202011143972225,
+        "citations": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 63,
+            "quoteHash": "083c539adb714d3e07634f7fbd18ec14feea833e2a48608b2d591cbcb58a1aa8"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-0f07b948b863f42f4dc0b75511899c88:chunk:5",
+        "recordId": "src-0f07b948b863f42f4dc0b75511899c88",
+        "kind": "source",
+        "status": "active",
+        "summary": "Borrow assets WETH/SUI were reachable through supported lender/callback paths. Earlier USDC/USDT0 and ARB corridors had observed small cross-venue gaps; later r",
+        "score": 11.165229800947758,
+        "citations": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 65,
+            "endLine": 74,
+            "quoteHash": "c882f55be0ec6fde6f49763a072d43e4bf5b5b89060b5c0243fe20bbdfec29ca"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-0b59752924c5fa94eb22109f304db50e:chunk:3",
+        "recordId": "src-0b59752924c5fa94eb22109f304db50e",
+        "kind": "source",
+        "status": "active",
+        "summary": "Accordingly, the findings' approximately −597.39 SUI full-allocation deficit is a **reported extrapolation**, not independently verified realized loss or a comp",
+        "score": 9.959644726389683,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 52,
+            "endLine": 61,
+            "quoteHash": "4cb409ae950f6fba49794487eea1c40a1f6f6834007a106f7045b845ca7662ed"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 64,
+    "budget": {
+      "limit": 1200,
+      "used": 531,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": {
+    "snapshotSequence": 83,
+    "slices": [
+      {
+        "id": "flashloan-r27-r35-actual-operations-and-net-20261020:chunk:0",
+        "recordId": "flashloan-r27-r35-actual-operations-and-net-20261020",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Six new checked receipts extend audited coverage from 36 to 42. R27/R30/R31 each have twelve router conversion legs; R27 has eleven swaps and one staking redemp",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 63,
+            "quoteHash": "083c539adb714d3e07634f7fbd18ec14feea833e2a48608b2d591cbcb58a1aa8"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "Six new checked receipts extend audited coverage from 36 to 42. R27/R30/R31 each have twelve router conversion legs; R27 has eleven swaps and one staking redemption, R30/R31 twelve swaps. New Sui sender deltas total -2025695 MIST. New Arbitrum WETH/ETH-equivalent net changes total -42248710269648 wei; all three lose after gas. Native deltas and token sweep labels are distinct."
+      }
+    ],
+    "omittedIds": [],
+    "estimatedTokens": 275
+  },
+  "prefixHash": "61b5f3a7adc50f24689d8a736825c82f61a76aec2ffd34722af04f731fa2827e",
+  "prefixStable": true,
+  "logCompact": {
+    "originalChars": 306,
+    "compactedChars": 306
+  },
+  "providerCacheUsage": "unmeasured; no provider call"
+}

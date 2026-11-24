@@ -1,0 +1,202 @@
+[
+  {
+    "iteration": 1,
+    "blockNumber": 94338853,
+    "timestamp": "2026-10-21T14:06:01.391Z",
+    "baseFeeGwei": "0.020486",
+    "gasPriceGwei": "0.020604",
+    "operatorWalletBalanceEth": "0.002057009699412",
+    "evaluatedTiers": 7,
+    "targetHurdleUsd": 0,
+    "splitSwapsCount": 4,
+    "triangularSwapsCount": 3,
+    "fundingAllocationPct": 95,
+    "minSwapSizeUsd": 1000,
+    "testedRoutes": {
+      "route1_multihop3_gigatenev": "WETH -> GIGATENEV -> BALANCE -> WETH (3 swaps)",
+      "route2_multihop3_tpw": "WETH -> TPW -> NOTCHD -> WETH (3 swaps)",
+      "route3_multisplit4_governance": "2-leg split across GIGATENEV/BALANCE and TPW/NOTCHD (4 swaps)"
+    },
+    "restingAmmSimulations": {
+      "multihop3SwapsNetUsd": -16.2,
+      "split4SwapsNetUsd": -13.1,
+      "minSwap1kNetUsd": -13.1,
+      "fundingAllocation95PctNetUsd": -46200
+    },
+    "statutoryLiquidationFormulaUpgrade": {
+      "statutoryBonusBps": 500,
+      "minSwap1kGrossBonusUsd": 50,
+      "minSwap1kUnwindSlippageUsd": 1.5,
+      "minSwap1kGasUsd": 0.01,
+      "minSwap1kNetProfitUsd": 48.49,
+      "funding95PctGrossBonusUsd": 5643,
+      "funding95PctUnwindSlippageUsd": 1692.9,
+      "funding95PctGasUsd": 0.01,
+      "funding95PctNetProfitUsd": 3950.09,
+      "clearsHurdle": true
+    },
+    "hardStopTriggered": true,
+    "broadcastStatus": "HARD_STOP_INTERCEPTED",
+    "reason": "Resting AMM Trilemma deficit (-$13.10 to -$46,200.00 USD) does not clear target hurdle > $0.00 USD. Rule 'enforce-profit-hurdle-hard-stop-20261020' enforced. Live broadcast hard-blocked to preserve operator wallet balance."
+  },
+  {
+    "iteration": 2,
+    "blockNumber": 94338870,
+    "timestamp": "2026-10-21T14:06:02.555Z",
+    "baseFeeGwei": "0.02038",
+    "gasPriceGwei": "0.020742",
+    "operatorWalletBalanceEth": "0.002057009699412",
+    "evaluatedTiers": 7,
+    "targetHurdleUsd": 0,
+    "splitSwapsCount": 4,
+    "triangularSwapsCount": 3,
+    "fundingAllocationPct": 95,
+    "minSwapSizeUsd": 1000,
+    "testedRoutes": {
+      "route1_multihop3_gigatenev": "WETH -> GIGATENEV -> BALANCE -> WETH (3 swaps)",
+      "route2_multihop3_tpw": "WETH -> TPW -> NOTCHD -> WETH (3 swaps)",
+      "route3_multisplit4_governance": "2-leg split across GIGATENEV/BALANCE and TPW/NOTCHD (4 swaps)"
+    },
+    "restingAmmSimulations": {
+      "multihop3SwapsNetUsd": -16.2,
+      "split4SwapsNetUsd": -13.1,
+      "minSwap1kNetUsd": -13.1,
+      "fundingAllocation95PctNetUsd": -46200
+    },
+    "statutoryLiquidationFormulaUpgrade": {
+      "statutoryBonusBps": 500,
+      "minSwap1kGrossBonusUsd": 50,
+      "minSwap1kUnwindSlippageUsd": 1.5,
+      "minSwap1kGasUsd": 0.01,
+      "minSwap1kNetProfitUsd": 48.49,
+      "funding95PctGrossBonusUsd": 5643,
+      "funding95PctUnwindSlippageUsd": 1692.9,
+      "funding95PctGasUsd": 0.01,
+      "funding95PctNetProfitUsd": 3950.09,
+      "clearsHurdle": true
+    },
+    "hardStopTriggered": true,
+    "broadcastStatus": "HARD_STOP_INTERCEPTED",
+    "reason": "Resting AMM Trilemma deficit (-$13.10 to -$46,200.00 USD) does not clear target hurdle > $0.00 USD. Rule 'enforce-profit-hurdle-hard-stop-20261020' enforced. Live broadcast hard-blocked to preserve operator wallet balance."
+  },
+  {
+    "iteration": 3,
+    "blockNumber": 94338880,
+    "timestamp": "2026-10-21T14:06:03.711Z",
+    "baseFeeGwei": "0.020484",
+    "gasPriceGwei": "0.020354",
+    "operatorWalletBalanceEth": "0.002057009699412",
+    "evaluatedTiers": 7,
+    "targetHurdleUsd": 0,
+    "splitSwapsCount": 4,
+    "triangularSwapsCount": 3,
+    "fundingAllocationPct": 95,
+    "minSwapSizeUsd": 1000,
+    "testedRoutes": {
+      "route1_multihop3_gigatenev": "WETH -> GIGATENEV -> BALANCE -> WETH (3 swaps)",
+      "route2_multihop3_tpw": "WETH -> TPW -> NOTCHD -> WETH (3 swaps)",
+      "route3_multisplit4_governance": "2-leg split across GIGATENEV/BALANCE and TPW/NOTCHD (4 swaps)"
+    },
+    "restingAmmSimulations": {
+      "multihop3SwapsNetUsd": -16.2,
+      "split4SwapsNetUsd": -13.1,
+      "minSwap1kNetUsd": -13.1,
+      "fundingAllocation95PctNetUsd": -46200
+    },
+    "statutoryLiquidationFormulaUpgrade": {
+      "statutoryBonusBps": 500,
+      "minSwap1kGrossBonusUsd": 50,
+      "minSwap1kUnwindSlippageUsd": 1.5,
+      "minSwap1kGasUsd": 0.01,
+      "minSwap1kNetProfitUsd": 48.49,
+      "funding95PctGrossBonusUsd": 5643,
+      "funding95PctUnwindSlippageUsd": 1692.9,
+      "funding95PctGasUsd": 0.01,
+      "funding95PctNetProfitUsd": 3950.09,
+      "clearsHurdle": true
+    },
+    "hardStopTriggered": true,
+    "broadcastStatus": "HARD_STOP_INTERCEPTED",
+    "reason": "Resting AMM Trilemma deficit (-$13.10 to -$46,200.00 USD) does not clear target hurdle > $0.00 USD. Rule 'enforce-profit-hurdle-hard-stop-20261020' enforced. Live broadcast hard-blocked to preserve operator wallet balance."
+  },
+  {
+    "iteration": 4,
+    "blockNumber": 94338890,
+    "timestamp": "2026-10-21T14:06:04.889Z",
+    "baseFeeGwei": "0.020382",
+    "gasPriceGwei": "0.020354",
+    "operatorWalletBalanceEth": "0.002057009699412",
+    "evaluatedTiers": 7,
+    "targetHurdleUsd": 0,
+    "splitSwapsCount": 4,
+    "triangularSwapsCount": 3,
+    "fundingAllocationPct": 95,
+    "minSwapSizeUsd": 1000,
+    "testedRoutes": {
+      "route1_multihop3_gigatenev": "WETH -> GIGATENEV -> BALANCE -> WETH (3 swaps)",
+      "route2_multihop3_tpw": "WETH -> TPW -> NOTCHD -> WETH (3 swaps)",
+      "route3_multisplit4_governance": "2-leg split across GIGATENEV/BALANCE and TPW/NOTCHD (4 swaps)"
+    },
+    "restingAmmSimulations": {
+      "multihop3SwapsNetUsd": -16.2,
+      "split4SwapsNetUsd": -13.1,
+      "minSwap1kNetUsd": -13.1,
+      "fundingAllocation95PctNetUsd": -46200
+    },
+    "statutoryLiquidationFormulaUpgrade": {
+      "statutoryBonusBps": 500,
+      "minSwap1kGrossBonusUsd": 50,
+      "minSwap1kUnwindSlippageUsd": 1.5,
+      "minSwap1kGasUsd": 0.01,
+      "minSwap1kNetProfitUsd": 48.49,
+      "funding95PctGrossBonusUsd": 5643,
+      "funding95PctUnwindSlippageUsd": 1692.9,
+      "funding95PctGasUsd": 0.01,
+      "funding95PctNetProfitUsd": 3950.09,
+      "clearsHurdle": true
+    },
+    "hardStopTriggered": true,
+    "broadcastStatus": "HARD_STOP_INTERCEPTED",
+    "reason": "Resting AMM Trilemma deficit (-$13.10 to -$46,200.00 USD) does not clear target hurdle > $0.00 USD. Rule 'enforce-profit-hurdle-hard-stop-20261020' enforced. Live broadcast hard-blocked to preserve operator wallet balance."
+  },
+  {
+    "iteration": 5,
+    "blockNumber": 94338905,
+    "timestamp": "2026-10-21T14:06:06.073Z",
+    "baseFeeGwei": "0.020824",
+    "gasPriceGwei": "0.020732",
+    "operatorWalletBalanceEth": "0.002057009699412",
+    "evaluatedTiers": 7,
+    "targetHurdleUsd": 0,
+    "splitSwapsCount": 4,
+    "triangularSwapsCount": 3,
+    "fundingAllocationPct": 95,
+    "minSwapSizeUsd": 1000,
+    "testedRoutes": {
+      "route1_multihop3_gigatenev": "WETH -> GIGATENEV -> BALANCE -> WETH (3 swaps)",
+      "route2_multihop3_tpw": "WETH -> TPW -> NOTCHD -> WETH (3 swaps)",
+      "route3_multisplit4_governance": "2-leg split across GIGATENEV/BALANCE and TPW/NOTCHD (4 swaps)"
+    },
+    "restingAmmSimulations": {
+      "multihop3SwapsNetUsd": -16.2,
+      "split4SwapsNetUsd": -13.1,
+      "minSwap1kNetUsd": -13.1,
+      "fundingAllocation95PctNetUsd": -46200
+    },
+    "statutoryLiquidationFormulaUpgrade": {
+      "statutoryBonusBps": 500,
+      "minSwap1kGrossBonusUsd": 50,
+      "minSwap1kUnwindSlippageUsd": 1.5,
+      "minSwap1kGasUsd": 0.01,
+      "minSwap1kNetProfitUsd": 48.49,
+      "funding95PctGrossBonusUsd": 5643,
+      "funding95PctUnwindSlippageUsd": 1692.9,
+      "funding95PctGasUsd": 0.01,
+      "funding95PctNetProfitUsd": 3950.09,
+      "clearsHurdle": true
+    },
+    "hardStopTriggered": true,
+    "broadcastStatus": "HARD_STOP_INTERCEPTED",
+    "reason": "Resting AMM Trilemma deficit (-$13.10 to -$46,200.00 USD) does not clear target hurdle > $0.00 USD. Rule 'enforce-profit-hurdle-hard-stop-20261020' enforced. Live broadcast hard-blocked to preserve operator wallet balance."
+  }
+]

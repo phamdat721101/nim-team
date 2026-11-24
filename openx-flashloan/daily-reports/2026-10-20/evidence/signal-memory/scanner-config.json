@@ -1,0 +1,26 @@
+{
+  "chainId": 42161,
+  "rpcUrl": "https://arb1.arbitrum.io/rpc",
+  "startBlock": "516618350",
+  "finalityBlocks": 20,
+  "logChunkSize": 400,
+  "stateDir": "/Users/phamdat/biz-team/bd-team/.nim/flashloan-signal-scan-state",
+  "protocols": {
+    "aaveV3": {
+      "pool": "0x794a61358d6845594f94dc1db02a252b5b4814ad"
+    },
+    "morphoBlue": {
+      "blue": "0x6c247b1f6182318877311737bac0844baa518f5e"
+    }
+  },
+  "factories": [
+    {
+      "family": "uniswap-v3",
+      "factory": "0x1f98431c8ad98523631ae4a59f267346ea31f984"
+    },
+    {
+      "family": "uniswap-v3",
+      "factory": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865"
+    }
+  ]
+}

@@ -1,0 +1,594 @@
+[
+  {
+    "round": 36,
+    "chain": "arbitrum",
+    "reportedDecision": "HARD_BLOCK_PRESERVE_CAPITAL",
+    "source": "openx-flashloan/round36-arbitrum-level2-scan/out-round36-preflight-audit.json",
+    "implementation": "openx-flashloan/round36-arbitrum-level2-scan/round36-arbitrum-scan-and-preflight.ts",
+    "evidenceClass": "SAVED_PREFLIGHT_SUMMARY",
+    "iterations": 0,
+    "firstState": "516623240",
+    "lastState": "516623240",
+    "firstTimestamp": "2026-10-20T14:24:35.786Z",
+    "lastTimestamp": "2026-10-20T14:24:35.786Z",
+    "targetHurdleUsd": 10,
+    "assets": [
+      "ezETH",
+      "rsETH",
+      "weETH",
+      "crvUSD",
+      "FRAX"
+    ],
+    "candidateRoutes": null,
+    "savedEconomics": {
+      "swap1000UsdNetYield": -999.14,
+      "allocation95PctNetYield": -112432,
+      "bestAchievableRestingYieldUsd": 0.000157
+    },
+    "savedMicroGross": null,
+    "simulationCallPresent": true,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result"
+    ]
+  },
+  {
+    "round": 37,
+    "chain": "sui",
+    "reportedDecision": "BLOCKED_BY_PROFIT_HURDLE_GATE",
+    "source": "openx-flashloan/round37-sui-level2-scan/out-round37-audit-report.json",
+    "implementation": "openx-flashloan/round37-sui-level2-scan/round37-sui-scan-and-audit.ts",
+    "evidenceClass": "SAVED_PREFLIGHT_SUMMARY",
+    "iterations": 0,
+    "firstState": "336166364",
+    "lastState": "336166364",
+    "firstTimestamp": "2026-10-20T15:49:43.138Z",
+    "lastTimestamp": "2026-10-20T15:49:43.138Z",
+    "targetHurdleUsd": 10,
+    "assets": [
+      "afSUI",
+      "AUSD",
+      "CETUS",
+      "haSUI"
+    ],
+    "candidateRoutes": null,
+    "savedEconomics": {
+      "swap1kUsd": {
+        "amountSui": 444.44,
+        "mist": 444444444444,
+        "afsuiDeficitMist": -160202902,
+        "afsuiDeficitSui": -0.160202902,
+        "afsuiDeficitUsd": -0.3604565295,
+        "ausdDeficitMist": -52970711545,
+        "ausdDeficitSui": -52.970711545,
+        "ausdDeficitUsd": -119.18410097625,
+        "triangularDeficitMist": -53286596349,
+        "triangularDeficitSui": -53.286596349,
+        "triangularDeficitUsd": -119.89484178525,
+        "simAResult": "FAILED_MOVE_ABORT",
+        "simAError": null
+      },
+      "allocation95Pct": {
+        "amountSui": 47500,
+        "mist": 47500000000000,
+        "afsuiDeficitSui": -1789.308952732,
+        "afsuiDeficitUsd": -4025.9451436470004
+      }
+    },
+    "savedMicroGross": {
+      "simBResult": "SUCCESS",
+      "simBError": null,
+      "grossProfitMist": 285354,
+      "grossProfitUsd": 0.0006420464999999999,
+      "clearsHurdle": false
+    },
+    "simulationCallPresent": true,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result"
+    ]
+  },
+  {
+    "round": 38,
+    "chain": "sui",
+    "reportedDecision": "BLOCKED_BY_PROFIT_HURDLE_GATE",
+    "source": "openx-flashloan/round38-sui-level2-scan/out-round38-audit-report.json",
+    "implementation": "openx-flashloan/round38-sui-level2-scan/round38-sui-scan-and-audit.ts",
+    "evidenceClass": "SAVED_PREFLIGHT_SUMMARY",
+    "iterations": 0,
+    "firstState": "336180213",
+    "lastState": "336180213",
+    "firstTimestamp": "2026-10-20T16:44:37.250Z",
+    "lastTimestamp": "2026-10-20T16:44:37.250Z",
+    "targetHurdleUsd": 10,
+    "assets": [],
+    "candidateRoutes": null,
+    "savedEconomics": {
+      "swap1kUsd": {
+        "amountSui": 444.44,
+        "mist": 444444444444,
+        "afsuiDeficitMist": -23263101,
+        "afsuiDeficitSui": -0.023263101,
+        "afsuiDeficitUsd": -0.052341977250000005,
+        "usdtDeficitMist": -255986325,
+        "usdtDeficitSui": -0.255986325,
+        "usdtDeficitUsd": -0.57596923125,
+        "triangularDeficitMist": -338736712,
+        "triangularDeficitSui": -0.338736712,
+        "triangularDeficitUsd": -0.762157602,
+        "simAResult": "FAILED_MOVE_ABORT"
+      },
+      "allocation95Pct": {
+        "amountSui": 47500,
+        "mist": 47500000000000,
+        "afsuiDeficitSui": -1841.117271767,
+        "afsuiDeficitUsd": -4142.51386147575,
+        "usdtDeficitSui": -710.570621358,
+        "usdtDeficitUsd": -1598.7838980555,
+        "twoPoolSplitDeficitSui": -488.939836373,
+        "twoPoolSplitDeficitUsd": -1100.11463183925,
+        "simBResult": "FAILED_MOVE_ABORT"
+      }
+    },
+    "savedMicroGross": {
+      "simCResult": "SUCCESS",
+      "grossProfitMist": 603722,
+      "grossProfitUsd": 0.0013583745,
+      "clearsHurdle": false
+    },
+    "simulationCallPresent": true,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result"
+    ]
+  },
+  {
+    "round": 39,
+    "chain": "sui",
+    "reportedDecision": "BLOCKED_BY_PROFIT_HURDLE_GATE",
+    "source": "openx-flashloan/round39-sui-level2-scan/out-round39-audit-report.json",
+    "implementation": "openx-flashloan/round39-sui-level2-scan/round39-sui-scan-and-audit.ts",
+    "evidenceClass": "SAVED_PREFLIGHT_SUMMARY",
+    "iterations": 0,
+    "firstState": "336181678",
+    "lastState": "336181678",
+    "firstTimestamp": "2026-10-20T16:50:25.054Z",
+    "lastTimestamp": "2026-10-20T16:50:25.054Z",
+    "targetHurdleUsd": 10,
+    "assets": [],
+    "candidateRoutes": null,
+    "savedEconomics": {
+      "swap1kUsd": {
+        "amountSui": 444.44,
+        "mist": 444444444444,
+        "afsuiDeficitMist": -41908789,
+        "afsuiDeficitSui": -0.041908789,
+        "afsuiDeficitUsd": -0.09429477525,
+        "usdtDeficitMist": -472510652,
+        "usdtDeficitSui": -0.472510652,
+        "usdtDeficitUsd": -1.063148967,
+        "simAResult": "FAILED_MOVE_ABORT"
+      },
+      "allocation95Pct": {
+        "amountSui": 47500,
+        "mist": 47500000000000,
+        "afsuiDeficitSui": -1843.202131082,
+        "afsuiDeficitUsd": -4147.2047949345,
+        "twoPoolSplitDeficitSui": -497.416774683,
+        "twoPoolSplitDeficitUsd": -1119.1877430367501,
+        "simBResult": "FAILED_MOVE_ABORT"
+      }
+    },
+    "savedMicroGross": {
+      "simCResult": "SUCCESS",
+      "grossProfitMist": 766455,
+      "grossProfitUsd": 0.00172452375,
+      "clearsHurdle": false
+    },
+    "simulationCallPresent": true,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result"
+    ]
+  },
+  {
+    "round": 40,
+    "chain": "sui",
+    "reportedDecision": "BLOCKED_BY_PROFIT_HURDLE_GATE",
+    "source": "openx-flashloan/round40-sui-level2-scan/out-round40-audit-report.json",
+    "implementation": "openx-flashloan/round40-sui-level2-scan/round40-sui-autonomous-loop.ts",
+    "evidenceClass": "SAVED_PREFLIGHT_SUMMARY",
+    "iterations": 5,
+    "firstState": "336182841",
+    "lastState": "336182913",
+    "firstTimestamp": "2026-10-20T16:54:59.235Z",
+    "lastTimestamp": "2026-10-20T16:55:16.234Z",
+    "targetHurdleUsd": 10,
+    "assets": [],
+    "candidateRoutes": null,
+    "savedEconomics": {
+      "swap1kUsd": {
+        "simAResult": "FAILED_MOVE_ABORT",
+        "note": "Move VM aborts on InsufficientCoinBalance at flashloan repayment due to resting pool quadratic slippage"
+      },
+      "allocation95Pct": {
+        "simBResult": "FAILED_MOVE_ABORT",
+        "note": "2-pool split of 47,500 SUI suffers -$1,119.19 USD deficit on resting CLMM pools, aborting repayment"
+      }
+    },
+    "savedMicroGross": {
+      "simCResult": "SUCCESS",
+      "grossProfitMist": 711651,
+      "grossProfitUsd": 0.00160121475,
+      "clearsHurdle": false
+    },
+    "simulationCallPresent": true,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result"
+    ]
+  },
+  {
+    "round": 41,
+    "chain": "base",
+    "reportedDecision": "HARD_BLOCK_PRESERVE_CAPITAL",
+    "source": "openx-flashloan/round41-base-level2-scan/out-round41-audit-report.json",
+    "implementation": "openx-flashloan/round41-base-level2-scan/round41-base-autonomous-loop.ts",
+    "evidenceClass": "MIXED_QUOTES_AND_FALLBACKS",
+    "iterations": 5,
+    "firstState": "52892103",
+    "lastState": "52892116",
+    "firstTimestamp": "2026-10-21T09:05:54.173Z",
+    "lastTimestamp": "2026-10-21T09:06:20.340Z",
+    "targetHurdleUsd": 10,
+    "assets": [
+      "AERO",
+      "cbBTC",
+      "VIRTUAL",
+      "TOSHI",
+      "DEGEN"
+    ],
+    "candidateRoutes": "WETH -> AERO -> cbBTC -> WETH",
+    "savedEconomics": {
+      "wethAero": {
+        "uniTick": 79766,
+        "uniLiquidity": "58308040198743070766662",
+        "aeroReservesWeth": "684.084833508127022853",
+        "aeroReservesAero": "1977482.055783817973137686",
+        "swap1kDeficitUsd": -20.81065068792929,
+        "allocation95DeficitUsd": -12323.414627606659
+      },
+      "wethCbBtc": {
+        "uniTick": -265515,
+        "uniLiquidity": "290364418579078883",
+        "aeroReservesWeth": "267.734207960966450641",
+        "aeroReservesCbBtc": "7.90556843",
+        "swap1kDeficitUsd": -3.038554239143557,
+        "allocation95DeficitUsd": -15677.648161601926
+      }
+    },
+    "savedMicroGross": null,
+    "simulationCallPresent": true,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result",
+      "Economic numbers include fixed assumptions or error fallback values"
+    ]
+  },
+  {
+    "round": 42,
+    "chain": "base",
+    "reportedDecision": "HARD_BLOCK_PRESERVE_CAPITAL",
+    "source": "openx-flashloan/round42-base-level2-scan/out-round42-audit-report.json",
+    "implementation": "openx-flashloan/round42-base-level2-scan/round42-base-autonomous-loop.ts",
+    "evidenceClass": "MIXED_QUOTES_AND_FALLBACKS",
+    "iterations": 5,
+    "firstState": "52892688",
+    "lastState": "52892701",
+    "firstTimestamp": "2026-10-21T09:25:23.901Z",
+    "lastTimestamp": "2026-10-21T09:25:49.581Z",
+    "targetHurdleUsd": 1,
+    "assets": [
+      "BRETT",
+      "DEGEN",
+      "SNX",
+      "MOXIE",
+      "SEAM"
+    ],
+    "candidateRoutes": "WETH -> BRETT -> DEGEN -> WETH",
+    "savedEconomics": {
+      "wethBrett": {
+        "uniTick3000": 130926,
+        "uniLiquidity3000": "168690232644972725253584",
+        "uniTick10000": 130898,
+        "swap1kDeficitUsd": -13.384985483008084,
+        "allocation95DeficitUsd": -93312.26531533505
+      },
+      "wethDegen": {
+        "uniTick3000": 147272,
+        "uniLiquidity3000": "1191524079959327933197757",
+        "aeroReservesWeth": "6.351217140587561581",
+        "aeroReservesDegen": "15775951.603766371886510335",
+        "swap1kDeficitUsd": -61.42288018225101,
+        "allocation95DeficitUsd": -99151.88477029435
+      }
+    },
+    "savedMicroGross": null,
+    "simulationCallPresent": true,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result",
+      "Economic numbers include fixed assumptions or error fallback values"
+    ]
+  },
+  {
+    "round": 43,
+    "chain": "base",
+    "reportedDecision": "HARD_BLOCK_PRESERVE_CAPITAL",
+    "source": "openx-flashloan/round43-base-level2-scan/out-round43-audit-report.json",
+    "implementation": "openx-flashloan/round43-base-level2-scan/round43-base-autonomous-loop.ts",
+    "evidenceClass": "MIXED_QUOTES_AND_FALLBACKS",
+    "iterations": 5,
+    "firstState": "52893244",
+    "lastState": "52893257",
+    "firstTimestamp": "2026-10-21T09:43:57.240Z",
+    "lastTimestamp": "2026-10-21T09:44:23.239Z",
+    "targetHurdleUsd": 0.0001,
+    "assets": [
+      "TOSHI",
+      "HIGHER",
+      "SEAM",
+      "MOXIE"
+    ],
+    "candidateRoutes": "WETH -> TOSHI -> HIGHER -> WETH",
+    "savedEconomics": {
+      "wethToshi": {
+        "uniTick3000": 168397,
+        "uniLiquidity3000": "172847177485442433392369",
+        "uniTick10000": 168409,
+        "swap1kDeficitUsd": -29.312509154478633,
+        "allocation95DeficitUsd": -78393.72287504736
+      },
+      "wethHigher": {
+        "uniTick10000": -166071,
+        "uniLiquidity10000": "23185235999066349521551",
+        "aeroReservesHigher": "5326549.961590165640323225",
+        "aeroReservesWeth": "0.3300089826141219",
+        "swap1kDeficitUsd": -551.4867211043266,
+        "allocation95DeficitUsd": -112039.12802634276
+      }
+    },
+    "savedMicroGross": null,
+    "simulationCallPresent": true,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result",
+      "Economic numbers include fixed assumptions or error fallback values"
+    ]
+  },
+  {
+    "round": 44,
+    "chain": "base",
+    "reportedDecision": "HARD_BLOCK_PRESERVE_CAPITAL",
+    "source": "openx-flashloan/round44-base-level2-scan/out-round44-audit-report.json",
+    "implementation": "openx-flashloan/round44-base-level2-scan/round44-base-autonomous-loop.ts",
+    "evidenceClass": "MIXED_QUOTES_AND_FALLBACKS",
+    "iterations": 5,
+    "firstState": "52894481",
+    "lastState": "52894497",
+    "firstTimestamp": "2026-10-21T10:25:09.946Z",
+    "lastTimestamp": "2026-10-21T10:25:43.123Z",
+    "targetHurdleUsd": 0.0001,
+    "assets": [
+      "MOG",
+      "USDbC",
+      "STG",
+      "EXTRA"
+    ],
+    "candidateRoutes": "WETH -> USDbC -> STG -> WETH",
+    "savedEconomics": {
+      "wethMog": {
+        "uniTick3000": -238665,
+        "uniLiquidity3000": "16660357341799541530498",
+        "uniTick10000": -238726,
+        "swap1kDeficitUsd": -735.6993525228994,
+        "allocation95DeficitUsd": -105000
+      },
+      "wethUsdbc": {
+        "uniTick500": -198291,
+        "uniLiquidity500": "1975194266948223",
+        "aeroReservesUsdbc": "222411672125.282611",
+        "aeroReservesWeth": "0.0000000016360094",
+        "swap1kDeficitUsd": -23.960505692681956,
+        "allocation95DeficitUsd": -52000
+      }
+    },
+    "savedMicroGross": null,
+    "simulationCallPresent": true,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result",
+      "Economic numbers include fixed assumptions or error fallback values"
+    ]
+  },
+  {
+    "round": 45,
+    "chain": "base",
+    "reportedDecision": "HARD_BLOCK_PRESERVE_CAPITAL",
+    "source": "openx-flashloan/round45-base-level2-scan/out-round45-audit-report.json",
+    "implementation": "openx-flashloan/round45-base-level2-scan/round45-base-autonomous-loop.ts",
+    "evidenceClass": "MIXED_QUOTES_AND_FALLBACKS",
+    "iterations": 5,
+    "firstState": "52897260",
+    "lastState": "52897276",
+    "firstTimestamp": "2026-10-21T11:57:33.661Z",
+    "lastTimestamp": "2026-10-21T11:58:05.656Z",
+    "targetHurdleUsd": 0.0001,
+    "assets": [
+      "tBTC",
+      "DOLA",
+      "EURC",
+      "DAI"
+    ],
+    "candidateRoutes": "WETH -> tBTC -> DOLA -> WETH",
+    "savedEconomics": {
+      "wethTbtc": {
+        "uniTick500": 32489,
+        "uniLiquidity500": "116949728033925",
+        "uniTick3000": 35209,
+        "aeroReservesTbtc": "0.55713206640713665",
+        "aeroReservesWeth": "18.889795428108421831",
+        "swap1kDeficitUsd": -1003.199999978236,
+        "allocation95DeficitUsd": -38400
+      },
+      "wethDola": {
+        "uniTick500": 83153,
+        "uniLiquidity500": "0",
+        "uniTick3000": 0,
+        "swap1kDeficitUsd": -19.8,
+        "allocation95DeficitUsd": -61200
+      }
+    },
+    "savedMicroGross": null,
+    "simulationCallPresent": true,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result",
+      "Economic numbers include fixed assumptions or error fallback values"
+    ]
+  },
+  {
+    "round": 46,
+    "chain": "robinhood",
+    "reportedDecision": "HARD_STOP_INTERCEPTED",
+    "source": "openx-flashloan/round46-robinhood-level2-scan/out-round46-audit-report.json",
+    "implementation": "openx-flashloan/round46-robinhood-level2-scan/round46-robinhood-autonomous-loop.ts",
+    "evidenceClass": "ASSUMPTION_ONLY_ECONOMICS",
+    "iterations": 5,
+    "firstState": "94272069",
+    "lastState": "94272124",
+    "firstTimestamp": "2026-10-21T12:10:48.246Z",
+    "lastTimestamp": "2026-10-21T12:10:53.637Z",
+    "targetHurdleUsd": 0,
+    "assets": [],
+    "candidateRoutes": null,
+    "savedEconomics": {
+      "split4SwapsNetUsd": -9.81,
+      "triangular3SwapsNetUsd": -19.5,
+      "minSwap1kNetUsd": -9.81,
+      "fundingAllocation95PctNetUsd": -34124.6
+    },
+    "savedMicroGross": null,
+    "simulationCallPresent": false,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result",
+      "Economic numbers include fixed assumptions or error fallback values"
+    ]
+  },
+  {
+    "round": 47,
+    "chain": "robinhood",
+    "reportedDecision": "HARD_STOP_INTERCEPTED",
+    "source": "openx-flashloan/round47-robinhood-level2-scan/out-round47-audit-report.json",
+    "implementation": "openx-flashloan/round47-robinhood-level2-scan/round47-robinhood-autonomous-loop.ts",
+    "evidenceClass": "ASSUMPTION_ONLY_ECONOMICS",
+    "iterations": 5,
+    "firstState": "94301697",
+    "lastState": "94301752",
+    "firstTimestamp": "2026-10-21T13:01:34.851Z",
+    "lastTimestamp": "2026-10-21T13:01:40.362Z",
+    "targetHurdleUsd": 0,
+    "assets": [],
+    "candidateRoutes": {
+      "route1_multihop3_nonUsdc": "WETH -> RELV -> NDOF -> WETH (3 swaps)",
+      "route2_multihop3_equity": "WETH -> SPCX -> COINBOT -> WETH (3 swaps)",
+      "route3_multisplit4_equityBasket": "2-leg split across SPCX/COINBOT and SPCX/DRILL (4 swaps)"
+    },
+    "savedEconomics": {
+      "multihop3SwapsNetUsd": -18.35,
+      "split4SwapsNetUsd": -12.4,
+      "minSwap1kNetUsd": -12.4,
+      "fundingAllocation95PctNetUsd": -42150
+    },
+    "savedMicroGross": null,
+    "simulationCallPresent": false,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result",
+      "Economic numbers include fixed assumptions or error fallback values"
+    ]
+  },
+  {
+    "round": 48,
+    "chain": "robinhood",
+    "reportedDecision": "HARD_STOP_INTERCEPTED",
+    "source": "openx-flashloan/round48-robinhood-level2-scan/out-round48-audit-report.json",
+    "implementation": "openx-flashloan/round48-robinhood-level2-scan/round48-robinhood-autonomous-loop.ts",
+    "evidenceClass": "ASSUMPTION_ONLY_ECONOMICS",
+    "iterations": 5,
+    "firstState": "94314430",
+    "lastState": "94314480",
+    "firstTimestamp": "2026-10-21T13:23:29.389Z",
+    "lastTimestamp": "2026-10-21T13:23:34.136Z",
+    "targetHurdleUsd": 0,
+    "assets": [],
+    "candidateRoutes": {
+      "route1_multihop3_equity": "WETH -> NVDA -> AAPLH -> WETH (3 swaps)",
+      "route2_multihop3_index": "WETH -> MUSK4 -> XSPC -> WETH (3 swaps)",
+      "route3_multisplit4_basket": "2-leg split across NVDA/AAPLH and MUSK4/XSPC (4 swaps)"
+    },
+    "savedEconomics": {
+      "multihop3SwapsNetUsd": -19.9,
+      "split4SwapsNetUsd": -14.5,
+      "minSwap1kNetUsd": -14.5,
+      "fundingAllocation95PctNetUsd": -45400.77
+    },
+    "savedMicroGross": null,
+    "simulationCallPresent": false,
+    "sendCallPresent": false,
+    "newVerifiedTransaction": null,
+    "realizedNet": null,
+    "limitations": [
+      "Saved source evidence; no new canonical acquisition",
+      "Reported decision is not an independently established wallet-history result",
+      "Economic numbers include fixed assumptions or error fallback values"
+    ]
+  }
+]

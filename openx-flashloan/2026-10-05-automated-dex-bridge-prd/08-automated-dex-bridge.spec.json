@@ -1,0 +1,71 @@
+{
+  "spec_id": "SPEC-2026-1005",
+  "feature_name": "Automated DEX Bridge for Flashloan Agent",
+  "source_evidence": [
+    {
+      "source_uri": "src/scan/scanner.ts",
+      "entity_id": "ArbitrumScanner",
+      "hash": "current-runtime-anchor"
+    },
+    {
+      "source_uri": "src/dynamic.ts",
+      "entity_id": "buildDynamicPlan",
+      "hash": "current-runtime-anchor"
+    }
+  ],
+  "dependencies": [
+    { "package_or_module": "src/scan/scanner.ts", "symbol": "ArbitrumScanner", "file_location": "src/scan/scanner.ts" },
+    { "package_or_module": "src/dynamic.ts", "symbol": "DynamicCandidate", "file_location": "src/dynamic.ts" },
+    { "package_or_module": "src/dynamic.ts", "symbol": "RouteQuote", "file_location": "src/dynamic.ts" },
+    { "package_or_module": "src/dynamic.ts", "symbol": "buildDynamicPlan", "file_location": "src/dynamic.ts" },
+    { "package_or_module": "src/route-solver.ts", "symbol": "ConfiguredRouteSolver", "file_location": "src/route-solver.ts" },
+    { "package_or_module": "src/risk.ts", "symbol": "evaluateRisk", "file_location": "src/risk.ts" },
+    { "package_or_module": "src/orchestrator.ts", "symbol": "FlashloanOrchestrator", "file_location": "src/orchestrator.ts" },
+    { "package_or_module": "src/arbitrum.ts", "symbol": "ArbitrumExecutorAdapter", "file_location": "src/arbitrum.ts" },
+    { "package_or_module": "src/nim-memory.ts", "symbol": "NimRuntimeMemory", "file_location": "src/nim-memory.ts" }
+  ],
+  "architecture": {
+    "pattern": "read-only finalized-state bridge that enriches scanner candidates, obtains exact vetted route evidence, attests live valuation, and delegates all plan/risk/send behavior to existing runtime boundaries",
+    "isolation_boundaries": "the bridge never signs or broadcasts; only existing executor code may do so after private-relay and final-simulation gates. Unsupported Balancer and Uniswap v4 intents remain non-executable.",
+    "execution_flow": [
+      "index finalized scan candidates and persist reorg-safe state",
+      "enrich exact protocol debt, collateral, close-factor, token decimal, and liquidation evidence",
+      "request exact-size quotes from allowlisted venues and attach quote block/calldata evidence",
+      "attest fresh live token and gas valuation, derive independent impact and expected net profit",
+      "normalize to existing DynamicCandidate and RouteQuote inputs, then call buildDynamicPlan",
+      "reuse existing risk, simulation, private-relay, and receipt-halt controls"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "scan": "ScanEnvelope and ScanCandidate",
+      "candidate": "DynamicCandidate enriched from finalized protocol state",
+      "route": "RouteQuote from exact allowlisted venue quote",
+      "valuation": "block/time-bound live price attestations",
+      "config": "secret-free bridge policy plus existing SkillConfig"
+    },
+    "outputs": {
+      "decision": "reason-coded blocked|rejected|ready bridge record",
+      "proposal": "AllocationPlan only when all evidence gates pass",
+      "execution": "existing ExecutionDecision and ExecutionReceipt only through explicit executor path"
+    },
+    "error_states": [
+      "reorg or non-final candidate",
+      "ambiguous debt/collateral selection",
+      "stale or divergent price/quote",
+      "insufficient liquidity or excess measured impact",
+      "net profit below 50 USD",
+      "missing or unproven executor capability",
+      "failed simulation or unknown realized P&L"
+    ]
+  },
+  "test_criteria": [
+    "scanner observations cannot create calldata without exact enrichment and route evidence",
+    "healthy, stale, multi-debt-ambiguous, shallow, and oracle-divergent candidates produce reason-coded no-send decisions",
+    "Aave close-factor and Morpho share/asset sizing are derived from live-or-fixture protocol state with explicit decimals",
+    "impact is measured against independently attested fair value rather than inferred from minAmountOut",
+    "unsupported Balancer/v4/split capabilities cannot cross the bridge",
+    "final executor simulation and private-relay-only broadcast behavior remain independently proven",
+    "unknown receipt P&L persists the existing halt"
+  ]
+}

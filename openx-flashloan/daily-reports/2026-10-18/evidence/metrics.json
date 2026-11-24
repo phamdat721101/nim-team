@@ -1,0 +1,233 @@
+{
+  "status": "audited_subset",
+  "unique_receipts": 27,
+  "usd_basis": "original verifier collection-time marks; mixed historical marks",
+  "chains": {
+    "arbitrum-one": {
+      "receipts": 19,
+      "swap_transactions": 12,
+      "no_swap_tests": 7,
+      "trade_pnl_usd": -0.112887,
+      "gas_eth": 0.000135692,
+      "gas_usd_rounded": 0.3312,
+      "sum_verifier_net_usd": -0.444033,
+      "flags": {
+        "SAME_POOL_ROUNDTRIP": 4,
+        "PREFUNDED_SWEEP": 6,
+        "NEGATIVE_TRADE_PNL": 6,
+        "NO_SWAPS_BORROW_REPAY_ONLY": 7
+      }
+    },
+    "sui-mainnet": {
+      "receipts": 8,
+      "sender_net_usdc": -0.009212999999999999,
+      "gas_sui": 0.014204,
+      "raw_schema_fields": [
+        "_source",
+        "chain",
+        "checkpoint",
+        "events",
+        "flags",
+        "flash_borrow_events",
+        "gas_sui",
+        "profit_guard_swept",
+        "sender",
+        "sender_net_usdc",
+        "status",
+        "swap_events",
+        "tx"
+      ],
+      "native_values": [
+        {
+          "chain": "sui-mainnet",
+          "tx": "Ckv7f9Fbha3KXQyuCtM91Zrk8uTU3sE4iajjPJ2BTtHe",
+          "checkpoint": 333470526,
+          "status": "success",
+          "sender": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+          "events": 15,
+          "flash_borrow_events": 2,
+          "swap_events": 12,
+          "profit_guard_swept": true,
+          "sender_net_usdc": -0.001175,
+          "gas_sui": 0.000268,
+          "flags": [
+            "NEGATIVE_TRADE_PNL"
+          ],
+          "_source": {
+            "path": "openx-flashloan/daily-reports/2026-10-16/onchain-verify.jsonl",
+            "line": 14
+          }
+        },
+        {
+          "chain": "sui-mainnet",
+          "tx": "3jHYbUZumMnKKwEpmHu34Kv4Lqyj3yJg3BomUKmE8pbF",
+          "checkpoint": 333802797,
+          "status": "success",
+          "sender": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+          "events": 18,
+          "flash_borrow_events": 3,
+          "swap_events": 15,
+          "profit_guard_swept": true,
+          "sender_net_usdc": -0.001344,
+          "gas_sui": 0.000287,
+          "flags": [
+            "NEGATIVE_TRADE_PNL"
+          ],
+          "_source": {
+            "path": "openx-flashloan/daily-reports/2026-10-16/onchain-verify.jsonl",
+            "line": 15
+          }
+        },
+        {
+          "chain": "sui-mainnet",
+          "tx": "E6G5TEWh3h6jTfYwtmj8MBvdw8FyttEKYfN5gc7Z1HZA",
+          "checkpoint": 333820337,
+          "status": "success",
+          "sender": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+          "events": 20,
+          "flash_borrow_events": 2,
+          "swap_events": 17,
+          "profit_guard_swept": true,
+          "sender_net_usdc": -0.002169,
+          "gas_sui": 0.000282,
+          "flags": [
+            "NEGATIVE_TRADE_PNL"
+          ],
+          "_source": {
+            "path": "openx-flashloan/daily-reports/2026-10-16/onchain-verify.jsonl",
+            "line": 16
+          }
+        },
+        {
+          "chain": "sui-mainnet",
+          "tx": "9Te8GCARuTPC4q82bVyaBqv59szSkDDttb76Rb23JLnd",
+          "checkpoint": 333824889,
+          "status": "success",
+          "sender": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+          "events": 20,
+          "flash_borrow_events": 3,
+          "swap_events": 18,
+          "profit_guard_swept": false,
+          "sender_net_usdc": 0.0002,
+          "gas_sui": 0.001336,
+          "flags": [],
+          "_source": {
+            "path": "openx-flashloan/daily-reports/2026-10-16/onchain-verify.jsonl",
+            "line": 17
+          }
+        },
+        {
+          "chain": "sui-mainnet",
+          "tx": "9hyY8vJ2qrosX2sPeoUviphQYYxyvWeqnjhKyNVqTu1F",
+          "checkpoint": 334199285,
+          "status": "success",
+          "sender": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+          "events": 20,
+          "flash_borrow_events": 2,
+          "swap_events": 18,
+          "profit_guard_swept": false,
+          "sender_net_usdc": -0.000669,
+          "gas_sui": 0.000427,
+          "flags": [
+            "NEGATIVE_TRADE_PNL"
+          ],
+          "_source": {
+            "path": "openx-flashloan/daily-reports/2026-10-16/onchain-verify.jsonl",
+            "line": 18
+          }
+        },
+        {
+          "chain": "sui-mainnet",
+          "tx": "Dua8TvHbLdcMrwsiYkMLxH7z32stiK1qJHGgrQboLfRf",
+          "checkpoint": 334340680,
+          "status": "success",
+          "sender": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+          "events": 19,
+          "flash_borrow_events": 2,
+          "swap_events": 17,
+          "profit_guard_swept": false,
+          "sender_net_usdc": -0.004313,
+          "gas_sui": 0.001242,
+          "flags": [
+            "NEGATIVE_TRADE_PNL"
+          ],
+          "_source": {
+            "path": "openx-flashloan/daily-reports/2026-10-16/onchain-verify.jsonl",
+            "line": 19
+          }
+        },
+        {
+          "chain": "sui-mainnet",
+          "tx": "SXGxxWEPK7q4mfMSeBZU7JkRREFZ6dRMLoWVZ7hUkB2",
+          "checkpoint": 333981221,
+          "status": "success",
+          "sender": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+          "events": 20,
+          "flash_borrow_events": 2,
+          "swap_events": 16,
+          "profit_guard_swept": false,
+          "sender_net_usdc": 0.001105,
+          "gas_sui": 0.007575,
+          "flags": [],
+          "_source": {
+            "path": "openx-flashloan/daily-reports/2026-10-16/onchain-verify.jsonl",
+            "line": 21
+          }
+        },
+        {
+          "chain": "sui-mainnet",
+          "tx": "EjTHBwU2mx4f3qifCb9xC42NCGhGpKNRwtLj7ZVN3WHG",
+          "checkpoint": 333986805,
+          "status": "success",
+          "sender": "0xf6005efc186b6a4821375eff7d4f7f927132f5528e67421c1821d4917c70c30a",
+          "events": 20,
+          "flash_borrow_events": 2,
+          "swap_events": 18,
+          "profit_guard_swept": false,
+          "sender_net_usdc": -0.000848,
+          "gas_sui": 0.002787,
+          "flags": [
+            "NEGATIVE_TRADE_PNL"
+          ],
+          "_source": {
+            "path": "openx-flashloan/daily-reports/2026-10-16/onchain-verify.jsonl",
+            "line": 22
+          }
+        }
+      ]
+    }
+  },
+  "arbitrum_structural_groups": {
+    "distinct_pool_trade": {
+      "transactions": 8,
+      "token_gain_transactions": 6,
+      "net_gain_transactions": 0,
+      "trade_pnl_usd": -0.052332000000000004,
+      "sum_verifier_net_usd": -0.240894
+    },
+    "repeated_pool_trade": {
+      "transactions": 4,
+      "token_gain_transactions": 0,
+      "net_gain_transactions": 0,
+      "trade_pnl_usd": -0.060555,
+      "sum_verifier_net_usd": -0.171593
+    },
+    "no_swaps": {
+      "transactions": 7,
+      "token_gain_transactions": 0,
+      "net_gain_transactions": 0,
+      "trade_pnl_usd": 0.0,
+      "sum_verifier_net_usd": -0.031546000000000005
+    }
+  },
+  "r18": {
+    "tx": "0xcb8609773622a746ba455874d2d7f99f3684bce76d7e213e0d238a2fcb12983f",
+    "deployed_weth": 0.001,
+    "borrowed_weth": 45,
+    "gain_weth": 1.70232510258e-07,
+    "borrow_utilization_percent": 0.0022222222222222222,
+    "trade_edge_bps": 1.70232510258,
+    "gas_bps_of_deployed": 73.95,
+    "gas_to_token_gain": 43.4405859890824
+  }
+}

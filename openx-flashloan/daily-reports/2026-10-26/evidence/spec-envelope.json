@@ -1,0 +1,51 @@
+{
+  "spec_id": "SPEC-2026-000127",
+  "feature_name": "October 26 flashloan tick-map entry and reporting contract",
+  "dependencies": [
+    {
+      "package_or_module": "./scripts/flashloan-report-sheet-validator.ts",
+      "symbol": "validateAgentReportSheet",
+      "file_location": "scripts/flashloan-report-sheet-validator.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Read-only evidence reconciliation and fillable reporting",
+    "isolation_boundaries": "No execution code edits, no signing, no owner-rule activation",
+    "execution_flow": [
+      "Recall lessons",
+      "Ingest block-pinned tick maps",
+      "Exact tick traversal",
+      "Bounded approval test",
+      "Export trigger-first sheets",
+      "Verify",
+      "Commit cited memory and retrieve graph"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "snapshots": [
+        "openx-flashloan/daily-reports/2026-10-26/evidence/l2-snapshot-base-weth-usdc.json",
+        "openx-flashloan/daily-reports/2026-10-26/evidence/l2-snapshot-arbitrum-weth-usdc.json"
+      ]
+    },
+    "outputs": {
+      "dailyFolder": "openx-flashloan/daily-reports/2026-10-26",
+      "newCanonicalReceipts": 0
+    },
+    "error_states": [
+      "NO_TRIGGER",
+      "COVERAGE_BLOCKED",
+      "PARAMETRIC_FORCE_SIM",
+      "FIXED_SPLIT_WEIGHTS",
+      "APPROVAL_NOISE"
+    ]
+  },
+  "test_criteria": [
+    "analysis reproduces from snapshots",
+    "csv rows reconcile with analysis",
+    "relative links resolve",
+    "locked sentences present",
+    "graph lessons hydrate",
+    "inference remains provisional"
+  ]
+}

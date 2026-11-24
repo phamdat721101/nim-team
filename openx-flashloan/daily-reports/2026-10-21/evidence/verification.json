@@ -1,0 +1,52 @@
+{
+  "skill": "flashloan-daily-r48-evidence-report",
+  "output": {
+    "status": "passed",
+    "source": "openx-flashloan/daily-reports/2026-10-21/evidence/source-manifest.json",
+    "fingerprint": "9141f07c34ff5a4de916ce7b1fcdfcc72a2e195a8ac13cb1d49b88d3667c5734",
+    "verifiedAt": "2026-10-21T13:44:48.436Z",
+    "metrics": {
+      "status": "passed",
+      "checks": 344,
+      "inheritedCheckedIdentities": 42,
+      "newVerifiedIdentities": 0,
+      "rounds": 13,
+      "loopRecords": 45,
+      "sourceHashes": 234
+    }
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status,source,fingerprint)",
+      "pass": true
+    },
+    {
+      "strategy": "command(node .nim/flashloan-daily-20261021.mjs verify --final)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "flashloan-daily-r48-evidence-report",
+    "traceId": "65dfc8c0-c84b-4960-b0ef-0a21b382fbfb",
+    "startedAt": "2026-10-21T13:44:48.156Z",
+    "durationMs": 1069,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0,
+    "logCompact": {
+      "text": "",
+      "originalChars": 138,
+      "compactedChars": 138,
+      "reductionPct": 0
+    }
+  }
+}

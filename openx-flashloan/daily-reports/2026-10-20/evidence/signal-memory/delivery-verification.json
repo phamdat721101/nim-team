@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-10-20T14:17:29.907Z",
+  "verified": true,
+  "checks": [
+    "integer_quote_replay",
+    "no_unknown_as_zero",
+    "deduplicated_watch_signals",
+    "10_retrieval_and_scope_tests",
+    "CLI_recall_graph_hydrate",
+    "version_pinned_source_and_lesson_edges",
+    "provisional_hidden_by_default",
+    "no_new_procedure_approval",
+    "source_hash_manifest",
+    "local_links"
+  ],
+  "reuse": {
+    "committed": true,
+    "duplicate": true,
+    "receipt": {
+      "transactionId": "1b9908fb470301a4d3b115666399af978d54dc6fdcb610514a359e37b907dfb6",
+      "sequence": 90,
+      "previousReceiptHash": "1aaebae1dff9678331eef9c5a17657e98ed1bd8ad8005bbb0651b16417cb521f",
+      "proposalHash": "17f2bd7b284788df2e9ff1a0825e948cc4622b2a8efcc44fa6fd90c1036b52ba",
+      "idempotencyKey": "reuse-38fb45b37981f8a81bc48c458f4801a6",
+      "recordsHash": "f66cda64f6858c6bed995c5191c4ff05ed35502032ebbe9c97372b6dafc7f8b5",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-20T14:16:35.084Z",
+      "receiptHash": "7ee5cbb5a7ca8e0be9dd68b7ead15614a72b9e3752b9d7698a399e451ab3e889",
+      "schemaVersion": 2,
+      "validator": "knowledge-v2"
+    },
+    "warnings": []
+  },
+  "networkEpisode": {
+    "committed": true,
+    "duplicate": true,
+    "receipt": {
+      "transactionId": "35b736e518c59a3a77790b9ba18dc025d0731e4d98d9fb9b836903ab958c8c28",
+      "sequence": 91,
+      "previousReceiptHash": "7ee5cbb5a7ca8e0be9dd68b7ead15614a72b9e3752b9d7698a399e451ab3e889",
+      "proposalHash": "74ac5f483e09030227c1c494eb6f5cbd25f281a0881b46e14ebfa18c5c116f95",
+      "idempotencyKey": "ep-f0d13a8792fba3012dc6af583d8c903e",
+      "recordsHash": "4ce457dbed68b25b294588b534391abe7fbf18db0a3645bcfa87c1b108d3c661",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-20T14:16:35.292Z",
+      "receiptHash": "cc33d3e31b4ec70d13b486063decc61bf26709c2c7fb4c2f2ebedde738286a92",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "warnings": []
+  },
+  "workrule": "Self-review performed; support log records actual interventions",
+  "limitations": [
+    "No profitable execution established",
+    "No continuous monitoring or Sui scan",
+    "Graph neighborhood bounded; depth/edge truncation explicit",
+    "Provider token savings and future P&L improvement unmeasured"
+  ]
+}

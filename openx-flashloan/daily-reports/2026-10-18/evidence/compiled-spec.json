@@ -1,0 +1,58 @@
+{
+  "spec_id": "SPEC-2026-000059",
+  "feature_name": "Flashloan daily evidence report and next-round reporting contract",
+  "dependencies": [
+    {
+      "package_or_module": "./scripts/flashloan-report-sheet-validator.ts",
+      "symbol": "validateAgentReportSheet",
+      "file_location": "scripts/flashloan-report-sheet-validator.ts"
+    },
+    {
+      "package_or_module": "./openx-flashloan/round18-level2-scan/round18-arbitrum-live-execution.ts",
+      "symbol": "inspectLiveExecution",
+      "file_location": "openx-flashloan/round18-level2-scan/round18-arbitrum-live-execution.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Read-only evidence reconciliation and fillable reporting",
+    "isolation_boundaries": "No execution code edits, no signing, no owner-rule activation",
+    "execution_flow": [
+      "Recall and hydrate source evidence",
+      "Decode missing receipts",
+      "Deduplicate and reconcile cash flows",
+      "Record Level-2 coverage and unknowns",
+      "Verify report and propose cited learning"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "receipt_sources": [
+        "2026-10-16",
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "fresh_receipts": 4
+    },
+    "outputs": {
+      "receipt_count": 27,
+      "report": "openx-flashloan/daily-reports/2026-10-18",
+      "approval_state": "UNVERIFIED",
+      "tick_map_state": "UNVERIFIED"
+    },
+    "error_states": [
+      "RPC_UNAVAILABLE",
+      "INVALID_CITATION",
+      "UNKNOWN_INVENTORY",
+      "TICK_COVERAGE_EXHAUSTED"
+    ]
+  },
+  "test_criteria": [
+    "unique_receipts == 27",
+    "fresh_receipts == 4",
+    "r18_net_usd < 0",
+    "r11_swap_legs == 0",
+    "r13_swap_legs == 0",
+    "r12_trade_pnl_usd < 0",
+    "all_relative_links_resolve == true"
+  ]
+}

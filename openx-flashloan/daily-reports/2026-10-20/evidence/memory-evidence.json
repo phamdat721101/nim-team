@@ -1,0 +1,312 @@
+{
+  "sourceCommit": {
+    "unchanged": true,
+    "sourceId": "src-0f07b948b863f42f4dc0b75511899c88"
+  },
+  "proposalId": "previously-validated-and-committed",
+  "commit": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "116b6f5d1642f45cae7f0f611499907bf88da79aaf64d7a5a7f6247c1fa5ba93",
+      "sequence": 74,
+      "previousReceiptHash": "8226560e9626a70dfb78a4e5a782c7bd2dd71ccd9de582e6518e76980dca9f49",
+      "proposalHash": "bf314c3bc1e9a4efba89adb88b40c4ee4eae50238d04e3f856d5684d6f685bfa",
+      "idempotencyKey": "report-r35-71645a6069d9b45cbef21135f2dc3a2946e65342650bdda45a053396587a5e19",
+      "recordsHash": "129bfa4a14757801026f6ebc0cac61468bfa1f76c81f0c4b92efbc085b55abde",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-20T13:51:35.066Z",
+      "receiptHash": "a15a20c994fa31d63e5f5229485af022e99207305683e25755960e076e02370c",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": true,
+    "warnings": []
+  },
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 80,
+    "hits": [
+      {
+        "id": "flashloan-r27-r35-actual-operations-and-net-20261020:chunk:0",
+        "recordId": "flashloan-r27-r35-actual-operations-and-net-20261020",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Six new checked receipts extend audited coverage from 36 to 42. R27/R30/R31 each have twelve router conversion legs; R27 has eleven swaps and one staking redemp",
+        "score": 38.96466274959617,
+        "citations": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 63,
+            "quoteHash": "083c539adb714d3e07634f7fbd18ec14feea833e2a48608b2d591cbcb58a1aa8"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-0b59752924c5fa94eb22109f304db50e:chunk:3",
+        "recordId": "src-0b59752924c5fa94eb22109f304db50e",
+        "kind": "source",
+        "status": "active",
+        "summary": "Accordingly, the findings' approximately −597.39 SUI full-allocation deficit is a **reported extrapolation**, not independently verified realized loss or a comp",
+        "score": 8.375676896838282,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 52,
+            "endLine": 61,
+            "quoteHash": "4cb409ae950f6fba49794487eea1c40a1f6f6834007a106f7045b845ca7662ed"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-0f07b948b863f42f4dc0b75511899c88:chunk:2",
+        "recordId": "src-0f07b948b863f42f4dc0b75511899c88",
+        "kind": "source",
+        "status": "active",
+        "summary": "Sources for earlier phases: [full-history synthesis](../2026-10-18/01-history-strategy-and-routes.md), [R21](../2026-10-19/01-round21-performance-strategy-and-l",
+        "score": 7.953490435324875,
+        "citations": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 26,
+            "endLine": 38,
+            "quoteHash": "4168d5a52a8e9644d20eb3b061e99d945334414302f2de9899aa8e89f783e050"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "sui-r21-route-metadata-20261019:chunk:0",
+        "recordId": "sui-r21-route-metadata-20261019",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Sui R21 has 18 protocol swaps and six high-level router calls. FLOWX_AMM router IDs repeat for incompatible pairs, so distinct physical pool count is unresolved",
+        "score": 4.199172455735514,
+        "citations": [
+          {
+            "sourceId": "src-0b59752924c5fa94eb22109f304db50e",
+            "sourceVersionHash": "dd60e7816320a0bcbbf44d2143d590664683fd177732e77bbd683dbbb79ee00a",
+            "contentHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70",
+            "startLine": 1,
+            "endLine": 79,
+            "quoteHash": "fe953aa7980d3ed00649c9626c334770a78830ebf6e302d435010f24f31e7e70"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-f50a3491d69477d1c6b364e49f9ef13b:chunk:5",
+        "recordId": "src-f50a3491d69477d1c6b364e49f9ef13b",
+        "kind": "source",
+        "status": "active",
+        "summary": " participant PTB as Programmable Transaction Block participant DB as DeepBook v3 Pool (SUI/USDC) participant CetusB as Cetus CLMM (SUI/BLUB) participant TurbosB",
+        "score": 3.7735780526313816,
+        "citations": [
+          {
+            "sourceId": "src-f50a3491d69477d1c6b364e49f9ef13b",
+            "sourceVersionHash": "77024fba489602b1e8e6bdc8c7506bff5546fc5d0c09237a364cfbf8a3ef61aa",
+            "contentHash": "0d8fddcf11ff24d9cdb5dab5b8658673d3e1235657da95da1b668538fe9e2759",
+            "startLine": 124,
+            "endLine": 159,
+            "quoteHash": "1178d357d85001e67c1423d8bbb0c148e136c0789ec6f5788821495628be3513"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 18,
+    "budget": {
+      "limit": 2000,
+      "used": 876,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrate": {
+    "snapshotSequence": 80,
+    "slices": [
+      {
+        "id": "flashloan-r27-r35-actual-operations-and-net-20261020:chunk:0",
+        "recordId": "flashloan-r27-r35-actual-operations-and-net-20261020",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Six new checked receipts extend audited coverage from 36 to 42. R27/R30/R31 each have twelve router conversion legs; R27 has eleven swaps and one staking redemp",
+        "score": 0,
+        "citations": [
+          {
+            "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+            "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+            "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+            "startLine": 1,
+            "endLine": 63,
+            "quoteHash": "083c539adb714d3e07634f7fbd18ec14feea833e2a48608b2d591cbcb58a1aa8"
+          }
+        ],
+        "conflictsWith": [],
+        "text": "Six new checked receipts extend audited coverage from 36 to 42. R27/R30/R31 each have twelve router conversion legs; R27 has eleven swaps and one staking redemption, R30/R31 twelve swaps. New Sui sender deltas total -2025695 MIST. New Arbitrum WETH/ETH-equivalent net changes total -42248710269648 wei; all three lose after gas. Native deltas and token sweep labels are distinct."
+      }
+    ],
+    "omittedIds": [],
+    "estimatedTokens": 275
+  },
+  "graphOrigin": "src-0f07b948b863f42f4dc0b75511899c88",
+  "supportGraph": [
+    {
+      "schemaVersion": 1,
+      "id": "flashloan-r27-r35-actual-operations-and-net-20261020",
+      "projectId": "bd-team",
+      "revision": 1,
+      "status": "active",
+      "createdAt": "2026-10-20T13:51:34.926Z",
+      "origin": {
+        "actor": "codex",
+        "producer": "daily-report-r35",
+        "recipe": "canonical-effects-and-gas-audit"
+      },
+      "provenance": [
+        {
+          "sourceId": "src-0f07b948b863f42f4dc0b75511899c88",
+          "sourceVersionHash": "cdcc2dc917ac4df3f9ac0e38424486078cf031f792054cfbf569973ff599bd29",
+          "contentHash": "d545d49312e6366bb8cba6d86fe600ce86d02467bf3c18b4ed6a6cef43a0fdf0",
+          "startLine": 1,
+          "endLine": 63,
+          "quoteHash": "083c539adb714d3e07634f7fbd18ec14feea833e2a48608b2d591cbcb58a1aa8"
+        }
+      ],
+      "kind": "fact",
+      "payload": {
+        "statement": "Six new checked receipts extend audited coverage from 36 to 42. R27/R30/R31 each have twelve router conversion legs; R27 has eleven swaps and one staking redemption, R30/R31 twelve swaps. New Sui sender deltas total -2025695 MIST. New Arbitrum WETH/ETH-equivalent net changes total -42248710269648 wei; all three lose after gas. Native deltas and token sweep labels are distinct.",
+        "entities": [],
+        "claimType": "observation",
+        "conflictsWith": []
+      },
+      "versionHash": "f550544e6e5d12e3779884340a236f3d4f8e9faa02daa64f1d82b4c2d9d7bb01"
+    }
+  ],
+  "inferenceStatus": "provisional",
+  "graphBoundary": "Active-only traversal omits provisional inference; it is not promoted",
+  "episode": {
+    "committed": true,
+    "duplicate": true,
+    "receipt": {
+      "transactionId": "ba627384ade3df63acafc1b061c8e3da03af43353ba32263da18e50f23d460db",
+      "sequence": 79,
+      "previousReceiptHash": "68400488114400e4a7f0174062b688aec4af0c1efaef75fca3568001caaa378c",
+      "proposalHash": "1f544661b5fcaa1389059b3c88cd8cfd47f287f97f5e080cff1efbd61fa6b9de",
+      "idempotencyKey": "ep-b196dca2907bd2ac558ff2837a665457",
+      "recordsHash": "5cfaa39dbe33ba327497c3bf3f6327046885d42eef0c68317cd4fe5cd5bfccde",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-20T13:54:30.444Z",
+      "receiptHash": "05d0bf4ffae71feb269d12a08a182c18019337367c1fbc24e72d4540dea63b75",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "warnings": []
+  },
+  "recoveryEpisodes": [
+    {
+      "committed": true,
+      "receipt": {
+        "transactionId": "7905d6d657bf14c5ffdd39b8de725c62ca798ccbd9dc9da6fe764c7aaa415492",
+        "sequence": 81,
+        "previousReceiptHash": "1b83ac1a7ae7cf58479203763aec5c389950d04a7c10fa9e5fc4e1a5dc29b2cd",
+        "proposalHash": "c8fcd283b8f0a1166ceabf7ba8d20b6a3e1d41a25a7dd279cc0dcf69f78875bb",
+        "idempotencyKey": "ep-6b3e85f995f3bb17db1eece0ee916586",
+        "recordsHash": "bb178fca0e227dfcd55a9d2d7963b54fcbc3e94d63d80a8ee7bdae3903fae19b",
+        "sourceHashes": [],
+        "checks": [
+          "schema",
+          "namespace",
+          "revision",
+          "citations",
+          "coverage",
+          "promotion"
+        ],
+        "createdAt": "2026-10-20T13:55:30.388Z",
+        "receiptHash": "2d899e3dab534733294995bcba5fbd2f30c0a7d9593399f0b078f236032b7b3d",
+        "schemaVersion": 1,
+        "validator": "knowledge-v1"
+      },
+      "duplicate": false,
+      "warnings": []
+    },
+    {
+      "committed": true,
+      "receipt": {
+        "transactionId": "ce04af88b5a2dc4ac97798e9ec2170198f88bb14888eb0f0c064a8ff86960c97",
+        "sequence": 82,
+        "previousReceiptHash": "2d899e3dab534733294995bcba5fbd2f30c0a7d9593399f0b078f236032b7b3d",
+        "proposalHash": "fc9ec94ab9024b39b70f53454c629ca8d4baa2490b4b955757e90514bb839d4e",
+        "idempotencyKey": "ep-e615910072a05a25fda39465c5272b5b",
+        "recordsHash": "d73572035b40aecb7a0a6bd3e9f42df1634309c1d5b2085484789fba74ac6863",
+        "sourceHashes": [],
+        "checks": [
+          "schema",
+          "namespace",
+          "revision",
+          "citations",
+          "coverage",
+          "promotion"
+        ],
+        "createdAt": "2026-10-20T13:55:30.539Z",
+        "receiptHash": "a38bf5892366eed1e8b214db54f6a745c09631b884e8bfac71e47d33eccb7ad1",
+        "schemaVersion": 1,
+        "validator": "knowledge-v1"
+      },
+      "duplicate": false,
+      "warnings": []
+    },
+    {
+      "committed": true,
+      "receipt": {
+        "transactionId": "352722c1cfe68a1d2b567a7179ddb3e4b87354032af0fa7850077899eeb0d2e6",
+        "sequence": 83,
+        "previousReceiptHash": "a38bf5892366eed1e8b214db54f6a745c09631b884e8bfac71e47d33eccb7ad1",
+        "proposalHash": "a730d2808590023b043ecf9b97a05b6179deb4fba6fa104cb0b48f1a0ab86585",
+        "idempotencyKey": "ep-7ceda012c742ae8cc925a049145ee6f7",
+        "recordsHash": "45726ed79d1d01532288a922675acff456e0f571e6ab228de50fd07d2e78f6fe",
+        "sourceHashes": [],
+        "checks": [
+          "schema",
+          "namespace",
+          "revision",
+          "citations",
+          "coverage",
+          "promotion"
+        ],
+        "createdAt": "2026-10-20T13:55:30.694Z",
+        "receiptHash": "24297c59ab14c49fdbb159768b617f1064e0ce2f10ccee6f3ccde48ca17bfdab",
+        "schemaVersion": 1,
+        "validator": "knowledge-v1"
+      },
+      "duplicate": false,
+      "warnings": []
+    }
+  ],
+  "procedureApproval": "none; no new procedure created",
+  "adapter": "local Markdown; TLS public RPC acquisition separate from knowledge ingestion"
+}

@@ -1,0 +1,72 @@
+{
+  "round": 36,
+  "chain": "arbitrum-one",
+  "chainId": 42161,
+  "blockNumber": "516623240",
+  "operator": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+  "operatorBalanceEth": "0.001955264809564405",
+  "executor": "0xb1aAc2079C52fd31e038Ec348505a0F55859D60f",
+  "morphoBlue": "0x6c247b1F6182318877311737BaC0844bAa518F5e",
+  "borrowTiers": [
+    {
+      "label": "Tier 1 (WETH Standard)",
+      "amount": 45,
+      "unit": "WETH",
+      "usd": 118350
+    },
+    {
+      "label": "Tier 2 (WETH Mid)",
+      "amount": 50,
+      "unit": "WETH",
+      "usd": 131500
+    },
+    {
+      "label": "Tier 3 (WETH High)",
+      "amount": 55,
+      "unit": "WETH",
+      "usd": 144650
+    },
+    {
+      "label": "Tier 4 (WETH Institutional)",
+      "amount": 60,
+      "unit": "WETH",
+      "usd": 157800
+    },
+    {
+      "label": "Tier 5 (WETH Max Flash)",
+      "amount": 65,
+      "unit": "WETH",
+      "usd": 170950
+    },
+    {
+      "label": "Tier 6 (USDC Standard)",
+      "amount": 105000,
+      "unit": "USDC",
+      "usd": 105000
+    },
+    {
+      "label": "Tier 7 (USDC High)",
+      "amount": 120000,
+      "unit": "USDC",
+      "usd": 120000
+    }
+  ],
+  "testedTokens": [
+    "ezETH",
+    "rsETH",
+    "weETH",
+    "crvUSD",
+    "FRAX"
+  ],
+  "mandatedSwapMinUsd": 1000,
+  "mandatedAllocationPct": 95,
+  "mandatedProfitHurdleUsd": 10,
+  "simulationResults": {
+    "swap1000UsdNetYield": -999.14,
+    "allocation95PctNetYield": -112432,
+    "bestAchievableRestingYieldUsd": 0.000157
+  },
+  "gateDecision": "HARD_BLOCK_PRESERVE_CAPITAL",
+  "governingRule": "enforce-profit-hurdle-hard-stop-20261020",
+  "executedAt": "2026-10-20T14:24:35.786Z"
+}

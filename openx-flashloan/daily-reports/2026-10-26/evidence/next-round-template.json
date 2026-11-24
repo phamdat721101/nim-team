@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "executionAuthority": false,
+  "procedureStatus": "DRAFT_OWNER_APPROVAL_REQUIRED",
+  "identity": {
+    "candidateId": null,
+    "namespace": null,
+    "chain": null,
+    "chainIdOrGenesis": null,
+    "round": null,
+    "runtimeHash": null,
+    "configHash": null,
+    "stateHeight": null,
+    "stateHash": null
+  },
+  "economics": {
+    "borrowAtoms": null,
+    "deployedAtoms": null,
+    "idleAtoms": null,
+    "prefundAtoms": null,
+    "walletDeltaAtoms": null,
+    "executorDeltaAtoms": null,
+    "gasAtoms": null,
+    "netUsd": null
+  },
+  "route": {
+    "orderedNativeLegs": [],
+    "maxBranchHops": null,
+    "totalSwaps": null,
+    "sharedPoolTransitions": [],
+    "calldataOrPtbHash": null
+  },
+  "depth": {
+    "coverageLow": null,
+    "coverageHigh": null,
+    "entryLow": null,
+    "entryHigh": null,
+    "tickMapSource": null
+  },
+  "approval": {
+    "applicable": null,
+    "logId": null,
+    "forecastProbability": null,
+    "observedLabel": null
+  },
+  "evidence": [],
+  "memory": {
+    "lessonRefs": [],
+    "procedureApprovalRef": null
+  },
+  "trigger": {
+    "triggerTxHash": null,
+    "triggerPool": null,
+    "triggerSellUsd": null,
+    "tickGapAtEntry": null,
+    "breakEvenTickGap": null,
+    "lenderFeeBps": null,
+    "optimalBackrunUsd": null,
+    "decision": null
+  },
+  "decisionValues": [
+    "NO_TRIGGER",
+    "TRIGGER_BELOW_GAS",
+    "TRIGGER_SIMULATED",
+    "SENT"
+  ]
+}

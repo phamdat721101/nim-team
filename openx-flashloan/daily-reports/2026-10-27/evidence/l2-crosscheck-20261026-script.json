@@ -1,0 +1,1116 @@
+[
+ {
+  "network": "base",
+  "block": 53140237,
+  "contentHash": "b7e126ef8d72f70dc395f74ae0fa5350751151ae800a06907c71d5e73259cbce",
+  "issuedAt": "2026-10-27T02:57:08.224Z",
+  "lender": "AAVE_V3",
+  "flashFeeBps": 5.0,
+  "gasUsdAssumption": 0.05,
+  "pools": [
+   {
+    "address": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "feeBps": 5.0,
+    "tick": -198862,
+    "tickSpacing": 10,
+    "priceUsdcPerWeth": 2311.9332770423066,
+    "activeLiquidity": "911328477112149704",
+    "initializedTicks": 761,
+    "coverageTicks": [
+     -202240,
+     -194561
+    ],
+    "depthCurve": [
+     {
+      "buyWethUsd": 1000.0,
+      "avgPrice": 2313.142582913759,
+      "avgCostBps": 5.230712683019778,
+      "endPriceMoveBps": 0.45619987068645784,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 10000.0,
+      "avgPrice": 2313.6111005594043,
+      "avgCostBps": 7.257231572201928,
+      "endPriceMoveBps": 4.47331780999205,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 50000.0,
+      "avgPrice": 2315.6486377560786,
+      "avgCostBps": 16.07036306223053,
+      "endPriceMoveBps": 22.02244472002901,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 100000.0,
+      "avgPrice": 2318.2499990513975,
+      "avgCostBps": 27.322250481085497,
+      "endPriceMoveBps": 45.13981714398652,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 500000.0,
+      "avgPrice": 2339.4822859812875,
+      "avgCostBps": 119.16005194676282,
+      "endPriceMoveBps": 230.3247226723837,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 1000000.0,
+      "avgPrice": 2366.49125885467,
+      "avgCostBps": 235.98424035039756,
+      "endPriceMoveBps": 473.43765058902363,
+      "status": "OK"
+     }
+    ]
+   },
+   {
+    "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "feeBps": 30.0,
+    "tick": -198837,
+    "tickSpacing": 60,
+    "priceUsdcPerWeth": 2317.819072423353,
+    "activeLiquidity": "39571074289195334954",
+    "initializedTicks": 476,
+    "coverageTicks": [
+     -215040,
+     -168961
+    ],
+    "depthCurve": [
+     {
+      "buyWethUsd": 1000.0,
+      "avgPrice": 2324.7946698955434,
+      "avgCostBps": 30.09552192914322,
+      "endPriceMoveBps": 0.010466649011942053,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 10000.0,
+      "avgPrice": 2324.805619203809,
+      "avgCostBps": 30.1427616313088,
+      "endPriceMoveBps": 0.104666736588932,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 50000.0,
+      "avgPrice": 2324.8542847649983,
+      "avgCostBps": 30.3527243577717,
+      "endPriceMoveBps": 0.5233391604786419,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 100000.0,
+      "avgPrice": 2324.9151167376576,
+      "avgCostBps": 30.61517785719614,
+      "endPriceMoveBps": 1.0466920147922387,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 500000.0,
+      "avgPrice": 2325.4017725506383,
+      "avgCostBps": 32.71480598939558,
+      "endPriceMoveBps": 5.234007827381593,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 1000000.0,
+      "avgPrice": 2326.0100923179893,
+      "avgCostBps": 35.33934115949933,
+      "endPriceMoveBps": 10.469385038314183,
+      "status": "OK"
+     }
+    ]
+   }
+  ],
+  "spotGapBps": -25.39367913170554,
+  "spotTickGap": -25,
+  "roundTripFeeBps": 35.0,
+  "breakEvenGapBpsAaveFlash": 40.0,
+  "breakEvenGapBpsZeroFeeFlash": 35.0,
+  "breakEvenTickGap": 39.92220867274855,
+  "currentBestCycleAave": {
+   "net": -0.014618191758103194,
+   "sizeUsd": 10.0,
+   "buyPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+   "sellPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372"
+  },
+  "currentBestCycleZeroFee": {
+   "net": -0.009618191758104189,
+   "sizeUsd": 10.0,
+   "buyPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+   "sellPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372"
+  },
+  "triggerScanAave": [
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 10000.0,
+    "gapBpsAfterTrigger": 30.032409430982288,
+    "tickGapAfterTrigger": 29.988901584408836,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.010060279545518469,
+    "netAfterGasUsd": -0.06006027954551847,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 25000.0,
+    "gapBpsAfterTrigger": 36.91088437159928,
+    "tickGapAfterTrigger": 36.84477298179097,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.0032057137206997766,
+    "netAfterGasUsd": -0.05320571372069978,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 50000.0,
+    "gapBpsAfterTrigger": 48.435262907515764,
+    "tickGapAfterTrigger": 48.320757438770606,
+    "bestBackrunUsd": 17782.794100389227,
+    "bestNetBeforeGasUsd": 7.264349279485032,
+    "netAfterGasUsd": 7.214349279485032,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 100000.0,
+    "gapBpsAfterTrigger": 72.0010329641907,
+    "tickGapAfterTrigger": 71.74665015334358,
+    "bestBackrunUsd": 74989.42093324558,
+    "bestNetBeforeGasUsd": 102.69199177053815,
+    "netAfterGasUsd": 102.64199177053816,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 250000.0,
+    "gapBpsAfterTrigger": 164.0810036889162,
+    "tickGapAfterTrigger": 162.7575583202255,
+    "bestBackrunUsd": 237137.37056616554,
+    "bestNetBeforeGasUsd": 1191.3206132765627,
+    "netAfterGasUsd": 1191.2706132765627,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 500000.0,
+    "gapBpsAfterTrigger": 360.92038652986605,
+    "tickGapAfterTrigger": 354.57753059325756,
+    "bestBackrunUsd": 421696.5034285823,
+    "bestNetBeforeGasUsd": 6435.697548811906,
+    "netAfterGasUsd": 6435.647548811906,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 1000000.0,
+    "gapBpsAfterTrigger": 973.5098396655006,
+    "tickGapAfterTrigger": 929.0372391809643,
+    "bestBackrunUsd": 1000000.0,
+    "bestNetBeforeGasUsd": 33241.37158280669,
+    "netAfterGasUsd": 33241.32158280669,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 2500000.0,
+    "status": "COVERAGE_BLOCKED"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 5000000.0,
+    "status": "COVERAGE_BLOCKED"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 10000.0,
+    "gapBpsAfterTrigger": -25.289278182472064,
+    "tickGapAfterTrigger": -25.322575621188907,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.01472249978555773,
+    "netAfterGasUsd": -0.06472249978555773,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 25000.0,
+    "gapBpsAfterTrigger": -25.132675734186314,
+    "tickGapAfterTrigger": -25.165569515175903,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.014879364042785781,
+    "netAfterGasUsd": -0.06487936404278578,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 50000.0,
+    "gapBpsAfterTrigger": -24.871668921898625,
+    "tickGapAfterTrigger": -24.903895410644644,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.015140804471499791,
+    "netAfterGasUsd": -0.0651408044714998,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 100000.0,
+    "gapBpsAfterTrigger": -24.349645053028944,
+    "tickGapAfterTrigger": -24.380557471847297,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.015663685328926036,
+    "netAfterGasUsd": -0.06566368532892604,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 250000.0,
+    "gapBpsAfterTrigger": -22.783491492055497,
+    "tickGapAfterTrigger": -22.81062581111754,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.01723152346911938,
+    "netAfterGasUsd": -0.06723152346911938,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 500000.0,
+    "gapBpsAfterTrigger": -20.0839869892655,
+    "tickGapAfterTrigger": -20.105187553071318,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.019933381830194108,
+    "netAfterGasUsd": -0.06993338183019411,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 1000000.0,
+    "gapBpsAfterTrigger": -14.564422327416615,
+    "tickGapAfterTrigger": -14.575767496493416,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.0254527741971895,
+    "netAfterGasUsd": -0.0754527741971895,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 2500000.0,
+    "gapBpsAfterTrigger": 2.003427197772023,
+    "tickGapAfterTrigger": 2.0033266982030233,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.03799094754705834,
+    "netAfterGasUsd": -0.08799094754705834,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 5000000.0,
+    "gapBpsAfterTrigger": 29.647028205208592,
+    "tickGapAfterTrigger": 29.604647692655995,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.010444084976423795,
+    "netAfterGasUsd": -0.0604440849764238,
+    "tradeable": false,
+    "status": "OK"
+   }
+  ],
+  "triggerScanZeroFee": [
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 10000.0,
+    "gapBpsAfterTrigger": 30.032409430982288,
+    "tickGapAfterTrigger": 29.988901584408836,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.005060279545519464,
+    "netAfterGasUsd": -0.05506027954551947,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 25000.0,
+    "gapBpsAfterTrigger": 36.91088437159928,
+    "tickGapAfterTrigger": 36.84477298179097,
+    "bestBackrunUsd": 4216.965034285822,
+    "bestNetBeforeGasUsd": 0.340492492762678,
+    "netAfterGasUsd": 0.290492492762678,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 50000.0,
+    "gapBpsAfterTrigger": 48.435262907515764,
+    "tickGapAfterTrigger": 48.320757438770606,
+    "bestBackrunUsd": 31622.776601683792,
+    "bestNetBeforeGasUsd": 18.44507376929687,
+    "netAfterGasUsd": 18.395073769296868,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 100000.0,
+    "gapBpsAfterTrigger": 72.0010329641907,
+    "tickGapAfterTrigger": 71.74665015334358,
+    "bestBackrunUsd": 74989.42093324558,
+    "bestNetBeforeGasUsd": 140.1867022371589,
+    "netAfterGasUsd": 140.1367022371589,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 250000.0,
+    "gapBpsAfterTrigger": 164.0810036889162,
+    "tickGapAfterTrigger": 162.7575583202255,
+    "bestBackrunUsd": 237137.37056616554,
+    "bestNetBeforeGasUsd": 1309.8892985596322,
+    "netAfterGasUsd": 1309.8392985596322,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 500000.0,
+    "gapBpsAfterTrigger": 360.92038652986605,
+    "tickGapAfterTrigger": 354.57753059325756,
+    "bestBackrunUsd": 421696.5034285823,
+    "bestNetBeforeGasUsd": 6646.545800526161,
+    "netAfterGasUsd": 6646.495800526161,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 1000000.0,
+    "gapBpsAfterTrigger": 973.5098396655006,
+    "tickGapAfterTrigger": 929.0372391809643,
+    "bestBackrunUsd": 1000000.0,
+    "bestNetBeforeGasUsd": 33741.37158280669,
+    "netAfterGasUsd": 33741.32158280669,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 2500000.0,
+    "status": "COVERAGE_BLOCKED"
+   },
+   {
+    "triggerPool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+    "triggerSellUsd": 5000000.0,
+    "status": "COVERAGE_BLOCKED"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 10000.0,
+    "gapBpsAfterTrigger": -25.289278182472064,
+    "tickGapAfterTrigger": -25.322575621188907,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.009722499785558725,
+    "netAfterGasUsd": -0.05972249978555873,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 25000.0,
+    "gapBpsAfterTrigger": -25.132675734186314,
+    "tickGapAfterTrigger": -25.165569515175903,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.009879364042786776,
+    "netAfterGasUsd": -0.05987936404278678,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 50000.0,
+    "gapBpsAfterTrigger": -24.871668921898625,
+    "tickGapAfterTrigger": -24.903895410644644,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.010140804471500786,
+    "netAfterGasUsd": -0.06014080447150079,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 100000.0,
+    "gapBpsAfterTrigger": -24.349645053028944,
+    "tickGapAfterTrigger": -24.380557471847297,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.01066368532892703,
+    "netAfterGasUsd": -0.06066368532892703,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 250000.0,
+    "gapBpsAfterTrigger": -22.783491492055497,
+    "tickGapAfterTrigger": -22.81062581111754,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.012231523469120376,
+    "netAfterGasUsd": -0.06223152346912038,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 500000.0,
+    "gapBpsAfterTrigger": -20.0839869892655,
+    "tickGapAfterTrigger": -20.105187553071318,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.014933381830195103,
+    "netAfterGasUsd": -0.0649333818301951,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 1000000.0,
+    "gapBpsAfterTrigger": -14.564422327416615,
+    "tickGapAfterTrigger": -14.575767496493416,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.020452774197190493,
+    "netAfterGasUsd": -0.0704527741971905,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 2500000.0,
+    "gapBpsAfterTrigger": 2.003427197772023,
+    "tickGapAfterTrigger": 2.0033266982030233,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.032990947547059335,
+    "netAfterGasUsd": -0.08299094754705934,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+    "triggerSellUsd": 5000000.0,
+    "gapBpsAfterTrigger": 29.647028205208592,
+    "tickGapAfterTrigger": 29.604647692655995,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.00544408497642479,
+    "netAfterGasUsd": -0.05544408497642479,
+    "tradeable": false,
+    "status": "OK"
+   }
+  ],
+  "splitVsSingle": [
+   {
+    "usd": 10000.0,
+    "singlePoolWeth": {
+     "0xd0b53d9277642d899df5c87a3966a349a798f224": 4.322247588448255,
+     "0x6c561b446416e1a00e8e93e221854d6ea4171372": 4.301434888747716
+    },
+    "bestSplitWeightPoolA": 1.0,
+    "bestSplitWeth": 4.322247588448255,
+    "splitGainBps": 0.0
+   },
+   {
+    "usd": 100000.0,
+    "singlePoolWeth": {
+     "0xd0b53d9277642d899df5c87a3966a349a798f224": 43.135986214135194,
+     "0x6c561b446416e1a00e8e93e221854d6ea4171372": 43.0123230220641
+    },
+    "bestSplitWeightPoolA": 1.0,
+    "bestSplitWeth": 43.135986214135194,
+    "splitGainBps": 0.0
+   },
+   {
+    "usd": 1000000.0,
+    "singlePoolWeth": {
+     "0xd0b53d9277642d899df5c87a3966a349a798f224": 422.56653019879656,
+     "0x6c561b446416e1a00e8e93e221854d6ea4171372": 429.92074853959394
+    },
+    "bestSplitWeightPoolA": 0.13,
+    "bestSplitWeth": 430.094983725121,
+    "splitGainBps": 4.052727999728223
+   }
+  ]
+ },
+ {
+  "network": "arbitrum",
+  "block": 518622655,
+  "contentHash": "e6e6da888e8b4d5c8fcf172fd28351ea9c09e5b8da40ca169fdb4ed8c1d8820d",
+  "issuedAt": "2026-10-27T02:57:16.582Z",
+  "lender": "AAVE_V3",
+  "flashFeeBps": 5.0,
+  "gasUsdAssumption": 0.05,
+  "pools": [
+   {
+    "address": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "feeBps": 5.0,
+    "tick": -198867,
+    "tickSpacing": 10,
+    "priceUsdcPerWeth": 2310.9396379839395,
+    "activeLiquidity": "3693689791944011550",
+    "initializedTicks": 767,
+    "coverageTicks": [
+     -202240,
+     -194561
+    ],
+    "depthCurve": [
+     {
+      "buyWethUsd": 1000.0,
+      "avgPrice": 2312.10870049528,
+      "avgCostBps": 5.058818898275863,
+      "endPriceMoveBps": 0.1125794950374015,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 10000.0,
+      "avgPrice": 2312.22583274227,
+      "avgCostBps": 5.565678727346146,
+      "endPriceMoveBps": 1.1258234670386003,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 50000.0,
+      "avgPrice": 2312.7464204069643,
+      "avgCostBps": 7.818388647315988,
+      "endPriceMoveBps": 5.62975103876262,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 100000.0,
+      "avgPrice": 2313.396476128413,
+      "avgCostBps": 10.631338456839057,
+      "endPriceMoveBps": 11.248358130582226,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 500000.0,
+      "avgPrice": 2318.5646870399996,
+      "avgCostBps": 32.99544882406469,
+      "endPriceMoveBps": 55.66171773591755,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 1000000.0,
+      "avgPrice": 2324.888895533066,
+      "avgCostBps": 60.36184294841984,
+      "endPriceMoveBps": 109.99096778105067,
+      "status": "OK"
+     }
+    ]
+   },
+   {
+    "address": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "feeBps": 30.0,
+    "tick": -198841,
+    "tickSpacing": 60,
+    "priceUsdcPerWeth": 2316.762952082152,
+    "activeLiquidity": "643751494337081800",
+    "initializedTicks": 357,
+    "coverageTicks": [
+     -215040,
+     -168961
+    ],
+    "depthCurve": [
+     {
+      "buyWethUsd": 1000.0,
+      "avgPrice": 2323.808923720756,
+      "avgCostBps": 30.413002039209047,
+      "endPriceMoveBps": 0.6435363617796064,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 10000.0,
+      "avgPrice": 2324.4784147426462,
+      "avgCostBps": 33.30277123760217,
+      "endPriceMoveBps": 6.4020059633485005,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 50000.0,
+      "avgPrice": 2327.450764081654,
+      "avgCostBps": 46.13252292340331,
+      "endPriceMoveBps": 32.00846283345271,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 100000.0,
+      "avgPrice": 2331.1660210871983,
+      "avgCostBps": 62.16893701663339,
+      "endPriceMoveBps": 64.04395684824537,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 500000.0,
+      "avgPrice": 2360.2567871847455,
+      "avgCostBps": 187.7353704378959,
+      "endPriceMoveBps": 313.4816872791868,
+      "status": "OK"
+     },
+     {
+      "buyWethUsd": 1000000.0,
+      "avgPrice": 2404.120762778657,
+      "avgCostBps": 377.06840321317213,
+      "endPriceMoveBps": 806.7436914014193,
+      "status": "OK"
+     }
+    ]
+   }
+  ],
+  "spotGapBps": -25.13556293266328,
+  "spotTickGap": -26,
+  "roundTripFeeBps": 35.0,
+  "breakEvenGapBpsAaveFlash": 40.0,
+  "breakEvenGapBpsZeroFeeFlash": 35.0,
+  "breakEvenTickGap": 39.92220867274855,
+  "currentBestCycleAave": {
+   "net": -0.01487802359150514,
+   "sizeUsd": 10.0,
+   "buyPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+   "sellPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c"
+  },
+  "currentBestCycleZeroFee": {
+   "net": -0.009878023591506135,
+   "sizeUsd": 10.0,
+   "buyPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+   "sellPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c"
+  },
+  "triggerScanAave": [
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 10000.0,
+    "gapBpsAfterTrigger": 26.327562209385036,
+    "tickGapAfterTrigger": 26.29428051832142,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.013753353503338062,
+    "netAfterGasUsd": -0.06375335350333806,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 25000.0,
+    "gapBpsAfterTrigger": 28.020671956019427,
+    "tickGapAfterTrigger": 27.982886285971706,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.012066147708519992,
+    "netAfterGasUsd": -0.062066147708519995,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 50000.0,
+    "gapBpsAfterTrigger": 30.85122238105864,
+    "tickGapAfterTrigger": 30.805270300289177,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.009245499381398403,
+    "netAfterGasUsd": -0.059245499381398406,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 100000.0,
+    "gapBpsAfterTrigger": 36.52471924830314,
+    "tickGapAfterTrigger": 36.46000134737422,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.0035918619790358264,
+    "netAfterGasUsd": -0.05359186197903583,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 250000.0,
+    "gapBpsAfterTrigger": 53.74990676450197,
+    "tickGapAfterTrigger": 53.60864993774388,
+    "bestBackrunUsd": 17782.794100389227,
+    "bestNetBeforeGasUsd": 12.060616996917815,
+    "netAfterGasUsd": 12.010616996917815,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 500000.0,
+    "gapBpsAfterTrigger": 84.07940195133801,
+    "tickGapAfterTrigger": 83.73208986257008,
+    "bestBackrunUsd": 56234.13251903491,
+    "bestNetBeforeGasUsd": 123.53181428495009,
+    "netAfterGasUsd": 123.48181428495009,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 1000000.0,
+    "gapBpsAfterTrigger": 148.5550187408058,
+    "tickGapAfterTrigger": 147.46976973284148,
+    "bestBackrunUsd": 133352.1432163324,
+    "bestNetBeforeGasUsd": 737.0015665381507,
+    "netAfterGasUsd": 736.9515665381507,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 2500000.0,
+    "gapBpsAfterTrigger": 357.8993884138915,
+    "tickGapAfterTrigger": 351.66119731019364,
+    "bestBackrunUsd": 421696.5034285823,
+    "bestNetBeforeGasUsd": 5875.330745776533,
+    "netAfterGasUsd": 5875.280745776533,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 5000000.0,
+    "gapBpsAfterTrigger": 751.448999528308,
+    "tickGapAfterTrigger": 724.5906586176724,
+    "bestBackrunUsd": 749894.2093324559,
+    "bestNetBeforeGasUsd": 26537.28577913181,
+    "netAfterGasUsd": 26537.23577913181,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 10000.0,
+    "gapBpsAfterTrigger": -18.71544552278226,
+    "tickGapAfterTrigger": -18.733917433387397,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.02130382365376704,
+    "netAfterGasUsd": -0.07130382365376704,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 25000.0,
+    "gapBpsAfterTrigger": -9.081396737996572,
+    "tickGapAfterTrigger": -9.085977093134634,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.030930907129192775,
+    "netAfterGasUsd": -0.08093090712919278,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 50000.0,
+    "gapBpsAfterTrigger": 6.9856783565303004,
+    "tickGapAfterTrigger": 6.983588663317363,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.0330274999707143,
+    "netAfterGasUsd": -0.0830274999707143,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 100000.0,
+    "gapBpsAfterTrigger": 39.345483919088764,
+    "tickGapAfterTrigger": 39.27024637952937,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.0007810526104261584,
+    "netAfterGasUsd": -0.05078105261042616,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 250000.0,
+    "gapBpsAfterTrigger": 140.0677734592981,
+    "tickGapAfterTrigger": 139.10284387618208,
+    "bestBackrunUsd": 133352.1432163324,
+    "bestNetBeforeGasUsd": 621.4563897351909,
+    "netAfterGasUsd": 621.4063897351909,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 500000.0,
+    "gapBpsAfterTrigger": 317.30673473146175,
+    "tickGapAfterTrigger": 312.3921953952569,
+    "bestBackrunUsd": 316227.7660168379,
+    "bestNetBeforeGasUsd": 4495.034154454421,
+    "netAfterGasUsd": 4494.984154454421,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 1000000.0,
+    "gapBpsAfterTrigger": 750.5869908862372,
+    "tickGapAfterTrigger": 723.7888259515651,
+    "bestBackrunUsd": 749894.2093324559,
+    "bestNetBeforeGasUsd": 24109.256119645317,
+    "netAfterGasUsd": 24109.206119645318,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 2500000.0,
+    "gapBpsAfterTrigger": 4573.464153533065,
+    "tickGapAfterTrigger": 3766.360888384378,
+    "bestBackrunUsd": 1778279.410038923,
+    "bestNetBeforeGasUsd": 218491.15948544024,
+    "netAfterGasUsd": 218491.10948544025,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 5000000.0,
+    "status": "COVERAGE_BLOCKED"
+   }
+  ],
+  "triggerScanZeroFee": [
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 10000.0,
+    "gapBpsAfterTrigger": 26.327562209385036,
+    "tickGapAfterTrigger": 26.29428051832142,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.008753353503339056,
+    "netAfterGasUsd": -0.05875335350333906,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 25000.0,
+    "gapBpsAfterTrigger": 28.020671956019427,
+    "tickGapAfterTrigger": 27.982886285971706,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.007066147708520987,
+    "netAfterGasUsd": -0.05706614770852099,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 50000.0,
+    "gapBpsAfterTrigger": 30.85122238105864,
+    "tickGapAfterTrigger": 30.805270300289177,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.004245499381399398,
+    "netAfterGasUsd": -0.0542454993813994,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 100000.0,
+    "gapBpsAfterTrigger": 36.52471924830314,
+    "tickGapAfterTrigger": 36.46000134737422,
+    "bestBackrunUsd": 1778.2794100389228,
+    "bestNetBeforeGasUsd": 0.13110349183216385,
+    "netAfterGasUsd": 0.08110349183216385,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 250000.0,
+    "gapBpsAfterTrigger": 53.74990676450197,
+    "tickGapAfterTrigger": 53.60864993774388,
+    "bestBackrunUsd": 23713.737056616552,
+    "bestNetBeforeGasUsd": 22.570880112136365,
+    "netAfterGasUsd": 22.520880112136364,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 500000.0,
+    "gapBpsAfterTrigger": 84.07940195133801,
+    "tickGapAfterTrigger": 83.73208986257008,
+    "bestBackrunUsd": 56234.13251903491,
+    "bestNetBeforeGasUsd": 151.64888054446783,
+    "netAfterGasUsd": 151.59888054446782,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 1000000.0,
+    "gapBpsAfterTrigger": 148.5550187408058,
+    "tickGapAfterTrigger": 147.46976973284148,
+    "bestBackrunUsd": 133352.1432163324,
+    "bestNetBeforeGasUsd": 803.6776381462987,
+    "netAfterGasUsd": 803.6276381462988,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 2500000.0,
+    "gapBpsAfterTrigger": 357.8993884138915,
+    "tickGapAfterTrigger": 351.66119731019364,
+    "bestBackrunUsd": 421696.5034285823,
+    "bestNetBeforeGasUsd": 6086.178997490788,
+    "netAfterGasUsd": 6086.128997490788,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+    "triggerSellUsd": 5000000.0,
+    "gapBpsAfterTrigger": 751.448999528308,
+    "tickGapAfterTrigger": 724.5906586176724,
+    "bestBackrunUsd": 749894.2093324559,
+    "bestNetBeforeGasUsd": 26912.23288379796,
+    "netAfterGasUsd": 26912.18288379796,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 10000.0,
+    "gapBpsAfterTrigger": -18.71544552278226,
+    "tickGapAfterTrigger": -18.733917433387397,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.016303823653768035,
+    "netAfterGasUsd": -0.06630382365376804,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 25000.0,
+    "gapBpsAfterTrigger": -9.081396737996572,
+    "tickGapAfterTrigger": -9.085977093134634,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.02593090712919377,
+    "netAfterGasUsd": -0.07593090712919377,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 50000.0,
+    "gapBpsAfterTrigger": 6.9856783565303004,
+    "tickGapAfterTrigger": 6.983588663317363,
+    "bestBackrunUsd": 10.0,
+    "bestNetBeforeGasUsd": -0.028027499970715297,
+    "netAfterGasUsd": -0.0780274999707153,
+    "tradeable": false,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 100000.0,
+    "gapBpsAfterTrigger": 39.345483919088764,
+    "tickGapAfterTrigger": 39.27024637952937,
+    "bestBackrunUsd": 5623.413251903491,
+    "bestNetBeforeGasUsd": 1.1385047880994534,
+    "netAfterGasUsd": 1.0885047880994534,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 250000.0,
+    "gapBpsAfterTrigger": 140.0677734592981,
+    "tickGapAfterTrigger": 139.10284387618208,
+    "bestBackrunUsd": 133352.1432163324,
+    "bestNetBeforeGasUsd": 688.132461343339,
+    "netAfterGasUsd": 688.082461343339,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 500000.0,
+    "gapBpsAfterTrigger": 317.30673473146175,
+    "tickGapAfterTrigger": 312.3921953952569,
+    "bestBackrunUsd": 316227.7660168379,
+    "bestNetBeforeGasUsd": 4653.1480374628445,
+    "netAfterGasUsd": 4653.098037462844,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 1000000.0,
+    "gapBpsAfterTrigger": 750.5869908862372,
+    "tickGapAfterTrigger": 723.7888259515651,
+    "bestBackrunUsd": 749894.2093324559,
+    "bestNetBeforeGasUsd": 24484.203224311466,
+    "netAfterGasUsd": 24484.153224311467,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 2500000.0,
+    "gapBpsAfterTrigger": 4573.464153533065,
+    "tickGapAfterTrigger": 3766.360888384378,
+    "bestBackrunUsd": 1778279.410038923,
+    "bestNetBeforeGasUsd": 219380.29919045954,
+    "netAfterGasUsd": 219380.24919045955,
+    "tradeable": true,
+    "status": "OK"
+   },
+   {
+    "triggerPool": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+    "triggerSellUsd": 5000000.0,
+    "status": "COVERAGE_BLOCKED"
+   }
+  ],
+  "splitVsSingle": [
+   {
+    "usd": 10000.0,
+    "singlePoolWeth": {
+     "0xc6962004f452be9203591991d15f6b388e09e8d0": 4.3248370718789735,
+     "0xc473e2aee3441bf9240be85eb122abb059a3b57c": 4.302040378855119
+    },
+    "bestSplitWeightPoolA": 1.0,
+    "bestSplitWeth": 4.3248370718789735,
+    "splitGainBps": 0.0
+   },
+   {
+    "usd": 100000.0,
+    "singlePoolWeth": {
+     "0xc6962004f452be9203591991d15f6b388e09e8d0": 43.22648583236156,
+     "0xc473e2aee3441bf9240be85eb122abb059a3b57c": 42.89698764284599
+    },
+    "bestSplitWeightPoolA": 1.0,
+    "bestSplitWeth": 43.22648583236156,
+    "splitGainBps": 0.0
+   },
+   {
+    "usd": 1000000.0,
+    "singlePoolWeth": {
+     "0xc6962004f452be9203591991d15f6b388e09e8d0": 430.1280813553516,
+     "0xc473e2aee3441bf9240be85eb122abb059a3b57c": 415.952482704825
+    },
+    "bestSplitWeightPoolA": 0.92,
+    "bestSplitWeth": 430.22862892430163,
+    "splitGainBps": 2.3376192652491135
+   }
+  ]
+ }
+]

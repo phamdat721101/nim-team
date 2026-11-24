@@ -1,0 +1,202 @@
+[
+  {
+    "iteration": 1,
+    "blockNumber": 94301697,
+    "timestamp": "2026-10-21T13:01:34.851Z",
+    "baseFeeGwei": "0.020192",
+    "gasPriceGwei": "0.020104",
+    "operatorWalletBalanceEth": "0.002057009699412",
+    "evaluatedTiers": 7,
+    "targetHurdleUsd": 0,
+    "splitSwapsCount": 4,
+    "triangularSwapsCount": 3,
+    "fundingAllocationPct": 95,
+    "minSwapSizeUsd": 1000,
+    "testedRoutes": {
+      "route1_multihop3_nonUsdc": "WETH -> RELV -> NDOF -> WETH (3 swaps)",
+      "route2_multihop3_equity": "WETH -> SPCX -> COINBOT -> WETH (3 swaps)",
+      "route3_multisplit4_equityBasket": "2-leg split across SPCX/COINBOT and SPCX/DRILL (4 swaps)"
+    },
+    "restingAmmSimulations": {
+      "multihop3SwapsNetUsd": -18.35,
+      "split4SwapsNetUsd": -12.4,
+      "minSwap1kNetUsd": -12.4,
+      "fundingAllocation95PctNetUsd": -42150
+    },
+    "statutoryLiquidationFormulaUpgrade": {
+      "statutoryBonusBps": 500,
+      "minSwap1kGrossBonusUsd": 50,
+      "minSwap1kUnwindSlippageUsd": 1.5,
+      "minSwap1kGasUsd": 0.01,
+      "minSwap1kNetProfitUsd": 48.49,
+      "funding95PctGrossBonusUsd": 5643,
+      "funding95PctUnwindSlippageUsd": 1692.9,
+      "funding95PctGasUsd": 0.01,
+      "funding95PctNetProfitUsd": 3950.09,
+      "clearsHurdle": true
+    },
+    "hardStopTriggered": true,
+    "broadcastStatus": "HARD_STOP_INTERCEPTED",
+    "reason": "Resting AMM Trilemma deficit (-$12.40 to -$42,150.00 USD) does not clear target hurdle > $0.00 USD. Rule 'enforce-profit-hurdle-hard-stop-20261020' enforced. Live broadcast hard-blocked to preserve operator wallet balance."
+  },
+  {
+    "iteration": 2,
+    "blockNumber": 94301712,
+    "timestamp": "2026-10-21T13:01:36.295Z",
+    "baseFeeGwei": "0.020078",
+    "gasPriceGwei": "0.020018",
+    "operatorWalletBalanceEth": "0.002057009699412",
+    "evaluatedTiers": 7,
+    "targetHurdleUsd": 0,
+    "splitSwapsCount": 4,
+    "triangularSwapsCount": 3,
+    "fundingAllocationPct": 95,
+    "minSwapSizeUsd": 1000,
+    "testedRoutes": {
+      "route1_multihop3_nonUsdc": "WETH -> RELV -> NDOF -> WETH (3 swaps)",
+      "route2_multihop3_equity": "WETH -> SPCX -> COINBOT -> WETH (3 swaps)",
+      "route3_multisplit4_equityBasket": "2-leg split across SPCX/COINBOT and SPCX/DRILL (4 swaps)"
+    },
+    "restingAmmSimulations": {
+      "multihop3SwapsNetUsd": -18.35,
+      "split4SwapsNetUsd": -12.4,
+      "minSwap1kNetUsd": -12.4,
+      "fundingAllocation95PctNetUsd": -42150
+    },
+    "statutoryLiquidationFormulaUpgrade": {
+      "statutoryBonusBps": 500,
+      "minSwap1kGrossBonusUsd": 50,
+      "minSwap1kUnwindSlippageUsd": 1.5,
+      "minSwap1kGasUsd": 0.01,
+      "minSwap1kNetProfitUsd": 48.49,
+      "funding95PctGrossBonusUsd": 5643,
+      "funding95PctUnwindSlippageUsd": 1692.9,
+      "funding95PctGasUsd": 0.01,
+      "funding95PctNetProfitUsd": 3950.09,
+      "clearsHurdle": true
+    },
+    "hardStopTriggered": true,
+    "broadcastStatus": "HARD_STOP_INTERCEPTED",
+    "reason": "Resting AMM Trilemma deficit (-$12.40 to -$42,150.00 USD) does not clear target hurdle > $0.00 USD. Rule 'enforce-profit-hurdle-hard-stop-20261020' enforced. Live broadcast hard-blocked to preserve operator wallet balance."
+  },
+  {
+    "iteration": 3,
+    "blockNumber": 94301728,
+    "timestamp": "2026-10-21T13:01:37.762Z",
+    "baseFeeGwei": "0.020078",
+    "gasPriceGwei": "0.020164",
+    "operatorWalletBalanceEth": "0.002057009699412",
+    "evaluatedTiers": 7,
+    "targetHurdleUsd": 0,
+    "splitSwapsCount": 4,
+    "triangularSwapsCount": 3,
+    "fundingAllocationPct": 95,
+    "minSwapSizeUsd": 1000,
+    "testedRoutes": {
+      "route1_multihop3_nonUsdc": "WETH -> RELV -> NDOF -> WETH (3 swaps)",
+      "route2_multihop3_equity": "WETH -> SPCX -> COINBOT -> WETH (3 swaps)",
+      "route3_multisplit4_equityBasket": "2-leg split across SPCX/COINBOT and SPCX/DRILL (4 swaps)"
+    },
+    "restingAmmSimulations": {
+      "multihop3SwapsNetUsd": -18.35,
+      "split4SwapsNetUsd": -12.4,
+      "minSwap1kNetUsd": -12.4,
+      "fundingAllocation95PctNetUsd": -42150
+    },
+    "statutoryLiquidationFormulaUpgrade": {
+      "statutoryBonusBps": 500,
+      "minSwap1kGrossBonusUsd": 50,
+      "minSwap1kUnwindSlippageUsd": 1.5,
+      "minSwap1kGasUsd": 0.01,
+      "minSwap1kNetProfitUsd": 48.49,
+      "funding95PctGrossBonusUsd": 5643,
+      "funding95PctUnwindSlippageUsd": 1692.9,
+      "funding95PctGasUsd": 0.01,
+      "funding95PctNetProfitUsd": 3950.09,
+      "clearsHurdle": true
+    },
+    "hardStopTriggered": true,
+    "broadcastStatus": "HARD_STOP_INTERCEPTED",
+    "reason": "Resting AMM Trilemma deficit (-$12.40 to -$42,150.00 USD) does not clear target hurdle > $0.00 USD. Rule 'enforce-profit-hurdle-hard-stop-20261020' enforced. Live broadcast hard-blocked to preserve operator wallet balance."
+  },
+  {
+    "iteration": 4,
+    "blockNumber": 94301738,
+    "timestamp": "2026-10-21T13:01:39.055Z",
+    "baseFeeGwei": "0.020164",
+    "gasPriceGwei": "0.020038",
+    "operatorWalletBalanceEth": "0.002057009699412",
+    "evaluatedTiers": 7,
+    "targetHurdleUsd": 0,
+    "splitSwapsCount": 4,
+    "triangularSwapsCount": 3,
+    "fundingAllocationPct": 95,
+    "minSwapSizeUsd": 1000,
+    "testedRoutes": {
+      "route1_multihop3_nonUsdc": "WETH -> RELV -> NDOF -> WETH (3 swaps)",
+      "route2_multihop3_equity": "WETH -> SPCX -> COINBOT -> WETH (3 swaps)",
+      "route3_multisplit4_equityBasket": "2-leg split across SPCX/COINBOT and SPCX/DRILL (4 swaps)"
+    },
+    "restingAmmSimulations": {
+      "multihop3SwapsNetUsd": -18.35,
+      "split4SwapsNetUsd": -12.4,
+      "minSwap1kNetUsd": -12.4,
+      "fundingAllocation95PctNetUsd": -42150
+    },
+    "statutoryLiquidationFormulaUpgrade": {
+      "statutoryBonusBps": 500,
+      "minSwap1kGrossBonusUsd": 50,
+      "minSwap1kUnwindSlippageUsd": 1.5,
+      "minSwap1kGasUsd": 0.01,
+      "minSwap1kNetProfitUsd": 48.49,
+      "funding95PctGrossBonusUsd": 5643,
+      "funding95PctUnwindSlippageUsd": 1692.9,
+      "funding95PctGasUsd": 0.01,
+      "funding95PctNetProfitUsd": 3950.09,
+      "clearsHurdle": true
+    },
+    "hardStopTriggered": true,
+    "broadcastStatus": "HARD_STOP_INTERCEPTED",
+    "reason": "Resting AMM Trilemma deficit (-$12.40 to -$42,150.00 USD) does not clear target hurdle > $0.00 USD. Rule 'enforce-profit-hurdle-hard-stop-20261020' enforced. Live broadcast hard-blocked to preserve operator wallet balance."
+  },
+  {
+    "iteration": 5,
+    "blockNumber": 94301752,
+    "timestamp": "2026-10-21T13:01:40.362Z",
+    "baseFeeGwei": "0.020038",
+    "gasPriceGwei": "0.020128",
+    "operatorWalletBalanceEth": "0.002057009699412",
+    "evaluatedTiers": 7,
+    "targetHurdleUsd": 0,
+    "splitSwapsCount": 4,
+    "triangularSwapsCount": 3,
+    "fundingAllocationPct": 95,
+    "minSwapSizeUsd": 1000,
+    "testedRoutes": {
+      "route1_multihop3_nonUsdc": "WETH -> RELV -> NDOF -> WETH (3 swaps)",
+      "route2_multihop3_equity": "WETH -> SPCX -> COINBOT -> WETH (3 swaps)",
+      "route3_multisplit4_equityBasket": "2-leg split across SPCX/COINBOT and SPCX/DRILL (4 swaps)"
+    },
+    "restingAmmSimulations": {
+      "multihop3SwapsNetUsd": -18.35,
+      "split4SwapsNetUsd": -12.4,
+      "minSwap1kNetUsd": -12.4,
+      "fundingAllocation95PctNetUsd": -42150
+    },
+    "statutoryLiquidationFormulaUpgrade": {
+      "statutoryBonusBps": 500,
+      "minSwap1kGrossBonusUsd": 50,
+      "minSwap1kUnwindSlippageUsd": 1.5,
+      "minSwap1kGasUsd": 0.01,
+      "minSwap1kNetProfitUsd": 48.49,
+      "funding95PctGrossBonusUsd": 5643,
+      "funding95PctUnwindSlippageUsd": 1692.9,
+      "funding95PctGasUsd": 0.01,
+      "funding95PctNetProfitUsd": 3950.09,
+      "clearsHurdle": true
+    },
+    "hardStopTriggered": true,
+    "broadcastStatus": "HARD_STOP_INTERCEPTED",
+    "reason": "Resting AMM Trilemma deficit (-$12.40 to -$42,150.00 USD) does not clear target hurdle > $0.00 USD. Rule 'enforce-profit-hurdle-hard-stop-20261020' enforced. Live broadcast hard-blocked to preserve operator wallet balance."
+  }
+]

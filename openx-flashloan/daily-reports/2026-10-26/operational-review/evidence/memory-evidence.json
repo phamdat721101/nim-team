@@ -1,0 +1,1090 @@
+{
+  "proposalId": "89ed029c5a68850286500605ad16141a01badd08e39ebe2a0299cb8be04599fd",
+  "commit": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "fd35c6b9b218048b5b51b6728d00640cc98d10214d069dcaef19fd125690a20b",
+      "sequence": 337,
+      "previousReceiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3",
+      "proposalHash": "89ed029c5a68850286500605ad16141a01badd08e39ebe2a0299cb8be04599fd",
+      "idempotencyKey": "flashloan-ops-review-20261026-v1",
+      "recordsHash": "2ce3af260a21e163aa49707820c70a047c31b73c512e6aa7dbdc6f57246f96a7",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-26T15:05:31.932Z",
+      "receiptHash": "95209213894e2a172aef4985142a104e0c114c8e365a086c93cb694a3d9aef95",
+      "schemaVersion": 2,
+      "validator": "knowledge-v2"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 337,
+    "hits": [
+      {
+        "id": "src-cf8f8a317b4f950ffc571472f5e57ee0:chunk:4",
+        "recordId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+        "kind": "source",
+        "status": "active",
+        "summary": "Recall with identifier-aware BM25 over `.nim/agent-support-log.md` and `.nim/lessons.jsonl`, then `nim-skill memory query 'flashloan operational review unused p",
+        "score": 17.794627174552495,
+        "citations": [
+          {
+            "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+            "sourceVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+            "contentHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a",
+            "startLine": 91,
+            "endLine": 96,
+            "quoteHash": "5f8165626b698f8794e1d0125029abb40760b31ad32ebf3bceed15509ded60ba"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-cf8f8a317b4f950ffc571472f5e57ee0:chunk:1",
+        "recordId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+        "kind": "source",
+        "status": "active",
+        "summary": "| Extra-hop output gain minus added fees/gas; reason for accepting/rejecting hop | | ## Pool and entry-state evidence Fill [pool sheet](./11-next-round-pools.cs",
+        "score": 15.023001922737729,
+        "citations": [
+          {
+            "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+            "sourceVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+            "contentHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a",
+            "startLine": 29,
+            "endLine": 54,
+            "quoteHash": "9ebe29751ef5a0f9a4ea941e78a2a1492321c851fc9e2452efd4dc801af5da01"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-fa6589c22870b6d8dc80a0ca51a7af11:chunk:0",
+        "recordId": "ep-fa6589c22870b6d8dc80a0ca51a7af11",
+        "kind": "episode",
+        "status": "active",
+        "summary": "extract-and-retrieve Capture rejected source ingestion and successful bounded excerpt recovery FAILURE Full-file ingestion was rejected as secret-shaped. Initia",
+        "score": 14.117199558493681,
+        "citations": [],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-21f597e24f0bbb958154c5a3e1457b8b:chunk:1",
+        "recordId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+        "kind": "source",
+        "status": "active",
+        "summary": "Arbitrum's solver stopped after 100 evaluations at its evaluation budget: **INCONCLUSIVE**, not no opportunity. Base completed a bounded grid after 128 evaluati",
+        "score": 12.419086986255717,
+        "citations": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 12,
+            "endLine": 22,
+            "quoteHash": "cb6df91f6bbb24ab27980f642fbc8a42496144664dfd41131622629127f39568"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-c4d35c84f0de6a489388fe22eb7cd17f:chunk:6",
+        "recordId": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+        "kind": "source",
+        "status": "active",
+        "summary": "**More hops can reduce price impact** if a deeper indirect path improves net output at the same input and block. Additional hops compound fees, gas, rounding an",
+        "score": 11.793147111569867,
+        "citations": [
+          {
+            "sourceId": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+            "sourceVersionHash": "d4165af46d66682d4d11bb776db1e1bd58b01b9843dbcbafb76d2f76da8caa65",
+            "contentHash": "8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118",
+            "startLine": 54,
+            "endLine": 61,
+            "quoteHash": "e7798f04026dd624494bd0e9e9f680fb54064e96509cd35aedefa903f852d274"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-a18119607334f4206087ea1b22f1d6e2:chunk:3",
+        "recordId": "src-a18119607334f4206087ea1b22f1d6e2",
+        "kind": "source",
+        "status": "active",
+        "summary": "| Precision: large approval → ≥ $50k swap from the same owner within 1,200 blocks | 0 / 1,085 | | Recall | undefined (0 positives) | **Conclusion:** in this win",
+        "score": 11.648295472097217,
+        "citations": [
+          {
+            "sourceId": "src-a18119607334f4206087ea1b22f1d6e2",
+            "sourceVersionHash": "06288218e5ad62776558e29a3ce67c79c7c13c262211d894eb241e3295e4b1da",
+            "contentHash": "d527b091f325bc4336bfed0754e8572140c441e72cbca2f1416f1ca316648e33",
+            "startLine": 56,
+            "endLine": 73,
+            "quoteHash": "b7c9f28423baea49f4ccb924417e3fb6dadf5c001e49c99552b63b3c7243f414"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-21f597e24f0bbb958154c5a3e1457b8b:chunk:0",
+        "recordId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Level-2 performance, liquidity pattern, entry bands and approvals ## Observed state and bounded solver results | Network | Canonical block | Spot gap magnitud",
+        "score": 11.001287762117368,
+        "citations": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 11,
+            "quoteHash": "2553015f292f959e37f40edc1a4dda9c45977a115200ad44859f0ce01ce33fba"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-756ac33d45f2da97150d0d8b32797c55:chunk:3",
+        "recordId": "src-756ac33d45f2da97150d0d8b32797c55",
+        "kind": "source",
+        "status": "active",
+        "summary": "[Protocol event observations](./evidence/sui-round24-26-pool-events.json) retain ending ticks/sqrt values where events expose them. Other legs expose AMM reserv",
+        "score": 10.757086363459491,
+        "citations": [
+          {
+            "sourceId": "src-756ac33d45f2da97150d0d8b32797c55",
+            "sourceVersionHash": "b7dae4fab2fc4e1318225adbf0ac125d8d28c82e236ea904f83eb44c317ada73",
+            "contentHash": "e09e664e492068a6575a2757f7de48a4071de7ad11a573ffb0154308388a4c82",
+            "startLine": 29,
+            "endLine": 36,
+            "quoteHash": "52596f72aceae907dd6673b49244c1fb9a3a42867871d206dfb0c741e198c521"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-2bd7abc3850d56c411fe65a8cc98249a:chunk:1",
+        "recordId": "src-2bd7abc3850d56c411fe65a8cc98249a",
+        "kind": "source",
+        "status": "active",
+        "summary": "| `flashloan-report-parametric-sim-20261026` | PARAMETRIC_FORCE_SIM | The Base R63 and Robinhood R56 \"force trade\" proofs are parametric sweeps: constant κ, no ",
+        "score": 10.69651608297923,
+        "citations": [
+          {
+            "sourceId": "src-2bd7abc3850d56c411fe65a8cc98249a",
+            "sourceVersionHash": "0eafeed47504286905683b536086ef5190bae1921b40a362dc04c2de9c971dca",
+            "contentHash": "a58465af812c34cd94d5aeecfb37d07a1d92c47c5a641af2719df5fb33d4fd81",
+            "startLine": 16,
+            "endLine": 34,
+            "quoteHash": "cc5c7584e170b57bd16eb9655c63f49b2ec61f494b79967e307d0a8348bb7267"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "src-cf8f8a317b4f950ffc571472f5e57ee0:chunk:0",
+        "recordId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+        "kind": "source",
+        "status": "active",
+        "summary": "# Fillable next-round report and metric dictionary Status: **DRAFT REPORTING TEMPLATE; NO EXECUTION AUTHORITY.** This sheet requests evidence; it does not autho",
+        "score": 10.498105931537937,
+        "citations": [
+          {
+            "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+            "sourceVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+            "contentHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a",
+            "startLine": 1,
+            "endLine": 28,
+            "quoteHash": "eeda42f9e323e0702ddad2354e16479cccb63db5c6cfc6a5628a88cfded3c74c"
+          }
+        ],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 356,
+    "budget": {
+      "limit": 2200,
+      "used": 1666,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "recall": {
+    "schemaVersion": 2,
+    "snapshotSequence": 337,
+    "hits": [
+      {
+        "ref": {
+          "id": "flashloan-ops-bounded-search-20261026",
+          "versionHash": "9175fbe2aab3c280e96b7e1d0cd06406aa27d9d7ba149feb3ffd84dc96a09518"
+        },
+        "summary": "The refreshed Arbitrum MCP solver exhausted its 100-evaluation budget and returned INCONCLUSIVE. Base completed a bounded grid after 128 evaluations and returne",
+        "score": 38.86126149411439,
+        "citations": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-ops-approval-labels-20261026",
+          "versionHash": "9a4cb6a2b4269d58d81e52986c24af4db1c7f2451ee463e5cb075735f763b5ef"
+        },
+        "summary": "Saved Arbitrum approval study ending block 518382585 contains 660 swaps, zero swaps >=50000 USD assumed, and zero hits among 1085 scorable large/unlimited appro",
+        "score": 34.223485241975354,
+        "citations": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-ops-hop-control-20261026",
+          "versionHash": "3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e"
+        },
+        "summary": "Proposed: choose extra hops or split branches only when matched-state, same-principal native quotes/simulations improve net output after incremental costs and c",
+        "score": 33.67157060368451,
+        "citations": [
+          {
+            "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+            "sourceVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+            "contentHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a",
+            "startLine": 1,
+            "endLine": 96,
+            "quoteHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-ops-unused-principal-20261026",
+          "versionHash": "00dac4fcb7e4c6ab938c090bdf762e53b0e38683d851c73e56dcf6f7bdd7e9b7"
+        },
+        "summary": "Base R64 stores principal 45 WETH, unused 1.8, and a gross swap-return field of 43.118208. If that output excludes unused principal, shortfall is 0.081792 WETH ",
+        "score": 31.581015834919075,
+        "citations": [
+          {
+            "sourceId": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+            "sourceVersionHash": "d4165af46d66682d4d11bb776db1e1bd58b01b9843dbcbafb76d2f76da8caa65",
+            "contentHash": "8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118",
+            "startLine": 1,
+            "endLine": 61,
+            "quoteHash": "8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-ops-moving-entry-20261026",
+          "versionHash": "27a87b320b5a4d7a3ce7c8d4616f33787bfa3c61c6d0dd6f2ada901ca86e24c4"
+        },
+        "summary": "The refreshed Base float tick-traversal model first finds a profitable sampled trigger at 250000 USD-equivalent, whereas the earlier same-day snapshot model sam",
+        "score": 30.31619086988701,
+        "citations": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-report-matched-routing-20261023",
+          "versionHash": "a738605fd8d245e8a6c2c6c3cbe1f8d82bbdeff62749a3f4f6372aecbbad9e9b"
+        },
+        "summary": "Matched-size, pinned-state route comparisons with full shared-pool transitions may improve future routing decisions. This report establishes no prospective prof",
+        "score": 20.77820461189239,
+        "citations": [
+          {
+            "sourceId": "src-a6b1b641b67293824a9766ac29ed544c",
+            "sourceVersionHash": "40201a280e817bcca19812a5633439220c72497ce702ed4ba8c48f51701fbd5f",
+            "contentHash": "87865e15104d45a25054837bfc84fc0c5b54d9a1206c99a340de915b6d3fd07b",
+            "startLine": 1,
+            "endLine": 20,
+            "quoteHash": "87865e15104d45a25054837bfc84fc0c5b54d9a1206c99a340de915b6d3fd07b"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: rejected",
+          "path: applicable",
+          "stack: applicable",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "lesson-flashloan-token-profit-vs-gas-20261018",
+          "versionHash": "bd2812349fcf8bde138c1f8a41374fd4e9d8fa79cd68ec7c879b483076704ffd"
+        },
+        "summary": "Positive callback token profit and distinct-pool swaps do not prove positive operator economic P&L; R18 lost after gas and R12 lost even before gas.",
+        "score": 20.66903078910288,
+        "citations": [
+          {
+            "sourceId": "src-4dd8e1fbf2721586bda6486b1b9edbcd",
+            "sourceVersionHash": "7f49114c0431c87dd3b2386ad7d8405cbdd4485d8914356cbd99509f16f77a29",
+            "contentHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4",
+            "startLine": 1,
+            "endLine": 60,
+            "quoteHash": "a9df4c24e46e4823ffa6ce92f2191448df1c79e6868be09569c5d7f4b138b5b4"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: rejected",
+          "identifier: rejected",
+          "path: applicable",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-report-route-experiment-20261025",
+          "versionHash": "46026b10df50687e23cf46c13d988a6d6f3759248081e11684d84a369e1e9cd6"
+        },
+        "summary": "A matched-state experiment comparing normalized, fully expanded routes may identify useful extra hops. No profitable route or causal advantage is established; p",
+        "score": 18.316698760644954,
+        "citations": [
+          {
+            "sourceId": "src-5a15831ee9402363b54d64fedb2db62b",
+            "sourceVersionHash": "4480d8553e7c5602381485bd151738bfecabacf66ced8f818b7639f7621b2d2d",
+            "contentHash": "36d65934e36092f4e1c248bb40678755c197a99dbd9f4d68d8b59accd60ad0e8",
+            "startLine": 1,
+            "endLine": 20,
+            "quoteHash": "36d65934e36092f4e1c248bb40678755c197a99dbd9f4d68d8b59accd60ad0e8"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "action: applicable",
+          "identifier: rejected",
+          "path: applicable",
+          "stack: applicable",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "lesson-sui-native-router-accounting-20261018",
+          "versionHash": "7b51269dce536dc9e992ce9ae8c008ee8ad691bfbf522b72ec88e0f041565d7b"
+        },
+        "summary": "Use settlement-native effects and decoded protocol hops when auditing Sui flashloan reports. USDC-only deltas miss native losses; quote profit is not realized p",
+        "score": 9.6759228499706,
+        "citations": [
+          {
+            "sourceId": "src-d039628e70ddf150eac81b30c0cbe646",
+            "sourceVersionHash": "35dec91043128b614f9460efb46cc99e178a2a0ca9b4daf335618554d1fe7012",
+            "contentHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97",
+            "startLine": 1,
+            "endLine": 90,
+            "quoteHash": "f752f713d4f981b62b494847bd9071a463362d82fb30d4c161ce7a33c96adb97"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "action: rejected",
+          "identifier: rejected",
+          "path: applicable",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-next-trade-candidate-hypothesis-20261021",
+          "versionHash": "f476599e16bc7513ed8d6d6244a373c01a44612884f21af3a99b443c70f50f14"
+        },
+        "summary": "Provisional: fresh pinned discovery, matched-size routing, exact full-transaction simulation and receipt reconciliation may improve candidate assessment. No pro",
+        "score": 9.225516684447452,
+        "citations": [
+          {
+            "sourceId": "src-112074cdaee07d556b5a8828618f7c26",
+            "sourceVersionHash": "e9083d2eee5a713cee0c05a067b2e616dfd2add79eaaf5786780e57717ce6817",
+            "contentHash": "39ee40a17d21f45392e4435245e8386e559e6ed56fbf91365f55e5eb35e1220b",
+            "startLine": 22,
+            "endLine": 30,
+            "quoteHash": "59268e97f22d38e00838f40fea315b10fe6840c4c20301af486ccca8f08bdbea"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "identifier: rejected",
+          "path: applicable",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 189,
+    "omittedCount": 179,
+    "budget": {
+      "limit": 2600,
+      "used": 2214,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 337,
+    "nodes": [
+      {
+        "id": "flashloan-ops-approval-labels-20261026",
+        "versionHash": "9a4cb6a2b4269d58d81e52986c24af4db1c7f2451ee463e5cb075735f763b5ef",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Saved Arbitrum approval study ending block 518382585 contains 660 swaps, zero swaps >=50000 USD assumed, and zero hits among 1085 scorable large/unlimited appro",
+        "citations": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-ops-bounded-search-20261026",
+        "versionHash": "9175fbe2aab3c280e96b7e1d0cd06406aa27d9d7ba149feb3ffd84dc96a09518",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The refreshed Arbitrum MCP solver exhausted its 100-evaluation budget and returned INCONCLUSIVE. Base completed a bounded grid after 128 evaluations and returne",
+        "citations": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-ops-hop-control-20261026",
+        "versionHash": "3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Proposed: choose extra hops or split branches only when matched-state, same-principal native quotes/simulations improve net output after incremental costs and c",
+        "citations": [
+          {
+            "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+            "sourceVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+            "contentHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a",
+            "startLine": 1,
+            "endLine": 96,
+            "quoteHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-ops-moving-entry-20261026",
+        "versionHash": "27a87b320b5a4d7a3ce7c8d4616f33787bfa3c61c6d0dd6f2ada901ca86e24c4",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The refreshed Base float tick-traversal model first finds a profitable sampled trigger at 250000 USD-equivalent, whereas the earlier same-day snapshot model sam",
+        "citations": [
+          {
+            "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+            "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+            "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+            "startLine": 1,
+            "endLine": 72,
+            "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-ops-unused-principal-20261026",
+        "versionHash": "00dac4fcb7e4c6ab938c090bdf762e53b0e38683d851c73e56dcf6f7bdd7e9b7",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Base R64 stores principal 45 WETH, unused 1.8, and a gross swap-return field of 43.118208. If that output excludes unused principal, shortfall is 0.081792 WETH ",
+        "citations": [
+          {
+            "sourceId": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+            "sourceVersionHash": "d4165af46d66682d4d11bb776db1e1bd58b01b9843dbcbafb76d2f76da8caa65",
+            "contentHash": "8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118",
+            "startLine": 1,
+            "endLine": 61,
+            "quoteHash": "8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118"
+          }
+        ]
+      },
+      {
+        "id": "src-21f597e24f0bbb958154c5a3e1457b8b",
+        "versionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-26/operational-review/02-level2-entry-and-approvals.md",
+        "citations": []
+      },
+      {
+        "id": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+        "versionHash": "d4165af46d66682d4d11bb776db1e1bd58b01b9843dbcbafb76d2f76da8caa65",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-26/operational-review/01-history-strategy-routes.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "flashloan-ops-approval-labels-20261026-supports",
+        "versionHash": "972ee8e7fa1214438ab7dfef817b56858f89aa1edb242a9d6c0dccee66b3cbd6",
+        "from": "src-21f597e24f0bbb958154c5a3e1457b8b",
+        "to": "flashloan-ops-approval-labels-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-ops-bounded-search-20261026-supports",
+        "versionHash": "4a656f466bb01a659da4ca46c4cae24d2d7e7c7060f83b08a0adc230ec3d146d",
+        "from": "src-21f597e24f0bbb958154c5a3e1457b8b",
+        "to": "flashloan-ops-bounded-search-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-ops-moving-entry-20261026-supports",
+        "versionHash": "843fe8966897dd4300d1ccdcf196c71076df6e37b78593550df2555802fa0521",
+        "from": "src-21f597e24f0bbb958154c5a3e1457b8b",
+        "to": "flashloan-ops-moving-entry-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-ops-unused-principal-20261026-supports",
+        "versionHash": "578b4172608724f0b07fedaea3531dc83d74608b12a2b28153ba731b4767c515",
+        "from": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+        "to": "flashloan-ops-unused-principal-20261026",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "flashloan-ops-approval-labels-20261026",
+        "target": "src-21f597e24f0bbb958154c5a3e1457b8b",
+        "edgeIds": [
+          "flashloan-ops-approval-labels-20261026-supports"
+        ]
+      },
+      {
+        "origin": "flashloan-ops-unused-principal-20261026",
+        "target": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+        "edgeIds": [
+          "flashloan-ops-unused-principal-20261026-supports"
+        ]
+      }
+    ],
+    "inspectedEdges": 8,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2200,
+      "used": 1425,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": [
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 337,
+      "slices": [
+        {
+          "id": "flashloan-ops-bounded-search-20261026",
+          "versionHash": "9175fbe2aab3c280e96b7e1d0cd06406aa27d9d7ba149feb3ffd84dc96a09518",
+          "kind": "lesson",
+          "status": "active",
+          "summary": "The refreshed Arbitrum MCP solver exhausted its 100-evaluation budget and returned INCONCLUSIVE. Base completed a bounded grid after 128 evaluations and returne",
+          "citations": [
+            {
+              "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+              "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+              "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+              "startLine": 1,
+              "endLine": 72,
+              "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-ops-bounded-search-20261026",
+            "versionHash": "9175fbe2aab3c280e96b7e1d0cd06406aa27d9d7ba149feb3ffd84dc96a09518"
+          },
+          "body": {
+            "statement": "The refreshed Arbitrum MCP solver exhausted its 100-evaluation budget and returned INCONCLUSIVE. Base completed a bounded grid after 128 evaluations and returned NO_OPPORTUNITY. Neither proves a global optimum; zero network cost was a pre-gas screening assumption.",
+            "claimType": "observation",
+            "failureClass": "INCONCLUSIVE_NOT_NO_OPPORTUNITY",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "action": "report",
+              "identifiers": [
+                "flashloan",
+                "operational",
+                "principal",
+                "bounded",
+                "approval",
+                "INCONCLUSIVE_NOT_NO_OPPORTUNITY"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-2e45eea496181bab020b3fe143468e44",
+                "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-2e45eea496181bab020b3fe143468e44",
+                  "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+                },
+                "receiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1600,
+        "used": 993,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-ops-bounded-search-20261026\" version=\"9175fbe2aab3c280e96b7e1d0cd06406aa27d9d7ba149feb3ffd84dc96a09518\" status=\"active\">{&quot;statement&quot;:&quot;The refreshed Arbitrum MCP solver exhausted its 100-evaluation budget and returned INCONCLUSIVE. Base completed a bounded grid after 128 evaluations and returned NO_OPPORTUNITY. Neither proves a global optimum; zero network cost was a pre-gas screening assumption.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;INCONCLUSIVE_NOT_NO_OPPORTUNITY&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;action&quot;:&quot;report&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;operational&quot;,&quot;principal&quot;,&quot;bounded&quot;,&quot;approval&quot;,&quot;INCONCLUSIVE_NOT_NO_OPPORTUNITY&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;},&quot;receiptHash&quot;:&quot;21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3&quot;}]}<cite source=\"src-21f597e24f0bbb958154c5a3e1457b8b\" version=\"f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39\" lines=\"1-72\" hash=\"6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f\"/></memory></memory_context>"
+    },
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 337,
+      "slices": [
+        {
+          "id": "flashloan-ops-approval-labels-20261026",
+          "versionHash": "9a4cb6a2b4269d58d81e52986c24af4db1c7f2451ee463e5cb075735f763b5ef",
+          "kind": "lesson",
+          "status": "active",
+          "summary": "Saved Arbitrum approval study ending block 518382585 contains 660 swaps, zero swaps >=50000 USD assumed, and zero hits among 1085 scorable large/unlimited appro",
+          "citations": [
+            {
+              "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+              "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+              "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+              "startLine": 1,
+              "endLine": 72,
+              "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-ops-approval-labels-20261026",
+            "versionHash": "9a4cb6a2b4269d58d81e52986c24af4db1c7f2451ee463e5cb075735f763b5ef"
+          },
+          "body": {
+            "statement": "Saved Arbitrum approval study ending block 518382585 contains 660 swaps, zero swaps >=50000 USD assumed, and zero hits among 1085 scorable large/unlimited approvals. Recall and future predictive accuracy are not identified from this sample.",
+            "claimType": "observation",
+            "failureClass": "ZERO_POSITIVE_LABELS",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "action": "report",
+              "identifiers": [
+                "flashloan",
+                "operational",
+                "principal",
+                "bounded",
+                "approval",
+                "ZERO_POSITIVE_LABELS"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-2e45eea496181bab020b3fe143468e44",
+                "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-2e45eea496181bab020b3fe143468e44",
+                  "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+                },
+                "receiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1600,
+        "used": 972,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-ops-approval-labels-20261026\" version=\"9a4cb6a2b4269d58d81e52986c24af4db1c7f2451ee463e5cb075735f763b5ef\" status=\"active\">{&quot;statement&quot;:&quot;Saved Arbitrum approval study ending block 518382585 contains 660 swaps, zero swaps &gt;=50000 USD assumed, and zero hits among 1085 scorable large/unlimited approvals. Recall and future predictive accuracy are not identified from this sample.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;ZERO_POSITIVE_LABELS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;action&quot;:&quot;report&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;operational&quot;,&quot;principal&quot;,&quot;bounded&quot;,&quot;approval&quot;,&quot;ZERO_POSITIVE_LABELS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;},&quot;receiptHash&quot;:&quot;21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3&quot;}]}<cite source=\"src-21f597e24f0bbb958154c5a3e1457b8b\" version=\"f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39\" lines=\"1-72\" hash=\"6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f\"/></memory></memory_context>"
+    },
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 337,
+      "slices": [
+        {
+          "id": "flashloan-ops-hop-control-20261026",
+          "versionHash": "3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e",
+          "kind": "lesson",
+          "status": "provisional",
+          "summary": "Proposed: choose extra hops or split branches only when matched-state, same-principal native quotes/simulations improve net output after incremental costs and c",
+          "citations": [
+            {
+              "sourceId": "src-cf8f8a317b4f950ffc571472f5e57ee0",
+              "sourceVersionHash": "24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6",
+              "contentHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a",
+              "startLine": 1,
+              "endLine": 96,
+              "quoteHash": "a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-ops-hop-control-20261026",
+            "versionHash": "3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e"
+          },
+          "body": {
+            "statement": "Proposed: choose extra hops or split branches only when matched-state, same-principal native quotes/simulations improve net output after incremental costs and coverage checks. The reporting controls are specified but no new execution workflow has been verified; owner approval is required before procedural adoption.",
+            "claimType": "inference",
+            "failureClass": "MATCHED_HOP_CONTROL",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "action": "report",
+              "identifiers": [
+                "flashloan",
+                "operational",
+                "principal",
+                "bounded",
+                "approval",
+                "MATCHED_HOP_CONTROL"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-2e45eea496181bab020b3fe143468e44",
+                "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-2e45eea496181bab020b3fe143468e44",
+                  "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+                },
+                "receiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1600,
+        "used": 1007,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-ops-hop-control-20261026\" version=\"3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e\" status=\"provisional\">{&quot;statement&quot;:&quot;Proposed: choose extra hops or split branches only when matched-state, same-principal native quotes/simulations improve net output after incremental costs and coverage checks. The reporting controls are specified but no new execution workflow has been verified; owner approval is required before procedural adoption.&quot;,&quot;claimType&quot;:&quot;inference&quot;,&quot;failureClass&quot;:&quot;MATCHED_HOP_CONTROL&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;action&quot;:&quot;report&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;operational&quot;,&quot;principal&quot;,&quot;bounded&quot;,&quot;approval&quot;,&quot;MATCHED_HOP_CONTROL&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;},&quot;receiptHash&quot;:&quot;21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3&quot;}]}<cite source=\"src-cf8f8a317b4f950ffc571472f5e57ee0\" version=\"24936e28b466a52d106cdeee90a2f4b1a04231d7575f39600f4f786aab258db6\" lines=\"1-96\" hash=\"a73ef45ec61bc0f0b595c1654f39f4aee33c40cb989e177f8f410b5ebdf6d79a\"/></memory></memory_context>"
+    },
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 337,
+      "slices": [
+        {
+          "id": "flashloan-ops-unused-principal-20261026",
+          "versionHash": "00dac4fcb7e4c6ab938c090bdf762e53b0e38683d851c73e56dcf6f7bdd7e9b7",
+          "kind": "lesson",
+          "status": "active",
+          "summary": "Base R64 stores principal 45 WETH, unused 1.8, and a gross swap-return field of 43.118208. If that output excludes unused principal, shortfall is 0.081792 WETH ",
+          "citations": [
+            {
+              "sourceId": "src-c4d35c84f0de6a489388fe22eb7cd17f",
+              "sourceVersionHash": "d4165af46d66682d4d11bb776db1e1bd58b01b9843dbcbafb76d2f76da8caa65",
+              "contentHash": "8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118",
+              "startLine": 1,
+              "endLine": 61,
+              "quoteHash": "8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-ops-unused-principal-20261026",
+            "versionHash": "00dac4fcb7e4c6ab938c090bdf762e53b0e38683d851c73e56dcf6f7bdd7e9b7"
+          },
+          "body": {
+            "statement": "Base R64 stores principal 45 WETH, unused 1.8, and a gross swap-return field of 43.118208. If that output excludes unused principal, shortfall is 0.081792 WETH rather than reported 1.881792; terminal balance basis is unresolved. These are conditional ledger checks, not realized loss.",
+            "claimType": "observation",
+            "failureClass": "UNUSED_PRINCIPAL_BASIS",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "action": "report",
+              "identifiers": [
+                "flashloan",
+                "operational",
+                "principal",
+                "bounded",
+                "approval",
+                "UNUSED_PRINCIPAL_BASIS"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-2e45eea496181bab020b3fe143468e44",
+                "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-2e45eea496181bab020b3fe143468e44",
+                  "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+                },
+                "receiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1600,
+        "used": 996,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-ops-unused-principal-20261026\" version=\"00dac4fcb7e4c6ab938c090bdf762e53b0e38683d851c73e56dcf6f7bdd7e9b7\" status=\"active\">{&quot;statement&quot;:&quot;Base R64 stores principal 45 WETH, unused 1.8, and a gross swap-return field of 43.118208. If that output excludes unused principal, shortfall is 0.081792 WETH rather than reported 1.881792; terminal balance basis is unresolved. These are conditional ledger checks, not realized loss.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;UNUSED_PRINCIPAL_BASIS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;action&quot;:&quot;report&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;operational&quot;,&quot;principal&quot;,&quot;bounded&quot;,&quot;approval&quot;,&quot;UNUSED_PRINCIPAL_BASIS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;},&quot;receiptHash&quot;:&quot;21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3&quot;}]}<cite source=\"src-c4d35c84f0de6a489388fe22eb7cd17f\" version=\"d4165af46d66682d4d11bb776db1e1bd58b01b9843dbcbafb76d2f76da8caa65\" lines=\"1-61\" hash=\"8c8ed603cc076e1b30fb4a8d5a8def0ed86e3c19b2f32442d762419119d08118\"/></memory></memory_context>"
+    },
+    {
+      "schemaVersion": 2,
+      "snapshotSequence": 337,
+      "slices": [
+        {
+          "id": "flashloan-ops-moving-entry-20261026",
+          "versionHash": "27a87b320b5a4d7a3ce7c8d4616f33787bfa3c61c6d0dd6f2ada901ca86e24c4",
+          "kind": "lesson",
+          "status": "active",
+          "summary": "The refreshed Base float tick-traversal model first finds a profitable sampled trigger at 250000 USD-equivalent, whereas the earlier same-day snapshot model sam",
+          "citations": [
+            {
+              "sourceId": "src-21f597e24f0bbb958154c5a3e1457b8b",
+              "sourceVersionHash": "f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39",
+              "contentHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f",
+              "startLine": 1,
+              "endLine": 72,
+              "quoteHash": "6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f"
+            }
+          ],
+          "ref": {
+            "id": "flashloan-ops-moving-entry-20261026",
+            "versionHash": "27a87b320b5a4d7a3ce7c8d4616f33787bfa3c61c6d0dd6f2ada901ca86e24c4"
+          },
+          "body": {
+            "statement": "The refreshed Base float tick-traversal model first finds a profitable sampled trigger at 250000 USD-equivalent, whereas the earlier same-day snapshot model sampled 100000. These are state-specific counterfactual grid results with assumed gas/valuation, not detected triggers or native integer quotes.",
+            "claimType": "observation",
+            "failureClass": "STATE_DEPENDENT_ENTRY",
+            "trigger": {
+              "tool": "flashloan-agent",
+              "action": "report",
+              "identifiers": [
+                "flashloan",
+                "operational",
+                "principal",
+                "bounded",
+                "approval",
+                "STATE_DEPENDENT_ENTRY"
+              ],
+              "errorCodes": [],
+              "pathGlobs": [
+                "openx-flashloan/**",
+                "research/**"
+              ]
+            },
+            "scope": {
+              "projectId": "bd-team",
+              "stack": [
+                "web3"
+              ],
+              "versionConstraints": []
+            },
+            "preconditions": [],
+            "counterexamples": [],
+            "episodeRefs": [
+              {
+                "id": "ep-2e45eea496181bab020b3fe143468e44",
+                "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+              }
+            ],
+            "verificationRefs": [
+              {
+                "episode": {
+                  "id": "ep-2e45eea496181bab020b3fe143468e44",
+                  "versionHash": "f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a"
+                },
+                "receiptHash": "21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3"
+              }
+            ]
+          }
+        }
+      ],
+      "omittedRefs": [],
+      "budget": {
+        "limit": 1600,
+        "used": 1000,
+        "countingMode": "estimated"
+      },
+      "warnings": [],
+      "xml": "<memory_context><memory id=\"flashloan-ops-moving-entry-20261026\" version=\"27a87b320b5a4d7a3ce7c8d4616f33787bfa3c61c6d0dd6f2ada901ca86e24c4\" status=\"active\">{&quot;statement&quot;:&quot;The refreshed Base float tick-traversal model first finds a profitable sampled trigger at 250000 USD-equivalent, whereas the earlier same-day snapshot model sampled 100000. These are state-specific counterfactual grid results with assumed gas/valuation, not detected triggers or native integer quotes.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;STATE_DEPENDENT_ENTRY&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;action&quot;:&quot;report&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;operational&quot;,&quot;principal&quot;,&quot;bounded&quot;,&quot;approval&quot;,&quot;STATE_DEPENDENT_ENTRY&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-2e45eea496181bab020b3fe143468e44&quot;,&quot;versionHash&quot;:&quot;f0cf36e9d509bca042d7632f627b64f4fe8b92f27667417e9c6e447fd6973b0a&quot;},&quot;receiptHash&quot;:&quot;21d0d8f5dc7ac038fc3e49f6cf15d081d963451ec2d475f7531e777456f777e3&quot;}]}<cite source=\"src-21f597e24f0bbb958154c5a3e1457b8b\" version=\"f505f03c03b0d07869f3b394b98a74edfbd0ca36dda2d65a119d21abd5ed4b39\" lines=\"1-72\" hash=\"6f680b059473f73236f03acf1eb2bff9e02a61b62a41eea92c939a22b3f1030f\"/></memory></memory_context>"
+    }
+  ],
+  "inferenceStatus": "provisional",
+  "procedureApproved": false
+}

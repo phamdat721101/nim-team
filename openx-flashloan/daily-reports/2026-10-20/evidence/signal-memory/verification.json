@@ -1,0 +1,54 @@
+{
+  "skill": "flashloan-signal-lesson-audit",
+  "output": {
+    "status": "passed",
+    "passed": true,
+    "checkedAt": "2026-10-20T14:13:43.417Z",
+    "source": "openx-flashloan/daily-reports/2026-10-20/evidence/signal-memory/scan-summary.json",
+    "checks": [
+      "pinned_pool_identity",
+      "211_event_range",
+      "36_case_reconciliation",
+      "integer_quote_replay",
+      "unknown_outputs_absent",
+      "five_observations_three_borrowers",
+      "health_above_one",
+      "no_execution_claim",
+      "historical_economic_scope"
+    ]
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status,passed,checkedAt,source)",
+      "pass": true
+    },
+    {
+      "strategy": "result(passed)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "flashloan-signal-lesson-audit",
+    "traceId": "63b75de9-7670-4a6e-93fc-0dcc21a0d2bb",
+    "startedAt": "2026-10-20T14:13:43.095Z",
+    "durationMs": 491,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0,
+    "logCompact": {
+      "text": "",
+      "originalChars": 306,
+      "compactedChars": 306,
+      "reductionPct": 0
+    }
+  }
+}
