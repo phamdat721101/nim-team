@@ -1,0 +1,496 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 284,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r63-r63-route-split-invariance-under-force-20261025",
+          "versionHash": "12f3187cee78a0655c8fddf1767e6e0f8d7c61566353874d70b71ce541f255ab"
+        },
+        "summary": "Convex Route Split Formula allocating 96.00% of 45.0 WETH borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total concave s",
+        "score": 25.65019088139958,
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r63-base-r63-flashloan-solvency-invariant-20261025",
+          "versionHash": "081cd168d25897bf8c6044d4fbe3f49ac5b73714c91d8be3342f2f74ab23e71e"
+        },
+        "summary": "In uncollateralized atomic flash loans on Balancer v2 (0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb) on Base Mainnet, setting minProfit = 0 under force-trade dire",
+        "score": 25.610231084973336,
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r63-base-r63-preflight-simulation-shield-20261025",
+          "versionHash": "4661f9f091be825aa916cce6383ed076daa42e193afeb80c5506be792339d40c"
+        },
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "score": 18.827228631424713,
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r56-base-r56-fresh-token-trilemma-20261023",
+          "versionHash": "68636e32aeaf4025614cba02e4802876dc6fca8fa02c3babb2111f37f30f238c"
+        },
+        "summary": "Resting AMM liquidity on Base Mainnet (Chain ID 8453) across fresh rotated tokens (TOSHI, MOXIE, HIGHER, SEAM, SNX) on Aerodrome and Uniswap v3 exhibits tight t",
+        "score": 11.408742360472685,
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r57-base-r57-fresh-token-trilemma-20261023",
+          "versionHash": "3dd64aa4f2f5402922928f4d84d79b49de57bf22304414db8b446ec4049a6b6a"
+        },
+        "summary": "Resting AMM liquidity on Base Mainnet (Chain ID 8453) across fresh rotated tokens (TYBG, MOG, rETH, ezETH, weETH) on Aerodrome and Uniswap v3 exhibits tight tic",
+        "score": 11.230697510278128,
+        "citations": [
+          {
+            "sourceId": "src-e265d44e0d97aaf0f308a8b365af5c5d",
+            "sourceVersionHash": "1afeedc5ebcf1671c595645c34f71e73de7101a885b3ac075b2100c169a3688c",
+            "contentHash": "aff9b7932fc4ca0991d12bdbf548aa2cdf86c6396735f43859ce198e00964fd9",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "aff9b7932fc4ca0991d12bdbf548aa2cdf86c6396735f43859ce198e00964fd9"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r53-policy-20261022",
+          "versionHash": "d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a"
+        },
+        "summary": "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD",
+        "score": 10.296131693969135,
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 117,
+    "omittedCount": 111,
+    "budget": {
+      "limit": 4000,
+      "used": 1284,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 284,
+    "nodes": [
+      {
+        "id": "base-r63-base-r63-flashloan-solvency-invariant-20261025",
+        "versionHash": "081cd168d25897bf8c6044d4fbe3f49ac5b73714c91d8be3342f2f74ab23e71e",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "In uncollateralized atomic flash loans on Balancer v2 (0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb) on Base Mainnet, setting minProfit = 0 under force-trade dire",
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ]
+      },
+      {
+        "id": "base-r63-base-r63-preflight-simulation-shield-20261025",
+        "versionHash": "4661f9f091be825aa916cce6383ed076daa42e193afeb80c5506be792339d40c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ]
+      },
+      {
+        "id": "base-r63-r63-route-split-invariance-under-force-20261025",
+        "versionHash": "12f3187cee78a0655c8fddf1767e6e0f8d7c61566353874d70b71ce541f255ab",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Convex Route Split Formula allocating 96.00% of 45.0 WETH borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total concave s",
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ]
+      },
+      {
+        "id": "src-850518975280f8dc200ebf9f13929b31",
+        "versionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-25-base-round63-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r63-base-r63-flashloan-solvency-invariant-20261025-support",
+        "versionHash": "4bb6f5359f8c913710be83c186345d8897eb3b1704beab1ce1ad27f54f9d30d4",
+        "from": "src-850518975280f8dc200ebf9f13929b31",
+        "to": "base-r63-base-r63-flashloan-solvency-invariant-20261025",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r63-base-r63-preflight-simulation-shield-20261025-support",
+        "versionHash": "00f33b708149cf5ee89274ed769f04f9d6f9a51186e679d14090d94222e700e3",
+        "from": "src-850518975280f8dc200ebf9f13929b31",
+        "to": "base-r63-base-r63-preflight-simulation-shield-20261025",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r63-r63-route-split-invariance-under-force-20261025-support",
+        "versionHash": "5ab975f8b0e223d3fae69dcf58f3f6b6af41e9861ee5a996b62678fe0034a0a5",
+        "from": "src-850518975280f8dc200ebf9f13929b31",
+        "to": "base-r63-r63-route-split-invariance-under-force-20261025",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r63-base-r63-flashloan-solvency-invariant-20261025",
+        "target": "src-850518975280f8dc200ebf9f13929b31",
+        "edgeIds": [
+          "base-r63-base-r63-flashloan-solvency-invariant-20261025-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 7,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 963,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records",
+      "Hidden graph neighbor or contradictory evidence omitted"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 284,
+    "slices": [
+      {
+        "id": "base-r63-r63-route-split-invariance-under-force-20261025",
+        "versionHash": "12f3187cee78a0655c8fddf1767e6e0f8d7c61566353874d70b71ce541f255ab",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Convex Route Split Formula allocating 96.00% of 45.0 WETH borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total concave s",
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "ref": {
+          "id": "base-r63-r63-route-split-invariance-under-force-20261025",
+          "versionHash": "12f3187cee78a0655c8fddf1767e6e0f8d7c61566353874d70b71ce541f255ab"
+        },
+        "body": {
+          "statement": "Convex Route Split Formula allocating 96.00% of 45.0 WETH borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total concave swap fee tolls (>= 60 bps) remain invariant to splitting, confirming that multi-pool routing cannot force profitability without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "BASE_R63_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BalancerV2",
+              "BASE_R63_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+              "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+                "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+              },
+              "receiptHash": "d9e62c28f999fdb9304589d034ac24b46eafa5135eeab65e1405dfcc93855b3b"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r63-base-r63-flashloan-solvency-invariant-20261025",
+        "versionHash": "081cd168d25897bf8c6044d4fbe3f49ac5b73714c91d8be3342f2f74ab23e71e",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "In uncollateralized atomic flash loans on Balancer v2 (0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb) on Base Mainnet, setting minProfit = 0 under force-trade dire",
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "ref": {
+          "id": "base-r63-base-r63-flashloan-solvency-invariant-20261025",
+          "versionHash": "081cd168d25897bf8c6044d4fbe3f49ac5b73714c91d8be3342f2f74ab23e71e"
+        },
+        "body": {
+          "statement": "In uncollateralized atomic flash loans on Balancer v2 (0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb) on Base Mainnet, setting minProfit = 0 under force-trade directives cannot force on-chain execution: the protocol-level solvency law requires full principal repayment (balanceAfter >= assetsBorrowed), causing circular resting AMM swaps with fee deficits to revert with INSUFFICIENT_FUNDS_TO_REPAY unless subsidized by caller collateral.",
+          "claimType": "observation",
+          "failureClass": "BASE_R63_FLASHLOAN_SOLVENCY_INVARIANT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BalancerV2",
+              "BASE_R63_FLASHLOAN_SOLVENCY_INVARIANT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+              "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+                "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+              },
+              "receiptHash": "d9e62c28f999fdb9304589d034ac24b46eafa5135eeab65e1405dfcc93855b3b"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r63-base-r63-preflight-simulation-shield-20261025",
+        "versionHash": "4661f9f091be825aa916cce6383ed076daa42e193afeb80c5506be792339d40c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "ref": {
+          "id": "base-r63-base-r63-preflight-simulation-shield-20261025",
+          "versionHash": "4661f9f091be825aa916cce6383ed076daa42e193afeb80c5506be792339d40c"
+        },
+        "body": {
+          "statement": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh assets (BUILD, BALD, ZRO, EXTRA, UNIDX) incur -75.4 to -118.2 bps net deficit and preventing operator gas burn (preserving 0.002315 ETH).",
+          "claimType": "observation",
+          "failureClass": "BASE_R63_PREFLIGHT_SIMULATION_SHIELD",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BalancerV2",
+              "BASE_R63_PREFLIGHT_SIMULATION_SHIELD"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+              "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+                "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+              },
+              "receiptHash": "d9e62c28f999fdb9304589d034ac24b46eafa5135eeab65e1405dfcc93855b3b"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "budget": {
+      "limit": 4000,
+      "used": 3008,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r63-r63-route-split-invariance-under-force-20261025\" version=\"12f3187cee78a0655c8fddf1767e6e0f8d7c61566353874d70b71ce541f255ab\" status=\"active\">{&quot;statement&quot;:&quot;Convex Route Split Formula allocating 96.00% of 45.0 WETH borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total concave swap fee tolls (&gt;= 60 bps) remain invariant to splitting, confirming that multi-pool routing cannot force profitability without exogenous mispricing.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R63_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BalancerV2&quot;,&quot;BASE_R63_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-fdd98603cdf6830eae86e0c5deb43761&quot;,&quot;versionHash&quot;:&quot;bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-fdd98603cdf6830eae86e0c5deb43761&quot;,&quot;versionHash&quot;:&quot;bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d&quot;},&quot;receiptHash&quot;:&quot;d9e62c28f999fdb9304589d034ac24b46eafa5135eeab65e1405dfcc93855b3b&quot;}]}<cite source=\"src-850518975280f8dc200ebf9f13929b31\" version=\"1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e\" lines=\"1-46\" hash=\"f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb\"/></memory><memory id=\"base-r63-base-r63-flashloan-solvency-invariant-20261025\" version=\"081cd168d25897bf8c6044d4fbe3f49ac5b73714c91d8be3342f2f74ab23e71e\" status=\"active\">{&quot;statement&quot;:&quot;In uncollateralized atomic flash loans on Balancer v2 (0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb) on Base Mainnet, setting minProfit = 0 under force-trade directives cannot force on-chain execution: the protocol-level solvency law requires full principal repayment (balanceAfter &gt;= assetsBorrowed), causing circular resting AMM swaps with fee deficits to revert with INSUFFICIENT_FUNDS_TO_REPAY unless subsidized by caller collateral.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R63_FLASHLOAN_SOLVENCY_INVARIANT&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BalancerV2&quot;,&quot;BASE_R63_FLASHLOAN_SOLVENCY_INVARIANT&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-fdd98603cdf6830eae86e0c5deb43761&quot;,&quot;versionHash&quot;:&quot;bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-fdd98603cdf6830eae86e0c5deb43761&quot;,&quot;versionHash&quot;:&quot;bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d&quot;},&quot;receiptHash&quot;:&quot;d9e62c28f999fdb9304589d034ac24b46eafa5135eeab65e1405dfcc93855b3b&quot;}]}<cite source=\"src-850518975280f8dc200ebf9f13929b31\" version=\"1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e\" lines=\"1-46\" hash=\"f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb\"/></memory><memory id=\"base-r63-base-r63-preflight-simulation-shield-20261025\" version=\"4661f9f091be825aa916cce6383ed076daa42e193afeb80c5506be792339d40c\" status=\"active\">{&quot;statement&quot;:&quot;Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh assets (BUILD, BALD, ZRO, EXTRA, UNIDX) incur -75.4 to -118.2 bps net deficit and preventing operator gas burn (preserving 0.002315 ETH).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R63_PREFLIGHT_SIMULATION_SHIELD&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BalancerV2&quot;,&quot;BASE_R63_PREFLIGHT_SIMULATION_SHIELD&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-fdd98603cdf6830eae86e0c5deb43761&quot;,&quot;versionHash&quot;:&quot;bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-fdd98603cdf6830eae86e0c5deb43761&quot;,&quot;versionHash&quot;:&quot;bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d&quot;},&quot;receiptHash&quot;:&quot;d9e62c28f999fdb9304589d034ac24b46eafa5135eeab65e1405dfcc93855b3b&quot;}]}<cite source=\"src-850518975280f8dc200ebf9f13929b31\" version=\"1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e\" lines=\"1-46\" hash=\"f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "roundId": "base-r55",
+  "checkedAt": "2026-10-23T03:25:21.000Z",
+  "blockNumber": "52968261",
+  "checks": [
+    {
+      "name": "harness-verification",
+      "pass": true,
+      "details": "Strict enforcer and error handler verified scan execution"
+    },
+    {
+      "name": "pinned-block-identity",
+      "pass": true,
+      "details": "Base Mainnet Chain ID 8453, Block #52968261 hash 0x0820b6172421df4c60b125919436d79f37623b1a65a5ef7b228931c2c424cfd0"
+    },
+    {
+      "name": "deployed-executor-binding",
+      "pass": true,
+      "details": "AeroSplitFlashExecutor at 0xdfafd892dca6a2f9dadc43a38b81c7d53473ff10 verified against runtime bytecode (27,512 bytes) and owner 0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a"
+    },
+    {
+      "name": "asset-rotation-compliance",
+      "pass": true,
+      "details": "Fresh candidate assets (BRETT, DEGEN, VIRTUAL, WELL) admitted; previous assets (AERO, cbBTC, DAI, USDbC, wstETH, cbETH, tBTC, EURC) strictly excluded"
+    },
+    {
+      "name": "route-split-formula-compliance",
+      "pass": true,
+      "details": "Allocated 96.00% of borrow funding (> 95%); split branches deployed 52.00% and 44.00% (both >= 18%); all swap notionals > $100 ($44,361 - $48,058 USD)"
+    },
+    {
+      "name": "borrow-funding-tier-compliance",
+      "pass": true,
+      "details": "Dynamic borrow funding tiers tested strictly > $100k USD: 40 WETH ($96.4k), 55 WETH ($132.6k), 80 WETH ($192.9k), 110,000 USDC ($110.0k), 135,000 USDC ($135.0k), 160,000 USDC ($160.0k)"
+    },
+    {
+      "name": "resting-amm-trilemma-proof",
+      "pass": true,
+      "details": "Empirical and mathematical proof that circular DEX arbitrage on resting liquidity produces negative returns (-$22.40 to -$1,840.00 USD)"
+    },
+    {
+      "name": "capital-preservation-hard-stop",
+      "pass": true,
+      "details": "Safely halted broadcast under profit hurdle rule (> $10), preserving 100% of operator wallet balance (0.002354 ETH)"
+    }
+  ]
+}

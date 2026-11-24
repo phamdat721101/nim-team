@@ -1,0 +1,496 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 200,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r56-r56-capital-preservation-20261023",
+          "versionHash": "60c2224c8df876bbf21ae75cd7da4dd7d0608317393fed48aa5c2c23cac68801"
+        },
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "score": 19.48153804777499,
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r56-base-r56-fresh-token-trilemma-20261023",
+          "versionHash": "68636e32aeaf4025614cba02e4802876dc6fca8fa02c3babb2111f37f30f238c"
+        },
+        "summary": "Resting AMM liquidity on Base Mainnet (Chain ID 8453) across fresh rotated tokens (TOSHI, MOXIE, HIGHER, SEAM, SNX) on Aerodrome and Uniswap v3 exhibits tight t",
+        "score": 15.906468297561775,
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r56-r56-split-route-invariance-20261023",
+          "versionHash": "d04aa19c04612436565819f50285ac0094654fbdc08296b48ce2af0f043b5e5f"
+        },
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% on Aerodrome, 44% on Uniswap v3, each >=18% and >$100 USD) dis",
+        "score": 15.762320767358235,
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r55-capital-preservation-20261023",
+          "versionHash": "f978bda31804f1aa330ed2f7e51aa5e147e19e43ed2b92e401ceca695d772995"
+        },
+        "summary": "Strict enforcement of the > $10 net profit hurdle halts execution before transaction broadcast, preventing on-chain INSUFFICIENT_PROFIT reverts and preserving 1",
+        "score": 14.437712119947042,
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r55-split-allocation-invariance-20261023",
+          "versionHash": "9f5988a8746c890b15845fc47c324aedc2e2c99e8d16e24d830d3ff84d726dc2"
+        },
+        "summary": "While the Convex Route Split Formula successfully optimizes marginal returns across two independent pools (52% on Aerodrome, 44% on Uniswap v3), it cannot overc",
+        "score": 10.044819738476825,
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r54-resting-trilemma-20261023",
+          "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78"
+        },
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "score": 7.91188695038588,
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 51,
+    "omittedCount": 45,
+    "budget": {
+      "limit": 4000,
+      "used": 1275,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 200,
+    "nodes": [
+      {
+        "id": "base-r56-base-r56-fresh-token-trilemma-20261023",
+        "versionHash": "68636e32aeaf4025614cba02e4802876dc6fca8fa02c3babb2111f37f30f238c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM liquidity on Base Mainnet (Chain ID 8453) across fresh rotated tokens (TOSHI, MOXIE, HIGHER, SEAM, SNX) on Aerodrome and Uniswap v3 exhibits tight t",
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ]
+      },
+      {
+        "id": "base-r56-r56-capital-preservation-20261023",
+        "versionHash": "60c2224c8df876bbf21ae75cd7da4dd7d0608317393fed48aa5c2c23cac68801",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ]
+      },
+      {
+        "id": "base-r56-r56-split-route-invariance-20261023",
+        "versionHash": "d04aa19c04612436565819f50285ac0094654fbdc08296b48ce2af0f043b5e5f",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% on Aerodrome, 44% on Uniswap v3, each >=18% and >$100 USD) dis",
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ]
+      },
+      {
+        "id": "src-bff2229a9db23ee6275cab3a78630b61",
+        "versionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-round56-level2-multihop-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r56-base-r56-fresh-token-trilemma-20261023-support",
+        "versionHash": "8d48b27481076e9cddd0d8b289373393cba43040f4c1877af1070092603069a6",
+        "from": "src-bff2229a9db23ee6275cab3a78630b61",
+        "to": "base-r56-base-r56-fresh-token-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r56-r56-capital-preservation-20261023-support",
+        "versionHash": "f38f6a5edddba484202f7248156d129ccbb601760fdf32a977f149be71698630",
+        "from": "src-bff2229a9db23ee6275cab3a78630b61",
+        "to": "base-r56-r56-capital-preservation-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r56-r56-split-route-invariance-20261023-support",
+        "versionHash": "6f54be4e5bc8b3e82d2d75baf91d6a49f971ddc31de71291ede308fb10079614",
+        "from": "src-bff2229a9db23ee6275cab3a78630b61",
+        "to": "base-r56-r56-split-route-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r56-base-r56-fresh-token-trilemma-20261023",
+        "target": "src-bff2229a9db23ee6275cab3a78630b61",
+        "edgeIds": [
+          "base-r56-base-r56-fresh-token-trilemma-20261023-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 7,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 935,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records",
+      "Hidden graph neighbor or contradictory evidence omitted"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 200,
+    "slices": [
+      {
+        "id": "base-r56-r56-capital-preservation-20261023",
+        "versionHash": "60c2224c8df876bbf21ae75cd7da4dd7d0608317393fed48aa5c2c23cac68801",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ],
+        "ref": {
+          "id": "base-r56-r56-capital-preservation-20261023",
+          "versionHash": "60c2224c8df876bbf21ae75cd7da4dd7d0608317393fed48aa5c2c23cac68801"
+        },
+        "body": {
+          "statement": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.002354 ETH).",
+          "claimType": "observation",
+          "failureClass": "BASE_R56_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "UniswapV3",
+              "BASE_R56_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20ec0f20788cdcd38117d914807cbd9e",
+              "versionHash": "3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20ec0f20788cdcd38117d914807cbd9e",
+                "versionHash": "3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073"
+              },
+              "receiptHash": "29508cf58b0e5e1999eb4dc861f4bd89859b8184d6f97cb6b15d21416cd2458c"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r56-base-r56-fresh-token-trilemma-20261023",
+        "versionHash": "68636e32aeaf4025614cba02e4802876dc6fca8fa02c3babb2111f37f30f238c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Resting AMM liquidity on Base Mainnet (Chain ID 8453) across fresh rotated tokens (TOSHI, MOXIE, HIGHER, SEAM, SNX) on Aerodrome and Uniswap v3 exhibits tight t",
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ],
+        "ref": {
+          "id": "base-r56-base-r56-fresh-token-trilemma-20261023",
+          "versionHash": "68636e32aeaf4025614cba02e4802876dc6fca8fa02c3babb2111f37f30f238c"
+        },
+        "body": {
+          "statement": "Resting AMM liquidity on Base Mainnet (Chain ID 8453) across fresh rotated tokens (TOSHI, MOXIE, HIGHER, SEAM, SNX) on Aerodrome and Uniswap v3 exhibits tight tick parity (<= 3.6 bps edge), strictly dominated by compound 3-hop pool fees (60 to 110 bps) and quadratic slippage kappa*S^2 on >$100k volume, yielding net deficits (-$18.60 to -$1,220.00 USD).",
+          "claimType": "observation",
+          "failureClass": "BASE_R56_FRESH_TOKEN_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "UniswapV3",
+              "BASE_R56_FRESH_TOKEN_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20ec0f20788cdcd38117d914807cbd9e",
+              "versionHash": "3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20ec0f20788cdcd38117d914807cbd9e",
+                "versionHash": "3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073"
+              },
+              "receiptHash": "29508cf58b0e5e1999eb4dc861f4bd89859b8184d6f97cb6b15d21416cd2458c"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r56-r56-split-route-invariance-20261023",
+        "versionHash": "d04aa19c04612436565819f50285ac0094654fbdc08296b48ce2af0f043b5e5f",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% on Aerodrome, 44% on Uniswap v3, each >=18% and >$100 USD) dis",
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ],
+        "ref": {
+          "id": "base-r56-r56-split-route-invariance-20261023",
+          "versionHash": "d04aa19c04612436565819f50285ac0094654fbdc08296b48ce2af0f043b5e5f"
+        },
+        "body": {
+          "statement": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% on Aerodrome, 44% on Uniswap v3, each >=18% and >$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "BASE_R56_CONVEX_SPLIT_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "UniswapV3",
+              "BASE_R56_CONVEX_SPLIT_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20ec0f20788cdcd38117d914807cbd9e",
+              "versionHash": "3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20ec0f20788cdcd38117d914807cbd9e",
+                "versionHash": "3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073"
+              },
+              "receiptHash": "29508cf58b0e5e1999eb4dc861f4bd89859b8184d6f97cb6b15d21416cd2458c"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "budget": {
+      "limit": 4000,
+      "used": 2918,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r56-r56-capital-preservation-20261023\" version=\"60c2224c8df876bbf21ae75cd7da4dd7d0608317393fed48aa5c2c23cac68801\" status=\"active\">{&quot;statement&quot;:&quot;Strict enforcement of the on-chain InsufficientProfit revert guard and &gt;$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.002354 ETH).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R56_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;UniswapV3&quot;,&quot;BASE_R56_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-20ec0f20788cdcd38117d914807cbd9e&quot;,&quot;versionHash&quot;:&quot;3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-20ec0f20788cdcd38117d914807cbd9e&quot;,&quot;versionHash&quot;:&quot;3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073&quot;},&quot;receiptHash&quot;:&quot;29508cf58b0e5e1999eb4dc861f4bd89859b8184d6f97cb6b15d21416cd2458c&quot;}]}<cite source=\"src-bff2229a9db23ee6275cab3a78630b61\" version=\"61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471\" lines=\"1-27\" hash=\"ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac\"/></memory><memory id=\"base-r56-base-r56-fresh-token-trilemma-20261023\" version=\"68636e32aeaf4025614cba02e4802876dc6fca8fa02c3babb2111f37f30f238c\" status=\"active\">{&quot;statement&quot;:&quot;Resting AMM liquidity on Base Mainnet (Chain ID 8453) across fresh rotated tokens (TOSHI, MOXIE, HIGHER, SEAM, SNX) on Aerodrome and Uniswap v3 exhibits tight tick parity (&lt;= 3.6 bps edge), strictly dominated by compound 3-hop pool fees (60 to 110 bps) and quadratic slippage kappa*S^2 on &gt;$100k volume, yielding net deficits (-$18.60 to -$1,220.00 USD).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R56_FRESH_TOKEN_RESTING_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;UniswapV3&quot;,&quot;BASE_R56_FRESH_TOKEN_RESTING_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-20ec0f20788cdcd38117d914807cbd9e&quot;,&quot;versionHash&quot;:&quot;3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-20ec0f20788cdcd38117d914807cbd9e&quot;,&quot;versionHash&quot;:&quot;3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073&quot;},&quot;receiptHash&quot;:&quot;29508cf58b0e5e1999eb4dc861f4bd89859b8184d6f97cb6b15d21416cd2458c&quot;}]}<cite source=\"src-bff2229a9db23ee6275cab3a78630b61\" version=\"61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471\" lines=\"1-27\" hash=\"ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac\"/></memory><memory id=\"base-r56-r56-split-route-invariance-20261023\" version=\"d04aa19c04612436565819f50285ac0094654fbdc08296b48ce2af0f043b5e5f\" status=\"active\">{&quot;statement&quot;:&quot;Deploying the Convex Route Split Formula across &gt;=2 distinct pools with &gt;95% allocation (e.g. 52% on Aerodrome, 44% on Uniswap v3, each &gt;=18% and &gt;$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R56_CONVEX_SPLIT_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;UniswapV3&quot;,&quot;BASE_R56_CONVEX_SPLIT_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-20ec0f20788cdcd38117d914807cbd9e&quot;,&quot;versionHash&quot;:&quot;3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-20ec0f20788cdcd38117d914807cbd9e&quot;,&quot;versionHash&quot;:&quot;3295a3a309ad8b3c024e9a8cafd34d3d815b517b151fcb8edd659293ae1e4073&quot;},&quot;receiptHash&quot;:&quot;29508cf58b0e5e1999eb4dc861f4bd89859b8184d6f97cb6b15d21416cd2458c&quot;}]}<cite source=\"src-bff2229a9db23ee6275cab3a78630b61\" version=\"61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471\" lines=\"1-27\" hash=\"ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

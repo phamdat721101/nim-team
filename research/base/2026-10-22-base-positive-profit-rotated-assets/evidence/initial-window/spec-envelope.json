@@ -1,0 +1,44 @@
+{
+  "spec_id": "SPEC-2026-102253",
+  "feature_name": "Base positive profit screen with rotated assets",
+  "dependencies": [
+    {
+      "package_or_module": ".nim/base-round52.mjs",
+      "symbol": "scan",
+      "file_location": ".nim/base-round52.mjs"
+    }
+  ],
+  "architecture": {
+    "pattern": "Reuse configured read-only capture and installed exact CLMM math",
+    "isolation_boundaries": "Research adapters never sign or send; production acceptance limits remain intact",
+    "execution_flow": [
+      "Retrieve prior cited lessons",
+      "Pin new Base block and rotated assets",
+      "Capture bounded tick coverage",
+      "Compare dynamic sizing and exact split routes",
+      "Validate quote evidence and commit observations"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "strictProfitUsd": 0,
+      "strictPrincipalUsd": 100000
+    },
+    "outputs": {
+      "executionAuthority": false
+    },
+    "error_states": [
+      "COVERAGE_EXHAUSTED",
+      "PRINCIPAL_CAP_MISMATCH",
+      "PROFIT_POLICY_MISMATCH"
+    ]
+  },
+  "test_criteria": [
+    "prior_assets_excluded",
+    "one_pinned_hash",
+    "strict_positive_screen",
+    "per_hop_notional_checks",
+    "null_failed_quotes",
+    "no_send"
+  ]
+}

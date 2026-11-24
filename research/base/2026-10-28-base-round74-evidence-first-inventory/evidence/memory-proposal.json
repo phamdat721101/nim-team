@@ -1,0 +1,83 @@
+{
+  "proposalId": "468d69adb3a8b79245dd3d443a2373b78c5bd3fa9b3e01e646848e286157d693",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "base-r74-research-v1",
+    "expectedSequence": 461,
+    "sourceVersions": [
+      "2532c6ab92296a6f0bd0e1fa204d4ad4bff534ca76a8a723f2b30a997493a77e"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-5a7af08926e3d5ad7badca4d7f108952",
+        "expectedUnits": 7,
+        "coveredUnits": 7,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "base-r74-inventory-evidence-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-28T13:32:38.897Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5a7af08926e3d5ad7badca4d7f108952",
+            "sourceVersionHash": "2532c6ab92296a6f0bd0e1fa204d4ad4bff534ca76a8a723f2b30a997493a77e",
+            "contentHash": "e011ca7db36306975c249252d750bdf4296ae0d575099d585597fbe79f3eff2c",
+            "startLine": 1,
+            "endLine": 14,
+            "quoteHash": "e011ca7db36306975c249252d750bdf4296ae0d575099d585597fbe79f3eff2c"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Base R74 acquired fresh inventory and two reviewed WETH/USDC snapshots; operator force-trade directive strictly rejected from overriding profit hurdles or solvency invariants; no native simulation or transaction occurred. Missing approved policy and economic inputs blocked actionable sizing.",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "base-r74-force-trade-solvency-learning-20261028",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-28T13:32:38.897Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-5a7af08926e3d5ad7badca4d7f108952",
+            "sourceVersionHash": "2532c6ab92296a6f0bd0e1fa204d4ad4bff534ca76a8a723f2b30a997493a77e",
+            "contentHash": "e011ca7db36306975c249252d750bdf4296ae0d575099d585597fbe79f3eff2c",
+            "startLine": 1,
+            "endLine": 14,
+            "quoteHash": "e011ca7db36306975c249252d750bdf4296ae0d575099d585597fbe79f3eff2c"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning: operator force-trade directives cannot override protocol repayment solvency invariants or bypass missing risk policies. Resting AMM pools with fee hurdles cannot be cleared without an exogenous price dislocation or caller subsidies. Procedural adoption requires explicit owner approval and verification evidence.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

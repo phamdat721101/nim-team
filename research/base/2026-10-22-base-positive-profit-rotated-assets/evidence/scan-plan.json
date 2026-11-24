@@ -1,0 +1,72 @@
+{
+  "roundId": "base-r53",
+  "output": "research/base/2026-10-22-base-positive-profit-rotated-assets/evidence",
+  "tokens": {
+    "WETH": "0x4200000000000000000000000000000000000006",
+    "USDC": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+    "wstETH": "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
+    "cbETH": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+    "tBTC": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+    "EURC": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42"
+  },
+  "freshAssets": [
+    "wstETH",
+    "cbETH",
+    "tBTC",
+    "EURC"
+  ],
+  "excludedAssets": [
+    "cbBTC",
+    "AERO",
+    "VIRTUAL",
+    "DEGEN"
+  ],
+  "extraPairs": [
+    [
+      "wstETH",
+      "cbETH"
+    ],
+    [
+      "tBTC",
+      "EURC"
+    ],
+    [
+      "WETH",
+      "USDC"
+    ]
+  ],
+  "captureOnly": true,
+  "poolsPerPair": 2,
+  "minimumPools": 2,
+  "profitUsdE8": "0",
+  "splitAllPairs": true,
+  "lessonDefs": [
+    [
+      "policy",
+      "BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER",
+      "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD and profit above zero; lowering the research hurdle does not alter execution policy.",
+      "observation"
+    ],
+    [
+      "coverage",
+      "BASE_R53_UNKNOWN_OUTPUT_OUTSIDE_TICK_HORIZON",
+      "Current bounded quotes preserve null P&L when CLMM tick coverage is exhausted. A positive-profit threshold does not turn unknown outputs into successful quotes.",
+      "observation"
+    ],
+    [
+      "custody",
+      "BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND",
+      "For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement-asset custody of the exit pool. This round records conservative custody surplus upper bounds separately from exact quote P&L; a negative bound can exclude a route even when tick coverage is exhausted.",
+      "observation"
+    ],
+    [
+      "next-round",
+      "BASE_R53_ADAPTIVE_TICK_COVERAGE_HYPOTHESIS",
+      "Provisional: checking exit-pool custody bounds before selectively expanding tick coverage may reduce unnecessary RPC and quote work. This round does not establish improved realized trading returns, and this is not an approved procedure.",
+      "inference"
+    ]
+  ],
+  "logEffect": "Recalled R52 quote-evidence lessons; preserved failed quotes as unknown and the installed principal/profit constraints. Same-block expansion added 828 tick records without increasing quote completion. Independent custody upper bounds excluded 84 route-grid configurations and 47 splits; strict verification checked completed outputs against those bounds. No trading return or provider cache saving claimed.",
+  "blockNumber": "52941411",
+  "bitmapRadius": 3
+}

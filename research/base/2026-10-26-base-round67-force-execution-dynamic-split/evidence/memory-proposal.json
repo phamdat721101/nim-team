@@ -1,0 +1,423 @@
+{
+  "proposalId": "5bccb3a895f567f1f53cd9e4763cf14e6be6754e720e6df8f14d02c5fa7401d9",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "base-r67-lessons-20261026",
+    "expectedSequence": 354,
+    "sourceVersions": [
+      "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+        "expectedUnits": 35,
+        "coveredUnits": 35,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "base-r67-base-r67-trigger-dislocation-deficit-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T16:18:06.227Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r67-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+            "sourceVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+            "contentHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 24.47 bps (24-tick) spot gap, creating a -16 tick (-15.53 bps) deficit against the required 40-tick break-even threshold. Setting minProfit = 0 cannot generate on-chain execution because resting swap fee tolls (35 bps) exceed the spot gap, causing a deterministic atomic deficit.",
+          "claimType": "observation",
+          "failureClass": "BASE_R67_TRIGGER_DISLOCATION_DEFICIT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R67_TRIGGER_DISLOCATION_DEFICIT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-c3744ccee09f1568fe9a8f0b2c5f6b0b",
+              "versionHash": "720c18bae8b1ff05be637c41f95819ce1c8eb0791569dc52a2e7d9f06e340ab7"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-c3744ccee09f1568fe9a8f0b2c5f6b0b",
+                "versionHash": "720c18bae8b1ff05be637c41f95819ce1c8eb0791569dc52a2e7d9f06e340ab7"
+              },
+              "receiptHash": "d33fad7628d2b1bb05c22322449287b085b9f92e4631dc09156326446eaac4de"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r67-base-r67-trigger-dislocation-deficit-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T16:18:06.227Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r67-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+            "sourceVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+            "contentHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+          "to": "base-r67-base-r67-trigger-dislocation-deficit-20261026",
+          "relation": "supports",
+          "fromVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+          "toVersionHash": "96c43f18d98efd320092f674d17f4c6f08a548b73517b18967b9cabfcf401ff9"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r67-base-r67-dual-lender-solvency-invariance-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T16:18:06.227Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r67-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+            "sourceVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+            "contentHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a -1.8818 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.9043 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.",
+          "claimType": "observation",
+          "failureClass": "BASE_R67_DUAL_LENDER_SOLVENCY_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R67_DUAL_LENDER_SOLVENCY_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-c3744ccee09f1568fe9a8f0b2c5f6b0b",
+              "versionHash": "720c18bae8b1ff05be637c41f95819ce1c8eb0791569dc52a2e7d9f06e340ab7"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-c3744ccee09f1568fe9a8f0b2c5f6b0b",
+                "versionHash": "720c18bae8b1ff05be637c41f95819ce1c8eb0791569dc52a2e7d9f06e340ab7"
+              },
+              "receiptHash": "d33fad7628d2b1bb05c22322449287b085b9f92e4631dc09156326446eaac4de"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r67-base-r67-dual-lender-solvency-invariance-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T16:18:06.227Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r67-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+            "sourceVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+            "contentHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+          "to": "base-r67-base-r67-dual-lender-solvency-invariance-20261026",
+          "relation": "supports",
+          "fromVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+          "toVersionHash": "f4253a4b77359f3c02d4393018d36fb70845f383421600e369f7b20ce66caea1"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r67-base-r67-mandate-absorption-mismatch-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T16:18:06.227Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r67-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+            "sourceVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+            "contentHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.4k borrow across resting liquidity pushes execution into uninitialized tick levels, accelerating quadratic slippage and ensuring callback repayment failure.",
+          "claimType": "observation",
+          "failureClass": "BASE_R67_MANDATE_ABSORPTION_MISMATCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R67_MANDATE_ABSORPTION_MISMATCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-c3744ccee09f1568fe9a8f0b2c5f6b0b",
+              "versionHash": "720c18bae8b1ff05be637c41f95819ce1c8eb0791569dc52a2e7d9f06e340ab7"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-c3744ccee09f1568fe9a8f0b2c5f6b0b",
+                "versionHash": "720c18bae8b1ff05be637c41f95819ce1c8eb0791569dc52a2e7d9f06e340ab7"
+              },
+              "receiptHash": "d33fad7628d2b1bb05c22322449287b085b9f92e4631dc09156326446eaac4de"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r67-base-r67-mandate-absorption-mismatch-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T16:18:06.227Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r67-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+            "sourceVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+            "contentHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+          "to": "base-r67-base-r67-mandate-absorption-mismatch-20261026",
+          "relation": "supports",
+          "fromVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+          "toVersionHash": "04d20606d10b9f4bc5b33d65f6c38def90711c2e25271a7c5bb0087120f90b9b"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r67-base-r67-preflight-shield-preserves-operator-gas-20261026",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T16:18:06.227Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r67-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+            "sourceVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+            "contentHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (ALB, cbXRP, BTCB, axlUSDC, AYB) incur fee and slippage deficits and preventing operator gas burn (preserving 100% of operator wallet capital, 0 ETH).",
+          "claimType": "observation",
+          "failureClass": "BASE_R67_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R67_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-c3744ccee09f1568fe9a8f0b2c5f6b0b",
+              "versionHash": "720c18bae8b1ff05be637c41f95819ce1c8eb0791569dc52a2e7d9f06e340ab7"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-c3744ccee09f1568fe9a8f0b2c5f6b0b",
+                "versionHash": "720c18bae8b1ff05be637c41f95819ce1c8eb0791569dc52a2e7d9f06e340ab7"
+              },
+              "receiptHash": "d33fad7628d2b1bb05c22322449287b085b9f92e4631dc09156326446eaac4de"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r67-base-r67-preflight-shield-preserves-operator-gas-20261026-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-26T16:18:06.227Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r67-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+            "sourceVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+            "contentHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "d14a4a7486c868428fac413f71fceac626ce99dd4bbd5d157b821d22ad5bb1eb"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-04b03204a2678bbabe7f6ed9b42abe1b",
+          "to": "base-r67-base-r67-preflight-shield-preserves-operator-gas-20261026",
+          "relation": "supports",
+          "fromVersionHash": "da89ccc07acff1c8b69ab26a1e7aa6b8e3ce919eeeeb0a0f0c718e66f99aaa45",
+          "toVersionHash": "96bada588a96068ced511f3d92e9b24fc4cfeb97e8c16ed5ead95bd105909804"
+        }
+      }
+    ]
+  }
+}

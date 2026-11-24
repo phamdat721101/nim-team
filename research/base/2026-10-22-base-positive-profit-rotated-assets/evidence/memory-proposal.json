@@ -1,0 +1,413 @@
+{
+  "proposalId": "6cf7fc06dde88c0214ad88ba457a4af07e8dc284506225fa5792be0deba1c606",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "base-r53-lessons-20261022",
+    "expectedSequence": 145,
+    "sourceVersions": [
+      "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "expectedUnits": 17,
+        "coveredUnits": 17,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "base-r53-policy-20261022",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:42:44.699Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r53-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD and profit above zero; lowering the research hurdle does not alter execution policy.",
+          "claimType": "observation",
+          "failureClass": "BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+              "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+                "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+              },
+              "receiptHash": "36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r53-policy-20261022-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:42:44.699Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r53-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-04e596c9ffc6dda6e05af894316c5fb1",
+          "to": "base-r53-policy-20261022",
+          "relation": "supports",
+          "fromVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+          "toVersionHash": "d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r53-coverage-20261022",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:42:44.699Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r53-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Current bounded quotes preserve null P&L when CLMM tick coverage is exhausted. A positive-profit threshold does not turn unknown outputs into successful quotes.",
+          "claimType": "observation",
+          "failureClass": "BASE_R53_UNKNOWN_OUTPUT_OUTSIDE_TICK_HORIZON",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_R53_UNKNOWN_OUTPUT_OUTSIDE_TICK_HORIZON"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+              "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+                "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+              },
+              "receiptHash": "36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r53-coverage-20261022-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:42:44.699Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r53-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-04e596c9ffc6dda6e05af894316c5fb1",
+          "to": "base-r53-coverage-20261022",
+          "relation": "supports",
+          "fromVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+          "toVersionHash": "71be5a9601fc1984ed5b4a00f32d1a3c538b1dd1efe32ebd4ea4c79e10846f3e"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r53-custody-20261022",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:42:44.699Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r53-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement-asset custody of the exit pool. This round records conservative custody surplus upper bounds separately from exact quote P&L; a negative bound can exclude a route even when tick coverage is exhausted.",
+          "claimType": "observation",
+          "failureClass": "BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+              "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+                "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+              },
+              "receiptHash": "36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r53-custody-20261022-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:42:44.699Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r53-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-04e596c9ffc6dda6e05af894316c5fb1",
+          "to": "base-r53-custody-20261022",
+          "relation": "supports",
+          "fromVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+          "toVersionHash": "d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r53-next-round-20261022",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-22T12:42:44.699Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r53-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: checking exit-pool custody bounds before selectively expanding tick coverage may reduce unnecessary RPC and quote work. This round does not establish improved realized trading returns, and this is not an approved procedure.",
+          "claimType": "inference",
+          "failureClass": "BASE_R53_ADAPTIVE_TICK_COVERAGE_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_R53_ADAPTIVE_TICK_COVERAGE_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+              "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+                "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+              },
+              "receiptHash": "36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r53-next-round-20261022-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:42:44.699Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r53-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-04e596c9ffc6dda6e05af894316c5fb1",
+          "to": "base-r53-next-round-20261022",
+          "relation": "supports",
+          "fromVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+          "toVersionHash": "7025eeda82da7109de70c6ae3db32c1f1ca70cb66085df325a481cb81f91a278"
+        }
+      }
+    ]
+  }
+}

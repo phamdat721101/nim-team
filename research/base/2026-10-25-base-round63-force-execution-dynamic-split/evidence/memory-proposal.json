@@ -1,0 +1,421 @@
+{
+  "proposalId": "77e7ea5dd263fbdbaa96455e7a485d8287e4a2c8aed6a072b24eca1704620fbe",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "base-r63-lessons-20261025",
+    "expectedSequence": 283,
+    "sourceVersions": [
+      "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+        "expectedUnits": 35,
+        "coveredUnits": 35,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "base-r63-base-r63-flashloan-solvency-invariant-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T16:10:56.322Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r63-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "In uncollateralized atomic flash loans on Balancer v2 (0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb) on Base Mainnet, setting minProfit = 0 under force-trade directives cannot force on-chain execution: the protocol-level solvency law requires full principal repayment (balanceAfter >= assetsBorrowed), causing circular resting AMM swaps with fee deficits to revert with INSUFFICIENT_FUNDS_TO_REPAY unless subsidized by caller collateral.",
+          "claimType": "observation",
+          "failureClass": "BASE_R63_FLASHLOAN_SOLVENCY_INVARIANT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BalancerV2",
+              "BASE_R63_FLASHLOAN_SOLVENCY_INVARIANT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+              "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+                "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+              },
+              "receiptHash": "d9e62c28f999fdb9304589d034ac24b46eafa5135eeab65e1405dfcc93855b3b"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r63-base-r63-flashloan-solvency-invariant-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T16:10:56.322Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r63-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-850518975280f8dc200ebf9f13929b31",
+          "to": "base-r63-base-r63-flashloan-solvency-invariant-20261025",
+          "relation": "supports",
+          "fromVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+          "toVersionHash": "081cd168d25897bf8c6044d4fbe3f49ac5b73714c91d8be3342f2f74ab23e71e"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r63-base-r63-preflight-simulation-shield-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T16:10:56.322Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r63-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh assets (BUILD, BALD, ZRO, EXTRA, UNIDX) incur -75.4 to -118.2 bps net deficit and preventing operator gas burn (preserving 0.002315 ETH).",
+          "claimType": "observation",
+          "failureClass": "BASE_R63_PREFLIGHT_SIMULATION_SHIELD",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BalancerV2",
+              "BASE_R63_PREFLIGHT_SIMULATION_SHIELD"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+              "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+                "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+              },
+              "receiptHash": "d9e62c28f999fdb9304589d034ac24b46eafa5135eeab65e1405dfcc93855b3b"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r63-base-r63-preflight-simulation-shield-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T16:10:56.322Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r63-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-850518975280f8dc200ebf9f13929b31",
+          "to": "base-r63-base-r63-preflight-simulation-shield-20261025",
+          "relation": "supports",
+          "fromVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+          "toVersionHash": "4661f9f091be825aa916cce6383ed076daa42e193afeb80c5506be792339d40c"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r63-r63-route-split-invariance-under-force-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T16:10:56.322Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r63-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Convex Route Split Formula allocating 96.00% of 45.0 WETH borrow funding across 52% and 44% pool legs minimizes marginal slippage dkappa/dS, but total concave swap fee tolls (>= 60 bps) remain invariant to splitting, confirming that multi-pool routing cannot force profitability without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "BASE_R63_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BalancerV2",
+              "BASE_R63_CONVEX_SPLIT_INVARIANCE_UNDER_FORCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+              "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+                "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+              },
+              "receiptHash": "d9e62c28f999fdb9304589d034ac24b46eafa5135eeab65e1405dfcc93855b3b"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r63-r63-route-split-invariance-under-force-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T16:10:56.322Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r63-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-850518975280f8dc200ebf9f13929b31",
+          "to": "base-r63-r63-route-split-invariance-under-force-20261025",
+          "relation": "supports",
+          "fromVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+          "toVersionHash": "12f3187cee78a0655c8fddf1767e6e0f8d7c61566353874d70b71ce541f255ab"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r63-r63-collateral-subsidy-requirement-20261025",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-25T16:10:56.322Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r63-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: Executing a non-profitable circular flash loan on Base under an explicit force-trade directive requires the caller wallet to pre-fund an escrow subsidy equal to max(0, Fee_Toll + Slippage) to satisfy Balancer v2's atomic callback repayment check.",
+          "claimType": "inference",
+          "failureClass": "BASE_R63_COLLATERAL_SUBSIDY_REQUIREMENT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BalancerV2",
+              "BASE_R63_COLLATERAL_SUBSIDY_REQUIREMENT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+              "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-fdd98603cdf6830eae86e0c5deb43761",
+                "versionHash": "bb171d6ae2602d94d212a281e6da4b9d8342d0cf6669e02b5a37f4eda476c89d"
+              },
+              "receiptHash": "d9e62c28f999fdb9304589d034ac24b46eafa5135eeab65e1405dfcc93855b3b"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r63-r63-collateral-subsidy-requirement-20261025-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-25T16:10:56.322Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r63-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-850518975280f8dc200ebf9f13929b31",
+          "to": "base-r63-r63-collateral-subsidy-requirement-20261025",
+          "relation": "supports",
+          "fromVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+          "toVersionHash": "568adce5d62cab173475139635b7fc1caa5034215b3f3cc01e08097fdd56c072"
+        }
+      }
+    ]
+  }
+}

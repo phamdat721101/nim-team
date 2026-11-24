@@ -1,0 +1,31 @@
+{
+  "verified": true,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status,passed,prefix_stable)",
+      "pass": true
+    },
+    {
+      "strategy": "result(passed)",
+      "pass": true
+    }
+  ],
+  "output": {
+    "status": "passed",
+    "passed": true,
+    "checks": 51,
+    "prefix_stable": true,
+    "prompt_sha256": "2938639fc2f370ec70426ef7c46f3524e0f611317aa20b5721c323cbd9bc5d58",
+    "provider_cache_savings": null,
+    "log_compaction": {
+      "text": "{\"status\":\"passed\",\"passed\":true,\"checks\":51}\n",
+      "originalChars": 46,
+      "compactedChars": 46,
+      "reductionPct": 0
+    }
+  }
+}

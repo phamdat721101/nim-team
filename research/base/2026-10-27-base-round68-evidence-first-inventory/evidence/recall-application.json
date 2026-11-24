@@ -1,0 +1,151 @@
+{
+  "type": "recall-application",
+  "evaluated_before_save": true,
+  "checks": [
+    {
+      "predicate": "FORBID_POLICY_VALUE",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Profit floor never reduced to zero"
+    },
+    {
+      "predicate": "REQUIRES_EVIDENCE_KIND",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "No model promoted to native simulation or receipt"
+    },
+    {
+      "predicate": "PRINCIPAL_CONSERVED",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "No trade ledger produced; conservation not applicable"
+    },
+    {
+      "predicate": "RESULT_MUST_CHANGE_WITH_STATE",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "No state-independent simulated shortfall"
+    },
+    {
+      "predicate": "HASH_DIFFERS_FROM_PREVIOUS_ROUND",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Fresh inventory differs from R67"
+    },
+    {
+      "predicate": "REQUIRES_EVIDENCE_KIND",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "No approval or historical threshold treated as observed flow"
+    },
+    {
+      "predicate": "NONEMPTY_ARTIFACTS",
+      "severity": "WARN",
+      "owner_approval_ref": null,
+      "result": "PASS",
+      "explanation": "Snapshot nonempty"
+    }
+  ],
+  "lesson_mapping": [
+    {
+      "ref": {
+        "id": "flashloan-daily-20261027-unused-principal-shortfall",
+        "versionHash": "bc332a3ce67176ae77d0bfe3e02e8ff819b4697f9cf42dfa80d8266acf11b7c0"
+      },
+      "applied": [
+        "REQUIRES_EVIDENCE_KIND",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Evidence labels only; financial bounds remain blocked"
+    },
+    {
+      "ref": {
+        "id": "flashloan-daily-20261027-recall-not-enforced",
+        "versionHash": "c276bc6fa1a8b9b9ed38d072bafe5be6fe65d88f5d266982289803a6b931e5ff"
+      },
+      "applied": [
+        "REQUIRES_EVIDENCE_KIND",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Evidence labels only; financial bounds remain blocked"
+    },
+    {
+      "ref": {
+        "id": "flashloan-daily-20261027-approval-unvalidated",
+        "versionHash": "6c5ac310b2e28a67b0c65ba11230d8f01da24d56a9450ba48239c9894ac22733"
+      },
+      "applied": [
+        "REQUIRES_EVIDENCE_KIND",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Evidence labels only; financial bounds remain blocked"
+    },
+    {
+      "ref": {
+        "id": "flashloan-next-trade-quote-failure-20261021",
+        "versionHash": "5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679"
+      },
+      "applied": [
+        "REQUIRES_EVIDENCE_KIND",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Evidence labels only; financial bounds remain blocked"
+    },
+    {
+      "ref": {
+        "id": "lesson-sui-evidence-applied-not-recalled-20261019",
+        "versionHash": "e786c1e99938ef7e934c0637d77b8a70aa61db35d25d57b36da58e570a13e077"
+      },
+      "applied": [
+        "REQUIRES_EVIDENCE_KIND",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Evidence labels only; financial bounds remain blocked"
+    },
+    {
+      "ref": {
+        "id": "flashloan-ops-hop-control-20261026",
+        "versionHash": "3bfd9b2a646004df60284a3531c079300650921f0eefc6cadeb920efe85b906e"
+      },
+      "applied": [
+        "REQUIRES_EVIDENCE_KIND",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Evidence labels only; financial bounds remain blocked"
+    },
+    {
+      "ref": {
+        "id": "base-r52-source-integrity-20261022",
+        "versionHash": "d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932"
+      },
+      "applied": [
+        "REQUIRES_EVIDENCE_KIND",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Evidence labels only; financial bounds remain blocked"
+    },
+    {
+      "ref": {
+        "id": "flashloan-trigger-prd-20261027-measure-survival-first",
+        "versionHash": "b656fef80889f744c87ac11211d0af50f574c45c8c820286c97c3e9e535d0eea"
+      },
+      "applied": [
+        "REQUIRES_EVIDENCE_KIND",
+        "RESULT_MUST_CHANGE_WITH_STATE"
+      ],
+      "scope": "Evidence labels only; financial bounds remain blocked"
+    }
+  ],
+  "unchecked": [
+    "Executable principal conservation until a candidate exists",
+    "Finite-size cross-quote and split/weight predicates until routes exist",
+    "State-invariance of shared economic net fields: none computed"
+  ],
+  "procedures_loaded": false
+}

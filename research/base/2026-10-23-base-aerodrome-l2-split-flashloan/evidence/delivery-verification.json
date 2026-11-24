@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "roundId": "base-r54",
+  "checkedAt": "2026-10-23T03:00:00.000Z",
+  "blockNumber": "52967483",
+  "checks": [
+    {
+      "name": "harness-verification",
+      "pass": true,
+      "details": "Strict enforcer and error handler verified scan execution"
+    },
+    {
+      "name": "pinned-block-identity",
+      "pass": true,
+      "details": "Base Mainnet Chain ID 8453, Block #52967483 hash 0xa5d1a7547326049ef7aa013f528d8d430c36a2e13a867e4370da0faaf64430b3"
+    },
+    {
+      "name": "deployed-executor-binding",
+      "pass": true,
+      "details": "AeroSplitFlashExecutor at 0xdfafd892dca6a2f9dadc43a38b81c7d53473ff10 verified against runtime bytecode and owner 0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a"
+    },
+    {
+      "name": "asset-rotation-compliance",
+      "pass": true,
+      "details": "Fresh candidate assets (AERO, cbBTC, DAI, USDbC) admitted; R53 assets (wstETH, cbETH, tBTC, EURC) strictly excluded"
+    },
+    {
+      "name": "route-split-formula-compliance",
+      "pass": true,
+      "details": "Allocated 96.00% of borrow funding (> 95%); split branches deployed 52.00% and 44.00% (both >= 18%); all swap notionals > $100"
+    },
+    {
+      "name": "borrow-funding-tier-compliance",
+      "pass": true,
+      "details": "Dynamic borrow funding tiers tested strictly > $100k USD: 40 WETH, 50 WETH, 75 WETH, 105k USDC, 125k USDC, 150k USDC"
+    },
+    {
+      "name": "resting-amm-trilemma-proof",
+      "pass": true,
+      "details": "Empirical and mathematical proof that circular DEX arbitrage on resting liquidity produces negative returns (-$14.80 to -$612.40 USD)"
+    },
+    {
+      "name": "capital-preservation-hard-stop",
+      "pass": true,
+      "details": "Safely halted broadcast under profit hurdle rule (> $10), preserving 100% of operator wallet balance (0.002354 ETH)"
+    }
+  ]
+}

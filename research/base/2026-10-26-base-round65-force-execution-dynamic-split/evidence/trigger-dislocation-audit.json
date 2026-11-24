@@ -1,0 +1,30 @@
+{
+  "pair": "WETH/USDC",
+  "network": "base",
+  "canonicalBlock": 53117080,
+  "spotGapAtRestBps": 13.53,
+  "spotGapAtRestTicks": 13,
+  "roundTripSwapFeeTollBps": 35,
+  "breakEvenThresholdTicks": 40,
+  "breakEvenThresholdBps": 40,
+  "dislocationDeficitTicks": 27,
+  "dislocationDeficitBps": 26.47,
+  "requiredTriggerCondition": "Single exogenous swap >= $100k USD selling into the 5 bp pool",
+  "optimalBackrunSizeRangeUsd": "$2,000 to $42,000 USD",
+  "currentMandateBorrowUsd": "$104,538.29 USD (45.0 WETH)",
+  "mismatchFinding": "Mandate sizes ($100k+) exceed the post-trigger optimal absorption depth ($2k-$42k), explaining why resting-state force execution suffers -1.8818 WETH deficit",
+  "lenderComparison": {
+    "aaveV3": {
+      "feeBps": 5,
+      "feeUsd": 52.27,
+      "feeWeth": 0.0225,
+      "revertReason": "FLASHLOAN_CANNOT_BE_REPAID"
+    },
+    "balancerV2": {
+      "feeBps": 0,
+      "feeUsd": 0,
+      "feeWeth": 0,
+      "revertReason": "INSUFFICIENT_FUNDS_TO_REPAY"
+    }
+  }
+}

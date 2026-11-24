@@ -1,0 +1,157 @@
+{
+  "schema_version": "flashloan.public.v2",
+  "request_id": "b2f3a350-f193-4a6e-9ccc-c85d607f1458",
+  "operation": "flashloan_capabilities",
+  "ok": true,
+  "data": {
+    "schema_version": "flashloan.public.v2",
+    "chain_capabilities": [
+      {
+        "network": "ethereum",
+        "family": "evm",
+        "chain_id": 1,
+        "provider_id": "ethereum",
+        "discovery": true,
+        "research": true,
+        "verification_required": false
+      },
+      {
+        "network": "arbitrum",
+        "family": "evm",
+        "chain_id": 42161,
+        "provider_id": "arbitrum",
+        "discovery": true,
+        "research": true,
+        "verification_required": false
+      },
+      {
+        "network": "base",
+        "family": "evm",
+        "chain_id": 8453,
+        "provider_id": "base",
+        "discovery": true,
+        "research": true,
+        "verification_required": false
+      },
+      {
+        "network": "robinhood",
+        "family": "evm",
+        "chain_id": 4663,
+        "provider_id": "robinhood",
+        "discovery": true,
+        "research": false,
+        "verification_required": true
+      },
+      {
+        "network": "sui",
+        "family": "move",
+        "environment": "mainnet",
+        "provider_id": "sui",
+        "discovery": true,
+        "research": false,
+        "verification_required": true
+      }
+    ],
+    "auth": "none",
+    "state": "stateless",
+    "networks": [
+      "ethereum",
+      "arbitrum",
+      "base",
+      "xrpl"
+    ],
+    "operations": [
+      "sui_ingest_pool_state",
+      "sui_solve_arbitrage_routes",
+      "sui_simulate_ptb",
+      "flashloan_capabilities",
+      "flashloan_discover_arbitrage_pools",
+      "flashloan_ingest_l2_tickmap_and_reserves",
+      "flashloan_solve_dynamic_route_split",
+      "flashloan_simulate_atomic_revm",
+      "xrpl_discover_arbitrage_routes",
+      "xrpl_simulate_arbitrage_route"
+    ],
+    "limits": {
+      "body_bytes": 2097152,
+      "envelope_bytes": 1048576,
+      "tokens": 30,
+      "pools": 4,
+      "word_range": 1,
+      "ticks": 2000,
+      "xrpl_assets": 4,
+      "routes": 3,
+      "evaluations": 500,
+      "cpu_ms": 5000,
+      "operation_ms": 30000,
+      "simulation_ms": 60000,
+      "public_concurrency": 1,
+      "total_concurrency": 2,
+      "computations_per_minute": 6,
+      "transport_per_minute": 60,
+      "proof_ttl_ms": 600000
+    },
+    "registry_version": "cd625c22f64d9033fd8fc767160d1ee8cacaa24c4cd0a9ab9d271cf5eed7199a",
+    "reviewed_deployments": [
+      {
+        "network": "ethereum",
+        "address": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+        "adapter": "UNISWAP_V3",
+        "version": "uniswap-v3"
+      },
+      {
+        "network": "ethereum",
+        "address": "0x8ad599c3a0ff1de082011efddc58f1908eb6e6d8",
+        "adapter": "UNISWAP_V3",
+        "version": "uniswap-v3"
+      },
+      {
+        "network": "ethereum",
+        "address": "0x87870bca3f3fd6335c3f4ce8392d69350b4fa4e2",
+        "adapter": "AAVE_V3",
+        "version": "aave-v3"
+      },
+      {
+        "network": "arbitrum",
+        "address": "0xc6962004f452be9203591991d15f6b388e09e8d0",
+        "adapter": "UNISWAP_V3",
+        "version": "uniswap-v3"
+      },
+      {
+        "network": "arbitrum",
+        "address": "0xc473e2aee3441bf9240be85eb122abb059a3b57c",
+        "adapter": "UNISWAP_V3",
+        "version": "uniswap-v3"
+      },
+      {
+        "network": "arbitrum",
+        "address": "0x794a61358d6845594f94dc1db02a252b5b4814ad",
+        "adapter": "AAVE_V3",
+        "version": "aave-v3"
+      },
+      {
+        "network": "base",
+        "address": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "adapter": "UNISWAP_V3",
+        "version": "uniswap-v3"
+      },
+      {
+        "network": "base",
+        "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "adapter": "UNISWAP_V3",
+        "version": "uniswap-v3"
+      },
+      {
+        "network": "base",
+        "address": "0xa238dd80c259a72e81d7e4664a9801593f98d1c5",
+        "adapter": "AAVE_V3",
+        "version": "aave-v3"
+      }
+    ],
+    "execution": false,
+    "chain_native_verified": false,
+    "can_execute": false
+  },
+  "warnings": [],
+  "execution": false
+}

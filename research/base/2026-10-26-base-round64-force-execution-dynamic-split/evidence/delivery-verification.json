@@ -1,0 +1,22 @@
+{
+  "status": "VERIFIED_DELIVERY",
+  "passed": true,
+  "roundId": "base-r64",
+  "network": "Base Mainnet",
+  "chainId": 8453,
+  "blockNumber": 53117080,
+  "blockHash": "0x13ad69a0376efa77a7080d21673fa1d0dbe86b7e9f2b7c825d9d1ef75e992e03",
+  "checks": [
+    { "name": "l2-tickmap-signed-proof", "pass": true, "signature": "4S0_relwt5H_L_TX8UG0RNOsw-mi4jCDzoZBJUWhn2k" },
+    { "name": "canonical-block-consistency", "pass": true, "blockNumber": 53117080 },
+    { "name": "normalized-price-gap-math", "pass": true, "spotGapBps": 13.53, "feeTollBps": 35.0 },
+    { "name": "resting-trilemma-deficit-verified", "pass": true, "netEdgeBps": -21.47 },
+    { "name": "borrow-spectrum-tier-threshold", "pass": true, "evaluatedNotionalUsd": 104538.29, "minFloorUsd": 100000 },
+    { "name": "route-split-allocation-policy", "pass": true, "allocationPct": 96.00, "tranche1Pct": 52.00, "tranche2Pct": 44.00 },
+    { "name": "zero-hurdle-solvency-audit", "pass": true, "deficitWeth": -1.8818, "solvencyPassed": false },
+    { "name": "protocol-level-solvency-revert-reason", "pass": true, "revert": "INSUFFICIENT_FUNDS_TO_REPAY" },
+    { "name": "preflight-shield-intercepts-revert", "pass": true, "broadcastHalted": true },
+    { "name": "operator-capital-preservation", "pass": true, "gasWastedUsd": 0.00, "capitalLossUsd": 0.00 },
+    { "name": "token-universe-fresh-rotation", "pass": true, "freshCount": 5, "excludedPriorCount": 52 }
+  ]
+}

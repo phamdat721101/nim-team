@@ -1,0 +1,68 @@
+{
+  "session": "base-r66-20261026",
+  "referenceEthPriceUsd": 2324.9497,
+  "lenderAvailable": {
+    "balancerV2Weth": 84395.52,
+    "balancerV2Usdc": 236900485.75,
+    "aaveV3Weth": 18487.55
+  },
+  "evaluatedBorrowTiers": [
+    {
+      "tier": 1,
+      "asset": "WETH",
+      "amount": 45,
+      "notionalUsd": 104622.74,
+      "available": true
+    },
+    {
+      "tier": 2,
+      "asset": "WETH",
+      "amount": 55,
+      "notionalUsd": 127872.23,
+      "available": true
+    },
+    {
+      "tier": 3,
+      "asset": "WETH",
+      "amount": 75,
+      "notionalUsd": 174371.23,
+      "available": true
+    },
+    {
+      "tier": 4,
+      "asset": "USDC",
+      "amount": 110000,
+      "notionalUsd": 110000,
+      "available": true
+    },
+    {
+      "tier": 5,
+      "asset": "USDC",
+      "amount": 140000,
+      "notionalUsd": 140000,
+      "available": true
+    },
+    {
+      "tier": 6,
+      "asset": "USDC",
+      "amount": 175000,
+      "notionalUsd": 175000,
+      "available": true
+    }
+  ],
+  "routeSplitExecution": {
+    "evaluatedTier": "Tier 1 (45.0 WETH)",
+    "totalAllocationPct": 96,
+    "activeVolumeWeth": 43.2,
+    "activeVolumeUsd": 100437.83,
+    "unusedPrincipalWeth": 1.8,
+    "unusedPrincipalUsd": 4184.91,
+    "tranche1Pct": 52,
+    "tranche1Weth": 23.4,
+    "tranche1Usd": 54403.82,
+    "tranche2Pct": 44,
+    "tranche2Weth": 19.8,
+    "tranche2Usd": 46034.0,
+    "reconciliationSum": 100
+  }
+}

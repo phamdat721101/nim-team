@@ -1,0 +1,425 @@
+{
+  "proposalId": "bc77addfa4528677a72f67fe052d330f233e504d389917b8b9669ef010854c86",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "base-r59-lessons-20261024",
+    "expectedSequence": 233,
+    "sourceVersions": [
+      "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-6935c1991b65e9d582520fb2c7cfcac4",
+        "expectedUnits": 24,
+        "coveredUnits": 24,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "base-r59-base-r59-fresh-asset-trilemma-20261024",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-24T15:57:59.380Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r59-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6935c1991b65e9d582520fb2c7cfcac4",
+            "sourceVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+            "contentHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Resting AMM liquidity on Base Mainnet (Chain ID 8453) across fresh rotated liquid assets (USDT, LINK, COMP, TAROT, MIM) on Aerodrome and Uniswap v3 exhibits tight tick parity (<= 3.7 bps edge), strictly dominated by compound 3-to-4-hop pool fees (60 to 140 bps) and quadratic slippage kappa*S^2 on >$100k volume, yielding net deficits (-$17.60 to -$1,380.00 USD).",
+          "claimType": "observation",
+          "failureClass": "BASE_R59_FRESH_ASSET_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "UniswapV3",
+              "BalancerV2",
+              "BASE_R59_FRESH_ASSET_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-8d4538bd9f23b8df7cf2529ed62bc63e",
+              "versionHash": "389f25c4f8b3d05e1576ca7de19fe813cc558a6e951a6036632333e8662ed8da"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-8d4538bd9f23b8df7cf2529ed62bc63e",
+                "versionHash": "389f25c4f8b3d05e1576ca7de19fe813cc558a6e951a6036632333e8662ed8da"
+              },
+              "receiptHash": "bfbb9bfffb5429854e9bb348efc6e935e00e244916b2073fd77d482a4b8c5f37"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r59-base-r59-fresh-asset-trilemma-20261024-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-24T15:57:59.380Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r59-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6935c1991b65e9d582520fb2c7cfcac4",
+            "sourceVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+            "contentHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-6935c1991b65e9d582520fb2c7cfcac4",
+          "to": "base-r59-base-r59-fresh-asset-trilemma-20261024",
+          "relation": "supports",
+          "fromVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+          "toVersionHash": "75b31faa81e78187f808b8c142f6360970f49c8ba3b51782f107d5104ad68c85"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r59-r59-split-route-invariance-20261024",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-24T15:57:59.380Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r59-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6935c1991b65e9d582520fb2c7cfcac4",
+            "sourceVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+            "contentHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 53% on Aerodrome, 43% on Uniswap v3, each >=18% and >$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "BASE_R59_CONVEX_SPLIT_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "UniswapV3",
+              "BalancerV2",
+              "BASE_R59_CONVEX_SPLIT_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-8d4538bd9f23b8df7cf2529ed62bc63e",
+              "versionHash": "389f25c4f8b3d05e1576ca7de19fe813cc558a6e951a6036632333e8662ed8da"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-8d4538bd9f23b8df7cf2529ed62bc63e",
+                "versionHash": "389f25c4f8b3d05e1576ca7de19fe813cc558a6e951a6036632333e8662ed8da"
+              },
+              "receiptHash": "bfbb9bfffb5429854e9bb348efc6e935e00e244916b2073fd77d482a4b8c5f37"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r59-r59-split-route-invariance-20261024-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-24T15:57:59.380Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r59-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6935c1991b65e9d582520fb2c7cfcac4",
+            "sourceVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+            "contentHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-6935c1991b65e9d582520fb2c7cfcac4",
+          "to": "base-r59-r59-split-route-invariance-20261024",
+          "relation": "supports",
+          "fromVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+          "toVersionHash": "c3ec4873df8bc5dcaeffeef1a70767aa5bfe55bb0e29bb235a9ff00bd55210cf"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r59-r59-capital-preservation-20261024",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-24T15:57:59.380Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r59-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6935c1991b65e9d582520fb2c7cfcac4",
+            "sourceVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+            "contentHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.002315 ETH).",
+          "claimType": "observation",
+          "failureClass": "BASE_R59_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "UniswapV3",
+              "BalancerV2",
+              "BASE_R59_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-8d4538bd9f23b8df7cf2529ed62bc63e",
+              "versionHash": "389f25c4f8b3d05e1576ca7de19fe813cc558a6e951a6036632333e8662ed8da"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-8d4538bd9f23b8df7cf2529ed62bc63e",
+                "versionHash": "389f25c4f8b3d05e1576ca7de19fe813cc558a6e951a6036632333e8662ed8da"
+              },
+              "receiptHash": "bfbb9bfffb5429854e9bb348efc6e935e00e244916b2073fd77d482a4b8c5f37"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r59-r59-capital-preservation-20261024-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-24T15:57:59.380Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r59-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6935c1991b65e9d582520fb2c7cfcac4",
+            "sourceVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+            "contentHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-6935c1991b65e9d582520fb2c7cfcac4",
+          "to": "base-r59-r59-capital-preservation-20261024",
+          "relation": "supports",
+          "fromVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+          "toVersionHash": "c76bbcd24d62a1e3c30cae9f679930620dad45a62dcb778daefc78fea30466da"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r59-r59-fast-feed-admission-hypothesis-20261024",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-24T15:57:59.380Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r59-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6935c1991b65e9d582520fb2c7cfcac4",
+            "sourceVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+            "contentHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: Clearing >$10.00 pure profit on Base requires triggering event-driven sub-block sequencer Fast Feed admission (e.g. pending DEX swaps > 100 bps) or Morpho Blue isolated liquidation callbacks rather than passive resting AMM pool sweeps.",
+          "claimType": "inference",
+          "failureClass": "BASE_R59_FAST_FEED_ADMISSION_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "UniswapV3",
+              "BalancerV2",
+              "BASE_R59_FAST_FEED_ADMISSION_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-8d4538bd9f23b8df7cf2529ed62bc63e",
+              "versionHash": "389f25c4f8b3d05e1576ca7de19fe813cc558a6e951a6036632333e8662ed8da"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-8d4538bd9f23b8df7cf2529ed62bc63e",
+                "versionHash": "389f25c4f8b3d05e1576ca7de19fe813cc558a6e951a6036632333e8662ed8da"
+              },
+              "receiptHash": "bfbb9bfffb5429854e9bb348efc6e935e00e244916b2073fd77d482a4b8c5f37"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r59-r59-fast-feed-admission-hypothesis-20261024-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-24T15:57:59.380Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r59-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-6935c1991b65e9d582520fb2c7cfcac4",
+            "sourceVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+            "contentHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "c513e4326967aeb218f202300db740aca8bcf0e8f73f896ebe5e5c9a194d0cdd"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-6935c1991b65e9d582520fb2c7cfcac4",
+          "to": "base-r59-r59-fast-feed-admission-hypothesis-20261024",
+          "relation": "supports",
+          "fromVersionHash": "3bbb29441329ca498ca7ab5325bbb674efea5ad79307f3e16f055be02a811af6",
+          "toVersionHash": "f9d4b6d9defe621dbad99dbe046a75d922d49fca2601189f889298324fc83aa6"
+        }
+      }
+    ]
+  }
+}

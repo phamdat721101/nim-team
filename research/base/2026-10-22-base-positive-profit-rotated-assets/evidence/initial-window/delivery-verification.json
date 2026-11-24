@@ -1,0 +1,126 @@
+{
+  "status": "VERIFIED_RESEARCH_NOT_EXECUTED",
+  "passed": true,
+  "source": "research/base/2026-10-22-base-positive-profit-rotated-assets/evidence/independent-route-quotes.json",
+  "checks": [
+    {
+      "name": "chain_8453_and_one_pinned_hash",
+      "pass": true
+    },
+    {
+      "name": "executor_bytecode_and_owner",
+      "pass": true
+    },
+    {
+      "name": "strict_borrow_over_100k_and_allocation_over_95pct",
+      "pass": true
+    },
+    {
+      "name": "failed_quotes_have_null_pnl",
+      "pass": true
+    },
+    {
+      "name": "no_selection_not_measured_zero",
+      "pass": true
+    },
+    {
+      "name": "no_sign_or_send",
+      "pass": true
+    },
+    {
+      "name": "wallet_balance_unchanged",
+      "pass": true
+    },
+    {
+      "name": "split_initial_branches_over_18pct",
+      "pass": true
+    }
+  ],
+  "poolCount": 15,
+  "initializedTicks": 1603,
+  "routeUniverseDirections": 88,
+  "routeDirections": 44,
+  "triangularDirections": 30,
+  "exactGridQuotes": 132,
+  "completeQuotes": 12,
+  "coverageFailures": 120,
+  "selectedSizes": 0,
+  "bestOptimisticGrid": {
+    "symbol": "WETH",
+    "borrowUsd": 100001,
+    "borrowAtoms": "41605441759453016091",
+    "deployedAtoms": "39941224089074895447",
+    "hops": 2,
+    "path": [
+      "base:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+      "base:8453:0xd0b53d9277642d899df5c87a3966a349a798f224"
+    ],
+    "legs": [
+      {
+        "poolId": "base:8453:0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "tokenIn": "WETH",
+        "tokenOut": "USDC",
+        "input": "39941224089074895447",
+        "output": "95719397090",
+        "fee": "119823672267224687",
+        "crossedTicks": [],
+        "priceBefore": {
+          "numerator": "3683876988149336989295120820723614102481849839181884765625",
+          "denominator": "1532495540865888858358347027150309183618739122183602176"
+        },
+        "priceAfter": {
+          "numerator": "3683495724842470582393898843028265030918732532033447265625",
+          "denominator": "1532495540865888858358347027150309183618739122183602176"
+        },
+        "inputNotionalUsdE8": "9600096000000",
+        "atLeast18PercentFunding": true,
+        "above100Usd": true,
+        "valuation": "Canonical pre-swap spot propagated from settlement oracle; research valuation, not independent intermediate oracle"
+      },
+      {
+        "poolId": "base:8453:0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "tokenIn": "USDC",
+        "tokenOut": "WETH",
+        "input": "95719397090",
+        "output": "39730626949255456039",
+        "fee": "47859701",
+        "crossedTicks": [
+          -198470,
+          -198460,
+          -198450,
+          -198440
+        ],
+        "priceBefore": {
+          "numerator": "920882093387879803983775978756619371602923674810791015625",
+          "denominator": "383123885216472214589586756787577295904684780545900544"
+        },
+        "priceAfter": {
+          "numerator": "14441203722021980087837262143785098562783863681884765625",
+          "denominator": "5986310706507378352962293074805895248510699696029696"
+        },
+        "inputNotionalUsdE8": "9570800407916",
+        "atLeast18PercentFunding": true,
+        "above100Usd": true,
+        "valuation": "Canonical pre-swap spot propagated from settlement oracle; research valuation, not independent intermediate oracle"
+      }
+    ],
+    "error": null,
+    "optimisticNetUsdE8": "-50618197256",
+    "executionAdmitted": false
+  },
+  "splitTrials": 84,
+  "completeSplits": 0,
+  "bestOptimisticSplit": null,
+  "completeGridPassingSwapFloors": 12,
+  "completeSplitsPassingSwapFloors": 0,
+  "requestedProfitUsdE8": "0",
+  "transactionsSubmitted": 0,
+  "realizedProfitUsd": "0",
+  "limitations": [
+    "No independent future-flow forecast",
+    "No fresh exact executor transaction simulation or network-fee quote",
+    "Per-hop USD values use canonical spot propagated from the settlement oracle, not independent intermediate-asset feeds; production valuation requires review",
+    "Finite Uniswap V3 pools and tick horizon, not a whole-market no-arbitrage proof",
+    "USDC feed age 85048 seconds under an 86400-second research bound; production freshness policy requires revalidation"
+  ]
+}

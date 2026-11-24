@@ -1,0 +1,46 @@
+{
+  "session": "base-r67-20261026",
+  "directive": "follow /prompt/flashloan-prompt.md -> force trade no matter how much profit",
+  "mode": "FORCE_EXECUTION_ZERO_HURDLE",
+  "minProfitConfigured": "0",
+  "network": {
+    "name": "Base Mainnet",
+    "chainId": 8453,
+    "blockNumber": 53120934,
+    "blockHash": "0xb47dd4293ce8f4b6a81ec3726d819ca6f013abd69dc4238b5e31b779caa50727"
+  },
+  "lenderFacilities": {
+    "primary": {
+      "provider": "BALANCER_V2",
+      "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+      "feeBps": 0,
+      "shortfallWeth": 1.8817920000000044,
+      "shortfallUsd": 4366.69755494,
+      "revertReason": "INSUFFICIENT_FUNDS_TO_REPAY"
+    },
+    "secondary": {
+      "provider": "AAVE_V3",
+      "address": "0xa238dd80c259a72e81d7e4664a9801593f98d1c5",
+      "feeBps": 5,
+      "shortfallWeth": 1.9042920000000043,
+      "shortfallUsd": 4418.90855494,
+      "revertReason": "FLASHLOAN_CANNOT_BE_REPAID"
+    }
+  },
+  "borrowDetails": {
+    "principalWeth": 45,
+    "principalUsd": 104422.0005,
+    "activeVolumeWeth": 43.2,
+    "activeVolumeUsd": 100245.12048,
+    "unusedPrincipalWeth": 1.8,
+    "unusedPrincipalUsd": 4176.88002
+  },
+  "solvencyEvaluation": {
+    "protocolSolvencyLaw": "balanceAfter >= assetsBorrowed * (1 + fee)",
+    "balancerSolvencyPassed": false,
+    "aaveSolvencyPassed": false,
+    "preflightShieldStatus": "INTERCEPTED_OFFCHAIN_PRESERVING_OPERATOR_GAS",
+    "operatorWalletEth": "0.000000 ETH",
+    "gasWastedUsd": 0
+  }
+}

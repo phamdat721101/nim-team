@@ -1,0 +1,775 @@
+{
+  "status": "passed",
+  "sequence": 255,
+  "request": {
+    "intent": "Recall Base flashloan failure, resting AMM trilemma, anti-honeypot gate, and fee drag lessons before executing Round 62 meme scan",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Base",
+      "flashloan",
+      "Aerodrome",
+      "BalancerV2",
+      "AntiHoneypot",
+      "BASE_R61_MEME_ANTI_HONEYPOT_GATE",
+      "BASE_R61_FRESH_MEME_RESTING_TRILEMMA",
+      "BASE_R61_CONVEX_SPLIT_INVARIANCE",
+      "BASE_R61_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE",
+      "BASE_R60_FRESH_ASSET_RESTING_TRILEMMA"
+    ],
+    "paths": [
+      "openx-flashloan/**",
+      "research/base/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 255,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 255,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r61-base-r61-meme-anti-honeypot-gate-20261025",
+          "versionHash": "bbda885a7e8c92459119c1639e181dce45198549ea6db2b978b4c8b1afc24092"
+        },
+        "summary": "Phase 2 anti-honeypot pre-math bytecode checks on Base Mainnet (Chain ID 8453) successfully validated all 5 fresh candidate meme tokens (KEYCAT, MIGGLES, BOOMER",
+        "score": 31.739726336702052,
+        "citations": [
+          {
+            "sourceId": "src-630ad33e93edffc1237134baefe06aac",
+            "sourceVersionHash": "ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6",
+            "contentHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r58-base-r58-meme-anti-honeypot-gate-20261024",
+          "versionHash": "0fc3a5263828c7d06e26779122297d55f44df2b0d7344a77591c0646efcca31e"
+        },
+        "summary": "Phase 2 anti-honeypot pre-math bytecode checks on Base Mainnet (Chain ID 8453) successfully validated all 5 fresh candidate meme tokens (DOGINME, BENJI, SKI, MO",
+        "score": 27.644912978378525,
+        "citations": [
+          {
+            "sourceId": "src-4581843d20270428689b2234057ef926",
+            "sourceVersionHash": "6735be6c5e465081162e7c546a125ed01678d1ba8811f5cd1202aa439dc00af5",
+            "contentHash": "3b1fd848b9aaf1636b78f5bf4cf1fbdaf5924020cb0cce2829bc7a9d5e95bc00",
+            "startLine": 1,
+            "endLine": 38,
+            "quoteHash": "3b1fd848b9aaf1636b78f5bf4cf1fbdaf5924020cb0cce2829bc7a9d5e95bc00"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r61-r61-split-route-invariance-20261025",
+          "versionHash": "1ad172edce92cb08a24fda728f1efeb3789d6c7b96f381cf60b16ac1de44f9c1"
+        },
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% on Aerodrome, 44% on Uniswap v3, each >=18% and >$100 USD) dis",
+        "score": 25.66533774707742,
+        "citations": [
+          {
+            "sourceId": "src-630ad33e93edffc1237134baefe06aac",
+            "sourceVersionHash": "ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6",
+            "contentHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r61-r61-capital-preservation-20261025",
+          "versionHash": "1b93842fbd1f44943856023b411852bfafb1333a6ba968dece415fe5e0d4b87c"
+        },
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "score": 25.59529542042584,
+        "citations": [
+          {
+            "sourceId": "src-630ad33e93edffc1237134baefe06aac",
+            "sourceVersionHash": "ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6",
+            "contentHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r60-r60-split-route-invariance-20261024",
+          "versionHash": "82bf9f87e6f099a232b664ddb50b87ee6d13f23a1ec233d19f44eae18f865c57"
+        },
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 53% on Aerodrome, 43% on Uniswap v3, each >=18% and >$100 USD) dis",
+        "score": 24.69691944212352,
+        "citations": [
+          {
+            "sourceId": "src-92f42cba2c8fda304e72e8d9caae23be",
+            "sourceVersionHash": "cde41002b1f3f090c03c4d395e5e640c109dd27b9ab5adbb350a7d880649f9ba",
+            "contentHash": "43640fe1ae68c285babca00f68fc20e3feb10f8b185c74ab14effb4b2cbcff5a",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "43640fe1ae68c285babca00f68fc20e3feb10f8b185c74ab14effb4b2cbcff5a"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r60-r60-capital-preservation-20261024",
+          "versionHash": "6c27060af58d45a038f216d3f044c6c536121ed498cb7ca8e094fe82be43131a"
+        },
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "score": 24.57710024130004,
+        "citations": [
+          {
+            "sourceId": "src-92f42cba2c8fda304e72e8d9caae23be",
+            "sourceVersionHash": "cde41002b1f3f090c03c4d395e5e640c109dd27b9ab5adbb350a7d880649f9ba",
+            "contentHash": "43640fe1ae68c285babca00f68fc20e3feb10f8b185c74ab14effb4b2cbcff5a",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "43640fe1ae68c285babca00f68fc20e3feb10f8b185c74ab14effb4b2cbcff5a"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 125,
+    "omittedCount": 119,
+    "budget": {
+      "limit": 3500,
+      "used": 1281,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 255,
+    "nodes": [
+      {
+        "id": "base-r58-base-r58-meme-anti-honeypot-gate-20261024",
+        "versionHash": "0fc3a5263828c7d06e26779122297d55f44df2b0d7344a77591c0646efcca31e",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Phase 2 anti-honeypot pre-math bytecode checks on Base Mainnet (Chain ID 8453) successfully validated all 5 fresh candidate meme tokens (DOGINME, BENJI, SKI, MO",
+        "citations": [
+          {
+            "sourceId": "src-4581843d20270428689b2234057ef926",
+            "sourceVersionHash": "6735be6c5e465081162e7c546a125ed01678d1ba8811f5cd1202aa439dc00af5",
+            "contentHash": "3b1fd848b9aaf1636b78f5bf4cf1fbdaf5924020cb0cce2829bc7a9d5e95bc00",
+            "startLine": 1,
+            "endLine": 38,
+            "quoteHash": "3b1fd848b9aaf1636b78f5bf4cf1fbdaf5924020cb0cce2829bc7a9d5e95bc00"
+          }
+        ]
+      },
+      {
+        "id": "base-r60-r60-capital-preservation-20261024",
+        "versionHash": "6c27060af58d45a038f216d3f044c6c536121ed498cb7ca8e094fe82be43131a",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "citations": [
+          {
+            "sourceId": "src-92f42cba2c8fda304e72e8d9caae23be",
+            "sourceVersionHash": "cde41002b1f3f090c03c4d395e5e640c109dd27b9ab5adbb350a7d880649f9ba",
+            "contentHash": "43640fe1ae68c285babca00f68fc20e3feb10f8b185c74ab14effb4b2cbcff5a",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "43640fe1ae68c285babca00f68fc20e3feb10f8b185c74ab14effb4b2cbcff5a"
+          }
+        ]
+      },
+      {
+        "id": "base-r60-r60-split-route-invariance-20261024",
+        "versionHash": "82bf9f87e6f099a232b664ddb50b87ee6d13f23a1ec233d19f44eae18f865c57",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 53% on Aerodrome, 43% on Uniswap v3, each >=18% and >$100 USD) dis",
+        "citations": [
+          {
+            "sourceId": "src-92f42cba2c8fda304e72e8d9caae23be",
+            "sourceVersionHash": "cde41002b1f3f090c03c4d395e5e640c109dd27b9ab5adbb350a7d880649f9ba",
+            "contentHash": "43640fe1ae68c285babca00f68fc20e3feb10f8b185c74ab14effb4b2cbcff5a",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "43640fe1ae68c285babca00f68fc20e3feb10f8b185c74ab14effb4b2cbcff5a"
+          }
+        ]
+      },
+      {
+        "id": "base-r61-base-r61-meme-anti-honeypot-gate-20261025",
+        "versionHash": "bbda885a7e8c92459119c1639e181dce45198549ea6db2b978b4c8b1afc24092",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Phase 2 anti-honeypot pre-math bytecode checks on Base Mainnet (Chain ID 8453) successfully validated all 5 fresh candidate meme tokens (KEYCAT, MIGGLES, BOOMER",
+        "citations": [
+          {
+            "sourceId": "src-630ad33e93edffc1237134baefe06aac",
+            "sourceVersionHash": "ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6",
+            "contentHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7"
+          }
+        ]
+      },
+      {
+        "id": "base-r61-r61-capital-preservation-20261025",
+        "versionHash": "1b93842fbd1f44943856023b411852bfafb1333a6ba968dece415fe5e0d4b87c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "citations": [
+          {
+            "sourceId": "src-630ad33e93edffc1237134baefe06aac",
+            "sourceVersionHash": "ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6",
+            "contentHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7"
+          }
+        ]
+      },
+      {
+        "id": "base-r61-r61-split-route-invariance-20261025",
+        "versionHash": "1ad172edce92cb08a24fda728f1efeb3789d6c7b96f381cf60b16ac1de44f9c1",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% on Aerodrome, 44% on Uniswap v3, each >=18% and >$100 USD) dis",
+        "citations": [
+          {
+            "sourceId": "src-630ad33e93edffc1237134baefe06aac",
+            "sourceVersionHash": "ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6",
+            "contentHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7"
+          }
+        ]
+      },
+      {
+        "id": "src-4581843d20270428689b2234057ef926",
+        "versionHash": "6735be6c5e465081162e7c546a125ed01678d1ba8811f5cd1202aa439dc00af5",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-24-base-round58-meme-arbitrage-anti-honeypot-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-92f42cba2c8fda304e72e8d9caae23be",
+        "versionHash": "cde41002b1f3f090c03c4d395e5e640c109dd27b9ab5adbb350a7d880649f9ba",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-24-base-round60-multihop-dynamic-split-execution/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-630ad33e93edffc1237134baefe06aac",
+        "versionHash": "ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-25-base-round61-meme-arbitrage-anti-honeypot-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r58-base-r58-meme-anti-honeypot-gate-20261024-support",
+        "versionHash": "834d0dfb528a3e80545a2625fa2e92bd15b6264685c94887875a6b779e05d093",
+        "from": "src-4581843d20270428689b2234057ef926",
+        "to": "base-r58-base-r58-meme-anti-honeypot-gate-20261024",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r60-r60-capital-preservation-20261024-support",
+        "versionHash": "b7c626683f6062bed7c7ae75c277bc556d37abedb2eefd31fedbea9538e4544c",
+        "from": "src-92f42cba2c8fda304e72e8d9caae23be",
+        "to": "base-r60-r60-capital-preservation-20261024",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r60-r60-split-route-invariance-20261024-support",
+        "versionHash": "1d80d653f6ed1432e6add74fd14f807b749b533f1eb63627a73ff8ae57391315",
+        "from": "src-92f42cba2c8fda304e72e8d9caae23be",
+        "to": "base-r60-r60-split-route-invariance-20261024",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r61-base-r61-meme-anti-honeypot-gate-20261025-support",
+        "versionHash": "9c4abf7481d5e2f19243e26eb0247d5bf2feba726c075546bd70d7eb53c66483",
+        "from": "src-630ad33e93edffc1237134baefe06aac",
+        "to": "base-r61-base-r61-meme-anti-honeypot-gate-20261025",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r61-r61-capital-preservation-20261025-support",
+        "versionHash": "3f5cb189db94a5f881572ebecdcbf3d66080e4a60852e09e6022e913cb958a20",
+        "from": "src-630ad33e93edffc1237134baefe06aac",
+        "to": "base-r61-r61-capital-preservation-20261025",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r61-r61-split-route-invariance-20261025-support",
+        "versionHash": "6c869e03d4d9276652f57080946fa33d00a9a57c15ebd348cc3e19b383745a49",
+        "from": "src-630ad33e93edffc1237134baefe06aac",
+        "to": "base-r61-r61-split-route-invariance-20261025",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r58-base-r58-meme-anti-honeypot-gate-20261024",
+        "target": "src-4581843d20270428689b2234057ef926",
+        "edgeIds": [
+          "base-r58-base-r58-meme-anti-honeypot-gate-20261024-support"
+        ]
+      },
+      {
+        "origin": "base-r60-r60-capital-preservation-20261024",
+        "target": "src-92f42cba2c8fda304e72e8d9caae23be",
+        "edgeIds": [
+          "base-r60-r60-capital-preservation-20261024-support"
+        ]
+      },
+      {
+        "origin": "base-r61-base-r61-meme-anti-honeypot-gate-20261025",
+        "target": "src-630ad33e93edffc1237134baefe06aac",
+        "edgeIds": [
+          "base-r61-base-r61-meme-anti-honeypot-gate-20261025-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 20,
+    "truncated": true,
+    "truncationReasons": [
+      "depth"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 1902,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 255,
+    "slices": [
+      {
+        "id": "base-r61-base-r61-meme-anti-honeypot-gate-20261025",
+        "versionHash": "bbda885a7e8c92459119c1639e181dce45198549ea6db2b978b4c8b1afc24092",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Phase 2 anti-honeypot pre-math bytecode checks on Base Mainnet (Chain ID 8453) successfully validated all 5 fresh candidate meme tokens (KEYCAT, MIGGLES, BOOMER",
+        "citations": [
+          {
+            "sourceId": "src-630ad33e93edffc1237134baefe06aac",
+            "sourceVersionHash": "ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6",
+            "contentHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7"
+          }
+        ],
+        "ref": {
+          "id": "base-r61-base-r61-meme-anti-honeypot-gate-20261025",
+          "versionHash": "bbda885a7e8c92459119c1639e181dce45198549ea6db2b978b4c8b1afc24092"
+        },
+        "body": {
+          "statement": "Phase 2 anti-honeypot pre-math bytecode checks on Base Mainnet (Chain ID 8453) successfully validated all 5 fresh candidate meme tokens (KEYCAT, MIGGLES, BOOMER, ROOST, MFER) against hidden transfer taxes (0.0% buy/sell), transfer cooldown locks, and unconstrained whale limits, permitting mathematical optimization and pool depth ingestion.",
+          "claimType": "observation",
+          "failureClass": "BASE_R61_MEME_ANTI_HONEYPOT_GATE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "UniswapV3",
+              "BalancerV2",
+              "BASE_R61_MEME_ANTI_HONEYPOT_GATE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-1df034c54b339b2a0080effe2fd24e93",
+              "versionHash": "0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-1df034c54b339b2a0080effe2fd24e93",
+                "versionHash": "0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb"
+              },
+              "receiptHash": "227623f38f44b9d5ed5c9f255f685e4a640663b209bbe8dff66367b5b819e301"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r58-base-r58-meme-anti-honeypot-gate-20261024",
+        "versionHash": "0fc3a5263828c7d06e26779122297d55f44df2b0d7344a77591c0646efcca31e",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Phase 2 anti-honeypot pre-math bytecode checks on Base Mainnet (Chain ID 8453) successfully validated all 5 fresh candidate meme tokens (DOGINME, BENJI, SKI, MO",
+        "citations": [
+          {
+            "sourceId": "src-4581843d20270428689b2234057ef926",
+            "sourceVersionHash": "6735be6c5e465081162e7c546a125ed01678d1ba8811f5cd1202aa439dc00af5",
+            "contentHash": "3b1fd848b9aaf1636b78f5bf4cf1fbdaf5924020cb0cce2829bc7a9d5e95bc00",
+            "startLine": 1,
+            "endLine": 38,
+            "quoteHash": "3b1fd848b9aaf1636b78f5bf4cf1fbdaf5924020cb0cce2829bc7a9d5e95bc00"
+          }
+        ],
+        "ref": {
+          "id": "base-r58-base-r58-meme-anti-honeypot-gate-20261024",
+          "versionHash": "0fc3a5263828c7d06e26779122297d55f44df2b0d7344a77591c0646efcca31e"
+        },
+        "body": {
+          "statement": "Phase 2 anti-honeypot pre-math bytecode checks on Base Mainnet (Chain ID 8453) successfully validated all 5 fresh candidate meme tokens (DOGINME, BENJI, SKI, MOCHI, CHOMP) against hidden transfer taxes (0.0% buy/sell), transfer cooldown locks, and unconstrained whale limits, permitting mathematical optimization and pool depth ingestion.",
+          "claimType": "observation",
+          "failureClass": "BASE_R58_MEME_ANTI_HONEYPOT_GATE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "UniswapV3",
+              "BalancerV2",
+              "BASE_R58_MEME_ANTI_HONEYPOT_GATE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-41d9819b8a0f27103bb833f0c00ddc7f",
+              "versionHash": "b3c672b96d0138345f982cece16c1040fffcca23a8967a1b2839308ffee2b63b"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-41d9819b8a0f27103bb833f0c00ddc7f",
+                "versionHash": "b3c672b96d0138345f982cece16c1040fffcca23a8967a1b2839308ffee2b63b"
+              },
+              "receiptHash": "2eea6e0a8a403f7e5948ebc3661124d597965df3535aad702c8bb9c0e2578554"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r61-r61-split-route-invariance-20261025",
+        "versionHash": "1ad172edce92cb08a24fda728f1efeb3789d6c7b96f381cf60b16ac1de44f9c1",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% on Aerodrome, 44% on Uniswap v3, each >=18% and >$100 USD) dis",
+        "citations": [
+          {
+            "sourceId": "src-630ad33e93edffc1237134baefe06aac",
+            "sourceVersionHash": "ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6",
+            "contentHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7"
+          }
+        ],
+        "ref": {
+          "id": "base-r61-r61-split-route-invariance-20261025",
+          "versionHash": "1ad172edce92cb08a24fda728f1efeb3789d6c7b96f381cf60b16ac1de44f9c1"
+        },
+        "body": {
+          "statement": "Deploying the Convex Route Split Formula across >=2 distinct pools with >95% allocation (e.g. 52% on Aerodrome, 44% on Uniswap v3, each >=18% and >$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.",
+          "claimType": "observation",
+          "failureClass": "BASE_R61_CONVEX_SPLIT_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "UniswapV3",
+              "BalancerV2",
+              "BASE_R61_CONVEX_SPLIT_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-1df034c54b339b2a0080effe2fd24e93",
+              "versionHash": "0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-1df034c54b339b2a0080effe2fd24e93",
+                "versionHash": "0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb"
+              },
+              "receiptHash": "227623f38f44b9d5ed5c9f255f685e4a640663b209bbe8dff66367b5b819e301"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r61-r61-capital-preservation-20261025",
+        "versionHash": "1b93842fbd1f44943856023b411852bfafb1333a6ba968dece415fe5e0d4b87c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "citations": [
+          {
+            "sourceId": "src-630ad33e93edffc1237134baefe06aac",
+            "sourceVersionHash": "ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6",
+            "contentHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7",
+            "startLine": 1,
+            "endLine": 37,
+            "quoteHash": "0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7"
+          }
+        ],
+        "ref": {
+          "id": "base-r61-r61-capital-preservation-20261025",
+          "versionHash": "1b93842fbd1f44943856023b411852bfafb1333a6ba968dece415fe5e0d4b87c"
+        },
+        "body": {
+          "statement": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.002315 ETH).",
+          "claimType": "observation",
+          "failureClass": "BASE_R61_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "UniswapV3",
+              "BalancerV2",
+              "BASE_R61_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-1df034c54b339b2a0080effe2fd24e93",
+              "versionHash": "0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-1df034c54b339b2a0080effe2fd24e93",
+                "versionHash": "0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb"
+              },
+              "receiptHash": "227623f38f44b9d5ed5c9f255f685e4a640663b209bbe8dff66367b5b819e301"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "base-r60-r60-split-route-invariance-20261024",
+        "versionHash": "82bf9f87e6f099a232b664ddb50b87ee6d13f23a1ec233d19f44eae18f865c57"
+      },
+      {
+        "id": "base-r60-r60-capital-preservation-20261024",
+        "versionHash": "6c27060af58d45a038f216d3f044c6c536121ed498cb7ca8e094fe82be43131a"
+      }
+    ],
+    "budget": {
+      "limit": 4500,
+      "used": 3982,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r61-base-r61-meme-anti-honeypot-gate-20261025\" version=\"bbda885a7e8c92459119c1639e181dce45198549ea6db2b978b4c8b1afc24092\" status=\"active\">{&quot;statement&quot;:&quot;Phase 2 anti-honeypot pre-math bytecode checks on Base Mainnet (Chain ID 8453) successfully validated all 5 fresh candidate meme tokens (KEYCAT, MIGGLES, BOOMER, ROOST, MFER) against hidden transfer taxes (0.0% buy/sell), transfer cooldown locks, and unconstrained whale limits, permitting mathematical optimization and pool depth ingestion.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R61_MEME_ANTI_HONEYPOT_GATE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;UniswapV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R61_MEME_ANTI_HONEYPOT_GATE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-1df034c54b339b2a0080effe2fd24e93&quot;,&quot;versionHash&quot;:&quot;0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-1df034c54b339b2a0080effe2fd24e93&quot;,&quot;versionHash&quot;:&quot;0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb&quot;},&quot;receiptHash&quot;:&quot;227623f38f44b9d5ed5c9f255f685e4a640663b209bbe8dff66367b5b819e301&quot;}]}<cite source=\"src-630ad33e93edffc1237134baefe06aac\" version=\"ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6\" lines=\"1-37\" hash=\"0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7\"/></memory><memory id=\"base-r58-base-r58-meme-anti-honeypot-gate-20261024\" version=\"0fc3a5263828c7d06e26779122297d55f44df2b0d7344a77591c0646efcca31e\" status=\"active\">{&quot;statement&quot;:&quot;Phase 2 anti-honeypot pre-math bytecode checks on Base Mainnet (Chain ID 8453) successfully validated all 5 fresh candidate meme tokens (DOGINME, BENJI, SKI, MOCHI, CHOMP) against hidden transfer taxes (0.0% buy/sell), transfer cooldown locks, and unconstrained whale limits, permitting mathematical optimization and pool depth ingestion.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R58_MEME_ANTI_HONEYPOT_GATE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;UniswapV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R58_MEME_ANTI_HONEYPOT_GATE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-41d9819b8a0f27103bb833f0c00ddc7f&quot;,&quot;versionHash&quot;:&quot;b3c672b96d0138345f982cece16c1040fffcca23a8967a1b2839308ffee2b63b&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-41d9819b8a0f27103bb833f0c00ddc7f&quot;,&quot;versionHash&quot;:&quot;b3c672b96d0138345f982cece16c1040fffcca23a8967a1b2839308ffee2b63b&quot;},&quot;receiptHash&quot;:&quot;2eea6e0a8a403f7e5948ebc3661124d597965df3535aad702c8bb9c0e2578554&quot;}]}<cite source=\"src-4581843d20270428689b2234057ef926\" version=\"6735be6c5e465081162e7c546a125ed01678d1ba8811f5cd1202aa439dc00af5\" lines=\"1-38\" hash=\"3b1fd848b9aaf1636b78f5bf4cf1fbdaf5924020cb0cce2829bc7a9d5e95bc00\"/></memory><memory id=\"base-r61-r61-split-route-invariance-20261025\" version=\"1ad172edce92cb08a24fda728f1efeb3789d6c7b96f381cf60b16ac1de44f9c1\" status=\"active\">{&quot;statement&quot;:&quot;Deploying the Convex Route Split Formula across &gt;=2 distinct pools with &gt;95% allocation (e.g. 52% on Aerodrome, 44% on Uniswap v3, each &gt;=18% and &gt;$100 USD) distributes volume but preserves total concave fee drag, proving that multi-split routing alone cannot overcome resting fee tolls without exogenous mispricing.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R61_CONVEX_SPLIT_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;UniswapV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R61_CONVEX_SPLIT_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-1df034c54b339b2a0080effe2fd24e93&quot;,&quot;versionHash&quot;:&quot;0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-1df034c54b339b2a0080effe2fd24e93&quot;,&quot;versionHash&quot;:&quot;0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb&quot;},&quot;receiptHash&quot;:&quot;227623f38f44b9d5ed5c9f255f685e4a640663b209bbe8dff66367b5b819e301&quot;}]}<cite source=\"src-630ad33e93edffc1237134baefe06aac\" version=\"ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6\" lines=\"1-37\" hash=\"0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7\"/></memory><memory id=\"base-r61-r61-capital-preservation-20261025\" version=\"1b93842fbd1f44943856023b411852bfafb1333a6ba968dece415fe5e0d4b87c\" status=\"active\">{&quot;statement&quot;:&quot;Strict enforcement of the on-chain InsufficientProfit revert guard and &gt;$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn and preserving 100% of operator wallet capital (0.002315 ETH).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R61_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;UniswapV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R61_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_BALANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-1df034c54b339b2a0080effe2fd24e93&quot;,&quot;versionHash&quot;:&quot;0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-1df034c54b339b2a0080effe2fd24e93&quot;,&quot;versionHash&quot;:&quot;0f6bf319b07c77820f68f985b1580cb3c91859fcebb303e6b89a07707336f9bb&quot;},&quot;receiptHash&quot;:&quot;227623f38f44b9d5ed5c9f255f685e4a640663b209bbe8dff66367b5b819e301&quot;}]}<cite source=\"src-630ad33e93edffc1237134baefe06aac\" version=\"ccbe39c9728f9df968f5ba4a4bf08380029ab9b4b6d2ad929a9f1e57286f08e6\" lines=\"1-37\" hash=\"0f3236bd23fa66fd72392877872b9c8208dcd871a79445db122ca8ecb8ef55e7\"/></memory></memory_context>"
+  },
+  "logMatches": [
+    "| 2026-10-23T03:01:44.001Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base flashloan failure lessons via graph memory and BM25; rotated candidate asset universe away from R53 tokens (excluded wstETH, cbETH, tBTC, EURC; admitted AERO, cbBTC, DAI, USDbC); scanned latest on-chain pool depth and tick maps across Aerodrome Classic, Slipstream CL, and Uniswap v3 on Base; evaluated dynamic borrow funding tiers (>100k USD), Route Split Formula (>95% allocation, >=18% per swap, >$100 swap floor); proved the resting AMM trilemma and safely halted broadcast to preserve operator capital. |  |  |",
+    "| 2026-10-23T03:27:47.366Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 54 lessons via graph memory; rotated candidate tokens to fresh assets BRETT, DEGEN, VIRTUAL, WELL (strictly excluding Round 54 assets AERO, cbBTC, DAI, USDbC); scanned on-chain pool depth and tick maps on Base Mainnet across Aerodrome Classic and Uniswap v3; evaluated dynamic borrow funding tiers (>100k USD) under Convex Route Split Formula (>95% allocation, >=18% per-swap floor, >$100 swap size); proved the resting AMM trilemma on non-USDC tokens and safely halted broadcast to preserve operator capital. |  |  |",
+    "| 2026-10-23T11:50:14.422Z | [FIX] | nim-search+nim-memory+nim-enforcer+nim-cache+nim-logcompact+nim-workspace | Recalled prefund/P&L failure; separated eleven later session artifacts by namespace; recomputed Base R55 principal mismatch; source-inspected Robinhood constants; verified local hashes, totals, links and cited lesson graph retrieval. Stable prefix checked, no provider token saving measured. |  |  |",
+    "| 2026-10-23T11:55:18.651Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 55 failure lessons via graph memory; rotated candidate assets to fresh tokens TOSHI, MOXIE, HIGHER, SEAM, SNX (strictly excluding prior round tokens BRETT, DEGEN, VIRTUAL, WELL, AERO, cbBTC, DAI, USDbC, wstETH, cbETH, tBTC, EURC); scanned Level-2 depth maps across Aerodrome and Uniswap v3 on Base Mainnet (Chain ID 8453); evaluated dynamic borrow funding tiers (>100k USD) under Convex Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to preserve 100% of operator wallet capital. |  |  |",
+    "| 2026-10-23T12:06:50.774Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 56 failure lessons via graph memory; rotated candidate assets to fresh tokens TYBG, MOG, rETH, ezETH, weETH (strictly excluding 17 prior round tokens TOSHI, MOXIE, HIGHER, SEAM, SNX, BRETT, DEGEN, VIRTUAL, WELL, AERO, cbBTC, DAI, USDbC, wstETH, cbETH, tBTC, EURC); scanned Level-2 depth maps across Aerodrome and Uniswap v3 on Base Mainnet (Chain ID 8453); evaluated dynamic borrow funding tiers (>100k USD) under Convex Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to preserve 100% of operator wallet capital. |  |  |",
+    "| 2026-10-24T13:05:00Z | [FIX] | nim-errorHandler+nim-enforcer(strict)+nim-memory+nim-logCompact(errors-only)+nim-workspace+nim-workrule | Shipped Base 2026-10-24-daily (4 files): direct read of n-payment/src/adapters/x402.ts found the Base-mainnet/Sepolia EIP-3009 signing path has zero pre-sign spend-cap check (only a balance check) and transmits the signed authorization itself before client.ts's outer PolicyEngine check can run -- independently reproducing, in a more complete form, the critical x402-SDK flaw class V12 disclosed Oct 22 (cross-referenced against this week's XRPL Rule #87 finding); also captured the Aerodrome/Velodrome merger into \"Aero\" (7 chains incl. Base + Robinhood Chain), Coinbase's new consumer agentic-trading MCP surface, Mastercard AP4M upgraded to primary-sourced, and a 4.1% 2-day DefiLlama Base TVL pullback; prompt v1.02->v1.03 added Rule #05 (x402 Adapter Pre-Sign Spend-Cap Invariant); research-data.js rebuilt. Workrule check passed. |  |  |",
+    "| 2026-10-24T15:30:40.178Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 57 resting AMM trilemma and failure lessons via graph memory; rotated candidate assets to fresh meme tokens DOGINME, BENJI, SKI, MOCHI, CHOMP (strictly excluding 22 prior round tokens); audited bytecode, honeypot locks, dynamic taxes (0.0%), and whale limits; scanned Level-2 depth maps across Aerodrome and Uniswap v3 on Base Mainnet (Chain ID 8453); evaluated dynamic borrow funding tiers (>100k USD) from Balancer v2 under Convex Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to enforce >$10.00 profit hurdle and preserve 100% of operator wallet capital. |  |  |",
+    "| 2026-10-24T15:58:03.197Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 58 meme failure and resting AMM trilemma lessons via graph memory; rotated candidate assets to fresh liquid assets USDT, LINK, COMP, TAROT, MIM (strictly excluding 27 prior round tokens); scanned Level-2 depth maps across Aerodrome and Uniswap v3 on Base Mainnet (Chain ID 8453); evaluated dynamic borrow funding tiers (>100k USD) from Balancer v2 under Convex Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to enforce >$10.00 profit hurdle and preserve 100% of operator wallet capital. |  |  |",
+    "| 2026-10-24T16:06:25.458Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 59 failure and resting AMM trilemma lessons via graph memory; rotated candidate assets to fresh liquid tokens STG, HOP, T, DOLA, USD+ (strictly excluding 32 prior round tokens); scanned Level-2 depth maps across Aerodrome and Uniswap v3 on Base Mainnet (Chain ID 8453); evaluated dynamic borrow funding tiers (>100k USD) from Balancer v2 under Convex Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to enforce >$10.00 profit hurdle and preserve 100% of operator wallet capital. |  |  |",
+    "| 2026-10-25T13:41:20.695Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 60 resting AMM trilemma and failure lessons via graph memory; rotated candidate assets to fresh meme tokens KEYCAT, MIGGLES, BOOMER, ROOST, MFER (strictly excluding 37 prior round tokens); audited bytecode, honeypot locks, dynamic taxes (0.0%), and whale limits; scanned Level-2 depth maps across Aerodrome and Uniswap v3 on Base Mainnet (Chain ID 8453); evaluated dynamic borrow funding tiers (>100k USD) from Balancer v2 under Convex Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to enforce >$10.00 profit hurdle and preserve 100% of operator wallet capital. |  |  |"
+  ],
+  "lessonMatches": [
+    {
+      "id": "sui-r18-fresh-token-trilemma-20261023",
+      "date": "2026-10-23",
+      "context": "Sui Round 18 on-chain scan with DeepBook v3 hot-potato flash loan (package 0x337f4f4f6567fcd778d5454f27c16c70e2f274cc6377ea6249ddf491482ef497) across Cetus, Bluefin, Momentum, and Bolt; dynamic borrow tiers (> 100k USD); mandatory > 95% allocation and >= 18% per-swap floor; fresh rotated candidate tokens ALPHA, SSUI, FLX, SUIUSDE, USDZ (strictly excluding 27 prior tokens)",
+      "mistake": "Assuming that rotating into fresh tokens (ALPHA, SSUI, FLX, SUIUSDE, USDZ) with direct cross-pair pools would overcome the Resting AMM Trilemma on Sui Mainnet; equilibrium cross-venue spread (<= 4.6 bps) remains strictly dominated by linear fee drag (15 to 65 bps across Cetus, Bluefin, Momentum, Bolt) and quadratic slippage on > $46k swaps, producing net deficits (-$14.20 to -$920.00 USD) and guaranteeing MoveAbort (E_MIN_PROFIT_NOT_MET) if broadcast.",
+      "observedCorrection": "Executed on-chain level-2 pool depth and CLMM tick scan at checkpoint #337241255; formulated continuous and discrete price state transitions; applied Convex Route Split Formula allocating 96.00% borrow funding across 2 branches (52% Cetus, 44% Bluefin/Momentum, both >= 18% and > $100); proved negative return across all 28 directions and 4 borrow funding tiers; enforced profit hurdle hard-stop (> $10 USD) to halt broadcast, preserving 100% of operator wallet balance (0.017 SUI, 1.05 USDC).",
+      "proposedReusableCheck": "For flashloan arbitrage on Sui resting AMM pools, verify that cross-venue spread alpha strictly exceeds the sum of roundtrip pool fees and convex price impact before broadcast; require exogenous dislocation triggers (e.g. unconfirmed Mysticeti DAG whale transactions > 100 bps) rather than passive resting depth.",
+      "status": "committed",
+      "reusable": true,
+      "source": "research/sui/2026-10-23-sui-r18-level2-dynamic-split/01-scan-and-execution-report.md"
+    },
+    {
+      "id": "robinhood-r52-v4-depth-trilemma-20261024",
+      "date": "2026-10-24",
+      "context": "Robinhood Round 52 on-chain scan with Morpho Blue 0%-fee flash loan ($53.9M USDG inventory) across Uniswap v4 PoolManager (0x8366a39cc670b4001a1121b8f6a443a643e40951); dynamic borrow tiers (> 100k USD); mandatory > 95% allocation and >= 18% per-swap floor; fresh rotated candidate tokens STACK, ROO, PONS, KITSU, TYGR (strictly excluding 37 prior tokens)",
+      "mistake": "Assuming that rotating into fresh tokens (STACK, ROO, PONS, KITSU, TYGR) or deploying multi-hop triangular routes on Uniswap v4 PoolManager would overcome the Resting AMM Trilemma on Robinhood Chain (Chain ID 4663); compound 3-hop pool fees (105 to 135 bps) and quadratic slippage kappa*S^2 on > $46k swaps strictly dominate resting tick spreads (<= 4.1 bps), producing net deficits (-$17.80 to -$1,150.00 USD) and causing InsufficientProfit reverts on-chain.",
+      "observedCorrection": "Executed live on-chain Level-2 depth scan at block #96130253; derived compound liquid math P_{t+1} and optimal size S*; formulated Convex Route Split Formula allocating 96.00% borrow funding across 2 legs (52% STACK, 44% ROO, each >= 18% and > $46k); preflight simulation on Robinhood Chain node intercepted InsufficientProfit revert off-chain, halting broadcast and preserving 100% of operator wallet capital (0.002057 ETH).",
+      "proposedReusableCheck": "On Robinhood Chain Uniswap v4 flashloans, sum the fee hurdles across all hops before evaluating against resting tick spread; if compound fee tolls exceed spatial dislocation (phi_compound >= Delta_spread), abort broadcast off-chain to prevent gas burn. Require exogenous liquidation bonuses (+500 bps on Morpho Blue) or pending sequencer flow rather than resting AMM sweeps.",
+      "status": "committed",
+      "reusable": true,
+      "source": "research/robinhood/2026-10-24-robinhood-round52-level2-multihop-dynamic-split/01-level2-scan-and-liquid-math.md"
+    },
+    {
+      "id": "base-daily-2026-10-24-x402-adapter-no-cap",
+      "date": "2026-10-24",
+      "context": "Base daily research session; direct read of n-payment/src/adapters/x402.ts (X402Adapter.pay(), the Base-mainnet/Base-Sepolia EIP-3009 transferWithAuthorization signing path), cross-referenced against the same week's XRPL session finding (client.ts PolicyEngine check runs after adapter.pay() returns) and the Oct 22 V12/Hacker-News disclosure of a critical no-spend-limit flaw in the official @x402/* reference SDKs",
+      "mistake": "Assuming that because n-payment implements its own custom EIP-3009 signer (rather than calling the official @x402/fetch default client wrapper), it was not exposed to the same flaw class V12 disclosed upstream -- the custom adapter was never independently checked for whether it has its own spend-cap logic at all, only assumed to inherit the outer PolicyEngine's protection.",
+      "observedCorrection": "Read the full source of x402.ts line by line: amount is parsed directly from the untrusted seller's payment-required challenge, only a wallet-balance check runs before signTypedData, and the adapter performs its own fetch() retry with the signed authorization attached -- meaning the signed, bearer-style EIP-3009 authorization is already transmitted to the counterparty before client.ts's outer maxPerTransaction check (which runs after adapter.pay() returns) has any chance to block it.",
+      "proposedReusableCheck": "For any payment-signing adapter (not just ones wrapping a known-vulnerable third-party SDK), read the adapter's own signing method end-to-end and confirm a policy-cap check exists immediately before the signing call itself -- do not assume an outer wrapper's cap check provides protection without confirming it necessarily executes before the adapter's own signature-transmission step, especially when the adapter performs its own retry/fetch rather than returning control to the caller first.",
+      "status": "committed",
+      "reusable": true,
+      "source": "research/base/2026-10-24-daily/PROMPT-UPGRADE-2026-10-24.md"
+    },
+    {
+      "id": "morpho-singleton-address-not-cross-chain-20261025",
+      "date": "2026-10-25",
+      "context": "n-payment v0.31 src/research/adapters/morpho.ts MorphoBlueAdapter reading Morpho Blue on RESEARCH_SUPPORTED_CHAINS (ethereum, base, arbitrum-one, optimism-mainnet)",
+      "mistake": "Hardcoding the Ethereum/Base Morpho Blue singleton 0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb for every chain; on Arbitrum/OP no contract exists there (eth_getCode = 0 bytes), so readContract throws and getLogs silently returns [] -- a false 'no liquidations' signal",
+      "fix": "Resolve singleton per chain from api.morpho.org morphoBlues (Arbitrum 0x6c247b1F..., OP 0xce95AfbB..., Robinhood 0x9D53d5E3...), assert non-empty eth_getCode before any read/log scan, and treat empty logs from an unverified address as an error",
+      "status": "provisional",
+      "source": "research/morpho/2026-10-25-daily/00-tldr.md"
+    },
+    {
+      "id": "base-round61-meme-anti-honeypot-resting-trilemma-20261025",
+      "date": "2026-10-25",
+      "context": "Base Round 61 flashloan scan following /prompt/meme-prompt.md across fresh meme tokens KEYCAT, MIGGLES, BOOMER, ROOST, MFER on Aerodrome and Uniswap v3 at Block #53073034",
+      "mistake": "Assuming that fresh meme tokens with passing anti-honeypot checks (0.0% tax, no cooldowns) might exhibit exploitable resting AMM mispricing on Base Mainnet",
+      "observedCorrection": "Real-time on-chain ticks showed tight tick parity (<= 3.8 bps edge) strictly dominated by compound 3-to-4-hop pool fees (80 to 140 bps) and quadratic slippage, producing net negative returns (-$19.10 to -$49,200.00 USD). Simulated trades against the Base head caught the InsufficientProfit error off-chain and preserved 100% of operator capital (0.002315 ETH).",
+      "proposedReusableCheck": "Always run anti-honeypot pre-math bytecode checks on candidate meme tokens, structure base-asset flashloans from Balancer v2 (>100k USD), apply the Convex Route Split Formula (>95% allocation, >=18% tranches), and simulate against on-chain revert guards off-chain to halt broadcast when compound fee tolls exceed resting tick dislocations.",
+      "status": "committed",
+      "reusable": true,
+      "source": "research/base/2026-10-25-base-round61-meme-arbitrage-anti-honeypot-split/02-lessons-and-handoff.md"
+    }
+  ]
+}

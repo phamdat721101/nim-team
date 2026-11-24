@@ -1,0 +1,79 @@
+{
+  "blockNumber": "52968261",
+  "blockHash": "0x0820b6172421df4c60b125919436d79f37623b1a65a5ef7b228931c2c424cfd0",
+  "splitFormula": "Convex Route Split Formula (q'(a) = lambda) with discrete largest remainders basis points distribution",
+  "constraints": {
+    "minFundingAllocationPct": 95,
+    "minPerSwapFundingPct": 18,
+    "minSwapUsd": 100,
+    "profitFloorUsd": 10
+  },
+  "splitScenarios": [
+    {
+      "tier": "40 WETH (~$96.4k USD)",
+      "principal": "40000000000000000000",
+      "allocatedAmount": "38400000000000000000",
+      "allocationPct": 96,
+      "branchRatios": [
+        {
+          "branchId": "branch-aero-classic",
+          "amountIn": "20800000000000000000",
+          "ratioBps": 5417,
+          "pct": "54.17",
+          "pctOfTotalBorrow": "52.00"
+        },
+        {
+          "branchId": "branch-uni-v3",
+          "amountIn": "17600000000000000000",
+          "ratioBps": 4583,
+          "pct": "45.83",
+          "pctOfTotalBorrow": "44.00"
+        }
+      ]
+    },
+    {
+      "tier": "55 WETH (~$132.6k USD)",
+      "principal": "55000000000000000000",
+      "allocatedAmount": "52800000000000000000",
+      "allocationPct": 96,
+      "branchRatios": [
+        {
+          "branchId": "branch-aero-classic",
+          "amountIn": "28600000000000000000",
+          "ratioBps": 5417,
+          "pct": "54.17",
+          "pctOfTotalBorrow": "52.00"
+        },
+        {
+          "branchId": "branch-uni-v3",
+          "amountIn": "24200000000000000000",
+          "ratioBps": 4583,
+          "pct": "45.83",
+          "pctOfTotalBorrow": "44.00"
+        }
+      ]
+    },
+    {
+      "tier": "80 WETH (~$192.9k USD)",
+      "principal": "80000000000000000000",
+      "allocatedAmount": "76800000000000000000",
+      "allocationPct": 96,
+      "branchRatios": [
+        {
+          "branchId": "branch-aero-classic",
+          "amountIn": "41600000000000000000",
+          "ratioBps": 5417,
+          "pct": "54.17",
+          "pctOfTotalBorrow": "52.00"
+        },
+        {
+          "branchId": "branch-uni-v3",
+          "amountIn": "35200000000000000000",
+          "ratioBps": 4583,
+          "pct": "45.83",
+          "pctOfTotalBorrow": "44.00"
+        }
+      ]
+    }
+  ]
+}

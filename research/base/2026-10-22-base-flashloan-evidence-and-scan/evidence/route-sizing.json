@@ -1,0 +1,4667 @@
+{
+  "coverage": "All captured-pool simple cycles up to three hops, max 160 directions, 32 exact samples each; optimistic zero network costs. No forecast of independent future flow.",
+  "results": [
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+        "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "4d1c333dcd3d38f84133ed672d0a1878eee803309353dff4a5521d44e2644f46",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "4d1c333dcd3d38f84133ed672d0a1878eee803309353dff4a5521d44e2644f46",
+        "requestDigest": "a2c0be866019c3bb7918ecc78f3866e854a191b06ccca741a3be3582be58bf4b",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+        "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "6087278ad362073ef9ef19a5e7e53060721d4b52fb995eb9325102800834f5a4",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "6087278ad362073ef9ef19a5e7e53060721d4b52fb995eb9325102800834f5a4",
+        "requestDigest": "4adec44cd7fcce4f2f82a7dd48cb38eaac2ab1af88d3ebb84b4b67fd44efe572",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+        "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "1c6c89e28421c129868e3b4c8370cf842b658612274b9eb403bd30942c855535",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "1c6c89e28421c129868e3b4c8370cf842b658612274b9eb403bd30942c855535",
+        "requestDigest": "fa156645068a01e36fa2084c701fae7c56ed2d384bf4f999c9523bc7e27ee74e",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+        "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "2648755a377bacef48e62dd150cf9266c544aea3b47382aee9633ae4b8b6f9d9",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "2648755a377bacef48e62dd150cf9266c544aea3b47382aee9633ae4b8b6f9d9",
+        "requestDigest": "a5756481a6ac6897206b54d7c776e3ffc3d79c5c02fe0fb38baaa58a6180fd62",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+        "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "e5d813c56f698c39dd7369b052fd59c2bb31ddc991537363ca5fab2efe1668f3",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "e5d813c56f698c39dd7369b052fd59c2bb31ddc991537363ca5fab2efe1668f3",
+        "requestDigest": "b783f7c88453f09048ba7c0c22d16394f60da2b5016d4981351af5b7ff6cf8e9",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {}
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+        "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "a87451a25d2515547ee3ad9cab8abc11abf5dcf28a8608b2044f0e12b30a7b37",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "a87451a25d2515547ee3ad9cab8abc11abf5dcf28a8608b2044f0e12b30a7b37",
+        "requestDigest": "ae78f7b6b6a607675502480db030bd58484921f8944ffd4ad6b1215c88a7293e",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+        "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "009236f70e839dc29d329907873e17a65b78e32a21dfdb6590fdd79b1039f116",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "009236f70e839dc29d329907873e17a65b78e32a21dfdb6590fdd79b1039f116",
+        "requestDigest": "4e5beb3f71ef553ca2b4ced7e4c4e7c9b32948fcad50220f2eb1bf78842ab405",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+        "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "0537a0af0d1f9094d2b742e1f1c3665b2c89bf953e74d6091ec0cb42ad4b519c",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "0537a0af0d1f9094d2b742e1f1c3665b2c89bf953e74d6091ec0cb42ad4b519c",
+        "requestDigest": "a06a759d0b43cc5067366eb52c7b55d9586c9574c5000d599ce7986c64bf0d0d",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {}
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+        "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "e14eda7c68c61bc4658aff66e1d00885212b3d82428e4ae0329ea360a0ed676b",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "e14eda7c68c61bc4658aff66e1d00885212b3d82428e4ae0329ea360a0ed676b",
+        "requestDigest": "2de0bbd5ae341f81323b4903ff0a8f011e06a3f3e65891c132705aaf47228578",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb",
+        "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "5447eff2445b6ffcdd92cd996300434572fc1d331ec436af68f2975550d2fa28",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x4c1e404a013bf1917faf2dbf5e5cef3e9bafb5aa",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "5447eff2445b6ffcdd92cd996300434572fc1d331ec436af68f2975550d2fa28",
+        "requestDigest": "a2bc9c329bef4931c5dc85e39199528bd008d5b87c6321c9e1c093df65be9f21",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb",
+        "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "933cf7aad42597ba88e403d1d38775f00cce8872bc45ce15b29228690b6b9e1b",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "933cf7aad42597ba88e403d1d38775f00cce8872bc45ce15b29228690b6b9e1b",
+        "requestDigest": "b9aab9a741d019ddf7473236e4ba3dfe2ab27294b43ae02ed1448366fee370c6",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb",
+        "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "8bb4542a3ed4558e78b9be4f5c95745b38991de20f2481452dcfeccc2066cd81",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x233571eae953d9d59eefc0769f71dc19287ddccb",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "8bb4542a3ed4558e78b9be4f5c95745b38991de20f2481452dcfeccc2066cd81",
+        "requestDigest": "0a274930e86965fe48aa7a0dc57ffa42ce015a235bb86c8a33690564daf008ea",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+        "base:8453:0x3d5d143381916280ff91407febeb52f2b60f33cf"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "32b987c073459ec227b8602ea4f357832384a60d9ff0dac3820efe3a6d0c21a6",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x3d5d143381916280ff91407febeb52f2b60f33cf",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "32b987c073459ec227b8602ea4f357832384a60d9ff0dac3820efe3a6d0c21a6",
+        "requestDigest": "5d25536d462ce471a3354b6da5c763e372a042458ce8932d7b1e4766b6c63bbe",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+        "base:8453:0x0d5959a52e7004b601f0be70618d01ac3cdce976"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "d5683cb6bc1c43bef7a939a6f78df803cb932ac5279ceb78a95706f474376a1c",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x0d5959a52e7004b601f0be70618d01ac3cdce976",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "d5683cb6bc1c43bef7a939a6f78df803cb932ac5279ceb78a95706f474376a1c",
+        "requestDigest": "df7b5d5fe6162a7160001353c2a1f4097e3e695e0df93285954ba93569e89734",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x3d5d143381916280ff91407febeb52f2b60f33cf",
+        "base:8453:0x18ec0afa38e54850f51f03a673352ddd0fffd8ba"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "1938600806b3eea5f291123cac6286dc2d57a6723ecaa201f71f3442b1d3450c",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x3d5d143381916280ff91407febeb52f2b60f33cf",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "1938600806b3eea5f291123cac6286dc2d57a6723ecaa201f71f3442b1d3450c",
+        "requestDigest": "b8c90b706daab82755ce4699e08165f007e5c9a93d23fa10e9d1bd9cff3a3717",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x3d5d143381916280ff91407febeb52f2b60f33cf",
+        "base:8453:0x0d5959a52e7004b601f0be70618d01ac3cdce976"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "e7ca53a47cde68006a2eff57b0f69c0f3e0b81abdd14bfc7d3782b554b8417f1",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x3d5d143381916280ff91407febeb52f2b60f33cf",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x0d5959a52e7004b601f0be70618d01ac3cdce976",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "e7ca53a47cde68006a2eff57b0f69c0f3e0b81abdd14bfc7d3782b554b8417f1",
+        "requestDigest": "b7f2755db6ee7e27e94bbc9118a0e0d6be086fdf96f63e83c75e8ae2d0bf147a",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x0d5959a52e7004b601f0be70618d01ac3cdce976",
+        "base:8453:0x18ec0afa38e54850f51f03a673352ddd0fffd8ba"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "283369265d47e963a2c0395b94e5475eb57535f2bc8704c72cbe71e929bc497c",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x0d5959a52e7004b601f0be70618d01ac3cdce976",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x18ec0afa38e54850f51f03a673352ddd0fffd8ba",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "283369265d47e963a2c0395b94e5475eb57535f2bc8704c72cbe71e929bc497c",
+        "requestDigest": "d6ced767173b51aa30107be62d28f75fc0077046459281ed5e273b5ab20f3781",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x0d5959a52e7004b601f0be70618d01ac3cdce976",
+        "base:8453:0x3d5d143381916280ff91407febeb52f2b60f33cf"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "0c95b3b8448f4f63e36623cd870e82241fa01408d09a30db5f4ca74557c4ebc1",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x0d5959a52e7004b601f0be70618d01ac3cdce976",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x3d5d143381916280ff91407febeb52f2b60f33cf",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "0c95b3b8448f4f63e36623cd870e82241fa01408d09a30db5f4ca74557c4ebc1",
+        "requestDigest": "1b95270589e3ac47cd0eba0a42f545afea5767066f42dd048f4120163e728e49",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {}
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0",
+        "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "444249a12a01b62c5e11160d897866df98b0744e3ba228f45e35bccf01f07fde",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "444249a12a01b62c5e11160d897866df98b0744e3ba228f45e35bccf01f07fde",
+        "requestDigest": "9215f41c1cef773339e6900cdff52e78d29afd2c8444f8c6bb2d0e71fea24966",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0",
+        "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "4ee6f5968d912159317729e990ff99f762d11c6920455df4b2d8604e651b39fd",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "4ee6f5968d912159317729e990ff99f762d11c6920455df4b2d8604e651b39fd",
+        "requestDigest": "fa2508d04720a56fa1ea8132b9501421cd0da51378ab21e050f5dc4d243a1faa",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0",
+        "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "d4aeead780c6bc8fa5a13baeb1d6b5b4a2631687c66e838d8767d84bd826ad52",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "d4aeead780c6bc8fa5a13baeb1d6b5b4a2631687c66e838d8767d84bd826ad52",
+        "requestDigest": "a7cccca3b916bb04a700beeeb7cab68b06e719c91c6d566f6e7fcafbdb28ff25",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903",
+        "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "41c3fc938f44009e77ed8bd6be0456e2b01995a4123e9d72c2bd530ae8e58fc8",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "41c3fc938f44009e77ed8bd6be0456e2b01995a4123e9d72c2bd530ae8e58fc8",
+        "requestDigest": "965a7d729d66371be9bf98082c4af066ba681a3a3bb4f2de2a534a8a36bb6836",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903",
+        "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "2e1b475e07905d2e65420235bc5ad51de88fb6e71c14631b226d4dbb0b7f9558",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "2e1b475e07905d2e65420235bc5ad51de88fb6e71c14631b226d4dbb0b7f9558",
+        "requestDigest": "58cc13f2f0af7b0a126ebf2e415c6beac156b3f8966fda3d8e8c6ca5db3e284a",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903",
+        "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "97bbcf71e036ca26ccb7ddb26f682efaf8e816016978d599e37343daaf014f16",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "97bbcf71e036ca26ccb7ddb26f682efaf8e816016978d599e37343daaf014f16",
+        "requestDigest": "8230600a3f452cf8b5d9edef27566baf04aa28ae168a8794d60d0af7feb74289",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 31
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1",
+        "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "5f85c160c460a04c6aace3c1a69a9529bf7362fdaa0232752608617a3a830652",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "5f85c160c460a04c6aace3c1a69a9529bf7362fdaa0232752608617a3a830652",
+        "requestDigest": "2e8c3f45d2853039072dbe87a6a942d973c4db9f2dd56e6e95281c02b72a55bb",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1",
+        "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "b5b0d9d8bb232470129ce4422a2dd0bbf132917ae3fd4f2fd9e1e62308f3c045",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "b5b0d9d8bb232470129ce4422a2dd0bbf132917ae3fd4f2fd9e1e62308f3c045",
+        "requestDigest": "a5c9ab2101f614ca649a24f0bed42451c10175553141175444198b80d0788664",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {}
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1",
+        "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "72b8d7dbddc1d81af144ab2b8db43d3a12fad8f42b110e2fec250288f562dd7b",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "72b8d7dbddc1d81af144ab2b8db43d3a12fad8f42b110e2fec250288f562dd7b",
+        "requestDigest": "fc10934ab159dff72abec22db48d1bd2333f08cb915a47bf5c3083f62f37d9c8",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {}
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826",
+        "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "33e8cf54dc69dbf4057dc964df7d357dcf2c1978755d07a792d32dc11dc6818c",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x0e3413b54afc11557a7fd3589d541be1dcb1d2b0",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "33e8cf54dc69dbf4057dc964df7d357dcf2c1978755d07a792d32dc11dc6818c",
+        "requestDigest": "d58c5eb682178a4d48ee5d6091bd22c546a4a3904139630aaf32bfebf312cb02",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826",
+        "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "9482d230b4501597c425ad746478cdf3b3b65aaaed117238af2de8b19ba2c81b",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x9c087eb773291e50cf6c6a90ef0f4500e349b903",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "9482d230b4501597c425ad746478cdf3b3b65aaaed117238af2de8b19ba2c81b",
+        "requestDigest": "8b415cb5f89e89ed30c0720d2049c6b26fac13a141a6af9b36c502d1d87299b4",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 7
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826",
+        "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "8c3cf48c12e101a29b626028aef37bf7b4aaac931e1db77e16a51ee522c36f5f",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x8e0a7d4018fb2674346d5742055174f899fe1826",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x1d4dab3f27c7f656b6323c1d6ef713b48a8f72f1",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "8c3cf48c12e101a29b626028aef37bf7b4aaac931e1db77e16a51ee522c36f5f",
+        "requestDigest": "989f8cdd4ed586b2f3e03ace0e5a9ed127931ea9b8bb8e08eadbc47f7826d252",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 7
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6",
+        "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "9eb96b0f249cd305259ba688f3a9308ca57e075029c6e5eb63a0238564a3d98c",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "9eb96b0f249cd305259ba688f3a9308ca57e075029c6e5eb63a0238564a3d98c",
+        "requestDigest": "cfa71f8cd3a49babb14fb63622c350e7d00a4af2112ed4a1ef47c1f06556226a",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6",
+        "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "20e6c1f2cfc09271f91bb73eb1de8a0b96eb788e04dd9f13673fee818c370fa2",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "20e6c1f2cfc09271f91bb73eb1de8a0b96eb788e04dd9f13673fee818c370fa2",
+        "requestDigest": "e04fb890983b239e4b9b163ffc6dcc58578d44c022c10da715a98bda772c3f9e",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6",
+        "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "3434f34e3514fe68e64a3968151b7b14b411f3c6bfe0b710377226283e720246",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "3434f34e3514fe68e64a3968151b7b14b411f3c6bfe0b710377226283e720246",
+        "requestDigest": "9b799f4c8fff5bc177c0994829acfc521114d3181780e11e03d25a90a526e834",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a",
+        "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "71443f57466c9b0f4d0946efb006b925b14c7f39f0368662b6042bde15165b3c",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "71443f57466c9b0f4d0946efb006b925b14c7f39f0368662b6042bde15165b3c",
+        "requestDigest": "f910df6c1fa8617b231a1ff6d198f9d519ef62313ac997922829bc77ec3185d5",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a",
+        "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "18c4da4e427dd1314aaccbd2fcd54fa05ba544d3b2446f39ad07a11ff3298368",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "18c4da4e427dd1314aaccbd2fcd54fa05ba544d3b2446f39ad07a11ff3298368",
+        "requestDigest": "a79881cc320fb443bb7677ddb91e58625642fb21d487d388f5c69f6f423007bd",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a",
+        "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "ce52fc3c51e760fe7fb401c2fcdfdc7559e741df83738337f5633789506961cc",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "ce52fc3c51e760fe7fb401c2fcdfdc7559e741df83738337f5633789506961cc",
+        "requestDigest": "29a46555b89c60b741c2e7eaa77e96d73d491117b93e2a9d6f6a4a801070eff0",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa",
+        "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "b948a8b28d9356b05e3f6e55ceaa67127f869da622058c24c1f6681e952248b5",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "b948a8b28d9356b05e3f6e55ceaa67127f869da622058c24c1f6681e952248b5",
+        "requestDigest": "dfe89ddfdf790a75f34b1a1165e1b1725dc4c6d7da794940231c7410a4b5618e",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa",
+        "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "4eb9b33b8abf6ffd6dba6480544d4e9d2e94db006d2dfeb55481a3043d22d3ab",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "4eb9b33b8abf6ffd6dba6480544d4e9d2e94db006d2dfeb55481a3043d22d3ab",
+        "requestDigest": "b6fccfe0b8db4e9b10d221183b764ba23ba7941506038668fe4662893031e9dd",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa",
+        "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "f12d425d062989ff09e86e53199275ffcc3ebd1eb4adab17dcf6f97b6b41c69d",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "f12d425d062989ff09e86e53199275ffcc3ebd1eb4adab17dcf6f97b6b41c69d",
+        "requestDigest": "52acab61c696e16f8f54b1d4a5df9542179ef4bd5749a8203c8db49dae1137df",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {}
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64",
+        "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "a3e4b4207238ca32af4c7dd388c686f06260d9a0715f25c0b0c9bd1e7a0c4f30",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0xac1bd19ba4d6e8e4a40eb6088f9cdc7ca34f36b6",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "a3e4b4207238ca32af4c7dd388c686f06260d9a0715f25c0b0c9bd1e7a0c4f30",
+        "requestDigest": "26f31c07477ddeebf8daf96aa7d9de0f8e00c97aae9ed19c63f4bffdf6bf01b5",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64",
+        "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "6b9be2a8016ad3e46aaf8163e53c052f2f60bbfbf083723aa021c528c04db5df",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0xb0037fffffb6e514f88458bc698102865bca910a",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "6b9be2a8016ad3e46aaf8163e53c052f2f60bbfbf083723aa021c528c04db5df",
+        "requestDigest": "a4bbeb0f9c4be1c98050e12e603d67f194e83c13c7d7b23241b8caa78827a008",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "WETH",
+      "poolIds": [
+        "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64",
+        "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "430f1dc9c223b93b970c9f17225577fae7609259f2cf1a725278059bd2733c0b",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "route": [
+          {
+            "poolId": "base:8453:0x0ca6485b7e9cf814a3fd09d81672b07323535b64",
+            "tokenIn": "0x4200000000000000000000000000000000000006"
+          },
+          {
+            "poolId": "base:8453:0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "40037436181586846376",
+        "maximum": "100093790639146172086",
+        "quantum": "1",
+        "lenderAvailable": "84125716766723342559964",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "4170524563669661",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "430f1dc9c223b93b970c9f17225577fae7609259f2cf1a725278059bd2733c0b",
+        "requestDigest": "00c2f6de7fd5fb22c159e1e70fc5e3a33748650ccca178a771c78dbcddf67b67",
+        "stateClass": "canonical",
+        "borrowAsset": "0x4200000000000000000000000000000000000006",
+        "feasibleMinimum": "40037436181586846376",
+        "feasibleMaximum": "100093790639146172086",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {}
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185",
+        "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "307122c8463fca36e04c016b3cb80ddd8fdfc2eab73ea0a74b99bda10907523e",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "307122c8463fca36e04c016b3cb80ddd8fdfc2eab73ea0a74b99bda10907523e",
+        "requestDigest": "45044445c6f18c485634c663540ed1ed2aa0a07e5b233b27d315e4a1c9f88513",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185",
+        "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "ddd73a7dbc520bedddafb3e30cebf103341b3170f183692aefc7b808cdb53a87",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "ddd73a7dbc520bedddafb3e30cebf103341b3170f183692aefc7b808cdb53a87",
+        "requestDigest": "86240f992bcd2f223d7048f8fd238104ee8b537d20c1a1f8423f78204343adf1",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185",
+        "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "763a172001f27a17d4a686dbef62afdc3621d5700e2f406abe506b2949d90557",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "763a172001f27a17d4a686dbef62afdc3621d5700e2f406abe506b2949d90557",
+        "requestDigest": "703735256e862e816519ace89c7a93ce6a13fd01ef508605828de5d5ee31e4f3",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+        "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "d0440d15a3e9f48f98fddfbb0cc52d0fd850dff1150e6f63ccefc75c3faf9cf4",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "d0440d15a3e9f48f98fddfbb0cc52d0fd850dff1150e6f63ccefc75c3faf9cf4",
+        "requestDigest": "f6b5056a6c85baa56a91f9db70046bc47bb3bd6accc66d1189745a74b31add39",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+        "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "245bacfdece5707835b8fe5fcddf73bd7c548173bad063fc83b2fcdd34c668ab",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "245bacfdece5707835b8fe5fcddf73bd7c548173bad063fc83b2fcdd34c668ab",
+        "requestDigest": "34b2988e5e3e0da1ebee08f690f3819431df19c9a97ca6ca2522829db9e0eca8",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {}
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+        "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "8365c40528b0063b1cf0433e2e949e9f4aeb3c56fe31862fa39ad788851af75a",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "8365c40528b0063b1cf0433e2e949e9f4aeb3c56fe31862fa39ad788851af75a",
+        "requestDigest": "33ebd91725439e7ad03686258a9c0d12e04588ae96869731198e816230a87320",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d",
+        "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "cb12800d97d8e524bb81ada85759a50712a60ae9b508e68d98ddb8eb0a86cb5d",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "cb12800d97d8e524bb81ada85759a50712a60ae9b508e68d98ddb8eb0a86cb5d",
+        "requestDigest": "4c7550cfb30c0fb0848763d81762fe5cbe743007765ef5a3883468cf390e2487",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d",
+        "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "6f1e0d4bca8bf0ad1d1242bbc1493713031e68bf724b9cb2dd321ed322e51d85",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "6f1e0d4bca8bf0ad1d1242bbc1493713031e68bf724b9cb2dd321ed322e51d85",
+        "requestDigest": "c538306f5d417425ef127d720a06f64d825aa60fb2b1ac23cec287900b6603d3",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {}
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d",
+        "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "0b2335aa2660053da42180c98516895415f5874e6de564ff528adcf98bdc5dee",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "0b2335aa2660053da42180c98516895415f5874e6de564ff528adcf98bdc5dee",
+        "requestDigest": "26071c3d2794d50b979a25bd71cfa3e68f52bf15918a9a06df05b1e1c4261ebe",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659",
+        "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "3880496ae52c581462920620a859ee56bfb315d7667e89bfc58497a21150c209",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xe9e25e35aa99a2a60155010802b81a25c45ba185",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "3880496ae52c581462920620a859ee56bfb315d7667e89bfc58497a21150c209",
+        "requestDigest": "c12328667321cfd90f6025d977924cd9e13b5733b95514d420489848a2d9f3eb",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659",
+        "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "92f14b4b8532e5e7e6b0399b1eca46ed35e7375fe2f6e6792038ff3dbbd5a015",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xfbb6eed8e7aa03b138556eedaf5d271a5e1e43ef",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "92f14b4b8532e5e7e6b0399b1eca46ed35e7375fe2f6e6792038ff3dbbd5a015",
+        "requestDigest": "d5f59340cdd124e7a3977b08b2d77d11a2c27f65d55d787a9a1a74a85c9d8330",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659",
+        "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "054ed347ac9e90b24586730c29091794c1ee0e5b7018b06a48f1fb4104abcbe4",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x3e7586d52a9d07f8611b8ecf6ccc8a689c34a659",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xec558e484cc9f2210714e345298fdc53b253c27d",
+            "tokenIn": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "054ed347ac9e90b24586730c29091794c1ee0e5b7018b06a48f1fb4104abcbe4",
+        "requestDigest": "f5685b995444c806cd48c02085f58c7cb87d7689f339eadc3f2e289af70f3e56",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee",
+        "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "8be15c65de0c1e5fd394c98afaa2c7f6779f6a92bf4972a7a74d675deacdf92f",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "8be15c65de0c1e5fd394c98afaa2c7f6779f6a92bf4972a7a74d675deacdf92f",
+        "requestDigest": "0304c65635b507c53af171c8f2aeb7bb552ed687e620c99af798bde6656a5bd6",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee",
+        "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "34e9010dbe77f1cc2582ca6c918fe0197454160e629a6cc8bb72347bfaf15701",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "34e9010dbe77f1cc2582ca6c918fe0197454160e629a6cc8bb72347bfaf15701",
+        "requestDigest": "12e6d024a6a14e629dc4170a1a8d6b95e6213bb85e256766e32e51d2210fbb60",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee",
+        "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "5c9e9aa23ffc2fd43223952596a841286b4218cb89591243e434f402c19026bc",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "5c9e9aa23ffc2fd43223952596a841286b4218cb89591243e434f402c19026bc",
+        "requestDigest": "193efafdd0a4ce1d9ca72ddc45ecf8375296d72e27b95a0829eca4005075abe4",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97",
+        "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "79bc03112dc0a0a8dc2162370cc4672d0450fd5950d00dde6104857fbbc71790",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "79bc03112dc0a0a8dc2162370cc4672d0450fd5950d00dde6104857fbbc71790",
+        "requestDigest": "3ca5d400673180219dd6e990b2b9ce4f915ccce07bf6d4a159c4163e2577b53e",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97",
+        "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "7769f335b362a341a61c95d1ddbc22756db752a71bd901fe8699f72a888b3eb1",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "7769f335b362a341a61c95d1ddbc22756db752a71bd901fe8699f72a888b3eb1",
+        "requestDigest": "17d426bef579c09df86400881d108c47fa35a99d20be4ca2204e37e78e85d9e4",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97",
+        "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "6aa3881c202f39f334f4a128f56631c4db44b767de5b18f1c3fe3f8f6cc9d71c",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "6aa3881c202f39f334f4a128f56631c4db44b767de5b18f1c3fe3f8f6cc9d71c",
+        "requestDigest": "9e4af35b536f385460f702fa0264b5897026609a6b8685cd0955ece9dbd38bfb",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238",
+        "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "4e6b90402fa33992f5ca49e7f93c3cd5e356b510030c26a9288e5a7cfbfb9368",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "4e6b90402fa33992f5ca49e7f93c3cd5e356b510030c26a9288e5a7cfbfb9368",
+        "requestDigest": "7e5120e8ec827a12c64021b681cf781f41311826771462a0a55cc4fa01b46e06",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238",
+        "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "0c8279c7407751d1e91cc3499e2af971e20831a79ac73c0551228a4a475c529a",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "0c8279c7407751d1e91cc3499e2af971e20831a79ac73c0551228a4a475c529a",
+        "requestDigest": "058f199b7949579897482e8de3c7ed35a8ee004287375a5798bbc51203cfa237",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238",
+        "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "e708d51c2cbddf590885f0cd7f5998e0aa6e76dd734bd9720314c612e9039f03",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "e708d51c2cbddf590885f0cd7f5998e0aa6e76dd734bd9720314c612e9039f03",
+        "requestDigest": "24c9393bbd89305a798b6da541cc7790c2964c1631fcd7922d1eeb10b73c626c",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b",
+        "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "b912caacfeef8bc5e1cf72ec114bf00b16358b567709ec38674aab19d9448790",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xdee40d2c0855557d174cdd8b0862fd24a65423ee",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "b912caacfeef8bc5e1cf72ec114bf00b16358b567709ec38674aab19d9448790",
+        "requestDigest": "e2bd0621690a507a42616ecddb595eac8d07335133fd15d28cdb5a01d600565e",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b",
+        "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "376a0b89bc819fc685601e5d187fd7ff53a5db5ff66b8f8a51f892078f7c17d6",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xe5b5f522e98b5a2baae212d4da66b865b781db97",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "376a0b89bc819fc685601e5d187fd7ff53a5db5ff66b8f8a51f892078f7c17d6",
+        "requestDigest": "eeb90601b32f734b02ed22faa110ef2835a75cababe0c1b6ac580e541683dbc3",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b",
+        "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "2030535ac052ce2ba2e45d2370eaa1baa18d23383c839f0a36168a3dbe008027",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x611374654470457af78aa4056f34e64b9acbec8b",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x2426dc0a657bd481ab48f86c1616431905901238",
+            "tokenIn": "0x940181a94A35A4569E4529A3CDfB74e38FD98631"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "2030535ac052ce2ba2e45d2370eaa1baa18d23383c839f0a36168a3dbe008027",
+        "requestDigest": "b1e7b1d626f75845533e5d590d797c8b51a5ef955071f2d6e72719cda387da2e",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x23211b35d62a5c9a76cf1aa1cc391bb331d50659",
+        "base:8453:0x529d2863a1521d0b57db028168fde2e97120017c"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "b6944f516705be5b18c55eef3e1eea67b0efe92310bbec9a5080af1cdf3115ed",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x23211b35d62a5c9a76cf1aa1cc391bb331d50659",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x529d2863a1521d0b57db028168fde2e97120017c",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "b6944f516705be5b18c55eef3e1eea67b0efe92310bbec9a5080af1cdf3115ed",
+        "requestDigest": "c5f5485b896d44bf6863e27567eef4583b278dba5e6259d4cb5fb6a30ad7d416",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x23211b35d62a5c9a76cf1aa1cc391bb331d50659",
+        "base:8453:0xa9991eeaca10af662633913106fe4c18ec06e1f8"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "8bd28bc4d98fd21ccd6dd9bcf7dcf7c7a4797e09b448c040ddc9d175c01be2a3",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x23211b35d62a5c9a76cf1aa1cc391bb331d50659",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xa9991eeaca10af662633913106fe4c18ec06e1f8",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "8bd28bc4d98fd21ccd6dd9bcf7dcf7c7a4797e09b448c040ddc9d175c01be2a3",
+        "requestDigest": "dae396d2f5bf112221ef77297975b48d197731f63e2f3ed4d63944c97c6494e3",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x529d2863a1521d0b57db028168fde2e97120017c",
+        "base:8453:0x23211b35d62a5c9a76cf1aa1cc391bb331d50659"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "5066f641fc41781d002a0c8a4ca3b572b2375ce1951c5ddd56a4ea7683de65c9",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x529d2863a1521d0b57db028168fde2e97120017c",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x23211b35d62a5c9a76cf1aa1cc391bb331d50659",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "5066f641fc41781d002a0c8a4ca3b572b2375ce1951c5ddd56a4ea7683de65c9",
+        "requestDigest": "087cc1843aabac567aee13357f6d0f13793abd3a3504083ff47d6daaf33ee9fc",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x529d2863a1521d0b57db028168fde2e97120017c",
+        "base:8453:0xa9991eeaca10af662633913106fe4c18ec06e1f8"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "3790c11acbe1f9047f9de67e07f8fef9d4232f6c0ad90417b06dfdc73ed8c544",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x529d2863a1521d0b57db028168fde2e97120017c",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xa9991eeaca10af662633913106fe4c18ec06e1f8",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "3790c11acbe1f9047f9de67e07f8fef9d4232f6c0ad90417b06dfdc73ed8c544",
+        "requestDigest": "6b4a619584751b921c237d7e08b093a438227e7c80af9034eaf1df558da4acf0",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xa9991eeaca10af662633913106fe4c18ec06e1f8",
+        "base:8453:0x23211b35d62a5c9a76cf1aa1cc391bb331d50659"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "e0bfda254f4c377bcd9c53a7af763891343a69c247ccc1f65a6e8c95cbef6a45",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xa9991eeaca10af662633913106fe4c18ec06e1f8",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x23211b35d62a5c9a76cf1aa1cc391bb331d50659",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "e0bfda254f4c377bcd9c53a7af763891343a69c247ccc1f65a6e8c95cbef6a45",
+        "requestDigest": "24b5d21abde2ea1b24e0eef2c703ec9a98e08ae4abe47eecb431c4a815f1c766",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xa9991eeaca10af662633913106fe4c18ec06e1f8",
+        "base:8453:0x529d2863a1521d0b57db028168fde2e97120017c"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "ee2ea8be1af7d170488ca08d2687a7698d088434d0b8cabed4709b3a5d8f2e89",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xa9991eeaca10af662633913106fe4c18ec06e1f8",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x529d2863a1521d0b57db028168fde2e97120017c",
+            "tokenIn": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "ee2ea8be1af7d170488ca08d2687a7698d088434d0b8cabed4709b3a5d8f2e89",
+        "requestDigest": "dc477de8fb4038bcac34707e2d1d2be645f5f5bf32a2362afaeb7d957e7046a0",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xa528671c1c7c50d685674a2b06d9b9d5d0bf798d",
+        "base:8453:0x0cc3150056ff3fa2e70be77d25fe9ec33d12a437"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "f816c62da14cf0b24180c8f342f00136570156e0b1675d906e124b5e6f83d9eb",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xa528671c1c7c50d685674a2b06d9b9d5d0bf798d",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x0cc3150056ff3fa2e70be77d25fe9ec33d12a437",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "f816c62da14cf0b24180c8f342f00136570156e0b1675d906e124b5e6f83d9eb",
+        "requestDigest": "54ed66d80dc4e0ba7a6ddfdfafd23eb6e6520d9bf532b5ae86a2934d08fc0370",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0xa528671c1c7c50d685674a2b06d9b9d5d0bf798d",
+        "base:8453:0x29715d8d279cab143a12ff515b40a2b35d7bad37"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "a9b5815fb4d86cfe8c556c31fe004261d999dc82e1f879eb032e5c640273bd74",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0xa528671c1c7c50d685674a2b06d9b9d5d0bf798d",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x29715d8d279cab143a12ff515b40a2b35d7bad37",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "a9b5815fb4d86cfe8c556c31fe004261d999dc82e1f879eb032e5c640273bd74",
+        "requestDigest": "4d46db6e1567fa4a0d95a67af2bb4a288ca91293721758c743f563277f0439cc",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x0cc3150056ff3fa2e70be77d25fe9ec33d12a437",
+        "base:8453:0xa528671c1c7c50d685674a2b06d9b9d5d0bf798d"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "8c4c290e77a2dc9af8922eb9b95580b700563d18a0f2925b40bbcb70ed0bbc0a",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x0cc3150056ff3fa2e70be77d25fe9ec33d12a437",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xa528671c1c7c50d685674a2b06d9b9d5d0bf798d",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "8c4c290e77a2dc9af8922eb9b95580b700563d18a0f2925b40bbcb70ed0bbc0a",
+        "requestDigest": "4c3b3a3a92f655a184a9e6b8010904f2714b8fe99a437b6f140b439475f7279b",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x0cc3150056ff3fa2e70be77d25fe9ec33d12a437",
+        "base:8453:0x29715d8d279cab143a12ff515b40a2b35d7bad37"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "e51065b22210d96f9fcbc55aeaae6094db9a906eab9596ed6ac9acb9d4416070",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x0cc3150056ff3fa2e70be77d25fe9ec33d12a437",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x29715d8d279cab143a12ff515b40a2b35d7bad37",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "e51065b22210d96f9fcbc55aeaae6094db9a906eab9596ed6ac9acb9d4416070",
+        "requestDigest": "391a917b4b56691e2e6a390189339b0db0270dc6767e71b3c6c85440502a8123",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x29715d8d279cab143a12ff515b40a2b35d7bad37",
+        "base:8453:0xa528671c1c7c50d685674a2b06d9b9d5d0bf798d"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "1b9d7b11f5810efbecef010740810125408f91720c756012ecb24253227a75c4",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x29715d8d279cab143a12ff515b40a2b35d7bad37",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0xa528671c1c7c50d685674a2b06d9b9d5d0bf798d",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "1b9d7b11f5810efbecef010740810125408f91720c756012ecb24253227a75c4",
+        "requestDigest": "97ad886f03da394cb8b5a0453bcc040ea4fc1d0baea8e562a6668886900b04a1",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    },
+    {
+      "symbol": "USDC",
+      "poolIds": [
+        "base:8453:0x29715d8d279cab143a12ff515b40a2b35d7bad37",
+        "base:8453:0x0cc3150056ff3fa2e70be77d25fe9ec33d12a437"
+      ],
+      "hops": 2,
+      "request": {
+        "schemaVersion": "4.0",
+        "snapshotDigest": "bd35ad861b1bf663123e58f319418799ea70664a7c381e4a02be2ce1422698ca",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "route": [
+          {
+            "poolId": "base:8453:0x29715d8d279cab143a12ff515b40a2b35d7bad37",
+            "tokenIn": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913"
+          },
+          {
+            "poolId": "base:8453:0x0cc3150056ff3fa2e70be77d25fe9ec33d12a437",
+            "tokenIn": "0x4ed4E862860beD51a9570b96d89aF5E1B0Efefed"
+          }
+        ],
+        "minimum": "96015492905",
+        "maximum": "240039212335",
+        "quantum": "1",
+        "lenderAvailable": "242016114015506",
+        "flashFeeNumerator": "0",
+        "flashFeeDenominator": "1",
+        "costInBorrowAsset": "0",
+        "costEvidenceDigest": "9f43db7b59178f0926b0d69da7f87315a7a07f30c9e04a6a7651eb59d927f412",
+        "minProfit": "10001515",
+        "maxEvaluations": 32
+      },
+      "result": {
+        "schemaVersion": "4.0",
+        "status": "no-profitable-size",
+        "optimality": "best-found",
+        "snapshotDigest": "bd35ad861b1bf663123e58f319418799ea70664a7c381e4a02be2ce1422698ca",
+        "requestDigest": "96adbbad69bcde176059a12d04047cb6fcd748e34fa9ae68a57b6006341cab47",
+        "stateClass": "canonical",
+        "borrowAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "feasibleMinimum": "96015492905",
+        "feasibleMaximum": "240039212335",
+        "quantum": "1",
+        "evaluations": 32,
+        "amountIn": "0",
+        "amountOut": "0",
+        "flashFee": "0",
+        "repayment": "0",
+        "costInBorrowAsset": "0",
+        "netProfit": "0",
+        "legs": [],
+        "rejectedQuotes": {
+          "CLMM_COVERAGE_EXHAUSTED": 32
+        }
+      },
+      "optimisticNetUsdE8": "0",
+      "borrowAtoms": "1",
+      "allocation": "96% subject to integer rounding",
+      "executionAdmitted": false
+    }
+  ]
+}

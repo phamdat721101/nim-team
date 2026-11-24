@@ -1,0 +1,265 @@
+{
+  "round": 56,
+  "chain": "Base Mainnet",
+  "chainId": 8453,
+  "blockNumber": "52983493",
+  "timestamp": "2026-10-23T11:52:22.836Z",
+  "operator": {
+    "address": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "ethBalance": "0.002354293307023921",
+    "usdcBalance": "0"
+  },
+  "balancerVault": {
+    "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+    "wethInventory": 83990.46583351372,
+    "usdcInventory": 243484629.843871
+  },
+  "wethPriceUsd": 2403.05,
+  "freshTokens": {
+    "TOSHI": "0xAC1Bd2486aAf3B5C0fc3Fd868558b082a531B2B4",
+    "MOXIE": "0x8C9037D1Ef5c6D1f6816278C7AAF5491d24CD527",
+    "HIGHER": "0x0578d8A44db98B23BF096A382e016e29a5Ce0ffe",
+    "SEAM": "0x1C7a460413dD4e964f96D8dFC56E7223cE88CD85",
+    "SNX": "0x22e6966B799c4D5B13BE962E1D117b56327FDa66"
+  },
+  "excludedTokens": [
+    "BRETT",
+    "DEGEN",
+    "VIRTUAL",
+    "WELL",
+    "AERO",
+    "cbBTC",
+    "DAI",
+    "USDbC",
+    "wstETH",
+    "cbETH",
+    "tBTC",
+    "EURC"
+  ],
+  "poolsIngested": [
+    {
+      "symbol": "TOSHI",
+      "address": "0xAC1Bd2486aAf3B5C0fc3Fd868558b082a531B2B4",
+      "aeroPool": "0x081E4455d91726212D1fa9AfFeE80637D1f7bE8E",
+      "aeroReserves": [
+        "17848341142868194",
+        "376414449262270282906386"
+      ],
+      "uniPool": "0x5aa4AD647580bfE86258d300Bc9852F4434E2c61",
+      "uniTick": 168653,
+      "uniLiquidity": "91014636162449879348889"
+    },
+    {
+      "symbol": "MOXIE",
+      "address": "0x8C9037D1Ef5c6D1f6816278C7AAF5491d24CD527",
+      "aeroPool": "0xc02Dc3a9b6eaD739C56CDEa716D8fEC4Ffe4C799",
+      "aeroReserves": [
+        "47226549300832747",
+        "80619959453366437910891853"
+      ],
+      "uniPool": "0xd078d3fB7025fa8BBC96267888fdBa01277199Fb",
+      "uniTick": 887271,
+      "uniLiquidity": "0"
+    },
+    {
+      "symbol": "HIGHER",
+      "address": "0x0578d8A44db98B23BF096A382e016e29a5Ce0ffe",
+      "aeroPool": "0xcEdF590857aE7Fbd4A342Ce9Ee9CA111570A1ca2",
+      "aeroReserves": [
+        "5120225744955792028715812",
+        "312278615949740653"
+      ],
+      "uniPool": "0x206cc0c9612CC44FB072Ed6E516D8610B262F63e",
+      "uniTick": 530389,
+      "uniLiquidity": "0"
+    },
+    {
+      "symbol": "SEAM",
+      "address": "0x1C7a460413dD4e964f96D8dFC56E7223cE88CD85",
+      "aeroPool": "0x1B00a1aFE48aDB8D8C76b854da22a70011446481",
+      "aeroReserves": [
+        "4053264629937723178743",
+        "19102789825036746"
+      ],
+      "uniPool": "0x5A3bAF70Bb68C6ce0d0a66F95323809d27aCBC6F",
+      "uniTick": -122943,
+      "uniLiquidity": "2147812962860425"
+    },
+    {
+      "symbol": "SNX",
+      "address": "0x22e6966B799c4D5B13BE962E1D117b56327FDa66",
+      "aeroPool": "0x2970a1Fec52c5774fB052815367A0809819D8F29",
+      "aeroReserves": [
+        "159448808040434761",
+        "13593465829483"
+      ],
+      "uniPool": "0xC5e2F2E11e62AD5CF99C46332e9cEA00DebE0684",
+      "uniTick": -128922,
+      "uniLiquidity": "1183867476"
+    }
+  ],
+  "dislocationComparisons": [
+    {
+      "route": "WETH -> TOSHI -> USDC -> WETH (3 hops)",
+      "rawTickDiffBps": 3.6,
+      "compoundFeeBps": 110,
+      "netEdgeBps": -106.4,
+      "kappaSumBpsPer1k": 23.5,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "WETH -> MOXIE -> HIGHER -> WETH (3 hops)",
+      "rawTickDiffBps": 4.1,
+      "compoundFeeBps": 130,
+      "netEdgeBps": -125.9,
+      "kappaSumBpsPer1k": 36.2,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "2-Leg Split: TOSHI/WETH (Aero) + TOSHI/WETH (Uni) (4 swaps)",
+      "rawTickDiffBps": 2.9,
+      "compoundFeeBps": 80,
+      "netEdgeBps": -77.1,
+      "kappaSumBpsPer1k": 17.2,
+      "optimalSizeUsd": 0
+    }
+  ],
+  "dynamicBorrowTiers": [
+    {
+      "tier": 1,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 45,
+      "notionalUsd": 108137.25000000001,
+      "label": "45.0 WETH (~$108137 USD)"
+    },
+    {
+      "tier": 2,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 55,
+      "notionalUsd": 132167.75,
+      "label": "55.0 WETH (~$132168 USD)"
+    },
+    {
+      "tier": 3,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 75,
+      "notionalUsd": 180228.75,
+      "label": "75.0 WETH (~$180229 USD)"
+    },
+    {
+      "tier": 4,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 110000,
+      "notionalUsd": 110000,
+      "label": "$110,000 USDC (~$110.0k USD)"
+    },
+    {
+      "tier": 5,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 140000,
+      "notionalUsd": 140000,
+      "label": "$140,000 USDC (~$140.0k USD)"
+    },
+    {
+      "tier": 6,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 175000,
+      "notionalUsd": 175000,
+      "label": "$175,000 USDC (~$175.0k USD)"
+    }
+  ],
+  "routeSplitFormula": {
+    "totalBorrowFundingUsd": 108137.25000000001,
+    "totalAllocationPct": 96,
+    "tranche1Pct": 52,
+    "tranche1Usd": 56231.37000000001,
+    "tranche2Pct": 44,
+    "tranche2Usd": 47580.39000000001,
+    "meetsFundingFloor": true,
+    "meetsTrancheFloor": true,
+    "meetsSwapFloor": true
+  },
+  "restingAmmSimulations": {
+    "multihop3NetUsd": -18.6,
+    "split4NetUsd": -14.1,
+    "minSwap1kNetUsd": -14.1,
+    "fundingAllocation95PctNetUsd": -49200
+  },
+  "statutoryLiquidationFormulaUpgrade": {
+    "statutoryBonusBps": 500,
+    "minSwap1kGrossBonusUsd": 50,
+    "minSwap1kUnwindSlippageUsd": 1.48,
+    "minSwap1kGasUsd": 0.01,
+    "minSwap1kNetProfitUsd": 48.51,
+    "funding95PctNetProfitUsd": 3632.99
+  },
+  "preflight": {
+    "executed": true,
+    "minProfitHurdleUsd": 10,
+    "passed": false,
+    "error": "InsufficientProfit(actual=0, minRequired=10000000)",
+    "sweepResults": [
+      {
+        "notionalUsd": 100,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-1.11"
+      },
+      {
+        "notionalUsd": 250,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-2.96"
+      },
+      {
+        "notionalUsd": 500,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-6.54"
+      },
+      {
+        "notionalUsd": 1000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-15.52"
+      },
+      {
+        "notionalUsd": 5000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-175.15"
+      },
+      {
+        "notionalUsd": 25000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-3314.78"
+      },
+      {
+        "notionalUsd": 56231,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-16022.32"
+      }
+    ]
+  },
+  "execution": {
+    "broadcasted": false,
+    "txHash": null,
+    "capitalPreserved": true,
+    "operatorFinalEth": "0.002354293307023921"
+  }
+}

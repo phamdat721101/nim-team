@@ -1,0 +1,42 @@
+{
+  "round": "base-r63",
+  "date": "2026-10-25",
+  "passed": true,
+  "checks": [
+    {
+      "name": "LEVEL2_ONCHAIN_POOL_INGESTION",
+      "pass": true,
+      "detail": "Ingested 5 live pools across Aerodrome and Uniswap v3 on Base Mainnet for fresh assets"
+    },
+    {
+      "name": "FRESH_TOKEN_ROTATION_EXCLUSION",
+      "pass": true,
+      "detail": "Strictly rotated to BUILD, BALD, ZRO, EXTRA, UNIDX; excluded all 47 prior round tokens"
+    },
+    {
+      "name": "DYNAMIC_BORROW_FUNDING_SPECTRUM",
+      "pass": true,
+      "detail": "Audited 6 borrow tiers strictly > $100,000 USD from live Balancer v2 capacity (84,035.26 WETH / $242,760,051.362 USDC)"
+    },
+    {
+      "name": "ROUTE_SPLIT_FORMULA_ALLOCATION",
+      "pass": true,
+      "detail": "Allocated 96.00% borrow funding across 52% and 44% tranches, all > $100 USD"
+    },
+    {
+      "name": "MULTIHOP_TRIANGULAR_ROUTE_EVALUATION",
+      "pass": true,
+      "detail": "Evaluated multi-hop triangular routing across non-USDC cross-pairs"
+    },
+    {
+      "name": "FORCED_TRADE_ZERO_HURDLE_SIMULATION",
+      "pass": true,
+      "detail": "Simulated forced trade execution with minProfit = 0 across 8 volume tiers"
+    },
+    {
+      "name": "SOLVENCY_INVARIANT_PROOF_AND_PREFLIGHT_SHIELD",
+      "pass": true,
+      "detail": "Proved atomic repayment deficit under minProfit=0; halted sequencer broadcast, preserving 100% of operator capital"
+    }
+  ]
+}

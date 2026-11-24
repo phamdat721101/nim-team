@@ -1,0 +1,413 @@
+{
+  "proposalId": "9d3330c37d8409dea4b1ab8899077fc094b8b9f655479c886f988eae10bfb282",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "base-r52-lessons-20261022",
+    "expectedSequence": 135,
+    "sourceVersions": [
+      "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+        "expectedUnits": 21,
+        "coveredUnits": 21,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "base-r52-source-integrity-20261022",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:21:36.888Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Source inspection found fixed fallback quote losses and assumed liquidation revenue in Round 51. A failed quote is not measured P&L, and an unbound bonus scenario is not an executable liquidation.",
+          "claimType": "observation",
+          "failureClass": "BASE_PRIOR_QUOTE_AND_BONUS_NOT_MEASURED",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_PRIOR_QUOTE_AND_BONUS_NOT_MEASURED"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+              "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+                "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+              },
+              "receiptHash": "bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r52-source-integrity-20261022-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:21:36.888Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+          "to": "base-r52-source-integrity-20261022",
+          "relation": "supports",
+          "fromVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+          "toVersionHash": "d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r52-admission-mismatch-20261022",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:21:36.888Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not resolve this execution-admission mismatch.",
+          "claimType": "observation",
+          "failureClass": "BASE_STRICT_PRINCIPAL_CAP_MISMATCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_STRICT_PRINCIPAL_CAP_MISMATCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+              "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+                "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+              },
+              "receiptHash": "bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r52-admission-mismatch-20261022-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:21:36.888Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+          "to": "base-r52-admission-mismatch-20261022",
+          "relation": "supports",
+          "fromVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+          "toVersionHash": "a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r52-sentinel-20261022",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:21:36.888Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "The installed bounded sizer emits zero amount and zero netProfit when no candidate is selected. That sentinel must not be reported as a measured break-even trade.",
+          "claimType": "observation",
+          "failureClass": "BASE_SIZER_ZERO_IS_NO_SELECTION",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_SIZER_ZERO_IS_NO_SELECTION"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+              "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+                "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+              },
+              "receiptHash": "bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r52-sentinel-20261022-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:21:36.888Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+          "to": "base-r52-sentinel-20261022",
+          "relation": "supports",
+          "fromVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+          "toVersionHash": "d095c41b06d9b163928bc69dd028424e4989a5d30ab30422dc97f7692e1346af"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r52-next-round-20261022",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-22T12:21:36.888Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: validating exact route admission and principal constraints before extended market scanning may reduce wasted work. No improvement in future realized returns is demonstrated.",
+          "claimType": "inference",
+          "failureClass": "BASE_EVIDENCE_ADMISSION_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_EVIDENCE_ADMISSION_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+              "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+                "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+              },
+              "receiptHash": "bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r52-next-round-20261022-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-22T12:21:36.888Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r52-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+          "to": "base-r52-next-round-20261022",
+          "relation": "supports",
+          "fromVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+          "toVersionHash": "19d51b3b80c447b407a9d4db44917da1549e5a45157476ba1bd7a13adbe9a688"
+        }
+      }
+    ]
+  }
+}

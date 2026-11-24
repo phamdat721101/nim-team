@@ -1,0 +1,43 @@
+{
+  "spec_id": "SPEC-2026-102252",
+  "feature_name": "Base flashloan pinned state research and execution constraints",
+  "dependencies": [
+    {
+      "package_or_module": ".nim/base-round52.mjs",
+      "symbol": "scan",
+      "file_location": ".nim/base-round52.mjs"
+    }
+  ],
+  "architecture": {
+    "pattern": "Read-only host adapter around installed flashloan math",
+    "isolation_boundaries": "Public RPC research has no signing or submission calls",
+    "execution_flow": [
+      "Recall graph evidence",
+      "Capture coherent ticks",
+      "Bound integer sizing",
+      "Validate independent artifacts",
+      "Commit observations and provisional hypothesis"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "chainId": 8453,
+      "minBorrowUsdExclusive": 100000
+    },
+    "outputs": {
+      "transactionsSubmitted": 0
+    },
+    "error_states": [
+      "UNKNOWN_QUOTE",
+      "CLMM_COVERAGE_EXHAUSTED",
+      "ADMISSION_MISMATCH"
+    ]
+  },
+  "test_criteria": [
+    "same_block",
+    "code_hash",
+    "freshness",
+    "strict_allocation",
+    "no_synthetic_pnl"
+  ]
+}

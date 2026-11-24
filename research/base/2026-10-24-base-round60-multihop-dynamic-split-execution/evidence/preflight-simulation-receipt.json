@@ -1,0 +1,68 @@
+{
+  "hurdleUsd": 10,
+  "restingSimulations": {
+    "multihop3NetUsd": -17.4,
+    "split4NetUsd": -13.1,
+    "allocation95NetUsd": -49800
+  },
+  "liquidationAnalyticalModel": {
+    "statutoryBonusBps": 500,
+    "model1kNetProfitUsd": 48.53,
+    "model95AllocNetProfitUsd": 3713.49
+  },
+  "sweepMatrix": [
+    {
+      "notionalUsd": 100,
+      "ok": false,
+      "error": "InsufficientProfit",
+      "actualProfit": "0",
+      "feeDeficitUsd": "-1.06"
+    },
+    {
+      "notionalUsd": 250,
+      "ok": false,
+      "error": "InsufficientProfit",
+      "actualProfit": "0",
+      "feeDeficitUsd": "-2.81"
+    },
+    {
+      "notionalUsd": 500,
+      "ok": false,
+      "error": "InsufficientProfit",
+      "actualProfit": "0",
+      "feeDeficitUsd": "-6.20"
+    },
+    {
+      "notionalUsd": 1000,
+      "ok": false,
+      "error": "InsufficientProfit",
+      "actualProfit": "0",
+      "feeDeficitUsd": "-14.69"
+    },
+    {
+      "notionalUsd": 5000,
+      "ok": false,
+      "error": "InsufficientProfit",
+      "actualProfit": "0",
+      "feeDeficitUsd": "-165.18"
+    },
+    {
+      "notionalUsd": 25000,
+      "ok": false,
+      "error": "InsufficientProfit",
+      "actualProfit": "0",
+      "feeDeficitUsd": "-3119.47"
+    },
+    {
+      "notionalUsd": 58586,
+      "ok": false,
+      "error": "InsufficientProfit",
+      "actualProfit": "0",
+      "feeDeficitUsd": "-16336.30"
+    }
+  ],
+  "broadcastAction": "HALTED",
+  "interceptReason": "InsufficientProfit: resting AMM compound fee drag strictly exceeds spread",
+  "capitalPreserved": true,
+  "operatorBalanceAfter": "0.0023146053174025"
+}

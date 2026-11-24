@@ -1,0 +1,493 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 159,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r54-execution-guard-20261023",
+          "versionHash": "f5b8ee78596d3132659e0cb3c5055f4ffb58237392649dfc36830e80880a5a19"
+        },
+        "summary": "When market quotes on resting liquidity produce net deficits due to price impact and pool fee drag, enforcing the >$10 profit hurdle safely stops transaction br",
+        "score": 26.55430479582465,
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r54-resting-trilemma-20261023",
+          "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78"
+        },
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "score": 22.769244325019383,
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r54-split-allocation-20261023",
+          "versionHash": "83bc34a7fef7914add445c131986d5af88b28f6a2307172550676bae3ec4c389"
+        },
+        "summary": "The convex route split formula successfully concentrates allocation into deeper pools according to marginal return q'(a) = lambda, but with minPerSwapFunding >=",
+        "score": 19.834941860795475,
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r53-policy-20261022",
+          "versionHash": "d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a"
+        },
+        "summary": "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD",
+        "score": 9.942205215218262,
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r53-custody-20261022",
+          "versionHash": "d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec"
+        },
+        "summary": "For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement",
+        "score": 7.373382568857263,
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r52-source-integrity-20261022",
+          "versionHash": "d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932"
+        },
+        "summary": "Source inspection found fixed fallback quote losses and assumed liquidation revenue in Round 51. A failed quote is not measured P&L, and an unbound bonus scenar",
+        "score": 4.632988040935091,
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 24,
+    "omittedCount": 18,
+    "budget": {
+      "limit": 4000,
+      "used": 1258,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 159,
+    "nodes": [
+      {
+        "id": "base-r54-execution-guard-20261023",
+        "versionHash": "f5b8ee78596d3132659e0cb3c5055f4ffb58237392649dfc36830e80880a5a19",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "When market quotes on resting liquidity produce net deficits due to price impact and pool fee drag, enforcing the >$10 profit hurdle safely stops transaction br",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ]
+      },
+      {
+        "id": "base-r54-resting-trilemma-20261023",
+        "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ]
+      },
+      {
+        "id": "base-r54-split-allocation-20261023",
+        "versionHash": "83bc34a7fef7914add445c131986d5af88b28f6a2307172550676bae3ec4c389",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The convex route split formula successfully concentrates allocation into deeper pools according to marginal return q'(a) = lambda, but with minPerSwapFunding >=",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ]
+      },
+      {
+        "id": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "versionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-aerodrome-l2-split-flashloan/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r54-execution-guard-20261023-support",
+        "versionHash": "3c8faa9b4da1f82cd79ebf7f46d7a0379bb1ce27303abd729b810740c9e87382",
+        "from": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "to": "base-r54-execution-guard-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r54-resting-trilemma-20261023-support",
+        "versionHash": "5530a9149df52f498318dfcf131285ad73eddd6643165819357f6873c5237fdb",
+        "from": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "to": "base-r54-resting-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r54-split-allocation-20261023-support",
+        "versionHash": "efa28a4239486c2e9b2d0735ac60995e439811f700081098693c65b9f53f2add",
+        "from": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "to": "base-r54-split-allocation-20261023",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r54-execution-guard-20261023",
+        "target": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "edgeIds": [
+          "base-r54-execution-guard-20261023-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 7,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 902,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records",
+      "Hidden graph neighbor or contradictory evidence omitted"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 159,
+    "slices": [
+      {
+        "id": "base-r54-execution-guard-20261023",
+        "versionHash": "f5b8ee78596d3132659e0cb3c5055f4ffb58237392649dfc36830e80880a5a19",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "When market quotes on resting liquidity produce net deficits due to price impact and pool fee drag, enforcing the >$10 profit hurdle safely stops transaction br",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "ref": {
+          "id": "base-r54-execution-guard-20261023",
+          "versionHash": "f5b8ee78596d3132659e0cb3c5055f4ffb58237392649dfc36830e80880a5a19"
+        },
+        "body": {
+          "statement": "When market quotes on resting liquidity produce net deficits due to price impact and pool fee drag, enforcing the >$10 profit hurdle safely stops transaction broadcast, preserving 100% of operator wallet balance.",
+          "claimType": "observation",
+          "failureClass": "BASE_R54_ENFORCE_PROFIT_HURDLE_PROTECTS_CAPITAL",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R54_ENFORCE_PROFIT_HURDLE_PROTECTS_CAPITAL"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+              "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+                "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+              },
+              "receiptHash": "ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r54-resting-trilemma-20261023",
+        "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "ref": {
+          "id": "base-r54-resting-trilemma-20261023",
+          "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78"
+        },
+        "body": {
+          "statement": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% allocation of >$100k borrow, >=18% per-swap size, and >$10 profit because equilibrium fee drag (6 to 60 bps) exceeds equilibrium cross-pool spread (<= 2-5 bps).",
+          "claimType": "observation",
+          "failureClass": "BASE_R54_AERO_SPLIT_RESTING_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R54_AERO_SPLIT_RESTING_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+              "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+                "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+              },
+              "receiptHash": "ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r54-split-allocation-20261023",
+        "versionHash": "83bc34a7fef7914add445c131986d5af88b28f6a2307172550676bae3ec4c389",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The convex route split formula successfully concentrates allocation into deeper pools according to marginal return q'(a) = lambda, but with minPerSwapFunding >=",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "ref": {
+          "id": "base-r54-split-allocation-20261023",
+          "versionHash": "83bc34a7fef7914add445c131986d5af88b28f6a2307172550676bae3ec4c389"
+        },
+        "body": {
+          "statement": "The convex route split formula successfully concentrates allocation into deeper pools according to marginal return q'(a) = lambda, but with minPerSwapFunding >= 18% and total allocation >= 95%, the maximum branch count is bounded by floor(1/0.18) = 5 branches, preventing infinite dilution.",
+          "claimType": "observation",
+          "failureClass": "BASE_R54_ROUTE_SPLIT_FORMULA_BOUNDS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R54_ROUTE_SPLIT_FORMULA_BOUNDS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+              "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+                "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+              },
+              "receiptHash": "ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "budget": {
+      "limit": 4000,
+      "used": 2833,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r54-execution-guard-20261023\" version=\"f5b8ee78596d3132659e0cb3c5055f4ffb58237392649dfc36830e80880a5a19\" status=\"active\">{&quot;statement&quot;:&quot;When market quotes on resting liquidity produce net deficits due to price impact and pool fee drag, enforcing the &gt;$10 profit hurdle safely stops transaction broadcast, preserving 100% of operator wallet balance.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R54_ENFORCE_PROFIT_HURDLE_PROTECTS_CAPITAL&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R54_ENFORCE_PROFIT_HURDLE_PROTECTS_CAPITAL&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;},&quot;receiptHash&quot;:&quot;ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971&quot;}]}<cite source=\"src-a24c57c9bea8ed1f51f3a7119f74f984\" version=\"2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636\" lines=\"1-27\" hash=\"0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359\"/></memory><memory id=\"base-r54-resting-trilemma-20261023\" version=\"b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78\" status=\"active\">{&quot;statement&quot;:&quot;Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy &gt;95% allocation of &gt;$100k borrow, &gt;=18% per-swap size, and &gt;$10 profit because equilibrium fee drag (6 to 60 bps) exceeds equilibrium cross-pool spread (&lt;= 2-5 bps).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R54_AERO_SPLIT_RESTING_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R54_AERO_SPLIT_RESTING_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;},&quot;receiptHash&quot;:&quot;ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971&quot;}]}<cite source=\"src-a24c57c9bea8ed1f51f3a7119f74f984\" version=\"2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636\" lines=\"1-27\" hash=\"0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359\"/></memory><memory id=\"base-r54-split-allocation-20261023\" version=\"83bc34a7fef7914add445c131986d5af88b28f6a2307172550676bae3ec4c389\" status=\"active\">{&quot;statement&quot;:&quot;The convex route split formula successfully concentrates allocation into deeper pools according to marginal return q&apos;(a) = lambda, but with minPerSwapFunding &gt;= 18% and total allocation &gt;= 95%, the maximum branch count is bounded by floor(1/0.18) = 5 branches, preventing infinite dilution.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R54_ROUTE_SPLIT_FORMULA_BOUNDS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R54_ROUTE_SPLIT_FORMULA_BOUNDS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;},&quot;receiptHash&quot;:&quot;ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971&quot;}]}<cite source=\"src-a24c57c9bea8ed1f51f3a7119f74f984\" version=\"2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636\" lines=\"1-27\" hash=\"0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

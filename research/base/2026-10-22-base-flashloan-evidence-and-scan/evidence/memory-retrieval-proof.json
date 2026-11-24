@@ -1,0 +1,412 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 136,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r52-sentinel-20261022",
+          "versionHash": "d095c41b06d9b163928bc69dd028424e4989a5d30ab30422dc97f7692e1346af"
+        },
+        "summary": "The installed bounded sizer emits zero amount and zero netProfit when no candidate is selected. That sentinel must not be reported as a measured break-even trad",
+        "score": 22.02376985797111,
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r52-admission-mismatch-20261022",
+          "versionHash": "a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6"
+        },
+        "summary": "The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not ",
+        "score": 19.670853085289984,
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r52-source-integrity-20261022",
+          "versionHash": "d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932"
+        },
+        "summary": "Source inspection found fixed fallback quote losses and assumed liquidation revenue in Round 51. A failed quote is not measured P&L, and an unbound bonus scenar",
+        "score": 19.000786861900135,
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 18,
+    "omittedCount": 15,
+    "budget": {
+      "limit": 4000,
+      "used": 651,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 136,
+    "nodes": [
+      {
+        "id": "base-r52-admission-mismatch-20261022",
+        "versionHash": "a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not ",
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ]
+      },
+      {
+        "id": "base-r52-sentinel-20261022",
+        "versionHash": "d095c41b06d9b163928bc69dd028424e4989a5d30ab30422dc97f7692e1346af",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The installed bounded sizer emits zero amount and zero netProfit when no candidate is selected. That sentinel must not be reported as a measured break-even trad",
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ]
+      },
+      {
+        "id": "base-r52-source-integrity-20261022",
+        "versionHash": "d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Source inspection found fixed fallback quote losses and assumed liquidation revenue in Round 51. A failed quote is not measured P&L, and an unbound bonus scenar",
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ]
+      },
+      {
+        "id": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+        "versionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-22-base-flashloan-evidence-and-scan/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r52-admission-mismatch-20261022-support",
+        "versionHash": "b85242209cffe77488f74a7bcdeb4e5f10411fca5cce73492884959fa322db86",
+        "from": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+        "to": "base-r52-admission-mismatch-20261022",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r52-sentinel-20261022-support",
+        "versionHash": "1aca57199d2c41d039fa264d2c7e59e7cc618e5b049ce55d2f6fe2986f41dfb9",
+        "from": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+        "to": "base-r52-sentinel-20261022",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r52-source-integrity-20261022-support",
+        "versionHash": "e6b52bc336dc2e30140975aa66258a785567ff49161c464e8c4728ca7e70d9f3",
+        "from": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+        "to": "base-r52-source-integrity-20261022",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r52-admission-mismatch-20261022",
+        "target": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+        "edgeIds": [
+          "base-r52-admission-mismatch-20261022-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 7,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 899,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records",
+      "Hidden graph neighbor or contradictory evidence omitted"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 136,
+    "slices": [
+      {
+        "id": "base-r52-sentinel-20261022",
+        "versionHash": "d095c41b06d9b163928bc69dd028424e4989a5d30ab30422dc97f7692e1346af",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The installed bounded sizer emits zero amount and zero netProfit when no candidate is selected. That sentinel must not be reported as a measured break-even trad",
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "ref": {
+          "id": "base-r52-sentinel-20261022",
+          "versionHash": "d095c41b06d9b163928bc69dd028424e4989a5d30ab30422dc97f7692e1346af"
+        },
+        "body": {
+          "statement": "The installed bounded sizer emits zero amount and zero netProfit when no candidate is selected. That sentinel must not be reported as a measured break-even trade.",
+          "claimType": "observation",
+          "failureClass": "BASE_SIZER_ZERO_IS_NO_SELECTION",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_SIZER_ZERO_IS_NO_SELECTION"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+              "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+                "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+              },
+              "receiptHash": "bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r52-admission-mismatch-20261022",
+        "versionHash": "a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not ",
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "ref": {
+          "id": "base-r52-admission-mismatch-20261022",
+          "versionHash": "a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6"
+        },
+        "body": {
+          "statement": "The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not resolve this execution-admission mismatch.",
+          "claimType": "observation",
+          "failureClass": "BASE_STRICT_PRINCIPAL_CAP_MISMATCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_STRICT_PRINCIPAL_CAP_MISMATCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+              "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+                "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+              },
+              "receiptHash": "bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r52-source-integrity-20261022",
+        "versionHash": "d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Source inspection found fixed fallback quote losses and assumed liquidation revenue in Round 51. A failed quote is not measured P&L, and an unbound bonus scenar",
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "ref": {
+          "id": "base-r52-source-integrity-20261022",
+          "versionHash": "d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932"
+        },
+        "body": {
+          "statement": "Source inspection found fixed fallback quote losses and assumed liquidation revenue in Round 51. A failed quote is not measured P&L, and an unbound bonus scenario is not an executable liquidation.",
+          "claimType": "observation",
+          "failureClass": "BASE_PRIOR_QUOTE_AND_BONUS_NOT_MEASURED",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_PRIOR_QUOTE_AND_BONUS_NOT_MEASURED"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+              "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+                "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+              },
+              "receiptHash": "bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "budget": {
+      "limit": 4000,
+      "used": 2653,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r52-sentinel-20261022\" version=\"d095c41b06d9b163928bc69dd028424e4989a5d30ab30422dc97f7692e1346af\" status=\"active\">{&quot;statement&quot;:&quot;The installed bounded sizer emits zero amount and zero netProfit when no candidate is selected. That sentinel must not be reported as a measured break-even trade.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_SIZER_ZERO_IS_NO_SELECTION&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;BASE_SIZER_ZERO_IS_NO_SELECTION&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-a6372d911cb61dfbebd48c8e50cfeec9&quot;,&quot;versionHash&quot;:&quot;760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-a6372d911cb61dfbebd48c8e50cfeec9&quot;,&quot;versionHash&quot;:&quot;760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf&quot;},&quot;receiptHash&quot;:&quot;bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899&quot;}]}<cite source=\"src-bd93179640ebd8c1dd1736056e8d7cd9\" version=\"96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa\" lines=\"1-35\" hash=\"e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e\"/></memory><memory id=\"base-r52-admission-mismatch-20261022\" version=\"a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6\" status=\"active\">{&quot;statement&quot;:&quot;The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not resolve this execution-admission mismatch.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_STRICT_PRINCIPAL_CAP_MISMATCH&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;BASE_STRICT_PRINCIPAL_CAP_MISMATCH&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-a6372d911cb61dfbebd48c8e50cfeec9&quot;,&quot;versionHash&quot;:&quot;760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-a6372d911cb61dfbebd48c8e50cfeec9&quot;,&quot;versionHash&quot;:&quot;760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf&quot;},&quot;receiptHash&quot;:&quot;bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899&quot;}]}<cite source=\"src-bd93179640ebd8c1dd1736056e8d7cd9\" version=\"96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa\" lines=\"1-35\" hash=\"e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e\"/></memory><memory id=\"base-r52-source-integrity-20261022\" version=\"d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932\" status=\"active\">{&quot;statement&quot;:&quot;Source inspection found fixed fallback quote losses and assumed liquidation revenue in Round 51. A failed quote is not measured P&amp;L, and an unbound bonus scenario is not an executable liquidation.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_PRIOR_QUOTE_AND_BONUS_NOT_MEASURED&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;BASE_PRIOR_QUOTE_AND_BONUS_NOT_MEASURED&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-a6372d911cb61dfbebd48c8e50cfeec9&quot;,&quot;versionHash&quot;:&quot;760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-a6372d911cb61dfbebd48c8e50cfeec9&quot;,&quot;versionHash&quot;:&quot;760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf&quot;},&quot;receiptHash&quot;:&quot;bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899&quot;}]}<cite source=\"src-bd93179640ebd8c1dd1736056e8d7cd9\" version=\"96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa\" lines=\"1-35\" hash=\"e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

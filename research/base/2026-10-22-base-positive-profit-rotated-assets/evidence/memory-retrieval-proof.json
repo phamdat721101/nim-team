@@ -1,0 +1,490 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 146,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r53-custody-20261022",
+          "versionHash": "d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec"
+        },
+        "summary": "For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement",
+        "score": 27.009747990673482,
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r53-policy-20261022",
+          "versionHash": "d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a"
+        },
+        "summary": "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD",
+        "score": 23.985729222508812,
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r53-coverage-20261022",
+          "versionHash": "71be5a9601fc1984ed5b4a00f32d1a3c538b1dd1efe32ebd4ea4c79e10846f3e"
+        },
+        "summary": "Current bounded quotes preserve null P&L when CLMM tick coverage is exhausted. A positive-profit threshold does not turn unknown outputs into successful quotes.",
+        "score": 23.337296275485173,
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r52-admission-mismatch-20261022",
+          "versionHash": "a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6"
+        },
+        "summary": "The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not ",
+        "score": 16.129356566025454,
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r52-source-integrity-20261022",
+          "versionHash": "d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932"
+        },
+        "summary": "Source inspection found fixed fallback quote losses and assumed liquidation revenue in Round 51. A failed quote is not measured P&L, and an unbound bonus scenar",
+        "score": 7.31248451907157,
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r52-sentinel-20261022",
+          "versionHash": "d095c41b06d9b163928bc69dd028424e4989a5d30ab30422dc97f7692e1346af"
+        },
+        "summary": "The installed bounded sizer emits zero amount and zero netProfit when no candidate is selected. That sentinel must not be reported as a measured break-even trad",
+        "score": 2.901373828914316,
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 21,
+    "omittedCount": 15,
+    "budget": {
+      "limit": 4000,
+      "used": 1255,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 146,
+    "nodes": [
+      {
+        "id": "base-r53-coverage-20261022",
+        "versionHash": "71be5a9601fc1984ed5b4a00f32d1a3c538b1dd1efe32ebd4ea4c79e10846f3e",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Current bounded quotes preserve null P&L when CLMM tick coverage is exhausted. A positive-profit threshold does not turn unknown outputs into successful quotes.",
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ]
+      },
+      {
+        "id": "base-r53-custody-20261022",
+        "versionHash": "d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement",
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ]
+      },
+      {
+        "id": "base-r53-policy-20261022",
+        "versionHash": "d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD",
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ]
+      },
+      {
+        "id": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "versionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-22-base-positive-profit-rotated-assets/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r53-coverage-20261022-support",
+        "versionHash": "dcd56907ec79cd8b00613a20f914b0c2fc687b08fc95d551f7253ff85d0abf18",
+        "from": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "to": "base-r53-coverage-20261022",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r53-custody-20261022-support",
+        "versionHash": "14f0a6db51548950309b4c306169b01718558bf0484663d28c66b404b9029d29",
+        "from": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "to": "base-r53-custody-20261022",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r53-policy-20261022-support",
+        "versionHash": "14ae9d5f818820ae20af3ac392a201f18adecf85102561712502a475330b2be0",
+        "from": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "to": "base-r53-policy-20261022",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r53-coverage-20261022",
+        "target": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "edgeIds": [
+          "base-r53-coverage-20261022-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 7,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 879,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records",
+      "Hidden graph neighbor or contradictory evidence omitted"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 146,
+    "slices": [
+      {
+        "id": "base-r53-custody-20261022",
+        "versionHash": "d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement",
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "ref": {
+          "id": "base-r53-custody-20261022",
+          "versionHash": "d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec"
+        },
+        "body": {
+          "statement": "For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement-asset custody of the exit pool. This round records conservative custody surplus upper bounds separately from exact quote P&L; a negative bound can exclude a route even when tick coverage is exhausted.",
+          "claimType": "observation",
+          "failureClass": "BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+              "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+                "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+              },
+              "receiptHash": "36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r53-policy-20261022",
+        "versionHash": "d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD",
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "ref": {
+          "id": "base-r53-policy-20261022",
+          "versionHash": "d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a"
+        },
+        "body": {
+          "statement": "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD and profit above zero; lowering the research hurdle does not alter execution policy.",
+          "claimType": "observation",
+          "failureClass": "BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+              "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+                "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+              },
+              "receiptHash": "36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r53-coverage-20261022",
+        "versionHash": "71be5a9601fc1984ed5b4a00f32d1a3c538b1dd1efe32ebd4ea4c79e10846f3e",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Current bounded quotes preserve null P&L when CLMM tick coverage is exhausted. A positive-profit threshold does not turn unknown outputs into successful quotes.",
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "ref": {
+          "id": "base-r53-coverage-20261022",
+          "versionHash": "71be5a9601fc1984ed5b4a00f32d1a3c538b1dd1efe32ebd4ea4c79e10846f3e"
+        },
+        "body": {
+          "statement": "Current bounded quotes preserve null P&L when CLMM tick coverage is exhausted. A positive-profit threshold does not turn unknown outputs into successful quotes.",
+          "claimType": "observation",
+          "failureClass": "BASE_R53_UNKNOWN_OUTPUT_OUTSIDE_TICK_HORIZON",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_R53_UNKNOWN_OUTPUT_OUTSIDE_TICK_HORIZON"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+              "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+                "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+              },
+              "receiptHash": "36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "budget": {
+      "limit": 4000,
+      "used": 2766,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r53-custody-20261022\" version=\"d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec\" status=\"active\">{&quot;statement&quot;:&quot;For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement-asset custody of the exit pool. This round records conservative custody surplus upper bounds separately from exact quote P&amp;L; a negative bound can exclude a route even when tick coverage is exhausted.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-20c80f2e0f1349468791b9abd10c02c5&quot;,&quot;versionHash&quot;:&quot;1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-20c80f2e0f1349468791b9abd10c02c5&quot;,&quot;versionHash&quot;:&quot;1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87&quot;},&quot;receiptHash&quot;:&quot;36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a&quot;}]}<cite source=\"src-04e596c9ffc6dda6e05af894316c5fb1\" version=\"f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac\" lines=\"1-32\" hash=\"002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5\"/></memory><memory id=\"base-r53-policy-20261022\" version=\"d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a\" status=\"active\">{&quot;statement&quot;:&quot;Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD and profit above zero; lowering the research hurdle does not alter execution policy.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-20c80f2e0f1349468791b9abd10c02c5&quot;,&quot;versionHash&quot;:&quot;1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-20c80f2e0f1349468791b9abd10c02c5&quot;,&quot;versionHash&quot;:&quot;1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87&quot;},&quot;receiptHash&quot;:&quot;36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a&quot;}]}<cite source=\"src-04e596c9ffc6dda6e05af894316c5fb1\" version=\"f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac\" lines=\"1-32\" hash=\"002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5\"/></memory><memory id=\"base-r53-coverage-20261022\" version=\"71be5a9601fc1984ed5b4a00f32d1a3c538b1dd1efe32ebd4ea4c79e10846f3e\" status=\"active\">{&quot;statement&quot;:&quot;Current bounded quotes preserve null P&amp;L when CLMM tick coverage is exhausted. A positive-profit threshold does not turn unknown outputs into successful quotes.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R53_UNKNOWN_OUTPUT_OUTSIDE_TICK_HORIZON&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;BASE_R53_UNKNOWN_OUTPUT_OUTSIDE_TICK_HORIZON&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-20c80f2e0f1349468791b9abd10c02c5&quot;,&quot;versionHash&quot;:&quot;1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-20c80f2e0f1349468791b9abd10c02c5&quot;,&quot;versionHash&quot;:&quot;1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87&quot;},&quot;receiptHash&quot;:&quot;36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a&quot;}]}<cite source=\"src-04e596c9ffc6dda6e05af894316c5fb1\" version=\"f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac\" lines=\"1-32\" hash=\"002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

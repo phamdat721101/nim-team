@@ -1,0 +1,528 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 314,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+          "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2"
+        },
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "score": 24.53809348550148,
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+          "versionHash": "1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297"
+        },
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.5k borrow a",
+        "score": 24.07385841922204,
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r65-base-r65-trigger-dislocation-deficit-20261026",
+          "versionHash": "2531972d16a3447fdc9d6b6e8be39be3edecf90762c9711951cfb922367901bc"
+        },
+        "summary": "On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against t",
+        "score": 19.30484785105884,
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+          "versionHash": "e126c33cb315bf21a5457d6ba6ca63f2849e70e38a2ff18c5461e9a5224eedb8"
+        },
+        "summary": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (PRIME, NORMIE, FOXY, BLUR, SP",
+        "score": 15.845088029193139,
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r63-base-r63-preflight-simulation-shield-20261025",
+          "versionHash": "4661f9f091be825aa916cce6383ed076daa42e193afeb80c5506be792339d40c"
+        },
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "score": 13.030293051712407,
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r56-r56-capital-preservation-20261023",
+          "versionHash": "60c2224c8df876bbf21ae75cd7da4dd7d0608317393fed48aa5c2c23cac68801"
+        },
+        "summary": "Strict enforcement of the on-chain InsufficientProfit revert guard and >$10.00 net profit hurdle intercepts unprofitable trades off-chain, preventing gas burn a",
+        "score": 12.055202670962224,
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 128,
+    "omittedCount": 122,
+    "budget": {
+      "limit": 4000,
+      "used": 1295,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 314,
+    "nodes": [
+      {
+        "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ]
+      },
+      {
+        "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+        "versionHash": "1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.5k borrow a",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ]
+      },
+      {
+        "id": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+        "versionHash": "e126c33cb315bf21a5457d6ba6ca63f2849e70e38a2ff18c5461e9a5224eedb8",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (PRIME, NORMIE, FOXY, BLUR, SP",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ]
+      },
+      {
+        "id": "base-r65-base-r65-trigger-dislocation-deficit-20261026",
+        "versionHash": "2531972d16a3447fdc9d6b6e8be39be3edecf90762c9711951cfb922367901bc",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against t",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ]
+      },
+      {
+        "id": "src-6ba96d011128ff10d691220d12f0e95f",
+        "versionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-26-base-round65-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026-support",
+        "versionHash": "f56d048613dd8fa3c40bd10dbb9432a8f6cc54441093b381867ada124dd1a577",
+        "from": "src-6ba96d011128ff10d691220d12f0e95f",
+        "to": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026-support",
+        "versionHash": "a3285be992d3ac0f0c89adf5053dd8a76a783c4c98121e23b81f930e9261def4",
+        "from": "src-6ba96d011128ff10d691220d12f0e95f",
+        "to": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026-support",
+        "versionHash": "00e78766ba505e20b72647f7d42f9cab6f4855274b9a2206cc70b2c92ea5850a",
+        "from": "src-6ba96d011128ff10d691220d12f0e95f",
+        "to": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r65-base-r65-trigger-dislocation-deficit-20261026-support",
+        "versionHash": "a8221e5fb7cd9d4fd40a2b63749d8ee2e6b655add7bfcac654e43f3e00b98ffd",
+        "from": "src-6ba96d011128ff10d691220d12f0e95f",
+        "to": "base-r65-base-r65-trigger-dislocation-deficit-20261026",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "target": "src-6ba96d011128ff10d691220d12f0e95f",
+        "edgeIds": [
+          "base-r65-base-r65-dual-lender-solvency-invariance-20261026-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 8,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 1209,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 314,
+    "slices": [
+      {
+        "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "ref": {
+          "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+          "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2"
+        },
+        "body": {
+          "statement": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a -1.8818 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.9043 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.",
+          "claimType": "observation",
+          "failureClass": "BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+              "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+                "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+              },
+              "receiptHash": "39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+        "versionHash": "1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.5k borrow a",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "ref": {
+          "id": "base-r65-base-r65-mandate-absorption-mismatch-20261026",
+          "versionHash": "1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297"
+        },
+        "body": {
+          "statement": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.5k borrow across resting liquidity pushes execution into uninitialized tick levels, accelerating quadratic slippage and ensuring callback repayment failure.",
+          "claimType": "observation",
+          "failureClass": "BASE_R65_MANDATE_ABSORPTION_MISMATCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R65_MANDATE_ABSORPTION_MISMATCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+              "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+                "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+              },
+              "receiptHash": "39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r65-base-r65-trigger-dislocation-deficit-20261026",
+        "versionHash": "2531972d16a3447fdc9d6b6e8be39be3edecf90762c9711951cfb922367901bc",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against t",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "ref": {
+          "id": "base-r65-base-r65-trigger-dislocation-deficit-20261026",
+          "versionHash": "2531972d16a3447fdc9d6b6e8be39be3edecf90762c9711951cfb922367901bc"
+        },
+        "body": {
+          "statement": "On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against the required 40-tick break-even threshold. Setting minProfit = 0 cannot generate on-chain execution because resting swap fee tolls (35 bps) exceed the spot gap, causing a deterministic atomic deficit.",
+          "claimType": "observation",
+          "failureClass": "BASE_R65_TRIGGER_DISLOCATION_DEFICIT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R65_TRIGGER_DISLOCATION_DEFICIT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+              "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+                "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+              },
+              "receiptHash": "39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "base-r65-base-r65-preflight-shield-preserves-operator-gas-20261026",
+        "versionHash": "e126c33cb315bf21a5457d6ba6ca63f2849e70e38a2ff18c5461e9a5224eedb8"
+      }
+    ],
+    "budget": {
+      "limit": 4000,
+      "used": 3062,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r65-base-r65-dual-lender-solvency-invariance-20261026\" version=\"47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2\" status=\"active\">{&quot;statement&quot;:&quot;Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a -1.8818 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.9043 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;},&quot;receiptHash&quot;:&quot;39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78&quot;}]}<cite source=\"src-6ba96d011128ff10d691220d12f0e95f\" version=\"e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd\" lines=\"1-46\" hash=\"b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4\"/></memory><memory id=\"base-r65-base-r65-mandate-absorption-mismatch-20261026\" version=\"1b19d8106e6b69b794fbd11db7d099b6525894c76b89bd889dac38e8d1006297\" status=\"active\">{&quot;statement&quot;:&quot;The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.5k borrow across resting liquidity pushes execution into uninitialized tick levels, accelerating quadratic slippage and ensuring callback repayment failure.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R65_MANDATE_ABSORPTION_MISMATCH&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R65_MANDATE_ABSORPTION_MISMATCH&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;},&quot;receiptHash&quot;:&quot;39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78&quot;}]}<cite source=\"src-6ba96d011128ff10d691220d12f0e95f\" version=\"e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd\" lines=\"1-46\" hash=\"b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4\"/></memory><memory id=\"base-r65-base-r65-trigger-dislocation-deficit-20261026\" version=\"2531972d16a3447fdc9d6b6e8be39be3edecf90762c9711951cfb922367901bc\" status=\"active\">{&quot;statement&quot;:&quot;On Base Mainnet WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 13.53 bps (13-tick) spot gap, creating a -27 tick (-26.47 bps) deficit against the required 40-tick break-even threshold. Setting minProfit = 0 cannot generate on-chain execution because resting swap fee tolls (35 bps) exceed the spot gap, causing a deterministic atomic deficit.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R65_TRIGGER_DISLOCATION_DEFICIT&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R65_TRIGGER_DISLOCATION_DEFICIT&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;},&quot;receiptHash&quot;:&quot;39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78&quot;}]}<cite source=\"src-6ba96d011128ff10d691220d12f0e95f\" version=\"e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd\" lines=\"1-46\" hash=\"b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

@@ -1,0 +1,8 @@
+# Base developer and market brief
+
+- **Production stack.** OP Stack/Reth-derived Base with Denim reports 200 ms canonical blocks and BaseTime. The RPC returned chain 8453 and separate latest, safe and finalized heights. The November 20 archive snapshot lists block 59,712,128 and build 2.5.2-dev. Base GitHub Latest is v1.5.6; runtime head and release labels carry separate evidence. [Denim](https://www.base.org/blog/denim) · [Developer console](https://chain.base.org/) · [Release](https://github.com/base/base/releases/tag/v1.5.6)
+- **Credit and market-making.** 332 active listed Midnight markets, seven with positive borrow-side depth. cbBTC/USDC Blue market showed 143.14M USDC indexed market liquidity. Wintermute’s Nov 19 case study reports $70B+ historical trading on Base, distinct from a current quote. [Exact market evidence](../../all-defi-protocol/2026-11-20-daily/02-protocol-inventory.md) · [Wintermute](https://www.base.org/customers/wintermute)
+- **Capability boundaries.** B20 policies, memos, ERC-8168 gas and Validity Transactions are Vibenet demos in the console. Morpho/Aave Base Earn endpoints remain upcoming. BIMA Lending entered the directory with zero Base TVL and borrows. [Console](https://chain.base.org/) · [Base Earn](https://docs.base.org/sdks/base-earn/overview) · [BIMA tracker](https://defillama.com/protocol/bima-lending)
+- **Build opportunity.** Deliver a Base Blue versus Midnight evidence statement in OpenX/HyperMove before adding paid access. Reuse existing components and test two separate availability models.
+
+[Current market table](../../all-defi-protocol/2026-11-20-daily/00-tldr.md) · [Directory coverage](../../all-defi-protocol/2026-11-20-daily/02-protocol-inventory.md)

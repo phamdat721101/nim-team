@@ -1,0 +1,99 @@
+{
+  "startedAt": "2026-10-23T02:58:32.416Z",
+  "source": "https://mainnet.base.org",
+  "chainId": 8453,
+  "blockNumber": "52967483",
+  "blockHash": "0xa5d1a7547326049ef7aa013f528d8d430c36a2e13a867e4370da0faaf64430b3",
+  "timestamp": "1792724313",
+  "bindings": {
+    "signer": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "explicitEnvFile": "/Users/phamdat/.flashloan-agent/flashloan-skill/.env",
+    "privateKeyPrinted": false,
+    "signingInvoked": false,
+    "aeroSplitExecutor": {
+      "contract": "AeroSplitFlashExecutor",
+      "address": "0xdfafd892dca6a2f9dadc43a38b81c7d53473ff10",
+      "runtimeCodeHash": "0xf683033b99876a78b54f20c628251ad6bff4772bf43dda95d6bca0e819f8a05a",
+      "codeLength": 27512,
+      "owner": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+      "ownerMatches": true,
+      "selector": "0x3b2be3e6"
+    }
+  },
+  "walletBefore": "2354293307023921",
+  "prices": {
+    "WETH": {
+      "feed": "0x71041dddad3595f9ced3dccfbe3d1f4b0a16bb70",
+      "decimals": 8,
+      "answer": "241107950000",
+      "usdE8": "241107950000",
+      "updatedAt": "1792723561",
+      "ageSeconds": "752"
+    },
+    "USDC": {
+      "feed": "0x7e860098f58bbfc8648a4311b374b1d669a2bc6b",
+      "decimals": 8,
+      "answer": "99983572",
+      "usdE8": "99983572",
+      "updatedAt": "1792673539",
+      "ageSeconds": "50774"
+    }
+  },
+  "metadata": {
+    "WETH": {
+      "address": "0x4200000000000000000000000000000000000006",
+      "symbol": "WETH",
+      "decimals": 18
+    },
+    "USDC": {
+      "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "symbol": "USDC",
+      "decimals": 6
+    },
+    "AERO": {
+      "address": "0x940181a94A35A4569E4529A3CDfB74e38FD98631",
+      "symbol": "AERO",
+      "decimals": 18
+    },
+    "cbBTC": {
+      "address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+      "symbol": "cbBTC",
+      "decimals": 8
+    },
+    "DAI": {
+      "address": "0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb",
+      "symbol": "DAI",
+      "decimals": 18
+    },
+    "USDbC": {
+      "address": "0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA",
+      "symbol": "USDbC",
+      "decimals": 6
+    }
+  },
+  "lender": {
+    "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+    "available": {
+      "WETH": "84136772302187100593988",
+      "USDC": "242803098248705"
+    },
+    "fee": "Morpho Blue 0.00% fee protocol flashloan facility"
+  },
+  "rotatedFreshAssets": [
+    "AERO",
+    "cbBTC",
+    "DAI",
+    "USDbC"
+  ],
+  "excludedPreviousAssets": [
+    "wstETH",
+    "cbETH",
+    "tBTC",
+    "EURC"
+  ],
+  "requestedBorrowUsd": "> 100000",
+  "requestedProfitUsd": "> 10",
+  "minFundingAllocationPct": 95,
+  "minPerSwapFundingPct": 18,
+  "minSwapUsd": 100
+}

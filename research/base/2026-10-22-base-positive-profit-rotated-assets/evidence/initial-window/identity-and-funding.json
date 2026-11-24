@@ -1,0 +1,109 @@
+{
+  "startedAt": "2026-10-22T12:29:29.791Z",
+  "source": "https://mainnet.base.org",
+  "chainId": 8453,
+  "blockNumber": "52941411",
+  "blockHash": "0x2d2e67b0e5cb3104139034384f304460dcfc39ba4482954ac542fbdd51c8e290",
+  "timestamp": "1792672169",
+  "bindings": {
+    "signer": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "explicitEnvFile": "/Users/phamdat/.flashloan-agent/flashloan-skill/.env",
+    "privateKeyPrinted": false,
+    "signingInvoked": false,
+    "executorChecks": [
+      {
+        "contract": "MultiVenueArbitrageExecutor",
+        "address": "0xa27873424e74037d93dcf05d3a40556d07c2cfa8",
+        "runtimeMatches": true,
+        "ownerMatches": true
+      },
+      {
+        "contract": "PortableMultiSplitFlashExecutor",
+        "address": "0x0cd3a077aec94f51d32e8d55120cf90d5db7841c",
+        "runtimeMatches": true,
+        "ownerMatches": true
+      },
+      {
+        "contract": "V4StateQuoter",
+        "address": "0x84f9615db5a1c6ac87acb686a3cb3fcb44ec1825",
+        "runtimeMatches": true,
+        "ownerMatches": null
+      },
+      {
+        "contract": "ImmutableArbitrageExecutor",
+        "address": "0x00cba652a1b4cf21063d443c5c1b0d495f477999",
+        "runtimeMatches": true,
+        "ownerMatches": true
+      }
+    ]
+  },
+  "walletBefore": "2380254017374707",
+  "prices": {
+    "WETH": {
+      "feed": "0x71041dddad3595f9ced3dccfbe3d1f4b0a16bb70",
+      "decimals": 8,
+      "answer": "240355577951",
+      "usdE8": "240355577951",
+      "updatedAt": "1792672083",
+      "ageSeconds": "86"
+    },
+    "USDC": {
+      "feed": "0x7e860098f58bbfc8648a4311b374b1d669a2bc6b",
+      "decimals": 8,
+      "answer": "99984864",
+      "usdE8": "99984864",
+      "updatedAt": "1792587121",
+      "ageSeconds": "85048"
+    }
+  },
+  "metadata": {
+    "WETH": {
+      "address": "0x4200000000000000000000000000000000000006",
+      "symbol": "WETH",
+      "decimals": 18
+    },
+    "USDC": {
+      "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "symbol": "USDC",
+      "decimals": 6
+    },
+    "wstETH": {
+      "address": "0xc1cba3fcea344f92d9239c08c0568f6f2f0ee452",
+      "symbol": "wstETH",
+      "decimals": 18
+    },
+    "cbETH": {
+      "address": "0x2ae3f1ec7f1f5012cfeab0185bfc7aa3cf0dec22",
+      "symbol": "cbETH",
+      "decimals": 18
+    },
+    "tBTC": {
+      "address": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+      "symbol": "tBTC",
+      "decimals": 18
+    },
+    "EURC": {
+      "address": "0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+      "symbol": "EURC",
+      "decimals": 6
+    }
+  },
+  "lender": {
+    "address": "0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb",
+    "available": {
+      "WETH": "84090585478207563003174",
+      "USDC": "242574789010423"
+    },
+    "fee": "Morpho Blue zero-fee protocol assumption; final exact callback simulation still required"
+  },
+  "previousRoundExcluded": [
+    "cbBTC",
+    "AERO",
+    "VIRTUAL",
+    "DEGEN"
+  ],
+  "executionCapUsd": 100000,
+  "requestedBorrowUsd": ">100000",
+  "requestedProfitUsdE8": "0",
+  "admission": "not-admitted"
+}

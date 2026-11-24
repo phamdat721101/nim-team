@@ -1,0 +1,83 @@
+{
+  "proposalId": "e623ef5f8df3a59c95454a9488d245b52469d777067b1c818d09a3a436db38d1",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "base-r69-research-v1",
+    "expectedSequence": 379,
+    "sourceVersions": [
+      "795379655ff777f97be6b569bcd9117041bb38e05a2990fd265b572effba5ef3"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-a3aebcff78e857f622df90d4a705ea9a",
+        "expectedUnits": 6,
+        "coveredUnits": 6,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 1,
+    "records": [
+      {
+        "schemaVersion": 1,
+        "id": "base-r69-inventory-evidence-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-27T14:39:22.253Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-a3aebcff78e857f622df90d4a705ea9a",
+            "sourceVersionHash": "795379655ff777f97be6b569bcd9117041bb38e05a2990fd265b572effba5ef3",
+            "contentHash": "97625741b48d186768cb81c2bb348c39b09d9e9b4bad60ff24511e1fc6827ec2",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "97625741b48d186768cb81c2bb348c39b09d9e9b4bad60ff24511e1fc6827ec2"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Base R69 acquired fresh inventory and two reviewed WETH/USDC snapshots; no native simulation or transaction occurred. Missing approved policy and economic inputs blocked actionable sizing.",
+          "entities": [],
+          "claimType": "observation",
+          "conflictsWith": []
+        }
+      },
+      {
+        "schemaVersion": 1,
+        "id": "base-r69-policy-dependency-learning-20261027",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-27T14:39:22.253Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "nim-skill",
+          "recipe": "literal-v1"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-a3aebcff78e857f622df90d4a705ea9a",
+            "sourceVersionHash": "795379655ff777f97be6b569bcd9117041bb38e05a2990fd265b572effba5ef3",
+            "contentHash": "97625741b48d186768cb81c2bb348c39b09d9e9b4bad60ff24511e1fc6827ec2",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "97625741b48d186768cb81c2bb348c39b09d9e9b4bad60ff24511e1fc6827ec2"
+          }
+        ],
+        "kind": "fact",
+        "payload": {
+          "statement": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any procedural adoption requires owner approval and successful verification evidence.",
+          "entities": [],
+          "claimType": "inference",
+          "conflictsWith": []
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "status": "VERIFIED_DELIVERY",
+  "passed": true,
+  "roundId": "base-r67",
+  "network": "Base Mainnet",
+  "chainId": 8453,
+  "blockNumber": 53120934,
+  "blockHash": "0xb47dd4293ce8f4b6a81ec3726d819ca6f013abd69dc4238b5e31b779caa50727",
+  "checks": [
+    {
+      "name": "l2-tickmap-signed-proof",
+      "pass": true,
+      "signature": "b2-1f5iuUAsCLVcBaerwL7L_kcVIEKPg8SJmup0JlWM"
+    },
+    {
+      "name": "canonical-block-consistency",
+      "pass": true,
+      "blockNumber": 53120934
+    },
+    {
+      "name": "trigger-dislocation-barrier-verified",
+      "pass": true,
+      "breakEvenTicks": 40,
+      "spotTicks": 24,
+      "deficitTicks": 16
+    },
+    {
+      "name": "dual-lender-solvency-invariance",
+      "pass": true,
+      "balancerFeeBps": 0,
+      "aaveFeeBps": 5,
+      "bothRevert": true
+    },
+    {
+      "name": "borrow-spectrum-tier-threshold",
+      "pass": true,
+      "evaluatedNotionalUsd": 104422.0,
+      "minFloorUsd": 100000
+    },
+    {
+      "name": "route-split-allocation-policy",
+      "pass": true,
+      "allocationPct": 96,
+      "tranche1Pct": 52,
+      "tranche2Pct": 44
+    },
+    {
+      "name": "zero-hurdle-solvency-audit",
+      "pass": true,
+      "deficitWeth": -1.8818,
+      "solvencyPassed": false
+    },
+    {
+      "name": "preflight-shield-intercepts-revert",
+      "pass": true,
+      "broadcastHalted": true
+    },
+    {
+      "name": "operator-capital-preservation",
+      "pass": true,
+      "gasWastedUsd": 0,
+      "capitalLossUsd": 0
+    },
+    {
+      "name": "token-universe-fresh-rotation",
+      "pass": true,
+      "freshCount": 5,
+      "excludedPriorCount": 67
+    }
+  ]
+}

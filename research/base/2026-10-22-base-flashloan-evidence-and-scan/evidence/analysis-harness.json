@@ -1,0 +1,147 @@
+{
+  "skill": "base-r52-independent-analysis",
+  "output": {
+    "status": "VERIFIED_RESEARCH_NOT_EXECUTED",
+    "passed": true,
+    "source": "research/base/2026-10-22-base-flashloan-evidence-and-scan/evidence/independent-route-quotes.json",
+    "checks": [
+      {
+        "name": "chain_8453_and_one_pinned_hash",
+        "pass": true
+      },
+      {
+        "name": "executor_bytecode_and_owner",
+        "pass": true
+      },
+      {
+        "name": "strict_borrow_over_100k_and_allocation_over_95pct",
+        "pass": true
+      },
+      {
+        "name": "failed_quotes_have_null_pnl",
+        "pass": true
+      },
+      {
+        "name": "no_selection_not_measured_zero",
+        "pass": true
+      },
+      {
+        "name": "no_sign_or_send",
+        "pass": true
+      },
+      {
+        "name": "wallet_balance_unchanged",
+        "pass": true
+      },
+      {
+        "name": "split_initial_branches_over_18pct",
+        "pass": true
+      }
+    ],
+    "poolCount": 33,
+    "initializedTicks": 5527,
+    "routeDirections": 134,
+    "triangularDirections": 32,
+    "exactGridQuotes": 402,
+    "completeQuotes": 69,
+    "coverageFailures": 333,
+    "selectedSizes": 0,
+    "bestOptimisticGrid": {
+      "symbol": "WETH",
+      "borrowUsd": 100001,
+      "borrowAtoms": "41705662689152964976",
+      "deployedAtoms": "40037436181586846376",
+      "hops": 2,
+      "path": [
+        "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+        "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1"
+      ],
+      "legs": [
+        {
+          "poolId": "base:8453:0x8c7080564b5a792a33ef2fd473fba6364d5495e5",
+          "tokenIn": "WETH",
+          "tokenOut": "cbBTC",
+          "input": "40037436181586846376",
+          "output": "117274519",
+          "fee": "120112308544760540",
+          "crossedTicks": [],
+          "priceBefore": {
+            "numerator": "180214527663329841295748438578508812307286068447265625",
+            "denominator": "6129982163463555433433388108601236734474956488734408704"
+          },
+          "priceAfter": {
+            "numerator": "44993846236623666719546409250275774075981270009765625",
+            "denominator": "1532495540865888858358347027150309183618739122183602176"
+          }
+        },
+        {
+          "poolId": "base:8453:0x7aea2e8a3843516afa07293a10ac8e49906dabd1",
+          "tokenIn": "cbBTC",
+          "tokenOut": "WETH",
+          "input": "117274519",
+          "output": "39906772218768709933",
+          "fee": "58638",
+          "crossedTicks": [
+            -265550
+          ],
+          "priceBefore": {
+            "numerator": "180009433305217060416511970439416512808756278134765625",
+            "denominator": "6129982163463555433433388108601236734474956488734408704"
+          },
+          "priceAfter": {
+            "numerator": "180095450841462422879693591577590810217634222275390625",
+            "denominator": "6129982163463555433433388108601236734474956488734408704"
+          }
+        }
+      ],
+      "error": null,
+      "optimisticNetUsdE8": "-31330342460",
+      "executionAdmitted": false
+    },
+    "splitTrials": 108,
+    "completeSplits": 105,
+    "bestOptimisticSplit": {
+      "symbol": "WETH",
+      "borrowUsd": 100001,
+      "netUsdE8": "-26009766828"
+    },
+    "transactionsSubmitted": 0,
+    "realizedProfitUsd": "0",
+    "limitations": [
+      "No independent future-flow forecast",
+      "No fresh exact executor transaction simulation or network-fee quote",
+      "Per-hop 18% USD floor requires a bound intermediate-asset valuation before sending; initial branch allocations are verified",
+      "Finite Uniswap V3 pools and tick horizon, not a whole-market no-arbitrage proof",
+      "USDC feed was 83786 seconds old under a 86400-second research bound; production freshness policy requires revalidation",
+      "Raw scan summary bestOptimisticRoute zero was a sizer no-selection sentinel; this independent report corrects it"
+    ]
+  },
+  "verified": true,
+  "heals": 0,
+  "checks": [
+    {
+      "strategy": "json",
+      "pass": true
+    },
+    {
+      "strategy": "schema(status,passed,source)",
+      "pass": true
+    },
+    {
+      "strategy": "result(passed)",
+      "pass": true
+    }
+  ],
+  "trace": {
+    "skill": "base-r52-independent-analysis",
+    "traceId": "73593f57-da63-40a7-baa3-c04890b1e66c",
+    "startedAt": "2026-10-22T12:19:05.721Z",
+    "durationMs": 6580,
+    "status": "success",
+    "verifyPassed": true,
+    "healCount": 0,
+    "tokensSavedEstimate": 0,
+    "tokensSpentByHarness": 0,
+    "netTokens": 0
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "type": "changed-state-handoff",
+  "name": "Base",
+  "round_id": "base-r69",
+  "previous_round_id": "base-r68",
+  "new_state": {
+    "block": "53161237",
+    "block_hash": "0xa09cfa4dea6889a1ddd5405299644679be11f7ae8d4ae2393780d44d67ed1364",
+    "state_digest": "bdf9665c99c352573d866d1c058893efe35f2ec567a0e600211e8f8141d33a53",
+    "issued_at": "2026-10-27T14:37:09.356Z",
+    "expires_at": "2026-10-27T14:47:09.356Z",
+    "canonicality": "Provider-selected canonical block; no independent head/reorg/finality verification",
+    "proof_verification": "Original provider proof retained; signature not independently verified by host"
+  },
+  "previous_state_digest": "21ef7674e8d0368bddf6dcda4227b7b855235028d7565bea71492ceca92a77de",
+  "new_evidence_refs": [
+    "capabilities.json",
+    "pool-discovery.json",
+    "l2-tickmap-snapshot.json",
+    "depth.json",
+    "memory-recall.json"
+  ],
+  "favorable_gap_bps": {
+    "before": 3.3887,
+    "after": 23.5565
+  },
+  "favorable_route_reversed": true,
+  "outcome": "INPUT_BLOCKED",
+  "unresolved_gates": [
+    "Approved risk profile and principal cap",
+    "Borrow asset",
+    "Fresh exact valuation lower bound and complete network cost evidence",
+    "Caller/executor and adapter admission for native simulation",
+    "Independent freshness/canonicality and token behavior admission"
+  ],
+  "next_action": "Provide approved economic inputs, then re-ingest fresh state before sizing; no watch or send authorized.",
+  "provisional_learning": "Exact price orientation must determine route labels; changing state can reverse the cheaper venue. No procedure approved."
+}

@@ -1,0 +1,218 @@
+{
+  "query": {
+    "schemaVersion": 1,
+    "snapshotSequence": 375,
+    "hits": [
+      {
+        "id": "base-r68-inventory-evidence-20261027:chunk:0",
+        "recordId": "base-r68-inventory-evidence-20261027",
+        "kind": "fact",
+        "status": "active",
+        "summary": "Base R68 acquired fresh inventory and two reviewed WETH/USDC snapshots; no native simulation or transaction occurred. Missing approved policy and economic input",
+        "score": 23.130193043779798,
+        "citations": [
+          {
+            "sourceId": "src-8637420a7aca59262672d2fbf93c4bf9",
+            "sourceVersionHash": "3b901984d00e620a0fb92368ae1b4ba8938ca8f5d3256bdfe5bcb612be2f103b",
+            "contentHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "base-r68-policy-dependency-learning-20261027:chunk:0",
+        "recordId": "base-r68-policy-dependency-learning-20261027",
+        "kind": "fact",
+        "status": "provisional",
+        "summary": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any pro",
+        "score": 14.853488559243637,
+        "citations": [
+          {
+            "sourceId": "src-8637420a7aca59262672d2fbf93c4bf9",
+            "sourceVersionHash": "3b901984d00e620a0fb92368ae1b4ba8938ca8f5d3256bdfe5bcb612be2f103b",
+            "contentHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa",
+            "startLine": 1,
+            "endLine": 12,
+            "quoteHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa"
+          }
+        ],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-76571c13d54c3b15ba67fd1d914d9731:chunk:0",
+        "recordId": "ep-76571c13d54c3b15ba67fd1d914d9731",
+        "kind": "episode",
+        "status": "active",
+        "summary": "base-r68-research-delivery base-r68-research-delivery SUCCESS Task base-r68-research-delivery; verification passed",
+        "score": 13.351425344700893,
+        "citations": [],
+        "conflictsWith": []
+      },
+      {
+        "id": "ep-47174441afd5d1f2afbfe672cdc2b72b:chunk:0",
+        "recordId": "ep-47174441afd5d1f2afbfe672cdc2b72b",
+        "kind": "episode",
+        "status": "active",
+        "summary": "base-r68-research-delivery base-r68-research-delivery FAILURE HarnessExecutionError: [permanent] KnowledgeError: Secret-shaped content is not accepted",
+        "score": 12.47247187582747,
+        "citations": [],
+        "conflictsWith": []
+      }
+    ],
+    "omittedCount": 429,
+    "budget": {
+      "limit": 1200,
+      "used": 524,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": [
+    {
+      "snapshotSequence": 375,
+      "slices": [
+        {
+          "id": "base-r68-inventory-evidence-20261027:chunk:0",
+          "recordId": "base-r68-inventory-evidence-20261027",
+          "kind": "fact",
+          "status": "active",
+          "summary": "Base R68 acquired fresh inventory and two reviewed WETH/USDC snapshots; no native simulation or transaction occurred. Missing approved policy and economic input",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-8637420a7aca59262672d2fbf93c4bf9",
+              "sourceVersionHash": "3b901984d00e620a0fb92368ae1b4ba8938ca8f5d3256bdfe5bcb612be2f103b",
+              "contentHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Base R68 acquired fresh inventory and two reviewed WETH/USDC snapshots; no native simulation or transaction occurred. Missing approved policy and economic inputs blocked actionable sizing."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 219
+    },
+    {
+      "snapshotSequence": 375,
+      "slices": [
+        {
+          "id": "base-r68-policy-dependency-learning-20261027:chunk:0",
+          "recordId": "base-r68-policy-dependency-learning-20261027",
+          "kind": "fact",
+          "status": "provisional",
+          "summary": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any pro",
+          "score": 0,
+          "citations": [
+            {
+              "sourceId": "src-8637420a7aca59262672d2fbf93c4bf9",
+              "sourceVersionHash": "3b901984d00e620a0fb92368ae1b4ba8938ca8f5d3256bdfe5bcb612be2f103b",
+              "contentHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa",
+              "startLine": 1,
+              "endLine": 12,
+              "quoteHash": "50bffed73a70f9fca4f69fd7bd8483196fc81a7899827dec3428468fb46979aa"
+            }
+          ],
+          "conflictsWith": [],
+          "text": "Proposed reusable learning: fresh inventory and snapshot evidence cannot substitute for missing owner-approved risk policy, cost and valuation evidence. Any procedural adoption requires owner approval and successful verification evidence."
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 237
+    },
+    {
+      "snapshotSequence": 375,
+      "slices": [
+        {
+          "id": "ep-76571c13d54c3b15ba67fd1d914d9731:chunk:0",
+          "recordId": "ep-76571c13d54c3b15ba67fd1d914d9731",
+          "kind": "episode",
+          "status": "active",
+          "summary": "base-r68-research-delivery base-r68-research-delivery SUCCESS Task base-r68-research-delivery; verification passed",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "base-r68-research-delivery\nbase-r68-research-delivery\nSUCCESS\nTask base-r68-research-delivery; verification passed"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 109
+    },
+    {
+      "snapshotSequence": 375,
+      "slices": [
+        {
+          "id": "ep-47174441afd5d1f2afbfe672cdc2b72b:chunk:0",
+          "recordId": "ep-47174441afd5d1f2afbfe672cdc2b72b",
+          "kind": "episode",
+          "status": "active",
+          "summary": "base-r68-research-delivery base-r68-research-delivery FAILURE HarnessExecutionError: [permanent] KnowledgeError: Secret-shaped content is not accepted",
+          "score": 0,
+          "citations": [],
+          "conflictsWith": [],
+          "text": "base-r68-research-delivery\nbase-r68-research-delivery\nFAILURE\nHarnessExecutionError: [permanent] KnowledgeError: Secret-shaped content is not accepted"
+        }
+      ],
+      "omittedIds": [],
+      "estimatedTokens": 127
+    }
+  ],
+  "episode": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "b1e751936dd3a21fb5c348b3788daa9073df43ff3bc07f7e3a2614555f99ebe4",
+      "sequence": 374,
+      "previousReceiptHash": "ca9c8d1024fe03ea6ce3e7dbe7d60086c4e63886965ceb891c868b7f8ece871b",
+      "proposalHash": "cbf603eaa4337ee29411c872b8eb13008605cecd0a9be0645dd810bcd1e2b75b",
+      "idempotencyKey": "ep-46ace403368499554883e3b74de077ee",
+      "recordsHash": "1e9682d077d244e56d54400f593b21a8143b53e3b6eec83a629d78e05506e930",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-27T14:33:40.149Z",
+      "receiptHash": "cf2d4d90b221d05ddad01e341f25b2e3d47912dd0639ef85522628f24f949633",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "failure": {
+    "committed": true,
+    "receipt": {
+      "transactionId": "51f4acc16726553805e35b1d15d1c50f6299c99949d93cc39d9bd426698662d9",
+      "sequence": 375,
+      "previousReceiptHash": "cf2d4d90b221d05ddad01e341f25b2e3d47912dd0639ef85522628f24f949633",
+      "proposalHash": "aa5c1c98f756455c25818b7ee04baded7907f2c59d965f05d9bcfe56f6a151da",
+      "idempotencyKey": "ep-f4503f3e38bb2eb24a3111597e81d369",
+      "recordsHash": "f35f4f31987e8b81e8282ba383ad5af7e60efeb29151747daa5c652b4d392198",
+      "sourceHashes": [],
+      "checks": [
+        "schema",
+        "namespace",
+        "revision",
+        "citations",
+        "coverage",
+        "promotion"
+      ],
+      "createdAt": "2026-10-27T14:33:40.609Z",
+      "receiptHash": "c87eafe70ceb26346eba6b0e3f963680e48683c0ab25e2bf3a4d17eff807eef9",
+      "schemaVersion": 1,
+      "validator": "knowledge-v1"
+    },
+    "duplicate": false,
+    "warnings": []
+  },
+  "procedure_approved": false
+}

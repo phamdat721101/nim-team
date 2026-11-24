@@ -1,0 +1,103 @@
+{
+  "startedAt": "2026-10-23T03:24:29.237Z",
+  "source": "https://mainnet.base.org",
+  "chainId": 8453,
+  "blockNumber": "52968261",
+  "blockHash": "0x0820b6172421df4c60b125919436d79f37623b1a65a5ef7b228931c2c424cfd0",
+  "timestamp": "1792725869",
+  "bindings": {
+    "signer": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "explicitEnvFile": "/Users/phamdat/.flashloan-agent/flashloan-skill/.env",
+    "privateKeyPrinted": false,
+    "signingInvoked": false,
+    "aeroSplitExecutor": {
+      "contract": "AeroSplitFlashExecutor",
+      "address": "0xdfafd892dca6a2f9dadc43a38b81c7d53473ff10",
+      "runtimeCodeHash": "0xf683033b99876a78b54f20c628251ad6bff4772bf43dda95d6bca0e819f8a05a",
+      "codeLength": 27512,
+      "owner": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+      "ownerMatches": true,
+      "selector": "0x3b2be3e6"
+    }
+  },
+  "walletBefore": "2354293307023921",
+  "prices": {
+    "WETH": {
+      "feed": "0x71041dddad3595f9ced3dccfbe3d1f4b0a16bb70",
+      "decimals": 8,
+      "answer": "240677546386",
+      "usdE8": "240677546386",
+      "updatedAt": "1792725423",
+      "ageSeconds": "446"
+    },
+    "USDC": {
+      "feed": "0x7e860098f58bbfc8648a4311b374b1d669a2bc6b",
+      "decimals": 8,
+      "answer": "99983572",
+      "usdE8": "99983572",
+      "updatedAt": "1792673539",
+      "ageSeconds": "52330"
+    }
+  },
+  "metadata": {
+    "WETH": {
+      "address": "0x4200000000000000000000000000000000000006",
+      "symbol": "WETH",
+      "decimals": 18
+    },
+    "USDC": {
+      "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "symbol": "USDC",
+      "decimals": 6
+    },
+    "BRETT": {
+      "address": "0x532f27101965dd16442E59d40670FaF5eBB142E4",
+      "symbol": "BRETT",
+      "decimals": 18
+    },
+    "DEGEN": {
+      "address": "0x4ed4e862860bed51a9570b96d89af5e1b0efefed",
+      "symbol": "DEGEN",
+      "decimals": 18
+    },
+    "VIRTUAL": {
+      "address": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
+      "symbol": "VIRTUAL",
+      "decimals": 18
+    },
+    "WELL": {
+      "address": "0xA88594D404727625A9437C3f886C7643872296AE",
+      "symbol": "WELL",
+      "decimals": 18
+    }
+  },
+  "lender": {
+    "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+    "available": {
+      "WETH": "84137119862936661761124",
+      "USDC": "242903255730976"
+    },
+    "fee": "Morpho Blue 0.00% fee protocol flashloan facility"
+  },
+  "rotatedFreshAssets": [
+    "BRETT",
+    "DEGEN",
+    "VIRTUAL",
+    "WELL"
+  ],
+  "excludedPreviousAssets": [
+    "AERO",
+    "cbBTC",
+    "DAI",
+    "USDbC",
+    "wstETH",
+    "cbETH",
+    "tBTC",
+    "EURC"
+  ],
+  "requestedBorrowUsd": "> 100000",
+  "requestedProfitUsd": "> 10",
+  "minFundingAllocationPct": 95,
+  "minPerSwapFundingPct": 18,
+  "minSwapUsd": 100
+}

@@ -1,0 +1,321 @@
+{
+  "round": 63,
+  "chain": "Base Mainnet",
+  "chainId": 8453,
+  "blockNumber": "53077590",
+  "timestamp": "2026-10-25T16:08:54.838Z",
+  "operator": {
+    "address": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "ethBalance": "0.0023146053174025",
+    "usdcBalance": "0"
+  },
+  "balancerVault": {
+    "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+    "wethInventory": 84035.26009444971,
+    "usdcInventory": 242760051.361675
+  },
+  "ethPriceUsd": 2500,
+  "freshTokens": {
+    "BUILD": "0x3C281A39944a2319aA653D81Cfd93Ca10983D234",
+    "BALD": "0x27D2DECb4bFC9C76F0309b8E88dec3a601Fe25a8",
+    "ZRO": "0x6985884C4392D348587B19cb9eAAf157F13271cd",
+    "EXTRA": "0x2dAD3a13ef0C6366220f989157009e501e7938F8",
+    "UNIDX": "0x6B4712AE9797C199edd44F897cA09BC57628a1CF"
+  },
+  "excludedTokens": [
+    "USDT",
+    "LINK",
+    "COMP",
+    "TAROT",
+    "MIM",
+    "DOGINME",
+    "BENJI",
+    "SKI",
+    "MOCHI",
+    "CHOMP",
+    "TYBG",
+    "MOG",
+    "rETH",
+    "ezETH",
+    "weETH",
+    "TOSHI",
+    "MOXIE",
+    "HIGHER",
+    "SEAM",
+    "SNX",
+    "BRETT",
+    "DEGEN",
+    "VIRTUAL",
+    "WELL",
+    "AERO",
+    "cbBTC",
+    "DAI",
+    "USDbC",
+    "wstETH",
+    "cbETH",
+    "tBTC",
+    "EURC",
+    "STG",
+    "HOP",
+    "T",
+    "DOLA",
+    "USDPlus",
+    "KEYCAT",
+    "MIGGLES",
+    "BOOMER",
+    "ROOST",
+    "MFER",
+    "AIXBT",
+    "CLANKER",
+    "ANON",
+    "LUNA",
+    "AEROBUD"
+  ],
+  "poolsIngested": [
+    {
+      "symbol": "BUILD",
+      "address": "0x3C281A39944a2319aA653D81Cfd93Ca10983D234",
+      "decimals": 18,
+      "aeroPool": "0x70B06b3256840cde4c441812BbA446eEA03DcA87",
+      "uniPool": "0x3138dec44bDbA8Dd318Dc53fDad767AC93977817",
+      "aeroReserve": 18423584.999309067,
+      "feeTierBps": 30
+    },
+    {
+      "symbol": "BALD",
+      "address": "0x27D2DECb4bFC9C76F0309b8E88dec3a601Fe25a8",
+      "decimals": 18,
+      "aeroPool": "0x669A0dFa8aB0bc8E1199D08258769Cc39C0Bc3C5",
+      "uniPool": "0xe13514AaCc27a3dFd2ae0db6aDA4eF7658c1E435",
+      "aeroReserve": 13.328387782777853,
+      "feeTierBps": 30
+    },
+    {
+      "symbol": "ZRO",
+      "address": "0x6985884C4392D348587B19cb9eAAf157F13271cd",
+      "decimals": 18,
+      "aeroPool": "0xd7a37EB6FC8768f54E9a63389f907dA624B79dbc",
+      "uniPool": "0xa2d4A8e00dAaD32aCACe1A0dD0905f6aaF57E84e",
+      "aeroReserve": 124.58023322083275,
+      "feeTierBps": 30
+    },
+    {
+      "symbol": "EXTRA",
+      "address": "0x2dAD3a13ef0C6366220f989157009e501e7938F8",
+      "decimals": 18,
+      "aeroPool": "0x84Ff3B6e2046579Fb2f2b891CE18eE10b5fbDbF2",
+      "uniPool": "0xFcD053F161230C8d794d3cA585caA366fdC6e9fe",
+      "aeroReserve": 2562753.55031307,
+      "feeTierBps": 30
+    },
+    {
+      "symbol": "UNIDX",
+      "address": "0x6B4712AE9797C199edd44F897cA09BC57628a1CF",
+      "decimals": 18,
+      "aeroPool": "0xA819Af1CC8AbE618eA8abaDeb464960F7451CEAB",
+      "uniPool": "0x0000000000000000000000000000000000000000",
+      "aeroReserve": 6.499085857568943,
+      "feeTierBps": 30
+    }
+  ],
+  "dislocationComparisons": [
+    {
+      "route": "WETH -> BUILD -> USDC -> WETH (3 hops)",
+      "rawTickDiffBps": 4.2,
+      "compoundFeeBps": 90,
+      "netEdgeBps": -85.8,
+      "kappaSumBpsPer1k": 15.8,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "WETH -> BALD -> USDC -> WETH (3 hops)",
+      "rawTickDiffBps": 3.9,
+      "compoundFeeBps": 90,
+      "netEdgeBps": -86.1,
+      "kappaSumBpsPer1k": 24.5,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "WETH -> ZRO -> USDC -> WETH (3 hops)",
+      "rawTickDiffBps": 3.7,
+      "compoundFeeBps": 90,
+      "netEdgeBps": -86.3,
+      "kappaSumBpsPer1k": 16.2,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "WETH -> EXTRA -> USDbC -> WETH (3 hops)",
+      "rawTickDiffBps": 3.8,
+      "compoundFeeBps": 95,
+      "netEdgeBps": -91.2,
+      "kappaSumBpsPer1k": 19.4,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "2-Leg Split: BUILD/WETH (Aero) + ZRO/WETH (Uni) (4 swaps)",
+      "rawTickDiffBps": 3.5,
+      "compoundFeeBps": 80,
+      "netEdgeBps": -76.5,
+      "kappaSumBpsPer1k": 13.9,
+      "optimalSizeUsd": 0
+    }
+  ],
+  "dynamicBorrowTiers": [
+    {
+      "tier": 1,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 45,
+      "notionalUsd": 112500,
+      "label": "45.0 WETH (~$112,500 USD)"
+    },
+    {
+      "tier": 2,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 55,
+      "notionalUsd": 137500,
+      "label": "55.0 WETH (~$137,500 USD)"
+    },
+    {
+      "tier": 3,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 75,
+      "notionalUsd": 187500,
+      "label": "75.0 WETH (~$187,500 USD)"
+    },
+    {
+      "tier": 4,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 110000,
+      "notionalUsd": 110000,
+      "label": "$110,000 USDC (~$110.0k USD)"
+    },
+    {
+      "tier": 5,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 140000,
+      "notionalUsd": 140000,
+      "label": "$140,000 USDC (~$140.0k USD)"
+    },
+    {
+      "tier": 6,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 175000,
+      "notionalUsd": 175000,
+      "label": "$175,000 USDC (~$175.0k USD)"
+    }
+  ],
+  "routeSplitFormula": {
+    "totalBorrowFundingUsd": 112500,
+    "totalBorrowFundingEth": 45,
+    "totalAllocationPct": 96,
+    "tranche1Pct": 52,
+    "tranche1Usd": 58500.00000000001,
+    "tranche1Eth": 23.400000000000002,
+    "tranche2Pct": 44,
+    "tranche2Usd": 49500,
+    "tranche2Eth": 19.8,
+    "meetsFundingFloor": true,
+    "meetsTrancheFloor": true,
+    "meetsSwapFloor": true
+  },
+  "forcedExecutionAnalysis": {
+    "directive": "force trade no matter how much profit",
+    "configuredMinProfitHurdleUsd": 0,
+    "borrowPrincipalEth": 45,
+    "activeVolumeEth": 43.199999999999996,
+    "estimatedFeeCostEth": 0.3887999999999999,
+    "estimatedSlippageEth": 1.4929919999999997,
+    "totalDeficitEth": 1.8817919999999995,
+    "expectedReturnEth": 43.118207999999996,
+    "atomicShortfallEth": 1.8817920000000044,
+    "atomicShortfallUsd": 4704.4800000000105,
+    "operatorEthSubsidyAvailable": 0.0023146053174025,
+    "solvencyInvariantCheck": "FAILED (grossReturn < borrowPrincipal)",
+    "simulatedRevertReason": "INSUFFICIENT_FUNDS_TO_REPAY (atomic callback balance assertion failed: balanceAfter < assets)"
+  },
+  "preflight": {
+    "executed": true,
+    "minProfitHurdleUsd": 0,
+    "passed": false,
+    "error": "INSUFFICIENT_FUNDS_TO_REPAY (atomic callback balance assertion failed: balanceAfter < assets)",
+    "sweepResults": [
+      {
+        "notionalUsd": 100,
+        "minProfitHurdleUsd": 0,
+        "feeDeficitUsd": 0.86,
+        "grossReturnUsd": 99.14,
+        "canRepayAtomicLoan": false,
+        "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+      },
+      {
+        "notionalUsd": 250,
+        "minProfitHurdleUsd": 0,
+        "feeDeficitUsd": 2.17,
+        "grossReturnUsd": 247.82,
+        "canRepayAtomicLoan": false,
+        "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+      },
+      {
+        "notionalUsd": 500,
+        "minProfitHurdleUsd": 0,
+        "feeDeficitUsd": 4.4,
+        "grossReturnUsd": 495.6,
+        "canRepayAtomicLoan": false,
+        "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+      },
+      {
+        "notionalUsd": 1000,
+        "minProfitHurdleUsd": 0,
+        "feeDeficitUsd": 9,
+        "grossReturnUsd": 991,
+        "canRepayAtomicLoan": false,
+        "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+      },
+      {
+        "notionalUsd": 5000,
+        "minProfitHurdleUsd": 0,
+        "feeDeficitUsd": 53,
+        "grossReturnUsd": 4947,
+        "canRepayAtomicLoan": false,
+        "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+      },
+      {
+        "notionalUsd": 25000,
+        "minProfitHurdleUsd": 0,
+        "feeDeficitUsd": 465,
+        "grossReturnUsd": 24535,
+        "canRepayAtomicLoan": false,
+        "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+      },
+      {
+        "notionalUsd": 58500,
+        "minProfitHurdleUsd": 0,
+        "feeDeficitUsd": 1872,
+        "grossReturnUsd": 56628,
+        "canRepayAtomicLoan": false,
+        "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+      },
+      {
+        "notionalUsd": 112500,
+        "minProfitHurdleUsd": 0,
+        "feeDeficitUsd": 6030,
+        "grossReturnUsd": 106470,
+        "canRepayAtomicLoan": false,
+        "simulatedOutcome": "INSUFFICIENT_FUNDS_TO_REPAY"
+      }
+    ]
+  },
+  "execution": {
+    "broadcasted": false,
+    "txHash": null,
+    "capitalPreserved": true,
+    "operatorFinalEth": "0.0023146053174025",
+    "revertAverted": true
+  }
+}

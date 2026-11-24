@@ -1,0 +1,54 @@
+{
+  "spec_id": "SPEC-2026-845374",
+  "feature_name": "Base R74 bounded research round contract",
+  "dependencies": [
+    {
+      "package_or_module": "src/liquidity/l2-metrics.ts",
+      "symbol": "executableDepth",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/l2-metrics.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/projection.ts",
+      "symbol": "projectPool",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/projection.ts"
+    },
+    {
+      "package_or_module": "src/liquidity/projection.ts",
+      "symbol": "parsePoolState",
+      "file_location": "/Users/phamdat/openx/rollover-skill/src/liquidity/projection.ts"
+    }
+  ],
+  "architecture": {
+    "pattern": "Read-only MCP acquisition and local integer analytics under prompt v4",
+    "isolation_boundaries": "No signing, secrets, execution or policy changes; force-trade directive strictly refused from overriding profit hurdle or solvency; local math adapter reconstructs a model separately from original envelope",
+    "execution_flow": [
+      "Recall cited lessons",
+      "Acquire capabilities and inventory",
+      "Acquire canonical provider snapshot",
+      "Measure depth and price screen",
+      "Verify labels and artifact integrity",
+      "Commit cited evidence"
+    ]
+  },
+  "data_contracts": {
+    "inputs": {
+      "snapshot": "l2-tickmap-snapshot.json",
+      "policy": "Missing; blocks sizing"
+    },
+    "outputs": {
+      "records": "round-records.json"
+    },
+    "error_states": [
+      "INPUT_BLOCKED",
+      "COVERAGE_BLOCKED",
+      "TOOL_ERROR"
+    ]
+  },
+  "test_criteria": [
+    "Exact gap fraction agrees with square-root prices",
+    "No positive economic claim without native evidence",
+    "Force-trade directive strictly barred from zeroing minProfit",
+    "Fresh snapshot and nonempty artifacts",
+    "Procedures remain unapproved"
+  ]
+}

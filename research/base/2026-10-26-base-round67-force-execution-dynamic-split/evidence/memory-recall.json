@@ -1,0 +1,795 @@
+{
+  "status": "passed",
+  "sequence": 352,
+  "request": {
+    "intent": "Recall Base flashloan failure, trigger dislocation barrier, dual-lender solvency, and fee drag lessons before executing Round 67 scan",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Base",
+      "flashloan",
+      "UniswapV3",
+      "AaveV3",
+      "BalancerV2",
+      "MultiSplit",
+      "BASE_R66_DUAL_LENDER_SOLVENCY_INVARIANCE",
+      "BASE_R66_TRIGGER_DISLOCATION_DEFICIT",
+      "BASE_R66_MANDATE_ABSORPTION_MISMATCH",
+      "BASE_R66_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS",
+      "TRIGGER_FIRST_ENTRY",
+      "FIXED_SPLIT_WEIGHTS",
+      "PARAMETRIC_FORCE_SIM"
+    ],
+    "paths": [
+      "openx-flashloan/**",
+      "research/base/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 352,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 352,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r66-base-r66-dual-lender-solvency-invariance-20261026",
+          "versionHash": "b54688c9423ea7f9fa0a8af6d4a05c35cec41560b5e324392560af28a527b67b"
+        },
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "score": 37.084937940014015,
+        "citations": [
+          {
+            "sourceId": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+            "sourceVersionHash": "8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d",
+            "contentHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+          "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2"
+        },
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "score": 32.40146700637249,
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r66-base-r66-mandate-absorption-mismatch-20261026",
+          "versionHash": "07e7e069cb7c39f514efb7aba6c9fb905ed1320fe9bfa35bda5ac2cf55b41324"
+        },
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.6k borrow a",
+        "score": 31.689706225011037,
+        "citations": [
+          {
+            "sourceId": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+            "sourceVersionHash": "8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d",
+            "contentHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r66-base-r66-preflight-shield-preserves-operator-gas-20261026",
+          "versionHash": "53e4332c3000e81de68a70b924f60e37b423a625960e6bcb26138575036a8f7f"
+        },
+        "summary": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (MORPHO, CRV, OLAS, AXIS, SOL)",
+        "score": 31.158308645242684,
+        "citations": [
+          {
+            "sourceId": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+            "sourceVersionHash": "8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d",
+            "contentHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r19-arbitrum-r19-dual-lender-solvency-invariance-20261026",
+          "versionHash": "51a9c63f41f1093b4d220e571c9298352e2e84ef30f4c3faf5f3d233169b17c4"
+        },
+        "summary": "Protocol solvency laws fail across both 0-fee (Morpho Blue) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Morpho Blue suffers a ",
+        "score": 27.236989136711117,
+        "citations": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026",
+          "versionHash": "eed6e9f8b111a7bcb11b6b507032064dbac9e60fa8123e12b7fe75e864b00fbf"
+        },
+        "summary": "Protocol solvency laws fail across both 0-fee (Morpho Blue) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Morpho Blue suffers a ",
+        "score": 27.236989136711117,
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 193,
+    "omittedCount": 187,
+    "budget": {
+      "limit": 3500,
+      "used": 1306,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 352,
+    "nodes": [
+      {
+        "id": "arbitrum-r19-arbitrum-r19-dual-lender-solvency-invariance-20261026",
+        "versionHash": "51a9c63f41f1093b4d220e571c9298352e2e84ef30f4c3faf5f3d233169b17c4",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Morpho Blue) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Morpho Blue suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-840e2df95444f63bf8200502f15da125",
+            "sourceVersionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+            "contentHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "a7681fded9fd3cea9d32597127b59be804bddcf7f60acf10d0ede713f6054e6d"
+          }
+        ]
+      },
+      {
+        "id": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026",
+        "versionHash": "eed6e9f8b111a7bcb11b6b507032064dbac9e60fa8123e12b7fe75e864b00fbf",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Morpho Blue) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Morpho Blue suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-582da5ceb4dd2e3351e897c084c68953",
+            "sourceVersionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+            "contentHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9",
+            "startLine": 1,
+            "endLine": 70,
+            "quoteHash": "63a95929ec51adc21dd555d11a345f686dba4442bc29ef71a89e4e90ad9e50a9"
+          }
+        ]
+      },
+      {
+        "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ]
+      },
+      {
+        "id": "base-r66-base-r66-dual-lender-solvency-invariance-20261026",
+        "versionHash": "b54688c9423ea7f9fa0a8af6d4a05c35cec41560b5e324392560af28a527b67b",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+            "sourceVersionHash": "8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d",
+            "contentHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67"
+          }
+        ]
+      },
+      {
+        "id": "base-r66-base-r66-mandate-absorption-mismatch-20261026",
+        "versionHash": "07e7e069cb7c39f514efb7aba6c9fb905ed1320fe9bfa35bda5ac2cf55b41324",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.6k borrow a",
+        "citations": [
+          {
+            "sourceId": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+            "sourceVersionHash": "8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d",
+            "contentHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67"
+          }
+        ]
+      },
+      {
+        "id": "base-r66-base-r66-preflight-shield-preserves-operator-gas-20261026",
+        "versionHash": "53e4332c3000e81de68a70b924f60e37b423a625960e6bcb26138575036a8f7f",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (MORPHO, CRV, OLAS, AXIS, SOL)",
+        "citations": [
+          {
+            "sourceId": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+            "sourceVersionHash": "8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d",
+            "contentHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67"
+          }
+        ]
+      },
+      {
+        "id": "src-840e2df95444f63bf8200502f15da125",
+        "versionHash": "9713e47a6588e1e6cad97bf18388022f9d49a3624fd0478eae519f0e5004021e",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/arbitrum/2026-10-26-arbitrum-round19-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-582da5ceb4dd2e3351e897c084c68953",
+        "versionHash": "aa88b79d86865c852308df8b4bc974762236d6399438e5fe5afe8bd6cea674cd",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/arbitrum/2026-10-26-arbitrum-round20-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-6ba96d011128ff10d691220d12f0e95f",
+        "versionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-26-base-round65-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+        "versionHash": "8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-26-base-round66-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "arbitrum-r19-arbitrum-r19-dual-lender-solvency-invariance-20261026-support",
+        "versionHash": "538dfaf685a0d8b51f50ee9b83c4c93977678375a3c6e9688d23523640ed0189",
+        "from": "src-840e2df95444f63bf8200502f15da125",
+        "to": "arbitrum-r19-arbitrum-r19-dual-lender-solvency-invariance-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026-support",
+        "versionHash": "c871cd6087f433ee5b18808ca39643827a485cd02deedaca2dd6c6ad7baf1d24",
+        "from": "src-582da5ceb4dd2e3351e897c084c68953",
+        "to": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026-support",
+        "versionHash": "f56d048613dd8fa3c40bd10dbb9432a8f6cc54441093b381867ada124dd1a577",
+        "from": "src-6ba96d011128ff10d691220d12f0e95f",
+        "to": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r66-base-r66-dual-lender-solvency-invariance-20261026-support",
+        "versionHash": "14d1150b13439afdf2bc2b84a9f8d996466413b6acd3e2c6506c18a98e46017d",
+        "from": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+        "to": "base-r66-base-r66-dual-lender-solvency-invariance-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r66-base-r66-mandate-absorption-mismatch-20261026-support",
+        "versionHash": "f068179d25830e358cbe03ecfcdcbc3afe41cef8bdbbf2f5a99b71ca6e89e40c",
+        "from": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+        "to": "base-r66-base-r66-mandate-absorption-mismatch-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r66-base-r66-preflight-shield-preserves-operator-gas-20261026-support",
+        "versionHash": "7007031cc288cd0ac30638362876b19611d69308cbd2e66ffda997bcb1e467e2",
+        "from": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+        "to": "base-r66-base-r66-preflight-shield-preserves-operator-gas-20261026",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "arbitrum-r19-arbitrum-r19-dual-lender-solvency-invariance-20261026",
+        "target": "src-840e2df95444f63bf8200502f15da125",
+        "edgeIds": [
+          "arbitrum-r19-arbitrum-r19-dual-lender-solvency-invariance-20261026-support"
+        ]
+      },
+      {
+        "origin": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026",
+        "target": "src-582da5ceb4dd2e3351e897c084c68953",
+        "edgeIds": [
+          "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026-support"
+        ]
+      },
+      {
+        "origin": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "target": "src-6ba96d011128ff10d691220d12f0e95f",
+        "edgeIds": [
+          "base-r65-base-r65-dual-lender-solvency-invariance-20261026-support"
+        ]
+      },
+      {
+        "origin": "base-r66-base-r66-dual-lender-solvency-invariance-20261026",
+        "target": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+        "edgeIds": [
+          "base-r66-base-r66-dual-lender-solvency-invariance-20261026-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 22,
+    "truncated": true,
+    "truncationReasons": [
+      "depth"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 2127,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 352,
+    "slices": [
+      {
+        "id": "base-r66-base-r66-dual-lender-solvency-invariance-20261026",
+        "versionHash": "b54688c9423ea7f9fa0a8af6d4a05c35cec41560b5e324392560af28a527b67b",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+            "sourceVersionHash": "8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d",
+            "contentHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67"
+          }
+        ],
+        "ref": {
+          "id": "base-r66-base-r66-dual-lender-solvency-invariance-20261026",
+          "versionHash": "b54688c9423ea7f9fa0a8af6d4a05c35cec41560b5e324392560af28a527b67b"
+        },
+        "body": {
+          "statement": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a -1.8818 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.9043 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.",
+          "claimType": "observation",
+          "failureClass": "BASE_R66_DUAL_LENDER_SOLVENCY_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R66_DUAL_LENDER_SOLVENCY_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-eaadb9e44bd26435528c53ee4f01f288",
+              "versionHash": "770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-eaadb9e44bd26435528c53ee4f01f288",
+                "versionHash": "770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c"
+              },
+              "receiptHash": "5d815b2c18860bb82904b83bbe0d6aab33684aae28c9ca74b3b85502dc59e072"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+        "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a ",
+        "citations": [
+          {
+            "sourceId": "src-6ba96d011128ff10d691220d12f0e95f",
+            "sourceVersionHash": "e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd",
+            "contentHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4"
+          }
+        ],
+        "ref": {
+          "id": "base-r65-base-r65-dual-lender-solvency-invariance-20261026",
+          "versionHash": "47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2"
+        },
+        "body": {
+          "statement": "Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a -1.8818 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.9043 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.",
+          "claimType": "observation",
+          "failureClass": "BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+              "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-db15fbacaa7643a3abd343ff10ec6a34",
+                "versionHash": "7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4"
+              },
+              "receiptHash": "39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r66-base-r66-mandate-absorption-mismatch-20261026",
+        "versionHash": "07e7e069cb7c39f514efb7aba6c9fb905ed1320fe9bfa35bda5ac2cf55b41324",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.6k borrow a",
+        "citations": [
+          {
+            "sourceId": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+            "sourceVersionHash": "8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d",
+            "contentHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67"
+          }
+        ],
+        "ref": {
+          "id": "base-r66-base-r66-mandate-absorption-mismatch-20261026",
+          "versionHash": "07e7e069cb7c39f514efb7aba6c9fb905ed1320fe9bfa35bda5ac2cf55b41324"
+        },
+        "body": {
+          "statement": "The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.6k borrow across resting liquidity pushes execution into uninitialized tick levels, accelerating quadratic slippage and ensuring callback repayment failure.",
+          "claimType": "observation",
+          "failureClass": "BASE_R66_MANDATE_ABSORPTION_MISMATCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R66_MANDATE_ABSORPTION_MISMATCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-eaadb9e44bd26435528c53ee4f01f288",
+              "versionHash": "770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-eaadb9e44bd26435528c53ee4f01f288",
+                "versionHash": "770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c"
+              },
+              "receiptHash": "5d815b2c18860bb82904b83bbe0d6aab33684aae28c9ca74b3b85502dc59e072"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r66-base-r66-preflight-shield-preserves-operator-gas-20261026",
+        "versionHash": "53e4332c3000e81de68a70b924f60e37b423a625960e6bcb26138575036a8f7f",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (MORPHO, CRV, OLAS, AXIS, SOL)",
+        "citations": [
+          {
+            "sourceId": "src-a44fb5affe6d3bc8ad5517ea4509be20",
+            "sourceVersionHash": "8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d",
+            "contentHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67"
+          }
+        ],
+        "ref": {
+          "id": "base-r66-base-r66-preflight-shield-preserves-operator-gas-20261026",
+          "versionHash": "53e4332c3000e81de68a70b924f60e37b423a625960e6bcb26138575036a8f7f"
+        },
+        "body": {
+          "statement": "Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (MORPHO, CRV, OLAS, AXIS, SOL) incur fee and slippage deficits and preventing operator gas burn (preserving 100% of operator wallet capital, 0 ETH).",
+          "claimType": "observation",
+          "failureClass": "BASE_R66_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BalancerV2",
+              "BASE_R66_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-eaadb9e44bd26435528c53ee4f01f288",
+              "versionHash": "770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-eaadb9e44bd26435528c53ee4f01f288",
+                "versionHash": "770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c"
+              },
+              "receiptHash": "5d815b2c18860bb82904b83bbe0d6aab33684aae28c9ca74b3b85502dc59e072"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "arbitrum-r19-arbitrum-r19-dual-lender-solvency-invariance-20261026",
+        "versionHash": "51a9c63f41f1093b4d220e571c9298352e2e84ef30f4c3faf5f3d233169b17c4"
+      },
+      {
+        "id": "arbitrum-r20-arbitrum-r20-dual-lender-solvency-invariance-20261026",
+        "versionHash": "eed6e9f8b111a7bcb11b6b507032064dbac9e60fa8123e12b7fe75e864b00fbf"
+      }
+    ],
+    "budget": {
+      "limit": 4500,
+      "used": 4090,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r66-base-r66-dual-lender-solvency-invariance-20261026\" version=\"b54688c9423ea7f9fa0a8af6d4a05c35cec41560b5e324392560af28a527b67b\" status=\"active\">{&quot;statement&quot;:&quot;Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a -1.8818 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.9043 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R66_DUAL_LENDER_SOLVENCY_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R66_DUAL_LENDER_SOLVENCY_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-eaadb9e44bd26435528c53ee4f01f288&quot;,&quot;versionHash&quot;:&quot;770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-eaadb9e44bd26435528c53ee4f01f288&quot;,&quot;versionHash&quot;:&quot;770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c&quot;},&quot;receiptHash&quot;:&quot;5d815b2c18860bb82904b83bbe0d6aab33684aae28c9ca74b3b85502dc59e072&quot;}]}<cite source=\"src-a44fb5affe6d3bc8ad5517ea4509be20\" version=\"8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d\" lines=\"1-46\" hash=\"f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67\"/></memory><memory id=\"base-r65-base-r65-dual-lender-solvency-invariance-20261026\" version=\"47923e4edb4b0b7b1c532efe1de17efce532b2055f597eed94b593e8330b34a2\" status=\"active\">{&quot;statement&quot;:&quot;Protocol solvency laws fail across both 0-fee (Balancer v2) and 5-fee (Aave v3) flashloan facilities under resting-state force execution: Balancer v2 suffers a -1.8818 WETH shortfall (INSUFFICIENT_FUNDS_TO_REPAY) while Aave v3 suffers a -1.9043 WETH shortfall (FLASHLOAN_CANNOT_BE_REPAID). Zero-fee flash loans cannot eliminate AMM swap fee tolls and quadratic slippage.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R65_DUAL_LENDER_SOLVENCY_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-db15fbacaa7643a3abd343ff10ec6a34&quot;,&quot;versionHash&quot;:&quot;7f9a888cd1dfee7c0082a0ed24f4eec55e962d4824dd868f117c42d53a78fdc4&quot;},&quot;receiptHash&quot;:&quot;39c1e9b18774ec20ba7fb184861d5dd4b4b11737d87aee59f0a281446e6bda78&quot;}]}<cite source=\"src-6ba96d011128ff10d691220d12f0e95f\" version=\"e9a6810288ef00ef9e8521bb555ea2fa8a8e71f78792c6f8e2c381e5c4cd79dd\" lines=\"1-46\" hash=\"b97626210f610143911335ec6f915b6137e649e61073404a847912d8332885d4\"/></memory><memory id=\"base-r66-base-r66-mandate-absorption-mismatch-20261026\" version=\"07e7e069cb7c39f514efb7aba6c9fb905ed1320fe9bfa35bda5ac2cf55b41324\" status=\"active\">{&quot;statement&quot;:&quot;The $100k+ borrow mandate conflicts with the measured optimal back-run capacity ($2,000 to $42,000 USD) observed on dislocated pools; forcing a $104.6k borrow across resting liquidity pushes execution into uninitialized tick levels, accelerating quadratic slippage and ensuring callback repayment failure.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R66_MANDATE_ABSORPTION_MISMATCH&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R66_MANDATE_ABSORPTION_MISMATCH&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-eaadb9e44bd26435528c53ee4f01f288&quot;,&quot;versionHash&quot;:&quot;770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-eaadb9e44bd26435528c53ee4f01f288&quot;,&quot;versionHash&quot;:&quot;770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c&quot;},&quot;receiptHash&quot;:&quot;5d815b2c18860bb82904b83bbe0d6aab33684aae28c9ca74b3b85502dc59e072&quot;}]}<cite source=\"src-a44fb5affe6d3bc8ad5517ea4509be20\" version=\"8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d\" lines=\"1-46\" hash=\"f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67\"/></memory><memory id=\"base-r66-base-r66-preflight-shield-preserves-operator-gas-20261026\" version=\"53e4332c3000e81de68a70b924f60e37b423a625960e6bcb26138575036a8f7f\" status=\"active\">{&quot;statement&quot;:&quot;Local eth_call simulation intercepts atomic repayment failure off-chain, verifying that resting pools across fresh rotated assets (MORPHO, CRV, OLAS, AXIS, SOL) incur fee and slippage deficits and preventing operator gas burn (preserving 100% of operator wallet capital, 0 ETH).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R66_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BalancerV2&quot;,&quot;BASE_R66_PREFLIGHT_SHIELD_PRESERVES_OPERATOR_GAS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-eaadb9e44bd26435528c53ee4f01f288&quot;,&quot;versionHash&quot;:&quot;770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-eaadb9e44bd26435528c53ee4f01f288&quot;,&quot;versionHash&quot;:&quot;770a00825563fd6107c92f94750e54b39b12689c3507b0ead2a1ad268c4a723c&quot;},&quot;receiptHash&quot;:&quot;5d815b2c18860bb82904b83bbe0d6aab33684aae28c9ca74b3b85502dc59e072&quot;}]}<cite source=\"src-a44fb5affe6d3bc8ad5517ea4509be20\" version=\"8e380aea21c9a76cb7e21e8bf95061ccaa2fbdcc2ec5eee0c00500f345738d4d\" lines=\"1-46\" hash=\"f35ed0ca7973b6c67d0fceacc8fd3323647a7ddcfa6317a9703de53553eafc67\"/></memory></memory_context>"
+  },
+  "logMatches": [
+    "| 2026-10-24T15:58:03.197Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 58 meme failure and resting AMM trilemma lessons via graph memory; rotated candidate assets to fresh liquid assets USDT, LINK, COMP, TAROT, MIM (strictly excluding 27 prior round tokens); scanned Level-2 depth maps across Aerodrome and Uniswap v3 on Base Mainnet (Chain ID 8453); evaluated dynamic borrow funding tiers (>100k USD) from Balancer v2 under Convex Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to enforce >$10.00 profit hurdle and preserve 100% of operator wallet capital. |  |  |",
+    "| 2026-10-24T16:06:25.458Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 59 failure and resting AMM trilemma lessons via graph memory; rotated candidate assets to fresh liquid tokens STG, HOP, T, DOLA, USD+ (strictly excluding 32 prior round tokens); scanned Level-2 depth maps across Aerodrome and Uniswap v3 on Base Mainnet (Chain ID 8453); evaluated dynamic borrow funding tiers (>100k USD) from Balancer v2 under Convex Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to enforce >$10.00 profit hurdle and preserve 100% of operator wallet capital. |  |  |",
+    "| 2026-10-25T13:41:20.695Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 60 resting AMM trilemma and failure lessons via graph memory; rotated candidate assets to fresh meme tokens KEYCAT, MIGGLES, BOOMER, ROOST, MFER (strictly excluding 37 prior round tokens); audited bytecode, honeypot locks, dynamic taxes (0.0%), and whale limits; scanned Level-2 depth maps across Aerodrome and Uniswap v3 on Base Mainnet (Chain ID 8453); evaluated dynamic borrow funding tiers (>100k USD) from Balancer v2 under Convex Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to enforce >$10.00 profit hurdle and preserve 100% of operator wallet capital. |  |  |",
+    "| 2026-10-25T14:10:15.221Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 61 resting AMM trilemma and failure lessons via graph memory; rotated candidate assets to fresh meme tokens AIXBT, CLANKER, ANON, LUNA, AEROBUD (strictly excluding 42 prior round tokens); audited bytecode, honeypot locks, dynamic taxes (0.0%), and whale limits; scanned Level-2 depth maps across Aerodrome and Uniswap v3 on Base Mainnet (Chain ID 8453); evaluated dynamic borrow funding tiers (>100k USD) from Balancer v2 under Convex Route Split Formula (>95% allocation, >=18% tranches, >$100 swaps); verified Preflight Simulation Shield to enforce >$10.00 profit hurdle and preserve 100% of operator wallet capital. |  |  |",
+    "| 2026-10-25T16:10:59.726Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 62 meme arbitrage and route split lessons; rotated candidate universe to fresh assets BUILD, BALD, ZRO, EXTRA, UNIDX (excluding all 47 prior round tokens); evaluated 6 dynamic borrow funding tiers (>100k USD) under 96% Convex Route Split; executed zero-hurdle force-trade simulation (minProfit = 0) against Balancer v2, Aerodrome, and Uniswap v3; verified protocol-level solvency invariant (repayment deficit) via preflight simulation shield, preserving 100% of operator wallet capital (0.002315 ETH). |  |  |",
+    "| 2026-10-26T03:31:08.659Z | [FIX] | nim-error-handler,nim-memory,nim-enforcer,nim-cache,nim-logcompact,nim-workspace | Base public contract 4F9F pool lookup: MCP rejected FEWER_THAN_TWO_LIQUID_POOLS at default and zero minimum liquidity. Strict harness prevented converting empty arbitrage candidates into zero-pool inventory. Memory secret heuristic rejected public address labeled Token; corrected source wording to public contract address, preserving value and citation. Query/hydrate and identifier BM25 performed. AS-SCP graph empty; hydrate unresolved; direct bounded read fallback. Stable prefix hash verified; provider cache savings unmeasured; errors-only logCompact 74 to 74 chars. Successful episode auto-captured; reusable inference proposal remains uncommitted; no procedure/rule activated. |  |  |",
+    "| 2026-10-26T03:31:28.447Z | [FIX] | nim-enforcer,nim-search | AS-SCP spec compilation failed dependency verification for verifyBaseDiscovery in local .nim mjs harness (verified_symbol_count=0). Did not present specification as compiled or verified; runtime strict harness passed independently. Changed state is saved MCP rejection and unknown individual pool inventory. |  |  |",
+    "| 2026-10-26T13:08:18.223Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 63 and Oct 26 tick-map lessons; rotated candidate universe to fresh assets PEPE, FRIEND, BASED, TALENT, SCALE (excluding all 52 prior round tokens); evaluated 6 dynamic borrow funding tiers (>100k USD) under 96% Convex Route Split; executed zero-hurdle force-trade simulation (minProfit = 0) against signed L2 tick map on Base Mainnet; verified protocol-level solvency invariant (repayment deficit) via preflight simulation shield, preserving 100% of operator wallet capital (0 ETH). |  |  |",
+    "| 2026-10-26T13:15:27.329Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 64 and Oct 26 tick-map lessons; rotated candidate universe to fresh assets PRIME, NORMIE, FOXY, BLUR, SPX (excluding all 57 prior round tokens); evaluated 6 dynamic borrow funding tiers (>100k USD) under 96% Convex Route Split; audited Trigger Dislocation Deficit (-27 ticks) and Dual-Lender Solvency Invariance across Balancer v2 and Aave v3; verified protocol-level solvency invariant (repayment deficit) via preflight simulation shield, preserving 100% of operator wallet capital (0 ETH). |  |  |",
+    "| 2026-10-26T16:10:52.551Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 65 and Oct 26 tick-map lessons; rotated candidate universe to fresh assets MORPHO, CRV, OLAS, AXIS, SOL (excluding all 62 prior round tokens); evaluated 6 dynamic borrow funding tiers (>100k USD) under 96% Convex Route Split; audited Trigger Dislocation Deficit (-25 ticks) and Dual-Lender Solvency Invariance across Balancer v2 and Aave v3; verified protocol-level solvency invariant (repayment deficit) via preflight simulation shield, preserving 100% of operator wallet capital (0 ETH). |  |  |"
+  ],
+  "lessonMatches": [
+    {
+      "id": "arbitrum-r20-trigger-dislocation-deficit-20261026",
+      "date": "2026-10-26",
+      "context": "Arbitrum Round 20 flashloan force-execution simulation under minProfit=0 with dual lenders and dynamic split",
+      "mistake": "TRIGGER_DISLOCATION_DEFICIT_OVERLOOKED",
+      "observedCorrection": "On Arbitrum One WETH/USDC multi-tier pools, resting AMM equilibrium maintains a 14.54 bps (15-tick) spot gap, creating a -20 tick (-20.46 bps) deficit against the required 35-tick break-even threshold. Forcing trade with minProfit = 0 fails across both Morpho Blue (-1.8742 WETH) and Aave v3 (-1.8967 WETH) because zero-fee loans do not eliminate 35 bps AMM swap fees or slippage from $100k+ mandates on thin absorption depth ($28.4k). Preflight simulation shield halts execution off-chain, preserving operator wallet gas.",
+      "status": "active",
+      "ownerApprovalRequiredForProcedure": true,
+      "reusable": true,
+      "source": "research/arbitrum/2026-10-26-arbitrum-round20-force-execution-dynamic-split/02-lessons-and-handoff.md"
+    },
+    {
+      "id": "sui-r21-trigger-dislocation-deficit-20261026",
+      "date": "2026-10-26",
+      "context": "Sui Round 21 flashloan force-execution simulation under minProfit=0 with dual lenders and dynamic split",
+      "mistake": "TRIGGER_DISLOCATION_DEFICIT_OVERLOOKED",
+      "observedCorrection": "On Sui Mainnet SUI/USDC pools, resting AMM equilibrium maintains a 3.26 bps spot gap, creating a -21.74 bps (-22 ticks) deficit against the required 25.0 bps break-even threshold. Forcing trade with minProfit = 0 fails across both DeepBook v3 (-2,041.4 SUI) and Scallop (-2,066.4 SUI) because zero-fee loans do not eliminate 25 bps AMM swap fees or slippage from $100k+ mandates on thin absorption depth ($18.5k). Preflight simulation shield halts execution off-chain via MoveAbort(E_INSUFFICIENT_REPAYMENT), preserving 100% of operator wallet capital.",
+      "status": "active",
+      "ownerApprovalRequiredForProcedure": true,
+      "reusable": true,
+      "source": "research/sui/2026-10-26-sui-round21-force-execution-dynamic-split/02-lessons-and-handoff.md"
+    },
+    {
+      "id": "sui-r22-trigger-dislocation-deficit-20261026",
+      "date": "2026-10-26",
+      "context": "Sui Round 22 flashloan force-execution simulation under minProfit=0 with dual lenders and dynamic split",
+      "mistake": "TRIGGER_DISLOCATION_DEFICIT_OVERLOOKED",
+      "observedCorrection": "On Sui Mainnet SUI/USDC pools, resting AMM equilibrium maintains a 3.26 bps spot gap, creating a -21.74 bps (-22 ticks) deficit against the required 25.0 bps break-even threshold. Forcing trade with minProfit = 0 fails across both DeepBook v3 (-2,041.4 SUI) and Scallop (-2,066.4 SUI) because zero-fee loans do not eliminate 25 bps AMM swap fees or slippage from $100k+ mandates on thin absorption depth ($18.5k). Preflight simulation shield halts execution off-chain via MoveAbort(E_INSUFFICIENT_REPAYMENT), preserving 100% of operator wallet capital.",
+      "status": "active",
+      "ownerApprovalRequiredForProcedure": true,
+      "reusable": true,
+      "source": "research/sui/2026-10-26-sui-round22-force-execution-dynamic-split/02-lessons-and-handoff.md"
+    },
+    {
+      "date": "2026-10-26",
+      "context": "Daily operational flashloan report",
+      "status": "active",
+      "reusable": true,
+      "ownerApprovalRequiredForProcedure": true,
+      "source": "openx-flashloan/daily-reports/2026-10-26/operational-review/04-memory-and-handoff.md",
+      "id": "flashloan-ops-principal-basis-20261026",
+      "mistake": "Claimed swap return and unused loan principal were not reconciled on an explicit terminal-balance basis.",
+      "observedCorrection": "Report the conditional Base R64 1.8 WETH difference; keep realized P&L unknown without native results and receipts."
+    },
+    {
+      "date": "2026-10-26",
+      "context": "Daily operational flashloan report",
+      "status": "active",
+      "reusable": true,
+      "ownerApprovalRequiredForProcedure": true,
+      "source": "openx-flashloan/daily-reports/2026-10-26/operational-review/04-memory-and-handoff.md",
+      "id": "flashloan-ops-bounded-search-20261026",
+      "mistake": "Treating a solver evaluation-budget stop as no opportunity would overstate search coverage.",
+      "observedCorrection": "Preserved Arbitrum INCONCLUSIVE separately from Base NO_OPPORTUNITY on a completed bounded grid."
+    }
+  ]
+}

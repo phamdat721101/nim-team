@@ -1,0 +1,724 @@
+{
+  "request": {
+    "intent": "Recall Base flashloan failure and loss lessons before scanning and sizing next trade with Aerodrome split executor",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Base",
+      "flashloan",
+      "QUOTE_FAILURE_AS_NUMERIC_LOSS",
+      "BASE_PRIOR_QUOTE_AND_BONUS_NOT_MEASURED",
+      "BASE_STRICT_PRINCIPAL_CAP_MISMATCH",
+      "BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER",
+      "BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND"
+    ],
+    "paths": [
+      "research/base/**",
+      "openx-flashloan/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 153,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 153,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r53-policy-20261022",
+          "versionHash": "d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a"
+        },
+        "summary": "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD",
+        "score": 26.403784424248297,
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r53-custody-20261022",
+          "versionHash": "d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec"
+        },
+        "summary": "For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement",
+        "score": 25.178861120711733,
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r52-admission-mismatch-20261022",
+          "versionHash": "a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6"
+        },
+        "summary": "The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not ",
+        "score": 23.03545803677798,
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "flashloan-next-trade-quote-failure-20261021",
+          "versionHash": "5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679"
+        },
+        "summary": "R45 quote exceptions return fixed negative values (-14.20/-19.80 USD); its triangle is fixed at -520 USD. These are not successful measured quote outputs.",
+        "score": 20.231632912404915,
+        "citations": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 6,
+            "endLine": 27,
+            "quoteHash": "ad7d4c1530762164c55838e19aad15f2797fefa943f92cee89d30a5d257b5864"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r52-source-integrity-20261022",
+          "versionHash": "d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932"
+        },
+        "summary": "Source inspection found fixed fallback quote losses and assumed liquidation revenue in Round 51. A failed quote is not measured P&L, and an unbound bonus scenar",
+        "score": 16.823909545116422,
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r53-next-round-20261022",
+          "versionHash": "7025eeda82da7109de70c6ae3db32c1f1ca70cb66085df325a481cb81f91a278"
+        },
+        "summary": "Provisional: checking exit-pool custody bounds before selectively expanding tick coverage may reduce unnecessary RPC and quote work. This round does not establi",
+        "score": 13.831751233740107,
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "applicability": "uncertain",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable",
+          "precondition 0: uncertain",
+          "Provisional evidence; owner review required"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 29,
+    "omittedCount": 23,
+    "budget": {
+      "limit": 3500,
+      "used": 1277,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 153,
+    "nodes": [
+      {
+        "id": "base-r52-admission-mismatch-20261022",
+        "versionHash": "a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not ",
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ]
+      },
+      {
+        "id": "base-r52-source-integrity-20261022",
+        "versionHash": "d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Source inspection found fixed fallback quote losses and assumed liquidation revenue in Round 51. A failed quote is not measured P&L, and an unbound bonus scenar",
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ]
+      },
+      {
+        "id": "base-r53-custody-20261022",
+        "versionHash": "d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement",
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ]
+      },
+      {
+        "id": "base-r53-next-round-20261022",
+        "versionHash": "7025eeda82da7109de70c6ae3db32c1f1ca70cb66085df325a481cb81f91a278",
+        "kind": "lesson",
+        "status": "provisional",
+        "summary": "Provisional: checking exit-pool custody bounds before selectively expanding tick coverage may reduce unnecessary RPC and quote work. This round does not establi",
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ]
+      },
+      {
+        "id": "base-r53-policy-20261022",
+        "versionHash": "d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD",
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ]
+      },
+      {
+        "id": "flashloan-next-trade-quote-failure-20261021",
+        "versionHash": "5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "R45 quote exceptions return fixed negative values (-14.20/-19.80 USD); its triangle is fixed at -520 USD. These are not successful measured quote outputs.",
+        "citations": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 6,
+            "endLine": 27,
+            "quoteHash": "ad7d4c1530762164c55838e19aad15f2797fefa943f92cee89d30a5d257b5864"
+          }
+        ]
+      },
+      {
+        "id": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+        "versionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-22-base-flashloan-evidence-and-scan/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "versionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-22-base-positive-profit-rotated-assets/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-5679cbfd0f049a4817fb2ea192dce105",
+        "versionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/openx-flashloan/daily-reports/2026-10-21/evidence/next-trade-memory/source-base.md",
+        "citations": []
+      },
+      {
+        "id": "flashloan-lesson-numeric-fallback-20261021",
+        "versionHash": "4e09865e1e813335ebe45b46ce4bf4665672a6c5895df7832c4d4d52d9d7f3b9",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "In saved R46-R48, economic deficits and liquidation returns are constants; R48 broadcast-success is a status assignment without a send. In Base R45 quote except",
+        "citations": [
+          {
+            "sourceId": "src-d58806f6c39794103076261a0177b1ac",
+            "sourceVersionHash": "ab4faed05f8fb24c92bc42c2e971c9f1de58daafc340f9aa12d279692f4f9497",
+            "contentHash": "d5a4799cc0cbc75118bae458240c0b22948dc8ff3ff16ac731401587a2d42778",
+            "startLine": 1,
+            "endLine": 15,
+            "quoteHash": "c50a320c13db87c31b5e6f49ffb824e9f77263763f4766d83213bcbe235a5204"
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r52-admission-mismatch-20261022-support",
+        "versionHash": "b85242209cffe77488f74a7bcdeb4e5f10411fca5cce73492884959fa322db86",
+        "from": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+        "to": "base-r52-admission-mismatch-20261022",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r52-source-integrity-20261022-support",
+        "versionHash": "e6b52bc336dc2e30140975aa66258a785567ff49161c464e8c4728ca7e70d9f3",
+        "from": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+        "to": "base-r52-source-integrity-20261022",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r53-custody-20261022-support",
+        "versionHash": "14f0a6db51548950309b4c306169b01718558bf0484663d28c66b404b9029d29",
+        "from": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "to": "base-r53-custody-20261022",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r53-next-round-20261022-support",
+        "versionHash": "e3b0cdba8ef1d20c32f2586dbb3839af7909b9c5e86bf5292dabaa705cd934af",
+        "from": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "to": "base-r53-next-round-20261022",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r53-policy-20261022-support",
+        "versionHash": "14ae9d5f818820ae20af3ac392a201f18adecf85102561712502a475330b2be0",
+        "from": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "to": "base-r53-policy-20261022",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-next-trade-edge-quote-failure-0-20261021",
+        "versionHash": "9b059f1c0bb450e73226d255fa51484973a364d566b9d3feefc0bff6a3c7e49a",
+        "from": "src-5679cbfd0f049a4817fb2ea192dce105",
+        "to": "flashloan-next-trade-quote-failure-20261021",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "flashloan-next-trade-prior-related-20261021",
+        "versionHash": "76486434da638d03e2b5caaed655ca8ea487cb7be484e5bc27c1aba086f3cda1",
+        "from": "flashloan-lesson-numeric-fallback-20261021",
+        "to": "flashloan-next-trade-quote-failure-20261021",
+        "relation": "related",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r52-admission-mismatch-20261022",
+        "target": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+        "edgeIds": [
+          "base-r52-admission-mismatch-20261022-support"
+        ]
+      },
+      {
+        "origin": "base-r53-custody-20261022",
+        "target": "src-04e596c9ffc6dda6e05af894316c5fb1",
+        "edgeIds": [
+          "base-r53-custody-20261022-support"
+        ]
+      },
+      {
+        "origin": "flashloan-next-trade-quote-failure-20261021",
+        "target": "src-5679cbfd0f049a4817fb2ea192dce105",
+        "edgeIds": [
+          "flashloan-next-trade-edge-quote-failure-0-20261021"
+        ]
+      },
+      {
+        "origin": "flashloan-next-trade-quote-failure-20261021",
+        "target": "flashloan-lesson-numeric-fallback-20261021",
+        "edgeIds": [
+          "flashloan-next-trade-prior-related-20261021"
+        ]
+      }
+    ],
+    "inspectedEdges": 20,
+    "truncated": true,
+    "truncationReasons": [
+      "depth"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 2072,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 153,
+    "slices": [
+      {
+        "id": "base-r53-policy-20261022",
+        "versionHash": "d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD",
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "ref": {
+          "id": "base-r53-policy-20261022",
+          "versionHash": "d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a"
+        },
+        "body": {
+          "statement": "Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD and profit above zero; lowering the research hurdle does not alter execution policy.",
+          "claimType": "observation",
+          "failureClass": "BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+              "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+                "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+              },
+              "receiptHash": "36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r53-custody-20261022",
+        "versionHash": "d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement",
+        "citations": [
+          {
+            "sourceId": "src-04e596c9ffc6dda6e05af894316c5fb1",
+            "sourceVersionHash": "f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac",
+            "contentHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5",
+            "startLine": 1,
+            "endLine": 32,
+            "quoteHash": "002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5"
+          }
+        ],
+        "ref": {
+          "id": "base-r53-custody-20261022",
+          "versionHash": "d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec"
+        },
+        "body": {
+          "statement": "For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement-asset custody of the exit pool. This round records conservative custody surplus upper bounds separately from exact quote P&L; a negative bound can exclude a route even when tick coverage is exhausted.",
+          "claimType": "observation",
+          "failureClass": "BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+              "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-20c80f2e0f1349468791b9abd10c02c5",
+                "versionHash": "1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87"
+              },
+              "receiptHash": "36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r52-admission-mismatch-20261022",
+        "versionHash": "a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not ",
+        "citations": [
+          {
+            "sourceId": "src-bd93179640ebd8c1dd1736056e8d7cd9",
+            "sourceVersionHash": "96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa",
+            "contentHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e",
+            "startLine": 1,
+            "endLine": 35,
+            "quoteHash": "e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e"
+          }
+        ],
+        "ref": {
+          "id": "base-r52-admission-mismatch-20261022",
+          "versionHash": "a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6"
+        },
+        "body": {
+          "statement": "The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not resolve this execution-admission mismatch.",
+          "claimType": "observation",
+          "failureClass": "BASE_STRICT_PRINCIPAL_CAP_MISMATCH",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "BASE_STRICT_PRINCIPAL_CAP_MISMATCH"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+              "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-a6372d911cb61dfbebd48c8e50cfeec9",
+                "versionHash": "760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf"
+              },
+              "receiptHash": "bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899"
+            }
+          ]
+        }
+      },
+      {
+        "id": "flashloan-next-trade-quote-failure-20261021",
+        "versionHash": "5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "R45 quote exceptions return fixed negative values (-14.20/-19.80 USD); its triangle is fixed at -520 USD. These are not successful measured quote outputs.",
+        "citations": [
+          {
+            "sourceId": "src-5679cbfd0f049a4817fb2ea192dce105",
+            "sourceVersionHash": "d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450",
+            "contentHash": "5c4f58530856f4ed246de749036fc74a284197a93d0d25a86ca4195e19df6d89",
+            "startLine": 6,
+            "endLine": 27,
+            "quoteHash": "ad7d4c1530762164c55838e19aad15f2797fefa943f92cee89d30a5d257b5864"
+          }
+        ],
+        "ref": {
+          "id": "flashloan-next-trade-quote-failure-20261021",
+          "versionHash": "5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679"
+        },
+        "body": {
+          "statement": "R45 quote exceptions return fixed negative values (-14.20/-19.80 USD); its triangle is fixed at -520 USD. These are not successful measured quote outputs.",
+          "claimType": "observation",
+          "failureClass": "QUOTE_FAILURE_AS_NUMERIC_LOSS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "flashloan",
+              "Base",
+              "Robinhood",
+              "QUOTE_FAILURE_AS_NUMERIC_LOSS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+              "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-928af75b93eeaad0cf023c9ee3f77e88",
+                "versionHash": "5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5"
+              },
+              "receiptHash": "b32d809dc20ca7063b3390f09ab50be4b79b520b36b396f177e7f233490b0519"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "base-r52-source-integrity-20261022",
+        "versionHash": "d803c4553991c77c69923e2bfa69e4e7f04329aafddc34f59ad64a6f1c1f2932"
+      },
+      {
+        "id": "base-r53-next-round-20261022",
+        "versionHash": "7025eeda82da7109de70c6ae3db32c1f1ca70cb66085df325a481cb81f91a278"
+      }
+    ],
+    "budget": {
+      "limit": 4000,
+      "used": 3693,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r53-policy-20261022\" version=\"d6a3a6ef45834a0a761931ff6bcd54c4365a1f96c42a901c43c7b3363839730a\" status=\"active\">{&quot;statement&quot;:&quot;Current source inspection found an execution principal cap of 100000 USD and net profit floor of 10 USD. The current request requires principal above 100000 USD and profit above zero; lowering the research hurdle does not alter execution policy.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;BASE_R53_REQUEST_AND_EXECUTION_POLICY_DIFFER&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-20c80f2e0f1349468791b9abd10c02c5&quot;,&quot;versionHash&quot;:&quot;1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-20c80f2e0f1349468791b9abd10c02c5&quot;,&quot;versionHash&quot;:&quot;1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87&quot;},&quot;receiptHash&quot;:&quot;36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a&quot;}]}<cite source=\"src-04e596c9ffc6dda6e05af894316c5fb1\" version=\"f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac\" lines=\"1-32\" hash=\"002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5\"/></memory><memory id=\"base-r53-custody-20261022\" version=\"d6e3648c80c1e33dc9c12aeaedd2110f1e1fc7f6d3205e42a0b2593b927b05ec\" status=\"active\">{&quot;statement&quot;:&quot;For distinct-pool routes with no external donation or extra funding during the hypothetical transaction, settlement output cannot exceed the captured settlement-asset custody of the exit pool. This round records conservative custody surplus upper bounds separately from exact quote P&amp;L; a negative bound can exclude a route even when tick coverage is exhausted.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;BASE_R53_EXIT_CUSTODY_SURPLUS_UPPER_BOUND&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-20c80f2e0f1349468791b9abd10c02c5&quot;,&quot;versionHash&quot;:&quot;1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-20c80f2e0f1349468791b9abd10c02c5&quot;,&quot;versionHash&quot;:&quot;1874ba9c358128afb00c2cf0d6ff757b81938b5941abbcb847a7eaec30fe7b87&quot;},&quot;receiptHash&quot;:&quot;36a0b86e791758f5e104d541b1b3aa57b2928fea186f7dfa8f020a0e12e94a3a&quot;}]}<cite source=\"src-04e596c9ffc6dda6e05af894316c5fb1\" version=\"f031e4e446c0e0db41b00f3f77df20a5d60e2789b2d1dba3a56f7347914186ac\" lines=\"1-32\" hash=\"002e159e1d53e323a595042d07b6954ba0748c36831f2f6ea2fb86ae41a3c5c5\"/></memory><memory id=\"base-r52-admission-mismatch-20261022\" version=\"a80211e3850f44ad03243b92a1cc22c37ac9e6d616cd60c6c1769f40d19d28b6\" status=\"active\">{&quot;statement&quot;:&quot;The inspected Base acceptance code caps principal at 100000 USD; the current request requires strictly more than 100000 USD. Deployed runtime matching does not resolve this execution-admission mismatch.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_STRICT_PRINCIPAL_CAP_MISMATCH&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;BASE_STRICT_PRINCIPAL_CAP_MISMATCH&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-a6372d911cb61dfbebd48c8e50cfeec9&quot;,&quot;versionHash&quot;:&quot;760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-a6372d911cb61dfbebd48c8e50cfeec9&quot;,&quot;versionHash&quot;:&quot;760abdf190ee341c7c95b2a51692385f89021e4469e18266cf6b2d367adb15bf&quot;},&quot;receiptHash&quot;:&quot;bdd8abf01284f27ab4138d7065e80a2a9bf6354fdc002055f588a26f5e7dd899&quot;}]}<cite source=\"src-bd93179640ebd8c1dd1736056e8d7cd9\" version=\"96518f196af7d10fb8c25bef4fc3389f3173069b3dbd4c0b22e93eaa68f155aa\" lines=\"1-35\" hash=\"e87d935e901c6dae8e131038884a7e52ebca8872c77787915ec9b0e0255e298e\"/></memory><memory id=\"flashloan-next-trade-quote-failure-20261021\" version=\"5ef72c36c32e3fb411c2b6749555ab4478a4a45c4f09f5b628d52bcc3ba65679\" status=\"active\">{&quot;statement&quot;:&quot;R45 quote exceptions return fixed negative values (-14.20/-19.80 USD); its triangle is fixed at -520 USD. These are not successful measured quote outputs.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;QUOTE_FAILURE_AS_NUMERIC_LOSS&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;flashloan&quot;,&quot;Base&quot;,&quot;Robinhood&quot;,&quot;QUOTE_FAILURE_AS_NUMERIC_LOSS&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-928af75b93eeaad0cf023c9ee3f77e88&quot;,&quot;versionHash&quot;:&quot;5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-928af75b93eeaad0cf023c9ee3f77e88&quot;,&quot;versionHash&quot;:&quot;5ebf795ec04f1798335245f8d773d04a0584ee404ac67344ccb857914876ffe5&quot;},&quot;receiptHash&quot;:&quot;b32d809dc20ca7063b3390f09ab50be4b79b520b36b396f177e7f233490b0519&quot;}]}<cite source=\"src-5679cbfd0f049a4817fb2ea192dce105\" version=\"d9246f738737e9ad898124153d26819e628b627871c64b54a16b170c665b7450\" lines=\"6-27\" hash=\"ad7d4c1530762164c55838e19aad15f2797fefa943f92cee89d30a5d257b5864\"/></memory></memory_context>"
+  },
+  "executionAuthority": false
+}

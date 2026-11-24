@@ -1,0 +1,72 @@
+{
+  "borrowAsset": "WETH",
+  "tiers": [
+    {
+      "tier": 1,
+      "asset": "WETH",
+      "amount": 45,
+      "notionalUsd": 104538.294,
+      "available": true
+    },
+    {
+      "tier": 2,
+      "asset": "WETH",
+      "amount": 55,
+      "notionalUsd": 127769.02599999998,
+      "available": true
+    },
+    {
+      "tier": 3,
+      "asset": "WETH",
+      "amount": 75,
+      "notionalUsd": 174230.49,
+      "available": true
+    },
+    {
+      "tier": 4,
+      "asset": "USDC",
+      "amount": 110000,
+      "notionalUsd": 110000,
+      "available": true
+    },
+    {
+      "tier": 5,
+      "asset": "USDC",
+      "amount": 140000,
+      "notionalUsd": 140000,
+      "available": true
+    },
+    {
+      "tier": 6,
+      "asset": "USDC",
+      "amount": 175000,
+      "notionalUsd": 175000,
+      "available": true
+    }
+  ],
+  "selectedTier": 1,
+  "routeSplitFormula": {
+    "totalAllocationPct": 96,
+    "minAllocationRequiredPct": 95,
+    "allocationPassed": true,
+    "tranches": [
+      {
+        "id": 1,
+        "pct": 52,
+        "amountWeth": 23.4,
+        "amountUsd": 54359.91287999999,
+        "minFloorPassed": true
+      },
+      {
+        "id": 2,
+        "pct": 44,
+        "amountWeth": 19.8,
+        "amountUsd": 45996.84936,
+        "minFloorPassed": true
+      }
+    ],
+    "unusedPrincipalPct": 4,
+    "unusedPrincipalWeth": 1.8,
+    "unusedPrincipalUsd": 4181.53176
+  }
+}

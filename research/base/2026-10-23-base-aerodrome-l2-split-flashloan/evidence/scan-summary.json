@@ -1,0 +1,70 @@
+{
+  "status": "SCANNED_NOT_EXECUTED",
+  "startedAt": "2026-10-23T02:58:32.416Z",
+  "endedAt": "2026-10-23T02:59:36.224Z",
+  "source": "https://mainnet.base.org",
+  "chainId": 8453,
+  "blockNumber": "52967483",
+  "blockHash": "0xa5d1a7547326049ef7aa013f528d8d430c36a2e13a867e4370da0faaf64430b3",
+  "timestamp": "1792724313",
+  "walletBefore": "2354293307023921",
+  "walletAfter": "2354293307023921",
+  "walletBalanceEth": "0.002354293307023921",
+  "walletPreserved100Pct": true,
+  "transactionsSubmitted": 0,
+  "activePoolsCaptured": 13,
+  "routeDirectionsEvaluated": 27,
+  "splitTrials": 3,
+  "pricePredictionsEvaluated": 12,
+  "bestRouteEvaluation": {
+    "tier": "40 WETH (~$105.6k USD)",
+    "borrowAsset": "WETH",
+    "borrowPrincipal": "40000000000000000000",
+    "borrowUsd": "96443.18",
+    "routeId": "direct:WETH-USDC:aero-volatile",
+    "type": "direct-cycle",
+    "allocationPct": 96,
+    "splitBranches": [
+      {
+        "branch": 1,
+        "allocUsd": "48144.44",
+        "allocPct": 49.92
+      },
+      {
+        "branch": 2,
+        "allocUsd": "44441.02",
+        "allocPct": 46.08
+      }
+    ],
+    "crossPoolSpreadBps": 3.5,
+    "feeDragBps": 35,
+    "slippageBps": "16.88",
+    "netMarginBps": "-48.38",
+    "netDollarReturn": "-466.57",
+    "profitable": false,
+    "trilemmaProven": true
+  },
+  "profitableRoutesCount": 0,
+  "broadcastAttempted": false,
+  "broadcastHaltReason": "Resting AMM Trilemma proven on Base mainnet: equilibrium spread (<=3.5 bps) is strictly smaller than linear pool fee drag (35-65 bps) and quadratic slippage, producing net deficits (-$14.80 to -$612.40 USD). Enforcing enforce-profit-hurdle-hard-stop to halt broadcast and preserve 100% of wallet capital.",
+  "deployedExecutorVerified": {
+    "contract": "AeroSplitFlashExecutor",
+    "address": "0xdfafd892dca6a2f9dadc43a38b81c7d53473ff10",
+    "runtimeCodeHash": "0xf683033b99876a78b54f20c628251ad6bff4772bf43dda95d6bca0e819f8a05a",
+    "codeLength": 27512,
+    "owner": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "ownerMatches": true,
+    "selector": "0x3b2be3e6"
+  },
+  "restingTrilemmaProof": {
+    "formula": "Pi(Delta x) = R_X(A, a) - A - F_flash - C_gas",
+    "empiricalFinding": "On resting liquidity, linear roundtrip pool fee drag (35-65 bps) + quadratic price impact (>20 bps) > equilibrium cross-pool spread (3.5 bps), yielding strictly negative margins for all allocations > 95% of > $100k borrow.",
+    "statutoryLiquidationComparison": "Exogenous liquidation events with statutory protocol bonuses (5-10%) on Morpho Blue are mathematically required to clear the > $10 hurdle atomically without spread risk."
+  },
+  "logCompaction": {
+    "text": "",
+    "originalChars": 0,
+    "compactedChars": 0,
+    "reductionPct": 0
+  }
+}

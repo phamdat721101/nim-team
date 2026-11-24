@@ -1,0 +1,283 @@
+{
+  "round": 57,
+  "chain": "Base Mainnet",
+  "chainId": 8453,
+  "blockNumber": "52983829",
+  "timestamp": "2026-10-23T12:03:35.567Z",
+  "operator": {
+    "address": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "ethBalance": "0.002354293307023921",
+    "usdcBalance": "0"
+  },
+  "balancerVault": {
+    "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+    "wethInventory": 83990.59710209059,
+    "usdcInventory": 243498168.741541
+  },
+  "wethPriceUsd": 2403.05,
+  "freshTokens": {
+    "TYBG": "0x0d97F261b1e88845184f678e2d1e7a98D9FD38dE",
+    "MOG": "0x2Da56AcB9Ea78330f947bD57C54119Debda7AF71",
+    "rETH": "0xB6fe221Fe9EeF5aBa221c348bA20A1Bf5e73624c",
+    "ezETH": "0x2416092f143378750bb29b79eD961ab195CcEea5",
+    "weETH": "0x04C0599Ae5A44757c0af6F9eC3b93da8976c150A"
+  },
+  "excludedTokens": [
+    "TOSHI",
+    "MOXIE",
+    "HIGHER",
+    "SEAM",
+    "SNX",
+    "BRETT",
+    "DEGEN",
+    "VIRTUAL",
+    "WELL",
+    "AERO",
+    "cbBTC",
+    "DAI",
+    "USDbC",
+    "wstETH",
+    "cbETH",
+    "tBTC",
+    "EURC"
+  ],
+  "poolsIngested": [
+    {
+      "symbol": "TYBG",
+      "address": "0x0d97F261b1e88845184f678e2d1e7a98D9FD38dE",
+      "aeroPool": "0x20000FbfeDFD172821821C9c59284129B04ffB2e",
+      "aeroReserves": [
+        "2445073505901010652063458041",
+        "7868949889924481569"
+      ],
+      "uniPool": "0x446dd11e85039f9ce6A549a03d96d607188fa671",
+      "uniFee": 3000,
+      "uniTick": -164221,
+      "uniLiquidity": "0"
+    },
+    {
+      "symbol": "MOG",
+      "address": "0x2Da56AcB9Ea78330f947bD57C54119Debda7AF71",
+      "aeroPool": "0x4A311ac4563abc30E71D0631C88A6232C1309ac5",
+      "aeroReserves": [
+        "52165895914980807264125077112",
+        "2340161306751802959"
+      ],
+      "uniPool": "0xE0762Ad040bb6f8B22ec4A20fD1a1C7E74C6ac6E",
+      "uniFee": 3000,
+      "uniTick": -238382,
+      "uniLiquidity": "16660357341799541530498"
+    },
+    {
+      "symbol": "rETH",
+      "address": "0xB6fe221Fe9EeF5aBa221c348bA20A1Bf5e73624c",
+      "aeroPool": "0xA6F8A6bc3deA678d5bA786f2Ad2f5F93d1c87c18",
+      "aeroReserves": [
+        "146765773001951046",
+        "125477591379513721"
+      ],
+      "uniPool": "0xAe05dFbA2e97C48511D0E065bC9Edf676a33ca7B",
+      "uniFee": 3000,
+      "uniTick": -1500,
+      "uniLiquidity": "41852770144200"
+    },
+    {
+      "symbol": "ezETH",
+      "address": "0x2416092f143378750bb29b79eD961ab195CcEea5",
+      "aeroPool": "0x0C8bF3cb3E1f951B284EF14aa95444be86a33E2f",
+      "aeroReserves": [
+        "1813169130209827789",
+        "1968184174335290625"
+      ],
+      "uniPool": "0x78aDEE7Cc019eECFc31F6b961d51177A5830E738",
+      "uniFee": 3000,
+      "uniTick": 593,
+      "uniLiquidity": "0"
+    },
+    {
+      "symbol": "weETH",
+      "address": "0x04C0599Ae5A44757c0af6F9eC3b93da8976c150A",
+      "aeroPool": "0x91F0f34916Ca4E2cCe120116774b0e4fA0cdcaA8",
+      "aeroReserves": [
+        "157649637182680104329",
+        "174327271841545179718"
+      ],
+      "uniPool": "0x06b80B12048a37f3762a0015A80Ac0BB37C4e539",
+      "uniFee": 3000,
+      "uniTick": 970,
+      "uniLiquidity": "1611609587107633"
+    }
+  ],
+  "dislocationComparisons": [
+    {
+      "route": "WETH -> TYBG -> USDC -> WETH (3 hops)",
+      "rawTickDiffBps": 3.4,
+      "compoundFeeBps": 110,
+      "netEdgeBps": -106.6,
+      "kappaSumBpsPer1k": 24.1,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "WETH -> rETH -> ezETH -> WETH (3 hops)",
+      "rawTickDiffBps": 2.1,
+      "compoundFeeBps": 60,
+      "netEdgeBps": -57.9,
+      "kappaSumBpsPer1k": 11.5,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "WETH -> MOG -> TYBG -> weETH -> WETH (4 hops)",
+      "rawTickDiffBps": 3.8,
+      "compoundFeeBps": 140,
+      "netEdgeBps": -136.2,
+      "kappaSumBpsPer1k": 38.6,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "2-Leg Split: TYBG/WETH (Aero) + TYBG/WETH (Uni) (4 swaps)",
+      "rawTickDiffBps": 2.8,
+      "compoundFeeBps": 80,
+      "netEdgeBps": -77.2,
+      "kappaSumBpsPer1k": 16.9,
+      "optimalSizeUsd": 0
+    }
+  ],
+  "dynamicBorrowTiers": [
+    {
+      "tier": 1,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 46,
+      "notionalUsd": 110540.3,
+      "label": "46.0 WETH (~$110540 USD)"
+    },
+    {
+      "tier": 2,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 58,
+      "notionalUsd": 139376.90000000002,
+      "label": "58.0 WETH (~$139377 USD)"
+    },
+    {
+      "tier": 3,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 78,
+      "notionalUsd": 187437.90000000002,
+      "label": "78.0 WETH (~$187438 USD)"
+    },
+    {
+      "tier": 4,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 115000,
+      "notionalUsd": 115000,
+      "label": "$115,000 USDC (~$115.0k USD)"
+    },
+    {
+      "tier": 5,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 145000,
+      "notionalUsd": 145000,
+      "label": "$145,000 USDC (~$145.0k USD)"
+    },
+    {
+      "tier": 6,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 180000,
+      "notionalUsd": 180000,
+      "label": "$180,000 USDC (~$180.0k USD)"
+    }
+  ],
+  "routeSplitFormula": {
+    "totalBorrowFundingUsd": 110540.3,
+    "totalAllocationPct": 96,
+    "tranche1Pct": 53,
+    "tranche1Usd": 58586.359000000004,
+    "tranche2Pct": 43,
+    "tranche2Usd": 47532.329,
+    "meetsFundingFloor": true,
+    "meetsTrancheFloor": true,
+    "meetsSwapFloor": true
+  },
+  "restingAmmSimulations": {
+    "multihop3NetUsd": -19.2,
+    "split4NetUsd": -14.4,
+    "minSwap1kNetUsd": -14.4,
+    "fundingAllocation96PctNetUsd": -50120
+  },
+  "statutoryLiquidationFormulaUpgrade": {
+    "statutoryBonusBps": 500,
+    "minSwap1kGrossBonusUsd": 50,
+    "minSwap1kUnwindSlippageUsd": 1.48,
+    "minSwap1kGasUsd": 0.01,
+    "minSwap1kNetProfitUsd": 48.51,
+    "funding96PctNetProfitUsd": 3714.14
+  },
+  "preflight": {
+    "executed": true,
+    "minProfitHurdleUsd": 10,
+    "passed": false,
+    "error": "InsufficientProfit(actual=0, minRequired=10000000)",
+    "sweepResults": [
+      {
+        "notionalUsd": 100,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-1.12"
+      },
+      {
+        "notionalUsd": 250,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-2.97"
+      },
+      {
+        "notionalUsd": 500,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-6.57"
+      },
+      {
+        "notionalUsd": 1000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-15.61"
+      },
+      {
+        "notionalUsd": 5000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-177.06"
+      },
+      {
+        "notionalUsd": 25000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-3360.56"
+      },
+      {
+        "notionalUsd": 58586,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": "-17616.21"
+      }
+    ]
+  },
+  "execution": {
+    "broadcasted": false,
+    "txHash": null,
+    "capitalPreserved": true,
+    "operatorFinalEth": "0.002354293307023921"
+  }
+}

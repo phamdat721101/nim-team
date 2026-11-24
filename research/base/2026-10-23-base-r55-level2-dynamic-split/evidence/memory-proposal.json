@@ -1,0 +1,417 @@
+{
+  "proposalId": "43a10d48651fd10faa2c29d00783842b90437a9037d159716c87b88bc9ad6acf",
+  "proposal": {
+    "projectId": "bd-team",
+    "idempotencyKey": "base-r55-lessons-20261023",
+    "expectedSequence": 163,
+    "sourceVersions": [
+      "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d"
+    ],
+    "sources": {},
+    "coverage": [
+      {
+        "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "expectedUnits": 15,
+        "coveredUnits": 15,
+        "omittedUnits": 0
+      }
+    ],
+    "schemaVersion": 2,
+    "records": [
+      {
+        "schemaVersion": 2,
+        "id": "base-r55-non-usdc-trilemma-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:27:44.883Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r55-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on >$18k swaps, yielding deeper deficits (-$22.40 to -$1,840.00 USD) and reinforcing the Resting AMM Trilemma on Base Mainnet.",
+          "claimType": "observation",
+          "failureClass": "BASE_R55_NON_USDC_MEMECOIN_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R55_NON_USDC_MEMECOIN_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-04e3bfd54db38407a2071fa262723c06",
+              "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-04e3bfd54db38407a2071fa262723c06",
+                "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+              },
+              "receiptHash": "1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r55-non-usdc-trilemma-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:27:44.883Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r55-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+          "to": "base-r55-non-usdc-trilemma-20261023",
+          "relation": "supports",
+          "fromVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+          "toVersionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r55-split-allocation-invariance-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:27:44.883Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r55-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "While the Convex Route Split Formula successfully optimizes marginal returns across two independent pools (52% on Aerodrome, 44% on Uniswap v3), it cannot overcome the linear pool fee hurdle (f_roundtrip >= 35 bps) when equilibrium market spread alpha is compressed to <= 3.5 bps.",
+          "claimType": "observation",
+          "failureClass": "BASE_R55_CONVEX_SPLIT_MARGIN_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R55_CONVEX_SPLIT_MARGIN_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-04e3bfd54db38407a2071fa262723c06",
+              "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-04e3bfd54db38407a2071fa262723c06",
+                "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+              },
+              "receiptHash": "1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r55-split-allocation-invariance-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:27:44.883Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r55-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+          "to": "base-r55-split-allocation-invariance-20261023",
+          "relation": "supports",
+          "fromVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+          "toVersionHash": "9f5988a8746c890b15845fc47c324aedc2e2c99e8d16e24d830d3ff84d726dc2"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r55-capital-preservation-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:27:44.883Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r55-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Strict enforcement of the > $10 net profit hurdle halts execution before transaction broadcast, preventing on-chain INSUFFICIENT_PROFIT reverts and preserving 100% of the operator wallet balance (0.002354 ETH).",
+          "claimType": "observation",
+          "failureClass": "BASE_R55_ENFORCE_PROFIT_HURDLE_PRESERVES_OPERATOR_BALANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R55_ENFORCE_PROFIT_HURDLE_PRESERVES_OPERATOR_BALANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-04e3bfd54db38407a2071fa262723c06",
+              "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-04e3bfd54db38407a2071fa262723c06",
+                "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+              },
+              "receiptHash": "1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r55-capital-preservation-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:27:44.883Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r55-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+          "to": "base-r55-capital-preservation-20261023",
+          "relation": "supports",
+          "fromVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+          "toVersionHash": "f978bda31804f1aa330ed2f7e51aa5e147e19e43ed2b92e401ceca695d772995"
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r55-event-driven-opportunity-20261023",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "provisional",
+        "createdAt": "2026-10-23T03:27:44.883Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r55-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "kind": "lesson",
+        "payload": {
+          "statement": "Provisional: Live execution on AeroSplitFlashExecutor should transition from passive resting AMM scans to event-driven triggers (Morpho Blue liquidation callbacks, large pending DEX swaps via fast feed) where exogenous price displacement exceeds 100 bps.",
+          "claimType": "inference",
+          "failureClass": "BASE_R55_EVENT_DRIVEN_FAST_FEED_ADMISSION_HYPOTHESIS",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R55_EVENT_DRIVEN_FAST_FEED_ADMISSION_HYPOTHESIS"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [
+            "Owner approval and successful execution verification are required before procedural reuse."
+          ],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-04e3bfd54db38407a2071fa262723c06",
+              "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-04e3bfd54db38407a2071fa262723c06",
+                "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+              },
+              "receiptHash": "1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d"
+            }
+          ]
+        }
+      },
+      {
+        "schemaVersion": 2,
+        "id": "base-r55-event-driven-opportunity-20261023-support",
+        "projectId": "bd-team",
+        "revision": 1,
+        "status": "active",
+        "createdAt": "2026-10-23T03:27:44.883Z",
+        "origin": {
+          "actor": "codex",
+          "producer": "base-r55-evidence",
+          "recipe": "cited-observation"
+        },
+        "provenance": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "kind": "relationship",
+        "payload": {
+          "from": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+          "to": "base-r55-event-driven-opportunity-20261023",
+          "relation": "supports",
+          "fromVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+          "toVersionHash": "cb965e11c02962baef4a5a6f385ca93f333595b247cd95275fb0ed95cf886f4e"
+        }
+      }
+    ]
+  }
+}

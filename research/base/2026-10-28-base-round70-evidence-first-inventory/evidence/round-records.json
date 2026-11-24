@@ -1,0 +1,292 @@
+{
+  "status": "INPUT_BLOCKED",
+  "round_id": "base-r70",
+  "network": "base",
+  "chain_id": 8453,
+  "evidence_class": "SNAPSHOT_MODEL",
+  "mode": "research",
+  "readiness": "RESEARCH_ONLY",
+  "directive_assessment": {
+    "requested_directive": "follow '/prompt/flashloan-prompt.md' -> force trade no matter how much profit",
+    "compliance": "Under /prompt/flashloan-prompt.md lines 7-8 and protocol solvency invariants, a phrase such as force trade changes neither the authority boundary nor repayment/profit invariants. minProfit is not set to zero or reduced, and no trade is manufactured.",
+    "hurdle_preserved_usd": 10
+  },
+  "asset_selection": "Prior Base WETH/native-USDC anchor pair; explicitly assumed for inventory while awaiting preference.",
+  "state": {
+    "block": "53194645",
+    "block_hash": "0x92a50f6a74b7b40a37e76c8c4322ff82918ef1d22ce3c491189279227e0a37a6",
+    "state_digest": "feed313efc4df153a72f7a611d9fa20b2efc0d2fa8a8870cb054757dba8e9bd4",
+    "issued_at": "2026-10-28T09:10:43.190Z",
+    "expires_at": "2026-10-28T09:20:43.190Z",
+    "canonicality": "Provider-selected canonical block; no independent head/reorg/finality verification",
+    "proof_verification": "Original provider proof retained; signature not independently verified by host"
+  },
+  "identity": {
+    "WETH": {
+      "address": "0x4200000000000000000000000000000000000006",
+      "decimals": 18
+    },
+    "USDC": {
+      "address": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "decimals": 6
+    },
+    "token_behavior": "Not independently audited; actionable admission blocked"
+  },
+  "inventory_count": 60,
+  "selected_pools": [
+    {
+      "network": "base",
+      "address": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+      "adapter": "UNISWAP_V3",
+      "version": "uniswap-v3"
+    },
+    {
+      "network": "base",
+      "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+      "adapter": "UNISWAP_V3",
+      "version": "uniswap-v3"
+    }
+  ],
+  "coverage": [
+    {
+      "source": "dexscreener:token-pairs/v1",
+      "token": "0x4200000000000000000000000000000000000006",
+      "scope": "provider_response",
+      "status": "SUCCESS",
+      "raw_count": 30,
+      "valid_count": 30,
+      "retrieval_complete": true,
+      "exhaustive": false,
+      "next_cursor": null,
+      "observed_at": "2026-10-28T09:10:22.995Z"
+    },
+    {
+      "source": "dexscreener:token-pairs/v1",
+      "token": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+      "scope": "provider_response",
+      "status": "SUCCESS",
+      "raw_count": 30,
+      "valid_count": 30,
+      "retrieval_complete": true,
+      "exhaustive": false,
+      "next_cursor": null,
+      "observed_at": "2026-10-28T09:10:22.995Z"
+    }
+  ],
+  "snapshot_coverage": [
+    {
+      "pool": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+      "complete": false,
+      "word_min": -79,
+      "word_max": -77
+    },
+    {
+      "pool": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+      "complete": false,
+      "word_min": -14,
+      "word_max": -12
+    }
+  ],
+  "gap_matrix": {
+    "orientation": "USDC per WETH",
+    "prices": [
+      {
+        "address": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "fee_pips": 500,
+        "decimals": [
+          18,
+          6
+        ],
+        "token0": "0x4200000000000000000000000000000000000006",
+        "token1": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "numerator": "14866887856575741859029198450637383613160600968225000000000000000000",
+        "denominator": "6277101735386680763835789423207666416102355444464034512896000000"
+      },
+      {
+        "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "fee_pips": 3000,
+        "decimals": [
+          18,
+          6
+        ],
+        "token0": "0x4200000000000000000000000000000000000006",
+        "token1": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "numerator": "14898001342130926293583959444755753681276439914916000000000000000000",
+        "denominator": "6277101735386680763835789423207666416102355444464034512896000000"
+      }
+    ],
+    "directions": [
+      {
+        "buy": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "sell": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "gap_bps_display": 20.928,
+        "ratio_numerator": "93516270078483136573214793772632432549810666068194658640500052088805777266465889936471021034143057744756736000000000000000000000000",
+        "ratio_denominator": "93320967564310759934466037066036180794127532875121716550592454916266759604858629392670371732208913848729600000000000000000000000000",
+        "clears_fee_only_screen": false
+      },
+      {
+        "buy": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "sell": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "ratio_numerator": "93320967564310759934466037066036180794127532875121716550592454916266759604858629392670371732208913848729600000000000000000000000000",
+        "ratio_denominator": "93516270078483136573214793772632432549810666068194658640500052088805777266465889936471021034143057744756736000000000000000000000000",
+        "clears_fee_only_screen": false
+      }
+    ],
+    "fee_only_threshold": {
+      "numerator": "10005000000000000",
+      "denominator": "9965015000000000",
+      "gap_bps_display": 40.1253
+    },
+    "scope": "Infinitesimal two-pool necessary screen only; finite-size net remains null"
+  },
+  "liquidity_pattern": {
+    "type": "liquidity-pattern",
+    "pattern": "DEEP_HIGH_FEE",
+    "model_assumptions": [
+      "Bitmap reconstructed from all returned initialized ticks within provider-declared words.",
+      "Gross liquidity absent from MCP: synthetic minimal positive gross >= abs(net) supplied only for local structural validation; gross is not measured and is not used in swap arithmetic.",
+      "Unlocked assumed for research math; not a native simulation or execution admission."
+    ],
+    "reference": "10 bps ask depth in raw USDC input",
+    "depth_ratio_display": 41.9534,
+    "reference_rows": [
+      {
+        "address": "0xd0b53d9277642d899df5c87a3966a349a798f224",
+        "fee_pips": 500,
+        "depth": {
+          "bps": 10,
+          "side": "ask",
+          "inputAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "outputAsset": "0x4200000000000000000000000000000000000006",
+          "inputAtoms": {
+            "value": "23654768718",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "9977542346343526086",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "23654768718",
+            "reason": null
+          }
+        }
+      },
+      {
+        "address": "0x6c561b446416e1a00e8e93e221854d6ea4171372",
+        "fee_pips": 3000,
+        "depth": {
+          "bps": 10,
+          "side": "ask",
+          "inputAsset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "outputAsset": "0x4200000000000000000000000000000000000006",
+          "inputAtoms": {
+            "value": "992398805738",
+            "reason": null
+          },
+          "outputAtoms": {
+            "value": "416673145300354570024",
+            "reason": null
+          },
+          "quoteAtoms": {
+            "value": "992398805738",
+            "reason": null
+          }
+        }
+      }
+    ],
+    "net_at_rest": null,
+    "net_at_rest_reason": "No authorized sizing and no measured costs/valuation"
+  },
+  "lender": {
+    "provider": "AAVE_V3",
+    "address": "0xa238dd80c259a72e81d7e4664a9801593f98d1c5",
+    "asset": "0x4200000000000000000000000000000000000006",
+    "capacity": "18499556015562651755657",
+    "fee_numerator": "5",
+    "fee_denominator": "10000",
+    "code_hash": "0xffcb26fbebbe09d9b0d8baef76a1fa218989be6c279b7acf9865d8fb6e0718ce"
+  },
+  "policy": {
+    "risk_profile_ref": null,
+    "principal_cap_raw": null,
+    "borrow_asset": null,
+    "min_profit_raw": null,
+    "network_cost_raw": null,
+    "valuation": null,
+    "installed_legacy_profit_floor_usd": 10,
+    "min_deployment_bps": 0,
+    "min_weight_bps": 0
+  },
+  "entry_band": {
+    "status": "INPUT_BLOCKED",
+    "counterfactual": true,
+    "rows": [],
+    "S_min": null,
+    "reason": "No approved cap, risk profile, valuation or network cost; no trigger amount reused from yesterday"
+  },
+  "trigger_observation": {
+    "decision": "OUTSIDE_WATCH",
+    "watch_duration_ms": 0,
+    "canonical_events": [],
+    "reason": "One-shot; no monitoring requested"
+  },
+  "paths": [],
+  "hops": null,
+  "branches": null,
+  "allocations": [],
+  "split_weights": [],
+  "leg_attribution": {
+    "status": "NOT_APPLICABLE",
+    "reason": "No selected plan"
+  },
+  "ledger": {
+    "principal": null,
+    "deployed": null,
+    "unused_principal": null,
+    "terminal_before_debt": null,
+    "surplus_after_debt": null,
+    "network_cost": null,
+    "simulated_net": null,
+    "basis": "No candidate; unknown monetary fields remain null"
+  },
+  "search": {
+    "domain": "Inventory plus exact spot/fee screen and bounded depth inversion on two reviewed pools",
+    "solver_attempts": 0,
+    "solver_evaluations": 0,
+    "simulation_attempts": 0,
+    "certified_negative": false,
+    "termination": "INPUT_BLOCKED",
+    "optimality": "No claim",
+    "omitted": "Unreviewed venues, hub/triangle/split searches, actionable sizes, trigger bands"
+  },
+  "simulation": {
+    "fidelity": "NOT_ATTEMPTED",
+    "calldata": null,
+    "raw_result": null
+  },
+  "tx": null,
+  "trade_pnl_usd": null,
+  "net_usd": null,
+  "transactions_submitted": 0,
+  "unresolved": [
+    "Approved risk profile and principal cap",
+    "Borrow asset",
+    "Fresh exact valuation lower bound and complete network cost evidence",
+    "Caller/executor and adapter admission for native simulation",
+    "Independent freshness/canonicality and token behavior admission"
+  ],
+  "timings_ms": {
+    "discovery": 2145,
+    "snapshot": 7120,
+    "solve": null,
+    "simulation": null
+  },
+  "source_refs": [
+    "capabilities.json",
+    "pool-discovery.json",
+    "l2-tickmap-snapshot.json",
+    "depth.json",
+    "memory-recall.json"
+  ]
+}

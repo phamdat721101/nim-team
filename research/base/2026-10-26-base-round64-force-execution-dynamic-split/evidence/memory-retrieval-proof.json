@@ -1,0 +1,496 @@
+{
+  "status": "passed",
+  "retrieved": {
+    "schemaVersion": 2,
+    "snapshotSequence": 310,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r64-base-r64-flashloan-solvency-invariant-20261026",
+          "versionHash": "c2b9fc1970c980cc54627bbabb02f338ee9cbca8fab8fc2adfcd7cc8fc2848d0"
+        },
+        "summary": "In uncollateralized atomic flash loans on Aave v3 (0xa238dd80c259a72e81d7e4664a9801593f98d1c5) and Balancer v2 on Base Mainnet, setting minProfit = 0 under forc",
+        "score": 21.530846693107986,
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r63-base-r63-flashloan-solvency-invariant-20261025",
+          "versionHash": "081cd168d25897bf8c6044d4fbe3f49ac5b73714c91d8be3342f2f74ab23e71e"
+        },
+        "summary": "In uncollateralized atomic flash loans on Balancer v2 (0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb) on Base Mainnet, setting minProfit = 0 under force-trade dire",
+        "score": 20.473345793339718,
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r64-base-r64-resting-trilemma-entry-gap-20261026",
+          "versionHash": "e57a83fa1fb79852b6c07c8a29a1346d55a7f971f072ddd03f2d34b04ce85ad0"
+        },
+        "summary": "At resting state on Base Mainnet, the measured cross-pool price gap between Uniswap v3 5 bp and 30 bp pools is 13.53 bps (13 ticks) against a 35.0 bps swap fee ",
+        "score": 18.525649565300053,
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r64-base-r64-preflight-simulation-shield-20261026",
+          "versionHash": "dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958"
+        },
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "score": 17.86357828336097,
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r63-base-r63-preflight-simulation-shield-20261025",
+          "versionHash": "4661f9f091be825aa916cce6383ed076daa42e193afeb80c5506be792339d40c"
+        },
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "score": 13.771298293953722,
+        "citations": [
+          {
+            "sourceId": "src-850518975280f8dc200ebf9f13929b31",
+            "sourceVersionHash": "1139525cbb310663a91ee64d0328853b463b051af924abcb3069f377da9dff1e",
+            "contentHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "f4393679d434d9beff87654725e417e2df73d75ddff4a2a1ba87d7845caad3bb"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r56-base-r56-fresh-token-trilemma-20261023",
+          "versionHash": "68636e32aeaf4025614cba02e4802876dc6fca8fa02c3babb2111f37f30f238c"
+        },
+        "summary": "Resting AMM liquidity on Base Mainnet (Chain ID 8453) across fresh rotated tokens (TOSHI, MOXIE, HIGHER, SEAM, SNX) on Aerodrome and Uniswap v3 exhibits tight t",
+        "score": 11.500490846592811,
+        "citations": [
+          {
+            "sourceId": "src-bff2229a9db23ee6275cab3a78630b61",
+            "sourceVersionHash": "61653eeb79ab7c76188e82d10513c8bec89664d220c6e1690214978aed99a471",
+            "contentHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "ea6e0f40307ace746cd179d2b6184821d45df508eccfb1c1277d7741d249fdac"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 124,
+    "omittedCount": 118,
+    "budget": {
+      "limit": 4000,
+      "used": 1293,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 310,
+    "nodes": [
+      {
+        "id": "base-r64-base-r64-flashloan-solvency-invariant-20261026",
+        "versionHash": "c2b9fc1970c980cc54627bbabb02f338ee9cbca8fab8fc2adfcd7cc8fc2848d0",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "In uncollateralized atomic flash loans on Aave v3 (0xa238dd80c259a72e81d7e4664a9801593f98d1c5) and Balancer v2 on Base Mainnet, setting minProfit = 0 under forc",
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ]
+      },
+      {
+        "id": "base-r64-base-r64-preflight-simulation-shield-20261026",
+        "versionHash": "dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ]
+      },
+      {
+        "id": "base-r64-base-r64-resting-trilemma-entry-gap-20261026",
+        "versionHash": "e57a83fa1fb79852b6c07c8a29a1346d55a7f971f072ddd03f2d34b04ce85ad0",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "At resting state on Base Mainnet, the measured cross-pool price gap between Uniswap v3 5 bp and 30 bp pools is 13.53 bps (13 ticks) against a 35.0 bps swap fee ",
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ]
+      },
+      {
+        "id": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+        "versionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-26-base-round64-force-execution-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r64-base-r64-flashloan-solvency-invariant-20261026-support",
+        "versionHash": "59da411dc7f052f1805ddbb347a1c5252399e5f20997203afa99f92f57855f55",
+        "from": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+        "to": "base-r64-base-r64-flashloan-solvency-invariant-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r64-base-r64-preflight-simulation-shield-20261026-support",
+        "versionHash": "51db4da24b079f980b5d69d3390458661065f5b867bb13ad533d21478b0956f2",
+        "from": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+        "to": "base-r64-base-r64-preflight-simulation-shield-20261026",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r64-base-r64-resting-trilemma-entry-gap-20261026-support",
+        "versionHash": "9fcaf62cb401c3a7a21540ffc52a629fda4fbc1ce1d25bc9bc26747a6037c284",
+        "from": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+        "to": "base-r64-base-r64-resting-trilemma-entry-gap-20261026",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r64-base-r64-flashloan-solvency-invariant-20261026",
+        "target": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+        "edgeIds": [
+          "base-r64-base-r64-flashloan-solvency-invariant-20261026-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 7,
+    "truncated": false,
+    "truncationReasons": [],
+    "budget": {
+      "limit": 2500,
+      "used": 961,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records",
+      "Hidden graph neighbor or contradictory evidence omitted"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 310,
+    "slices": [
+      {
+        "id": "base-r64-base-r64-flashloan-solvency-invariant-20261026",
+        "versionHash": "c2b9fc1970c980cc54627bbabb02f338ee9cbca8fab8fc2adfcd7cc8fc2848d0",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "In uncollateralized atomic flash loans on Aave v3 (0xa238dd80c259a72e81d7e4664a9801593f98d1c5) and Balancer v2 on Base Mainnet, setting minProfit = 0 under forc",
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ],
+        "ref": {
+          "id": "base-r64-base-r64-flashloan-solvency-invariant-20261026",
+          "versionHash": "c2b9fc1970c980cc54627bbabb02f338ee9cbca8fab8fc2adfcd7cc8fc2848d0"
+        },
+        "body": {
+          "statement": "In uncollateralized atomic flash loans on Aave v3 (0xa238dd80c259a72e81d7e4664a9801593f98d1c5) and Balancer v2 on Base Mainnet, setting minProfit = 0 under force-trade directives cannot force on-chain execution: the protocol-level solvency law requires full principal repayment (balanceAfter >= assetsBorrowed), causing circular resting AMM swaps with fee deficits to revert with INSUFFICIENT_FUNDS_TO_REPAY unless subsidized by caller collateral.",
+          "claimType": "observation",
+          "failureClass": "BASE_R64_FLASHLOAN_SOLVENCY_INVARIANT",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BASE_R64_FLASHLOAN_SOLVENCY_INVARIANT"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-22877c3e68b1fc725e0cd9fb381098d9",
+              "versionHash": "847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-22877c3e68b1fc725e0cd9fb381098d9",
+                "versionHash": "847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f"
+              },
+              "receiptHash": "e18552dc8d7a0f333cc1e08365e4afb8a809caf77e511a5b2217323100e4d6a1"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r64-base-r64-resting-trilemma-entry-gap-20261026",
+        "versionHash": "e57a83fa1fb79852b6c07c8a29a1346d55a7f971f072ddd03f2d34b04ce85ad0",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "At resting state on Base Mainnet, the measured cross-pool price gap between Uniswap v3 5 bp and 30 bp pools is 13.53 bps (13 ticks) against a 35.0 bps swap fee ",
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ],
+        "ref": {
+          "id": "base-r64-base-r64-resting-trilemma-entry-gap-20261026",
+          "versionHash": "e57a83fa1fb79852b6c07c8a29a1346d55a7f971f072ddd03f2d34b04ce85ad0"
+        },
+        "body": {
+          "statement": "At resting state on Base Mainnet, the measured cross-pool price gap between Uniswap v3 5 bp and 30 bp pools is 13.53 bps (13 ticks) against a 35.0 bps swap fee toll, yielding a net spot deficit of -21.47 bps. A profitable back-run cannot emerge until an external trigger swap >= $100k displaces the pool by >= 40 ticks.",
+          "claimType": "observation",
+          "failureClass": "BASE_R64_RESTING_TRILEMMA_ENTRY_GAP",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BASE_R64_RESTING_TRILEMMA_ENTRY_GAP"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-22877c3e68b1fc725e0cd9fb381098d9",
+              "versionHash": "847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-22877c3e68b1fc725e0cd9fb381098d9",
+                "versionHash": "847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f"
+              },
+              "receiptHash": "e18552dc8d7a0f333cc1e08365e4afb8a809caf77e511a5b2217323100e4d6a1"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r64-base-r64-preflight-simulation-shield-20261026",
+        "versionHash": "dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh asset",
+        "citations": [
+          {
+            "sourceId": "src-7d449c57391d5b5d2b3f7ec3fee4b983",
+            "sourceVersionHash": "eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5",
+            "contentHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177",
+            "startLine": 1,
+            "endLine": 46,
+            "quoteHash": "808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177"
+          }
+        ],
+        "ref": {
+          "id": "base-r64-base-r64-preflight-simulation-shield-20261026",
+          "versionHash": "dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958"
+        },
+        "body": {
+          "statement": "Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh assets (PEPE, FRIEND, BASED, TALENT, SCALE) incur fee and slippage deficits (-90.6 to -173.5 bps) and preventing operator gas burn (preserving 100% of operator wallet capital, 0 ETH).",
+          "claimType": "observation",
+          "failureClass": "BASE_R64_PREFLIGHT_SIMULATION_SHIELD",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "UniswapV3",
+              "AaveV3",
+              "BASE_R64_PREFLIGHT_SIMULATION_SHIELD"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-22877c3e68b1fc725e0cd9fb381098d9",
+              "versionHash": "847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-22877c3e68b1fc725e0cd9fb381098d9",
+                "versionHash": "847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f"
+              },
+              "receiptHash": "e18552dc8d7a0f333cc1e08365e4afb8a809caf77e511a5b2217323100e4d6a1"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [],
+    "budget": {
+      "limit": 4000,
+      "used": 3026,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r64-base-r64-flashloan-solvency-invariant-20261026\" version=\"c2b9fc1970c980cc54627bbabb02f338ee9cbca8fab8fc2adfcd7cc8fc2848d0\" status=\"active\">{&quot;statement&quot;:&quot;In uncollateralized atomic flash loans on Aave v3 (0xa238dd80c259a72e81d7e4664a9801593f98d1c5) and Balancer v2 on Base Mainnet, setting minProfit = 0 under force-trade directives cannot force on-chain execution: the protocol-level solvency law requires full principal repayment (balanceAfter &gt;= assetsBorrowed), causing circular resting AMM swaps with fee deficits to revert with INSUFFICIENT_FUNDS_TO_REPAY unless subsidized by caller collateral.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R64_FLASHLOAN_SOLVENCY_INVARIANT&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BASE_R64_FLASHLOAN_SOLVENCY_INVARIANT&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-22877c3e68b1fc725e0cd9fb381098d9&quot;,&quot;versionHash&quot;:&quot;847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-22877c3e68b1fc725e0cd9fb381098d9&quot;,&quot;versionHash&quot;:&quot;847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f&quot;},&quot;receiptHash&quot;:&quot;e18552dc8d7a0f333cc1e08365e4afb8a809caf77e511a5b2217323100e4d6a1&quot;}]}<cite source=\"src-7d449c57391d5b5d2b3f7ec3fee4b983\" version=\"eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5\" lines=\"1-46\" hash=\"808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177\"/></memory><memory id=\"base-r64-base-r64-resting-trilemma-entry-gap-20261026\" version=\"e57a83fa1fb79852b6c07c8a29a1346d55a7f971f072ddd03f2d34b04ce85ad0\" status=\"active\">{&quot;statement&quot;:&quot;At resting state on Base Mainnet, the measured cross-pool price gap between Uniswap v3 5 bp and 30 bp pools is 13.53 bps (13 ticks) against a 35.0 bps swap fee toll, yielding a net spot deficit of -21.47 bps. A profitable back-run cannot emerge until an external trigger swap &gt;= $100k displaces the pool by &gt;= 40 ticks.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R64_RESTING_TRILEMMA_ENTRY_GAP&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BASE_R64_RESTING_TRILEMMA_ENTRY_GAP&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-22877c3e68b1fc725e0cd9fb381098d9&quot;,&quot;versionHash&quot;:&quot;847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-22877c3e68b1fc725e0cd9fb381098d9&quot;,&quot;versionHash&quot;:&quot;847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f&quot;},&quot;receiptHash&quot;:&quot;e18552dc8d7a0f333cc1e08365e4afb8a809caf77e511a5b2217323100e4d6a1&quot;}]}<cite source=\"src-7d449c57391d5b5d2b3f7ec3fee4b983\" version=\"eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5\" lines=\"1-46\" hash=\"808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177\"/></memory><memory id=\"base-r64-base-r64-preflight-simulation-shield-20261026\" version=\"dedfbeddc930128c5e4073348caf080fea46c23c135f2a290df4f8a4a0c99958\" status=\"active\">{&quot;statement&quot;:&quot;Local eth_call preflight simulation with minProfit = 0 accurately intercepts atomic repayment failure off-chain, verifying that resting pools across fresh assets (PEPE, FRIEND, BASED, TALENT, SCALE) incur fee and slippage deficits (-90.6 to -173.5 bps) and preventing operator gas burn (preserving 100% of operator wallet capital, 0 ETH).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R64_PREFLIGHT_SIMULATION_SHIELD&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;UniswapV3&quot;,&quot;AaveV3&quot;,&quot;BASE_R64_PREFLIGHT_SIMULATION_SHIELD&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-22877c3e68b1fc725e0cd9fb381098d9&quot;,&quot;versionHash&quot;:&quot;847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-22877c3e68b1fc725e0cd9fb381098d9&quot;,&quot;versionHash&quot;:&quot;847e7c5e651dfa62aa063f732b32f85f4fb85fe7725fe914052f787d378e601f&quot;},&quot;receiptHash&quot;:&quot;e18552dc8d7a0f333cc1e08365e4afb8a809caf77e511a5b2217323100e4d6a1&quot;}]}<cite source=\"src-7d449c57391d5b5d2b3f7ec3fee4b983\" version=\"eba64cd21dd4596e9dee4cec58ac0fd446de3b50f252b50fc2ac80156472ded5\" lines=\"1-46\" hash=\"808323d73d00ec50d738676c2a4e48c9a781d3d032e2dda44bff86a7e9153177\"/></memory></memory_context>"
+  },
+  "procedureActivated": false,
+  "ownerApprovalCreated": false
+}

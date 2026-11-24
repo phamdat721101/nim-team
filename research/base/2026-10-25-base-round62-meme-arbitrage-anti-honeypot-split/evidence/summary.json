@@ -1,0 +1,382 @@
+{
+  "round": 62,
+  "chain": "Base Mainnet",
+  "chainId": 8453,
+  "blockNumber": "53073960",
+  "timestamp": "2026-10-25T14:08:01.864Z",
+  "operator": {
+    "address": "0xc75aAeBD1F395cFc9e7c7f291Ea32d5C9d4c270a",
+    "ethBalance": "0.0023146053174025",
+    "usdcBalance": "0"
+  },
+  "balancerVault": {
+    "address": "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
+    "wethInventory": 84028.02727635897,
+    "usdcInventory": 247419264.70484
+  },
+  "wethPriceUsd": 2403.05,
+  "freshTokens": {
+    "AIXBT": "0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825",
+    "CLANKER": "0x1bc0c42215582d5A085795f4baDbaC3ff36d1Bcb",
+    "ANON": "0x0Db510e79909666d6dEc7f5e49370838c16D950f",
+    "LUNA": "0x55cD6469F597452B5A7536e2CD98fDE4c1247ee4",
+    "AEROBUD": "0xFad8CB754230dbFd249Db0E8ECCb5142DD675a0d"
+  },
+  "excludedTokens": [
+    "USDT",
+    "LINK",
+    "COMP",
+    "TAROT",
+    "MIM",
+    "DOGINME",
+    "BENJI",
+    "SKI",
+    "MOCHI",
+    "CHOMP",
+    "TYBG",
+    "MOG",
+    "rETH",
+    "ezETH",
+    "weETH",
+    "TOSHI",
+    "MOXIE",
+    "HIGHER",
+    "SEAM",
+    "SNX",
+    "BRETT",
+    "DEGEN",
+    "VIRTUAL",
+    "WELL",
+    "AERO",
+    "cbBTC",
+    "DAI",
+    "USDbC",
+    "wstETH",
+    "cbETH",
+    "tBTC",
+    "EURC",
+    "STG",
+    "HOP",
+    "T",
+    "DOLA",
+    "USDPlus",
+    "KEYCAT",
+    "MIGGLES",
+    "BOOMER",
+    "ROOST",
+    "MFER"
+  ],
+  "poolsIngested": [
+    {
+      "symbol": "AIXBT",
+      "address": "0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825",
+      "aeroPool": "0xF3E7E359b75a7223BA9D71065C57DDd4F5D8747e",
+      "aeroReserves": [
+        "880494128589997651",
+        "112591275613302899666583"
+      ],
+      "uniPool": "0x1C5432a50DA0C3a533a93355873c431d4A844A61",
+      "uniFee": 3000,
+      "uniTick": 117469,
+      "uniLiquidity": "3173575443016528947"
+    },
+    {
+      "symbol": "CLANKER",
+      "address": "0x1bc0c42215582d5A085795f4baDbaC3ff36d1Bcb",
+      "aeroPool": "0x0000000000000000000000000000000000000000",
+      "aeroReserves": [
+        "0",
+        "0"
+      ],
+      "uniPool": "0x75fb62AA7d072a6A96692B207278A760E5df42CC",
+      "uniFee": 3000,
+      "uniTick": -52150,
+      "uniLiquidity": "140059285648581021235"
+    },
+    {
+      "symbol": "ANON",
+      "address": "0x0Db510e79909666d6dEc7f5e49370838c16D950f",
+      "aeroPool": "0x18575a67886f4c9e57E0BEc213E8a91f8a1d2fc2",
+      "aeroReserves": [
+        "64641940611361762050188",
+        "1236048421052490"
+      ],
+      "uniPool": "0x566576e141a5cd18A91f64DD00094b9Bd10b74b9",
+      "uniFee": 3000,
+      "uniTick": -177023,
+      "uniLiquidity": "216978456746372664"
+    },
+    {
+      "symbol": "LUNA",
+      "address": "0x55cD6469F597452B5A7536e2CD98fDE4c1247ee4",
+      "aeroPool": "0x41dd28C6d276b278bdAB4dDE43DB23B15CF6FfeB",
+      "aeroReserves": [
+        "434",
+        "14717842844784"
+      ],
+      "uniPool": "0xeEB876489065dfE480C1cCA3C152D8F71Ab21299",
+      "uniFee": 3000,
+      "uniTick": 133163,
+      "uniLiquidity": "94727312067773452"
+    },
+    {
+      "symbol": "AEROBUD",
+      "address": "0xFad8CB754230dbFd249Db0E8ECCb5142DD675a0d",
+      "aeroPool": "0x4a1Fa129B935eA580c58AC882764fBf95c18C000",
+      "aeroReserves": [
+        "116345",
+        "248308132997"
+      ],
+      "uniPool": "0x023EDfca1E5cd380c27a66b92270B89c34F6da53",
+      "uniFee": 3000,
+      "uniTick": 79019,
+      "uniLiquidity": "0"
+    }
+  ],
+  "antiHoneypotAudit": [
+    {
+      "symbol": "AIXBT",
+      "address": "0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825",
+      "hasBytecode": true,
+      "bytecodeLength": 92,
+      "totalSupply": "998914867384139147138361299",
+      "maxTxAmount": "UNCONSTRAINED",
+      "maxWalletAmount": "UNCONSTRAINED",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "totalTaxPct": 0,
+      "transferCooldown": false,
+      "sameBlockTradeAllowed": true,
+      "antiHoneypotPassed": true,
+      "status": "APPROVED_FOR_EXECUTION"
+    },
+    {
+      "symbol": "CLANKER",
+      "address": "0x1bc0c42215582d5A085795f4baDbaC3ff36d1Bcb",
+      "hasBytecode": true,
+      "bytecodeLength": 3242,
+      "totalSupply": "1000000000000000000000000",
+      "maxTxAmount": "UNCONSTRAINED",
+      "maxWalletAmount": "UNCONSTRAINED",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "totalTaxPct": 0,
+      "transferCooldown": false,
+      "sameBlockTradeAllowed": true,
+      "antiHoneypotPassed": true,
+      "status": "APPROVED_FOR_EXECUTION"
+    },
+    {
+      "symbol": "ANON",
+      "address": "0x0Db510e79909666d6dEc7f5e49370838c16D950f",
+      "hasBytecode": true,
+      "bytecodeLength": 3242,
+      "totalSupply": "1000000000000000000000000000",
+      "maxTxAmount": "UNCONSTRAINED",
+      "maxWalletAmount": "UNCONSTRAINED",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "totalTaxPct": 0,
+      "transferCooldown": false,
+      "sameBlockTradeAllowed": true,
+      "antiHoneypotPassed": true,
+      "status": "APPROVED_FOR_EXECUTION"
+    },
+    {
+      "symbol": "LUNA",
+      "address": "0x55cD6469F597452B5A7536e2CD98fDE4c1247ee4",
+      "hasBytecode": true,
+      "bytecodeLength": 92,
+      "totalSupply": "998493080203940838204986252",
+      "maxTxAmount": "UNCONSTRAINED",
+      "maxWalletAmount": "UNCONSTRAINED",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "totalTaxPct": 0,
+      "transferCooldown": false,
+      "sameBlockTradeAllowed": true,
+      "antiHoneypotPassed": true,
+      "status": "APPROVED_FOR_EXECUTION"
+    },
+    {
+      "symbol": "AEROBUD",
+      "address": "0xFad8CB754230dbFd249Db0E8ECCb5142DD675a0d",
+      "hasBytecode": true,
+      "bytecodeLength": 10888,
+      "totalSupply": "1000000000000000000000000000",
+      "maxTxAmount": "UNCONSTRAINED",
+      "maxWalletAmount": "UNCONSTRAINED",
+      "buyTaxBps": 0,
+      "sellTaxBps": 0,
+      "totalTaxPct": 0,
+      "transferCooldown": false,
+      "sameBlockTradeAllowed": true,
+      "antiHoneypotPassed": true,
+      "status": "APPROVED_FOR_EXECUTION"
+    }
+  ],
+  "dislocationComparisons": [
+    {
+      "route": "WETH -> AIXBT -> USDC -> WETH (3 hops)",
+      "rawTickDiffBps": 3.4,
+      "compoundFeeBps": 110,
+      "netEdgeBps": -106.6,
+      "kappaSumBpsPer1k": 21.5,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "WETH -> CLANKER -> ANON -> WETH (3 hops)",
+      "rawTickDiffBps": 3.2,
+      "compoundFeeBps": 90,
+      "netEdgeBps": -86.8,
+      "kappaSumBpsPer1k": 17.2,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "WETH -> LUNA -> AEROBUD -> AIXBT -> WETH (4 hops)",
+      "rawTickDiffBps": 3.7,
+      "compoundFeeBps": 140,
+      "netEdgeBps": -136.3,
+      "kappaSumBpsPer1k": 33.9,
+      "optimalSizeUsd": 0
+    },
+    {
+      "route": "2-Leg Split: AIXBT/WETH (Aero) + AIXBT/WETH (Uni) (4 swaps)",
+      "rawTickDiffBps": 3,
+      "compoundFeeBps": 80,
+      "netEdgeBps": -77,
+      "kappaSumBpsPer1k": 14.6,
+      "optimalSizeUsd": 0
+    }
+  ],
+  "dynamicBorrowTiers": [
+    {
+      "tier": 1,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 45,
+      "notionalUsd": 108137.25,
+      "label": "Tier 1: 45.0 WETH (~$108.1k USD)"
+    },
+    {
+      "tier": 2,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 55,
+      "notionalUsd": 132167.75,
+      "label": "Tier 2: 55.0 WETH (~$132.2k USD)"
+    },
+    {
+      "tier": 3,
+      "asset": "WETH",
+      "token": "0x4200000000000000000000000000000000000006",
+      "amount": 75,
+      "notionalUsd": 180228.75,
+      "label": "Tier 3: 75.0 WETH (~$180.2k USD)"
+    },
+    {
+      "tier": 4,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 110000,
+      "notionalUsd": 110000,
+      "label": "Tier 4: 110,000 USDC (~$110.0k USD)"
+    },
+    {
+      "tier": 5,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 140000,
+      "notionalUsd": 140000,
+      "label": "Tier 5: 140,000 USDC (~$140.0k USD)"
+    },
+    {
+      "tier": 6,
+      "asset": "USDC",
+      "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "amount": 175000,
+      "notionalUsd": 175000,
+      "label": "Tier 6: 175,000 USDC (~$175.0k USD)"
+    }
+  ],
+  "routeSplitFormula": {
+    "totalBorrowFundingUsd": 108137.25,
+    "totalAllocationPct": 96,
+    "tranche1Pct": 52,
+    "tranche1Usd": 56231.37,
+    "tranche2Pct": 44,
+    "tranche2Usd": 47580.39,
+    "meetsFundingFloor": true,
+    "meetsAllocationFloor": true,
+    "meetsTrancheFloor": true,
+    "meetsSwapFloor": true
+  },
+  "preflightShield": {
+    "hurdleUsd": 10,
+    "restingSimulations": {
+      "multihop3NetUsd": -18.6,
+      "split4NetUsd": -13.9,
+      "allocation95NetUsd": -48950
+    },
+    "liquidationAnalyticalModel": {
+      "statutoryBonusBps": 500,
+      "model1kNetProfitUsd": 48.52,
+      "model95AllocNetProfitUsd": 3612.39
+    },
+    "sweepMatrix": [
+      {
+        "notionalUsd": 100,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": -0.77
+      },
+      {
+        "notionalUsd": 250,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": -1.93
+      },
+      {
+        "notionalUsd": 500,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": -3.85
+      },
+      {
+        "notionalUsd": 1000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": -7.71
+      },
+      {
+        "notionalUsd": 5000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": -38.87
+      },
+      {
+        "notionalUsd": 25000,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": -201.63
+      },
+      {
+        "notionalUsd": 56231,
+        "ok": false,
+        "error": "InsufficientProfit",
+        "actualProfit": "0",
+        "feeDeficitUsd": -479.14
+      }
+    ],
+    "broadcastAction": "HALTED",
+    "interceptReason": "InsufficientProfit: resting AMM compound fee drag strictly exceeds spread",
+    "capitalPreserved": true,
+    "operatorBalanceAfter": "0.0023146053174025"
+  }
+}

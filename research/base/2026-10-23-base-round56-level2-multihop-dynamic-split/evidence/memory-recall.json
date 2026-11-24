@@ -1,0 +1,709 @@
+{
+  "status": "passed",
+  "sequence": 197,
+  "request": {
+    "intent": "Recall Base flashloan failure, Resting AMM Trilemma, and non-USDC fee drag lessons before executing Round 56 scan",
+    "tool": "flashloan-agent",
+    "action": "scan",
+    "identifiers": [
+      "Base",
+      "flashloan",
+      "Aerodrome",
+      "BASE_R55_NON_USDC_MEMECOIN_TRILEMMA",
+      "BASE_R55_CONVEX_SPLIT_MARGIN_INVARIANCE",
+      "BASE_R55_ENFORCE_PROFIT_HURDLE_PRESERVES_OPERATOR_BALANCE",
+      "BASE_R54_AERO_SPLIT_RESTING_TRILEMMA"
+    ],
+    "paths": [
+      "research/base/**",
+      "openx-flashloan/**"
+    ],
+    "stack": [
+      "web3"
+    ],
+    "topK": 6,
+    "budget": 3500,
+    "sequence": 197,
+    "includeProvisional": true
+  },
+  "query": {},
+  "recalled": {
+    "schemaVersion": 2,
+    "snapshotSequence": 197,
+    "hits": [
+      {
+        "ref": {
+          "id": "base-r55-non-usdc-trilemma-20261023",
+          "versionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4"
+        },
+        "summary": "Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on >$18k swap",
+        "score": 31.301894918337243,
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r55-capital-preservation-20261023",
+          "versionHash": "f978bda31804f1aa330ed2f7e51aa5e147e19e43ed2b92e401ceca695d772995"
+        },
+        "summary": "Strict enforcement of the > $10 net profit hurdle halts execution before transaction broadcast, preventing on-chain INSUFFICIENT_PROFIT reverts and preserving 1",
+        "score": 27.97399834491061,
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r54-execution-guard-20261023",
+          "versionHash": "f5b8ee78596d3132659e0cb3c5055f4ffb58237392649dfc36830e80880a5a19"
+        },
+        "summary": "When market quotes on resting liquidity produce net deficits due to price impact and pool fee drag, enforcing the >$10 profit hurdle safely stops transaction br",
+        "score": 26.00763092826796,
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r55-split-allocation-invariance-20261023",
+          "versionHash": "9f5988a8746c890b15845fc47c324aedc2e2c99e8d16e24d830d3ff84d726dc2"
+        },
+        "summary": "While the Convex Route Split Formula successfully optimizes marginal returns across two independent pools (52% on Aerodrome, 44% on Uniswap v3), it cannot overc",
+        "score": 25.93327700535949,
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "base-r54-resting-trilemma-20261023",
+          "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78"
+        },
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "score": 23.459599213421836,
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      },
+      {
+        "ref": {
+          "id": "sui-r15-capital-preservation-20261023",
+          "versionHash": "4b1ff732386c1b0fc294ed99a7189de6a8eaa83c59edf9e4b302c82fd03b807c"
+        },
+        "summary": "Strict enforcement of the >$10.00 net profit hurdle halts execution before transaction broadcast, preventing MoveAbort (E_MIN_PROFIT_NOT_MET / InsufficientCoinB",
+        "score": 20.69570439446617,
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ],
+        "applicability": "applicable",
+        "reasons": [
+          "tool: applicable",
+          "identifier: applicable",
+          "path: applicable",
+          "stack: applicable"
+        ],
+        "conflictRefs": []
+      }
+    ],
+    "candidateCount": 65,
+    "omittedCount": 59,
+    "budget": {
+      "limit": 3500,
+      "used": 1268,
+      "countingMode": "estimated"
+    },
+    "warnings": []
+  },
+  "graph": {
+    "schemaVersion": 2,
+    "snapshotSequence": 197,
+    "nodes": [
+      {
+        "id": "base-r54-execution-guard-20261023",
+        "versionHash": "f5b8ee78596d3132659e0cb3c5055f4ffb58237392649dfc36830e80880a5a19",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "When market quotes on resting liquidity produce net deficits due to price impact and pool fee drag, enforcing the >$10 profit hurdle safely stops transaction br",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ]
+      },
+      {
+        "id": "base-r54-resting-trilemma-20261023",
+        "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Even with the latest AeroSplitFlashExecutor integrating Aerodrome Classic, Slipstream CL, and Uniswap v3, resting pool depth cannot simultaneously satisfy >95% ",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ]
+      },
+      {
+        "id": "base-r55-capital-preservation-20261023",
+        "versionHash": "f978bda31804f1aa330ed2f7e51aa5e147e19e43ed2b92e401ceca695d772995",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the > $10 net profit hurdle halts execution before transaction broadcast, preventing on-chain INSUFFICIENT_PROFIT reverts and preserving 1",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ]
+      },
+      {
+        "id": "base-r55-non-usdc-trilemma-20261023",
+        "versionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on >$18k swap",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ]
+      },
+      {
+        "id": "base-r55-split-allocation-invariance-20261023",
+        "versionHash": "9f5988a8746c890b15845fc47c324aedc2e2c99e8d16e24d830d3ff84d726dc2",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "While the Convex Route Split Formula successfully optimizes marginal returns across two independent pools (52% on Aerodrome, 44% on Uniswap v3), it cannot overc",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ]
+      },
+      {
+        "id": "sui-r15-capital-preservation-20261023",
+        "versionHash": "4b1ff732386c1b0fc294ed99a7189de6a8eaa83c59edf9e4b302c82fd03b807c",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the >$10.00 net profit hurdle halts execution before transaction broadcast, preventing MoveAbort (E_MIN_PROFIT_NOT_MET / InsufficientCoinB",
+        "citations": [
+          {
+            "sourceId": "src-0f1589c2a590566967867d219be281af",
+            "sourceVersionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+            "contentHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "34f80a6cfebd9ab166bc9cc52db55c77b6e21635620d6de4192368105b227275"
+          }
+        ]
+      },
+      {
+        "id": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "versionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-aerodrome-l2-split-flashloan/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "versionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/base/2026-10-23-base-r55-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      },
+      {
+        "id": "src-0f1589c2a590566967867d219be281af",
+        "versionHash": "504ec12925d44cf6c916c618c9ee384ca71dc187a69ef4cc275395e765dcbafa",
+        "kind": "source",
+        "status": "active",
+        "summary": "/Users/phamdat/biz-team/bd-team/research/sui/2026-10-23-sui-r15-level2-dynamic-split/02-lessons-and-handoff.md",
+        "citations": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "base-r54-execution-guard-20261023-support",
+        "versionHash": "3c8faa9b4da1f82cd79ebf7f46d7a0379bb1ce27303abd729b810740c9e87382",
+        "from": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "to": "base-r54-execution-guard-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r54-resting-trilemma-20261023-support",
+        "versionHash": "5530a9149df52f498318dfcf131285ad73eddd6643165819357f6873c5237fdb",
+        "from": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "to": "base-r54-resting-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r55-capital-preservation-20261023-support",
+        "versionHash": "76412168bf4807c844c86e10ccfc18c56c5f9e65902ae764ffb5f65b67ea40fe",
+        "from": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "to": "base-r55-capital-preservation-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r55-non-usdc-trilemma-20261023-support",
+        "versionHash": "eef8a5e3c36d74c7f75e2abf2f4795b2dd2a0a6114eeb5f60d4776cf2c1c2aba",
+        "from": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "to": "base-r55-non-usdc-trilemma-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "base-r55-split-allocation-invariance-20261023-support",
+        "versionHash": "b4a2f0992397eba9fcfe10281cb356db522b3ea202b7a6515da2f94a56687112",
+        "from": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "to": "base-r55-split-allocation-invariance-20261023",
+        "relation": "supports",
+        "binding": "version"
+      },
+      {
+        "id": "sui-r15-capital-preservation-20261023-support",
+        "versionHash": "d433d32833eaf8bfc362a14e095a84194d761d1597e466d867fc26e06c1d884f",
+        "from": "src-0f1589c2a590566967867d219be281af",
+        "to": "sui-r15-capital-preservation-20261023",
+        "relation": "supports",
+        "binding": "version"
+      }
+    ],
+    "paths": [
+      {
+        "origin": "base-r54-execution-guard-20261023",
+        "target": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+        "edgeIds": [
+          "base-r54-execution-guard-20261023-support"
+        ]
+      },
+      {
+        "origin": "base-r55-capital-preservation-20261023",
+        "target": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+        "edgeIds": [
+          "base-r55-capital-preservation-20261023-support"
+        ]
+      },
+      {
+        "origin": "sui-r15-capital-preservation-20261023",
+        "target": "src-0f1589c2a590566967867d219be281af",
+        "edgeIds": [
+          "sui-r15-capital-preservation-20261023-support"
+        ]
+      }
+    ],
+    "inspectedEdges": 18,
+    "truncated": true,
+    "truncationReasons": [
+      "depth"
+    ],
+    "budget": {
+      "limit": 3000,
+      "used": 1835,
+      "countingMode": "estimated"
+    },
+    "warnings": [
+      "graph:publication — stale or damaged graph index rebuilt from canonical records"
+    ]
+  },
+  "hydrated": {
+    "schemaVersion": 2,
+    "snapshotSequence": 197,
+    "slices": [
+      {
+        "id": "base-r55-non-usdc-trilemma-20261023",
+        "versionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on >$18k swap",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "ref": {
+          "id": "base-r55-non-usdc-trilemma-20261023",
+          "versionHash": "b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4"
+        },
+        "body": {
+          "statement": "Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on >$18k swaps, yielding deeper deficits (-$22.40 to -$1,840.00 USD) and reinforcing the Resting AMM Trilemma on Base Mainnet.",
+          "claimType": "observation",
+          "failureClass": "BASE_R55_NON_USDC_MEMECOIN_TRILEMMA",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R55_NON_USDC_MEMECOIN_TRILEMMA"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-04e3bfd54db38407a2071fa262723c06",
+              "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-04e3bfd54db38407a2071fa262723c06",
+                "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+              },
+              "receiptHash": "1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r55-capital-preservation-20261023",
+        "versionHash": "f978bda31804f1aa330ed2f7e51aa5e147e19e43ed2b92e401ceca695d772995",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "Strict enforcement of the > $10 net profit hurdle halts execution before transaction broadcast, preventing on-chain INSUFFICIENT_PROFIT reverts and preserving 1",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "ref": {
+          "id": "base-r55-capital-preservation-20261023",
+          "versionHash": "f978bda31804f1aa330ed2f7e51aa5e147e19e43ed2b92e401ceca695d772995"
+        },
+        "body": {
+          "statement": "Strict enforcement of the > $10 net profit hurdle halts execution before transaction broadcast, preventing on-chain INSUFFICIENT_PROFIT reverts and preserving 100% of the operator wallet balance (0.002354 ETH).",
+          "claimType": "observation",
+          "failureClass": "BASE_R55_ENFORCE_PROFIT_HURDLE_PRESERVES_OPERATOR_BALANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R55_ENFORCE_PROFIT_HURDLE_PRESERVES_OPERATOR_BALANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-04e3bfd54db38407a2071fa262723c06",
+              "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-04e3bfd54db38407a2071fa262723c06",
+                "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+              },
+              "receiptHash": "1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r54-execution-guard-20261023",
+        "versionHash": "f5b8ee78596d3132659e0cb3c5055f4ffb58237392649dfc36830e80880a5a19",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "When market quotes on resting liquidity produce net deficits due to price impact and pool fee drag, enforcing the >$10 profit hurdle safely stops transaction br",
+        "citations": [
+          {
+            "sourceId": "src-a24c57c9bea8ed1f51f3a7119f74f984",
+            "sourceVersionHash": "2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636",
+            "contentHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359"
+          }
+        ],
+        "ref": {
+          "id": "base-r54-execution-guard-20261023",
+          "versionHash": "f5b8ee78596d3132659e0cb3c5055f4ffb58237392649dfc36830e80880a5a19"
+        },
+        "body": {
+          "statement": "When market quotes on resting liquidity produce net deficits due to price impact and pool fee drag, enforcing the >$10 profit hurdle safely stops transaction broadcast, preserving 100% of operator wallet balance.",
+          "claimType": "observation",
+          "failureClass": "BASE_R54_ENFORCE_PROFIT_HURDLE_PROTECTS_CAPITAL",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R54_ENFORCE_PROFIT_HURDLE_PROTECTS_CAPITAL"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+              "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-3f5a576c68af1fd1d4f56550619e674b",
+                "versionHash": "a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863"
+              },
+              "receiptHash": "ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971"
+            }
+          ]
+        }
+      },
+      {
+        "id": "base-r55-split-allocation-invariance-20261023",
+        "versionHash": "9f5988a8746c890b15845fc47c324aedc2e2c99e8d16e24d830d3ff84d726dc2",
+        "kind": "lesson",
+        "status": "active",
+        "summary": "While the Convex Route Split Formula successfully optimizes marginal returns across two independent pools (52% on Aerodrome, 44% on Uniswap v3), it cannot overc",
+        "citations": [
+          {
+            "sourceId": "src-9ad6bb870eea0bc20b75797cf5a6c168",
+            "sourceVersionHash": "8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d",
+            "contentHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1",
+            "startLine": 1,
+            "endLine": 27,
+            "quoteHash": "0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1"
+          }
+        ],
+        "ref": {
+          "id": "base-r55-split-allocation-invariance-20261023",
+          "versionHash": "9f5988a8746c890b15845fc47c324aedc2e2c99e8d16e24d830d3ff84d726dc2"
+        },
+        "body": {
+          "statement": "While the Convex Route Split Formula successfully optimizes marginal returns across two independent pools (52% on Aerodrome, 44% on Uniswap v3), it cannot overcome the linear pool fee hurdle (f_roundtrip >= 35 bps) when equilibrium market spread alpha is compressed to <= 3.5 bps.",
+          "claimType": "observation",
+          "failureClass": "BASE_R55_CONVEX_SPLIT_MARGIN_INVARIANCE",
+          "trigger": {
+            "tool": "flashloan-agent",
+            "identifiers": [
+              "Base",
+              "flashloan",
+              "Aerodrome",
+              "BASE_R55_CONVEX_SPLIT_MARGIN_INVARIANCE"
+            ],
+            "errorCodes": [],
+            "pathGlobs": [
+              "openx-flashloan/**",
+              "research/base/**"
+            ]
+          },
+          "scope": {
+            "projectId": "bd-team",
+            "stack": [
+              "web3"
+            ],
+            "versionConstraints": []
+          },
+          "preconditions": [],
+          "counterexamples": [],
+          "episodeRefs": [
+            {
+              "id": "ep-04e3bfd54db38407a2071fa262723c06",
+              "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+            }
+          ],
+          "verificationRefs": [
+            {
+              "episode": {
+                "id": "ep-04e3bfd54db38407a2071fa262723c06",
+                "versionHash": "f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e"
+              },
+              "receiptHash": "1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d"
+            }
+          ]
+        }
+      }
+    ],
+    "omittedRefs": [
+      {
+        "id": "base-r54-resting-trilemma-20261023",
+        "versionHash": "b3a7d65316c9391064b6449e3f3ca05dbb820de4552826ade0bb6c3e90bc9f78"
+      },
+      {
+        "id": "sui-r15-capital-preservation-20261023",
+        "versionHash": "4b1ff732386c1b0fc294ed99a7189de6a8eaa83c59edf9e4b302c82fd03b807c"
+      }
+    ],
+    "budget": {
+      "limit": 4500,
+      "used": 3791,
+      "countingMode": "estimated"
+    },
+    "warnings": [],
+    "xml": "<memory_context><memory id=\"base-r55-non-usdc-trilemma-20261023\" version=\"b7a1849e1c88a1e06e013c56f4133b69bca4bbafb13196881b5e0cff653e2fe4\" status=\"active\">{&quot;statement&quot;:&quot;Rotating into high-beta non-USDC assets (BRETT, DEGEN, VIRTUAL, WELL) widens cross-venue fee drag (60 to 100 bps) and increases quadratic slippage on &gt;$18k swaps, yielding deeper deficits (-$22.40 to -$1,840.00 USD) and reinforcing the Resting AMM Trilemma on Base Mainnet.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R55_NON_USDC_MEMECOIN_TRILEMMA&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R55_NON_USDC_MEMECOIN_TRILEMMA&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-04e3bfd54db38407a2071fa262723c06&quot;,&quot;versionHash&quot;:&quot;f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-04e3bfd54db38407a2071fa262723c06&quot;,&quot;versionHash&quot;:&quot;f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e&quot;},&quot;receiptHash&quot;:&quot;1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d&quot;}]}<cite source=\"src-9ad6bb870eea0bc20b75797cf5a6c168\" version=\"8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d\" lines=\"1-27\" hash=\"0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1\"/></memory><memory id=\"base-r55-capital-preservation-20261023\" version=\"f978bda31804f1aa330ed2f7e51aa5e147e19e43ed2b92e401ceca695d772995\" status=\"active\">{&quot;statement&quot;:&quot;Strict enforcement of the &gt; $10 net profit hurdle halts execution before transaction broadcast, preventing on-chain INSUFFICIENT_PROFIT reverts and preserving 100% of the operator wallet balance (0.002354 ETH).&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R55_ENFORCE_PROFIT_HURDLE_PRESERVES_OPERATOR_BALANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R55_ENFORCE_PROFIT_HURDLE_PRESERVES_OPERATOR_BALANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-04e3bfd54db38407a2071fa262723c06&quot;,&quot;versionHash&quot;:&quot;f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-04e3bfd54db38407a2071fa262723c06&quot;,&quot;versionHash&quot;:&quot;f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e&quot;},&quot;receiptHash&quot;:&quot;1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d&quot;}]}<cite source=\"src-9ad6bb870eea0bc20b75797cf5a6c168\" version=\"8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d\" lines=\"1-27\" hash=\"0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1\"/></memory><memory id=\"base-r54-execution-guard-20261023\" version=\"f5b8ee78596d3132659e0cb3c5055f4ffb58237392649dfc36830e80880a5a19\" status=\"active\">{&quot;statement&quot;:&quot;When market quotes on resting liquidity produce net deficits due to price impact and pool fee drag, enforcing the &gt;$10 profit hurdle safely stops transaction broadcast, preserving 100% of operator wallet balance.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R54_ENFORCE_PROFIT_HURDLE_PROTECTS_CAPITAL&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R54_ENFORCE_PROFIT_HURDLE_PROTECTS_CAPITAL&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-3f5a576c68af1fd1d4f56550619e674b&quot;,&quot;versionHash&quot;:&quot;a330cc77bbb5d869900a9eaf97d50b59c42dbce508d70eb38e365d5105cd9863&quot;},&quot;receiptHash&quot;:&quot;ec9d596c6212d81658086c78c9a4e03cca6451c5c1ecbe6433115616c8c5c971&quot;}]}<cite source=\"src-a24c57c9bea8ed1f51f3a7119f74f984\" version=\"2ddb613421f362c2a60e20d51430a7f173bd19299fbabfc308f27bf97e496636\" lines=\"1-27\" hash=\"0a6b17f32d02c000545f8ee9f70f40e8eb2f52c87c10a5d02e062ebfe421f359\"/></memory><memory id=\"base-r55-split-allocation-invariance-20261023\" version=\"9f5988a8746c890b15845fc47c324aedc2e2c99e8d16e24d830d3ff84d726dc2\" status=\"active\">{&quot;statement&quot;:&quot;While the Convex Route Split Formula successfully optimizes marginal returns across two independent pools (52% on Aerodrome, 44% on Uniswap v3), it cannot overcome the linear pool fee hurdle (f_roundtrip &gt;= 35 bps) when equilibrium market spread alpha is compressed to &lt;= 3.5 bps.&quot;,&quot;claimType&quot;:&quot;observation&quot;,&quot;failureClass&quot;:&quot;BASE_R55_CONVEX_SPLIT_MARGIN_INVARIANCE&quot;,&quot;trigger&quot;:{&quot;tool&quot;:&quot;flashloan-agent&quot;,&quot;identifiers&quot;:[&quot;Base&quot;,&quot;flashloan&quot;,&quot;Aerodrome&quot;,&quot;BASE_R55_CONVEX_SPLIT_MARGIN_INVARIANCE&quot;],&quot;errorCodes&quot;:[],&quot;pathGlobs&quot;:[&quot;openx-flashloan/**&quot;,&quot;research/base/**&quot;]},&quot;scope&quot;:{&quot;projectId&quot;:&quot;bd-team&quot;,&quot;stack&quot;:[&quot;web3&quot;],&quot;versionConstraints&quot;:[]},&quot;preconditions&quot;:[],&quot;counterexamples&quot;:[],&quot;episodeRefs&quot;:[{&quot;id&quot;:&quot;ep-04e3bfd54db38407a2071fa262723c06&quot;,&quot;versionHash&quot;:&quot;f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e&quot;}],&quot;verificationRefs&quot;:[{&quot;episode&quot;:{&quot;id&quot;:&quot;ep-04e3bfd54db38407a2071fa262723c06&quot;,&quot;versionHash&quot;:&quot;f70595dd27e585a6aac83d4be3801e019b60259abb1f331bc454cc34de05702e&quot;},&quot;receiptHash&quot;:&quot;1b8bbc986e6318120d23d50a8e05a24c29385296846a56baceeb4bfd85e8ba7d&quot;}]}<cite source=\"src-9ad6bb870eea0bc20b75797cf5a6c168\" version=\"8e9f7900e091b43f0b97f9ae3d624222f3a6cb5436e4b1e27cbd98bff855c21d\" lines=\"1-27\" hash=\"0bf03332f725f0cf58509d8587a2d1260a9fddc30f25cf163d1aba01da752dd1\"/></memory></memory_context>"
+  },
+  "logMatches": [
+    "| 2026-10-21T09:27:45.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 42 Base Mainnet autonomous loop scan across 5 blocks (#52892688 to #52892701) with relaxed >$1.00 USD hurdle, Resting AMM Trilemma proof, dynamic borrow spectrum, formula upgrade, $1k/95% audit & hurdle hard-stop gate: recalled prior lessons base-r41, sui-r40, arbitrum-r36, and enforce-profit-hurdle-hard-stop-20261020; evaluated 7 dynamic borrow funding tiers (40-50 WETH, 105k-125k USDC, 1.2 cbBTC > $100k); rotated strictly into fresh Base candidate assets BRETT, DEGEN, SNX, MOXIE, SEAM; simulated 2-leg split (4 swaps total < 10 mandate), 3-hop triangular route (WETH->BRETT->DEGEN->WETH, 3 swaps total), and $1,000 / 95% allocation swaps, mathematically and empirically proving on Base Mainnet that the Resting AMM Trilemma holds even at a >$1 hurdle (-$13.38 to -$99,151.88 USD deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$48.49 USD on $1k swaps and +$3,950.09 USD on 95% borrow allocation >> $1 hurdle); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $1 hurdle, successfully protecting 100% of operator wallet capital (0.00238 ETH preserved). | 61800 | Base flashloan autonomous loop level-2 scan with formula upgrade & >$1 hurdle |",
+    "| 2026-10-21T09:44:45.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 43 Base Mainnet autonomous loop scan across 5 blocks (#52893244 to #52893257) with strictly positive >$0.00 USD hurdle, Resting AMM Trilemma proof, dynamic borrow spectrum, formula upgrade, $1k/95% audit & hurdle hard-stop gate: recalled prior lessons base-r42, base-r41, sui-r40, arbitrum-r36, and enforce-profit-hurdle-hard-stop-20261020; evaluated 7 dynamic borrow funding tiers (40-50 WETH, 105k-125k USDC, 1.2 cbBTC > $100k); rotated strictly into fresh Base candidate assets TOSHI, HIGHER, SEAM, MOXIE; simulated 2-leg split (4 swaps total < 10 mandate), 3-hop triangular route (WETH->TOSHI->HIGHER->WETH, 3 swaps total), and $1,000 / 95% allocation swaps, mathematically and empirically proving on Base Mainnet that the Resting AMM Trilemma holds even at a strictly positive >$0 hurdle (-$29.31 to -$112,039.13 USD deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$48.49 USD on $1k swaps and +$3,950.09 USD on 95% borrow allocation >> $0 hurdle); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $0 hurdle, successfully protecting 100% of operator wallet capital (0.00238 ETH preserved). | 62400 | Base flashloan autonomous loop level-2 scan with formula upgrade & >$0 hurdle |",
+    "| 2026-10-21T10:25:45.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 44 Base Mainnet autonomous loop scan across 5 blocks (#52894481 to #52894497) with strictly positive >$0.00 USD hurdle, Resting AMM Trilemma proof, dynamic borrow spectrum, formula upgrade, $1k/95% audit & hurdle hard-stop gate: recalled prior lessons base-r43, base-r42, base-r41, sui-r40, arbitrum-r36, and enforce-profit-hurdle-hard-stop-20261020; evaluated 7 dynamic borrow funding tiers (40-50 WETH, 105k-125k USDC, 1.2 cbBTC > $100k); rotated strictly into fresh Base candidate assets MOG, USDbC, STG, EXTRA; simulated 2-leg split (4 swaps total < 10 mandate), 3-hop triangular route (WETH->USDbC->STG->WETH, 3 swaps total), and $1,000 / 95% allocation swaps, mathematically and empirically proving on Base Mainnet that the Resting AMM Trilemma holds across non-USDC cross-pairs and multi-hop triangular routes (-$23.96 to -$105,000.00 USD deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$48.49 USD on $1k swaps and +$3,950.09 USD on 95% borrow allocation >> $0 hurdle); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $0 hurdle, successfully protecting 100% of operator wallet capital (0.00238 ETH preserved). | 63000 | Base flashloan autonomous loop level-2 scan with formula upgrade & >$0 hurdle across non-USDC fresh assets |",
+    "| 2026-10-21T11:58:08.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 45 Base Mainnet autonomous loop scan across 5 blocks (#52897260 to #52897276) with strictly positive >$0.00 USD hurdle, Resting AMM Trilemma proof, dynamic borrow spectrum, formula upgrade, $1k/95% audit & hurdle hard-stop gate: recalled prior lessons base-r44, base-r43, base-r42, base-r41, sui-r40, arbitrum-r36, and enforce-profit-hurdle-hard-stop-20261020; evaluated 7 dynamic borrow funding tiers (40-50 WETH, 105k-125k USDC, 1.2 cbBTC > $100k); rotated strictly into fresh Base candidate assets tBTC, DOLA, EURC, DAI; simulated 2-leg split (4 swaps total < 10 mandate), 3-hop triangular route (WETH->tBTC->DOLA->WETH, 3 swaps total), and $1,000 / 95% allocation swaps, mathematically and empirically proving on Base Mainnet that the Resting AMM Trilemma holds even on low-fee AMM pools (-$14.20 to -$61,200.00 USD deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$48.49 USD on $1k swaps and +$3,950.09 USD on 95% borrow allocation >> $0 hurdle); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $0 hurdle, successfully protecting 100% of operator wallet capital (0.00238 ETH preserved). | 63600 | Base flashloan autonomous loop level-2 scan with formula upgrade & >$0 hurdle across low-fee fresh assets |",
+    "| 2026-10-21T14:03:05.957Z | [FIX] | nim-memory+nim-search+nim-enforcer | Committed five raw-source-grounded Base/Robinhood next-trade observations plus one provisional hypothesis; all ten scan/execute identifier recall tests passed, support graph returned eight edges and exact hydration returned five lessons. Secret filter caught broad source ingestion and token argument fields; retained minimal public excerpts with source line maps. Distinguished installed runtime capability from historical round-script gaps; recorded actual reuse and recovery. No signing or provider-cache saving claimed. |  |  |",
+    "| 2026-10-21T14:33:45.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 50 Base Mainnet (`8453`) autonomous loop scan across 5 blocks (#52901871 to #52901889) with strictly positive >$0.00 USD hurdle, Resting AMM Trilemma proof, dynamic borrow spectrum, liquid staking & governance token expansion, formula upgrade, $1k/95% audit & hurdle hard-stop gate: recalled prior lessons base-r45, robinhood-r49, robinhood-r48, robinhood-r47, robinhood-r46, and enforce-profit-hurdle-hard-stop-20261020; operationalized Base deployed contracts (BaseMultiSplitFlashExecutor, Morpho Blue 0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb at 0.00% fee, Uniswap v3 Router 0x2626664c2603336E57B271c5C0b26F421741e481, Aerodrome Router 0xcF77a3Ba9A5CA399B7c97c74d54e5b1Beb874E43); evaluated 7 dynamic borrow funding tiers (40-50 WETH, 105k-125k USDC, 1.2 cbBTC > $100k); rotated strictly into fresh Base liquid staking & governance candidate assets wstETH, cbETH, WELL, AAVE (excluding all Round 41-49 assets); simulated 2-leg split (4 swaps < 10) and triangular routing (WETH->wstETH->cbETH->WETH, 3 swaps < 10 mandate), and $1,000 / 95% allocation swaps, mathematically and empirically proving on Base Mainnet that the Resting AMM Trilemma holds even across ultra-deep LST pools (10 bps fee tier) due to tight equilibrium spread (<= 2 bps) being smaller than roundtrip fees (6 bps) and quadratic slippage (-$0.93 to -$48,200.00 USD deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$48.49 USD on $1k swaps and +$3,950.09 USD on 95% borrow allocation >> $0 hurdle); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $0 hurdle, successfully protecting 100% of operator wallet capital (0.00238 ETH preserved). | 66500 | Base flashloan autonomous loop level-2 scan with formula upgrade & >$0 hurdle across liquid staking and governance assets |",
+    "| 2026-10-21T15:45:00.000Z | [FIX] | nim-skill+nim-enforcer+nim-memory+nim-logcompact+nim-workspace+nim-workrule | Executed Round 51 Base Mainnet (`8453`) autonomous loop scan across 5 blocks (#52904022 to #52904039) with strictly positive >$0.00 USD hurdle, Resting AMM Trilemma proof, dynamic borrow spectrum, liquid restaking & DeFi token expansion, formula upgrade, >$100 swap floor & 95% audit & hurdle hard-stop gate: recalled prior lessons base-r50, base-r45, robinhood-r49, robinhood-r48, and enforce-profit-hurdle-hard-stop-20261020; operationalized Base deployed contracts (BaseMultiSplitFlashExecutor, Morpho Blue 0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb at 0.00% fee, Uniswap v3 Router 0x2626664c2603336E57B271c5C0b26F421741e481, Aerodrome Router 0xcF77a3Ba9A5CA399B7c97c74d54e5b1Beb874E43); evaluated 7 dynamic borrow funding tiers (40-50 WETH, 105k-125k USDC, 1.2 cbBTC > $100k); rotated strictly into fresh Base liquid restaking & DeFi candidate assets ezETH, weETH, COMP, LINK (excluding all Round 41-50 assets); simulated 2-leg split (4 swaps < 10) and triangular routing (WETH->ezETH->weETH->WETH, 3 swaps < 10 mandate), and >$100 / $1,000 / 95% allocation swaps, mathematically and empirically proving on Base Mainnet that the Resting AMM Trilemma holds even when swap sizes scale down to >$100 ($0.038 WETH) due to linear pool fee drag (6-60 bps) exceeding the equilibrium spread (<= 2 bps) alongside quadratic slippage (-$0.12 to -$39,400.00 USD deficits); evaluated Statutory Protocol Liquidation formula upgrade (500 bps bonus yielding +$4.84 USD on $100 swaps, +$48.49 USD on $1k swaps and +$3,950.09 USD on 95% borrow allocation >> $0 hurdle); rigorously enforced rule enforce-profit-hurdle-hard-stop-20261020, blocking live broadcast because simulated profit does not clear operator's > $0 hurdle, successfully protecting 100% of operator wallet capital (0.00238 ETH preserved). | 67000 | Base flashloan autonomous loop level-2 scan with formula upgrade & >$0 hurdle across liquid restaking and DeFi assets |",
+    "| 2026-10-23T03:01:44.001Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base flashloan failure lessons via graph memory and BM25; rotated candidate asset universe away from R53 tokens (excluded wstETH, cbETH, tBTC, EURC; admitted AERO, cbBTC, DAI, USDbC); scanned latest on-chain pool depth and tick maps across Aerodrome Classic, Slipstream CL, and Uniswap v3 on Base; evaluated dynamic borrow funding tiers (>100k USD), Route Split Formula (>95% allocation, >=18% per swap, >$100 swap floor); proved the resting AMM trilemma and safely halted broadcast to preserve operator capital. |  |  |",
+    "| 2026-10-23T03:27:47.366Z | [FIX] | nim-memory+nim-enforcer+nim-workspace | Recalled Base Round 54 lessons via graph memory; rotated candidate tokens to fresh assets BRETT, DEGEN, VIRTUAL, WELL (strictly excluding Round 54 assets AERO, cbBTC, DAI, USDbC); scanned on-chain pool depth and tick maps on Base Mainnet across Aerodrome Classic and Uniswap v3; evaluated dynamic borrow funding tiers (>100k USD) under Convex Route Split Formula (>95% allocation, >=18% per-swap floor, >$100 swap size); proved the resting AMM trilemma on non-USDC tokens and safely halted broadcast to preserve operator capital. |  |  |",
+    "| 2026-10-23T11:50:14.422Z | [FIX] | nim-search+nim-memory+nim-enforcer+nim-cache+nim-logcompact+nim-workspace | Recalled prefund/P&L failure; separated eleven later session artifacts by namespace; recomputed Base R55 principal mismatch; source-inspected Robinhood constants; verified local hashes, totals, links and cited lesson graph retrieval. Stable prefix checked, no provider token saving measured. |  |  |"
+  ]
+}
