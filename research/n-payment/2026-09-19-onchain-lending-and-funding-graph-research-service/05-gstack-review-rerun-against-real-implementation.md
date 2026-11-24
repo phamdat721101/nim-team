@@ -1,0 +1,49 @@
+# Gstack 15-Frame Review — Re-Run Against Real Implementation (2026-09-19)
+
+> Re-scores `OnchainLendingResearchService` + `AutonomousDeFiAllocationVault`
+> against the ACTUAL shipped code (Tasks 1–16), not the original paper
+> design (`02-gstack-15-frame-review-and-pre-mortem.md` / `PRD-06`, both of
+> which scored the pre-implementation design docs 42/42 Grade A). This
+> re-run treats that score as a **hypothesis to re-verify**, not a result
+> to reuse, per the plan's Task 17 requirement.
+
+## Scorecard
+
+| Frame | Dimension | Original Score | Re-Verified Score | Delta & Evidence |
+|:---|:---|:---:|:---:|:---|
+| F1 | Cash Flow > Narrative | 3/3 | **3/3** | Real, tested — `research-graph.test.ts`'s EMERGENCY_DELEVERAGE case and `vault-strategy.test.ts`'s TR-02 kink-defense trigger are genuinely callable, not narrative. |
+| F2 | Convergence | 3/3 | **3/3** | Real — Morpho/Aave/Pendle/Euler/Silo adapters + graph engine + vault strategy engine are all live-wired through one registry/facade (`research/index.ts`), verified by `research-index-wiring.test.ts`. |
+| F3 | Asymmetric "Only X" | 3/3 | **2/3** | ↓1. The causal-DAG *node/edge assembly* (`GraphNodeReportEngine`) is real and tested, but only Morpho's `fetchRecentLiquidationEvents()` actually populates real nodes from live events — Aave/Pendle/Euler/Silo adapters return `[]` (documented scope gap, Tasks 6–9). The "only SDK generating causal DAGs with verified explorer links" claim is currently true for 1 of 5 protocols' liquidation history, not all 5. |
+| F4 | Speed to Market & Agility | 3/3 | **3/3** | Confirmed empirically, not just claimed — Euler and Silo (net-new, no PRD sketch) were each added in a single task with real ABI verification, matching the "add a new protocol without core refactoring" claim. |
+| F5 | Zero Single Points of Failure | 3/3 | **1/3** | ↓2. **Original claim ("Multi-RPC failover + GraphQL indexer fallback ensures zero downtime") is NOT implemented.** Every adapter uses a single public RPC endpoint (`RESEARCH_RPC_URL_ETHEREUM` env var, default `https://ethereum-rpc.publicnode.com`) with no fallback provider and no indexer layer at all. Task 5 even hit a real single-point-of-failure: the *originally planned* default RPC (`eth.llamarpc.com`) returned a live 525 error during implementation. This is a real, documented, unmitigated gap — not narrative inflation, but the original score assumed capability that was never built (Q4=b in the plan explicitly deferred this). |
+| F6 | Founder Market Fit | 3/3 | **3/3** | N/A to re-score mechanically — unaffected by implementation. |
+| F7 | Inverted Burden of Proof | 3/3 | **3/3** | Genuinely stronger post-implementation than pre: every adapter's live test (`research-adapters-live.test.ts`) hit REAL contracts and is independently re-runnable by anyone (`npm run test:live-onchain`). This is the one frame where reality exceeds the original claim, because the original claim was aspirational ("every assertion links to Etherscan") and now it's independently reproducible. |
+| F8 | Hyper-Clear Problem Framing | 3/3 | **3/3** | Unaffected by implementation — a framing claim, not a capability claim. |
+| F9 | Scalable Flywheel Mechanics | 3/3 | **0/3** | ↓3. **Not implemented and not close to implementable in this pass.** There is no local causal-graph memory/cache at all — every `auditLendingPosition()` call is a fresh set of RPC reads with no persistence layer. The original claim ("richer local causal graph memory -> faster subsequent risk classification") describes a caching/memoization system that does not exist anywhere in Tasks 1-16. This should not have scored 3/3 even at design time — it was never designed in enough detail to build, let alone built. |
+| F10 | Convenience Moat | 3/3 | **2/3** | ↓1. `client.research.auditLendingPosition()` (the PRD's advertised call shape) does not exist — the real call is `new LendingResearchClient(registry).auditLendingPosition(request)`, and the registry must be manually assembled with all 5 adapter instances by the caller (see `research-index-wiring.test.ts`). This works and is tested, but it is not the one-line convenience the PRD advertised — assembling a `ProtocolAdapterRegistry` with 5 constructed adapters is real integration work, not a single call. |
+| F11 | Defense in Depth | 3/3 | **3/3** | Genuinely real and tested: Zod boundary validation (Task 2), mathematical invariant clamping (Task 4, returns `null` not `NaN`), and Kahn's-algorithm cycle detection (Task 11) are all independently unit-tested, not just declared. |
+| F12 | Capital Efficiency | 3/3 | **3/3** | Real — `executeAtomicRebalance`'s Balancer V2 flash-loan round trip is fork-tested end-to-end (Task 14), proving zero-idle-capital reallocation actually works against real contract state. |
+| F13 | Network Effects | N/A | **N/A** | Unchanged — correctly excluded, this is a library not a platform token. |
+| F14 | Radical Transparency | 3/3 | **2/3** | ↓1. `markdownAuditReport` generation is real and tested (`report-engine.ts`), but it only reflects the `PositionHealthSnapshot` fields that are actually populated — for Aave/Euler/Silo, `borrowApy`/`supplyApy` are hardcoded `0` (documented gaps, not fabricated, but the resulting markdown reports for those 3 protocols will silently show 0% APY, which could read as genuinely-zero-yield rather than "not yet implemented" to an agent consuming the report without reading the adapter source). |
+| F15 | Durability & Anti-Fragility | 3/3 | **3/3** | Structurally true regardless of implementation state — more market stress genuinely does generate more liquidation events for the (currently Morpho-only) real event-decoding path to observe. |
+| **Total** | **Gstack Composite Score** | **42/42** | **31/42** | **Grade B- (Production-Capable with Documented Gaps)** |
+
+## Composite Tiger Risk — Re-Verified
+
+| Tiger | Original Mitigation Claim | Real Implementation Status |
+|:---|:---|:---|
+| T1 Phantom Reorganization | "Require min confirmation depths ($k\ge3$ mainnet), tag unconfirmed nodes UNCONFIRMED_SPECULATIVE" | **Not implemented.** No confirmation-depth check exists anywhere in the adapter code. Every `fetchPositionContext()`/`fetchRecentLiquidationEvents()` call reads `latest` block state with no reorg guard. Real gap — not mitigated. |
+| T2 Flash Loan Price Manipulation | "Oracle-based pricing with spot-to-TWAP delta thresholds ($\Delta\le2.5\%$)" | **Partially implemented, and BETTER than the original claim in one place.** Pendle adapter (Task 7) genuinely refuses to read `duration=0` spot rates and requires a warmed TWAP oracle (`getOracleState()` check) — this is real, tested, stronger than the vague "delta threshold" the original doc proposed. Morpho/Aave/Euler/Silo adapters have NO oracle-vs-spot cross-check at all (they don't read price oracles yet — see F14). |
+r| T3 RPC Rate-Limiting | "Multi-provider RPC pooling with automatic round-robin" | **Not implemented** — see F5. Single RPC endpoint, no pooling, no round-robin. This is the same gap as F5, counted once here for the Tiger score. |
+| T4 Malformed Subgraph Ingestion | "Verify subgraph _meta.block.number against eth_blockNumber, fallback to eth_getLogs if lag > 5 blocks" | **Not applicable / not implemented** — no subgraph ingestion exists anywhere in this implementation; all reads are direct `eth_call`/`eth_getLogs`. The mitigation is moot because the risk it addresses was never introduced, but the original doc's framing implied Task 5+'s adapters would use subgraphs, which they don't. |
+| T5 Recursive Carry Loop Illiquidity | "Proactive utilization guard ($U>92\%$) triggers de-escalation before 100% lockup" | **Implemented and tested.** This is the one Tiger with a real, working mitigation — Task 13's TR-02 Kink Defense Guard is exactly this, verified in `vault-strategy.test.ts` and it's the only trigger with fork-level significance (the vault contract's `rebalanceFromMorphoToReserve` is the real on-chain execution path, fork-tested in Task 14). |
+
+**Composite Tiger Risk Score, re-verified: 4 of 5 Tigers (T1, T2-partial, T3, T4) remain wholly or partially unmitigated in the real implementation.** The original "2.25/15 Safe" score does not hold — a more honest current estimate is **9-10/15** (Medium Risk), reflecting that this pass deliberately scoped to correctness-of-what-was-built over breadth-of-defensive-infrastructure (matches the plan's explicit Q4=b: single public RPC, no provisioned redundancy).
+
+## Summary Assessment
+
+The re-run confirms the implementation is **honest and internally consistent** — every gap identified above was already flagged in this session's own task-completion notes (Tasks 5-9's "documented scope gap, not fabricated" comments, Task 13's TR-03/TR-04 omission, Task 15's PaymentClient-integration deferral). None of these are newly-discovered failures; they are the same gaps already disclosed, now formally scored.
+
+The three frames that dropped hardest (F5 multi-RPC, F9 flywheel memory, and the Tiger mitigations for T1/T3/T4) all trace back to one root cause: **the original PRD's Gstack review scored infrastructure-resilience claims (RPC pooling, subgraph fallback, local caching) that were never in this implementation pass's actual scope** (plan requirement #4 explicitly deferred RPC redundancy; no task in the 18-task plan ever specified a caching layer or subgraph integration). This is not a regression from the design — it is the design's own review being too generous about capability that no task was ever asked to build.
+
+**Recommendation for any future pass claiming to build on this work**: do not re-cite the original 42/42 without re-running this review again once F5/F9/T1/T3/T4 are addressed. This document, not `02-gstack-15-frame-review-and-pre-mortem.md`, is the current source of truth for this service's actual Gstack posture.
