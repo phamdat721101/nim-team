@@ -13,6 +13,8 @@
    - 8 restarts in 2 h on Nov 29;
    - the code on disk has never run.
 5. **This is a repeat of three recorded lessons.** The scanner still triggers on the slot0 tick gap.
+6. **The agent now runs the desk instead of waiting on the engine.** It keeps a desk book that the engine enforces, hunts pool pairs, and checks every booked pair against what competitors actually netted. The owner keeps sign-off on any stage that sends.
+7. **The first ground-truth review found real money.** On Base WETH/USDC Uni 500 ↔ Aerodrome, competitors netted about $11 in one hour: $42.70 gross minus $31.64 of priority gas at up to 15.5 gwei. The edge exists, but it is a gas auction.
 
 ## Files
 
@@ -21,6 +23,7 @@
 | 0 | [00-tldr.md](00-tldr.md) | Two-minute answer |
 | 1 | [01-weth-usdc-signal-conflict-autopsy.md](01-weth-usdc-signal-conflict-autopsy.md) | Context, signals, impact, build-with-products (F1–F4) |
 | 2 | [02-fixes-shipped-and-60-minute-run.md](02-fixes-shipped-and-60-minute-run.md) | All-pair depth/gas gate, funnel telemetry, VIRTUAL/WETH 1% fee bug, 60-minute SIMULATE run |
+| 3 | [03-desk-manager-operating-model.md](03-desk-manager-operating-model.md) | Agent as desk manager: desk book, engine enforcement, hunt, ground truth with winners' gas, WebSocket reflex lane, first review, owner decisions D1–D3 |
 | – | [evidence/weth-usdc-roundtrip-probe.sh](evidence/weth-usdc-roundtrip-probe.sh) | Re-runnable live round-trip probe |
 
 ## Cross-references
