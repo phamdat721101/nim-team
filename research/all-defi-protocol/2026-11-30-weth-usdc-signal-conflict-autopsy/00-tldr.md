@@ -1,0 +1,25 @@
+# 00 — TL;DR
+
+- **The question:** the agent "hits" small WETH/USDC arbitrage, so why does the engine report 0 signals?
+- **The answer:** both are right. They measure different sizes and use different definitions of a hit.
+- **Pool depth:** the engine's Arbitrum WETH/USDC pair is Uni v3 fee-100 vs Pancake v3 fee-100. Those pools are **840× and 370× thinner** than the Uni fee-500 pool.
+- **Where profit exists:** at about $1. The live exact round trip was +3.15 bps there (**+$0.0003**). It was +0.2 bps at $10, −37 bps at $125 and −158 bps at $500.
+- **Where the engine trades:** its sizing floor is `gas / netBps` ≈ **$110–165**. At that size the pool depth guarantees `Too little received`.
+- **Why the window is empty:** the profitable window (≤ $2) and the gas-viable window (≥ $165) don't overlap. The best gross is 30–300× smaller than one transaction's gas (≈$0.01–0.016).
+- **What a "hit" means:**
+  - Agent probes and the old engine path count a `minProfit = 0` sim pass as a hit. That is gross ≥ 0, before gas.
+  - Both WETH/USDC sim passes ever recorded failed at broadcast:
+    - Nov 27, Arb $25: `SafeApproveFailed`.
+    - Nov 29, Base $125: `Transaction creation failed`.
+  - The receipt ledger shows $0.
+- **The real retail hit used other venues:**
+  - Tx `0xec2a78ca…` made +$0.188 gross. It took a Balancer flash loan, bought on an off-V3 pool routed through KyberSwap, and sold into Uni fee-500.
+  - The engine watches neither leg.
+- **The heartbeat makes 0 look worse than it is:**
+  - `simulationsPassed` actually counts submissions.
+  - Pause labels say `InsufficientProfit(0)` for any error.
+  - Only the last ladder rung is logged.
+  - The engine restarted 8 times in 2 h on Nov 29, and each restart resets the counters.
+- **The log comes from older code.** The code on disk changed after the last run, so the new measured-proof path has never run.
+- **This is a repeated mistake.** Three earlier lessons (Oct 1, Nov 19, Nov 28) flagged tick-gap triggers. The scanner still uses them.
+- **Next:** F1 retires the fee-100 pair or gates it on an off-chain quoter round trip. F2 fixes the counters. F3 runs the current build for an hour. See [01](01-weth-usdc-signal-conflict-autopsy.md) § 6.
