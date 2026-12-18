@@ -1,5 +1,6 @@
 import { createPublicClient, http, parseAbi, type Address, type PublicClient } from 'viem';
 import { buildSwapCandidates } from './swapRoutes.ts';
+import { TychoMarket } from './tychoMarket.ts';
 import type { Economics, EvalCtx, EvalDeps, SimOutcome } from '../analyzer/context.ts';
 import type { Caip2, IntentCandidate, MarketSnapshot, Quote } from '../types.ts';
 import { chainIdOf, hashOf, tokenOfCaip19 } from '../util.ts';
@@ -44,7 +45,7 @@ const pathOf = (a: Address, f1: number, b: Address, f2: number, c: Address): `0x
 export class EvmMarket implements EvalDeps {
   private readonly clients = new Map<number, PublicClient>();
   constructor(private readonly rpc: Record<string, string>, private readonly fillers: Partial<Record<number, Address>>, private readonly simAccount: Address,
-    private readonly timeouts = { quoteMs: 1200, simMs: 2500 }) {}
+    private readonly timeouts = { quoteMs: 1200, simMs: 2500 }, private readonly tycho: TychoMarket = new TychoMarket()) {}
 
   client(chainId: number): PublicClient {
     let c = this.clients.get(chainId);
@@ -90,6 +91,9 @@ export class EvmMarket implements EvalDeps {
           return { amountOut: r.result[0].toString(), route: `v3:${f1}>WETH>${f2}`, atMs: Date.now(), gasUnits: Number(r.result[3]) };
         })());
       }
+    }
+    if (this.tycho.isEnabled()) {
+      attempts.push(this.tycho.quote({ chainId: id, tokenIn: inTok, tokenOut: outTok, amountIn: amountIn.toString() }));
     }
     const settled = await withTimeout(Promise.allSettled(attempts), this.timeouts.quoteMs);
     const ok = settled.flatMap((s) => (s.status === 'fulfilled' && s.value ? [s.value] : []));

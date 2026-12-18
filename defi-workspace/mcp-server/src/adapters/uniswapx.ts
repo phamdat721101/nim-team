@@ -1,4 +1,4 @@
-import { computeDecayedAmount, decodeExclusivityOverrideBps, decodeOrderDeadline } from './uniswapx-order-decode.ts';
+import { decayedLegAmount, decodeExclusivityOverrideBps, decodeOrderDeadline } from './uniswapx-order-decode.ts';
 import type { Registry } from '../config/registry.ts';
 import type { Caip2, IntentCandidate, Leg } from '../types.ts';
 import { evmCaip19, newTraceId } from '../util.ts';
@@ -18,7 +18,7 @@ const DEFAULT_DECAY_BLOCKS = 25; // fallback when the API omits both decayEndBlo
 /**
  * Normalize an API order to an IntentCandidate at `block` (pure).
  * Amounts are Dutch-decayed at `block`; the override bps comes from encodedOrder (spec 01-C8).
- * Note: Dutch_V3 orders from /v2/orders use `minAmount` (outputs) / `maxAmount` (input) and `curve.relativeBlocks`.
+ * Note: Dutch_V3 legs decay along `curve`; `minAmount` (outputs) / `maxAmount` (input) are caps, not end points (decayedLegAmount).
  * Returns undefined when a token's decimals are unknown (S1 would reject it anyway; we keep
  * a DECODE trace by emitting decimals=-1 instead so the rejection is still recorded).
  */
@@ -31,15 +31,12 @@ export function normalizeUniswapXOrder(o: ApiOrder, block: number, nowMs: number
   const de = cd.decayEndBlock ?? (ds > 0 ? ds + relBlocks : 0);
   const dec = (token: string) => registry.get(evmCaip19(o.chainId, token))?.decimals ?? -1;
 
-  const inStart = BigInt(cd.inputOverride && cd.inputOverride !== '0' ? cd.inputOverride : o.input.startAmount);
-  const inEnd = BigInt(o.input.endAmount ?? o.input.maxAmount ?? o.input.startAmount);
-  const inputs: Leg[] = [{ asset: evmCaip19(o.chainId, o.input.token), amount: { raw: computeDecayedAmount(inStart, inEnd, block, ds, de).toString(), decimals: dec(o.input.token) } }];
+  const inAmt = decayedLegAmount('input', o.input, cd.inputOverride, block, ds, de);
+  const inputs: Leg[] = [{ asset: evmCaip19(o.chainId, o.input.token), amount: { raw: inAmt.toString(), decimals: dec(o.input.token) } }];
 
   const outputs: Leg[] = o.outputs.map((out, i) => {
-    const ov = cd.outputOverrides?.[i];
-    const start = BigInt(ov && ov !== '0' ? ov : out.startAmount);
-    const end = BigInt(out.endAmount ?? out.minAmount ?? out.startAmount);
-    return { asset: evmCaip19(o.chainId, out.token), amount: { raw: computeDecayedAmount(start, end, block, ds, de).toString(), decimals: dec(out.token) }, recipient: out.recipient };
+    const raw = decayedLegAmount('output', out, cd.outputOverrides?.[i], block, ds, de);
+    return { asset: evmCaip19(o.chainId, out.token), amount: { raw: raw.toString(), decimals: dec(out.token) }, recipient: out.recipient };
   });
 
   const filler = (cd.exclusiveFiller ?? '0x0000000000000000000000000000000000000000').toLowerCase();

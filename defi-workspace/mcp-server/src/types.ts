@@ -2,7 +2,7 @@
 // Source of truth: research/all-defi-protocol/2026-11-22-ai-native-defi-workspace-spec/03-data-schemas.md
 // Money: bigint as decimal string + decimals; USD as integer micro-USD; ratios as integer bps.
 
-export type Caip2 = `eip155:${number}` | 'xrpl:0' | 'xrpl:1' | `sui:${string}`;
+export type Caip2 = `eip155:${number}` | 'xrpl:0' | 'xrpl:1';
 export type Caip19 = string;
 export type Hex = `0x${string}`;
 export interface Amount { raw: string; decimals: number }
@@ -100,6 +100,8 @@ export interface LedgerEntry extends Envelope {
   realizedNetMicroUsd: MicroUsd; priceSource: PriceSource;
   simVsRealBps?: Bps;
   simulated?: boolean;               // true when built from a sim-guard synthetic receipt (never real cash)
+  strategy?: string;                 // desk-book strategy id that produced the send, when known
+  specHash?: string;                 // desk-book specHash (strategy version) at send time
 }
 
 // ---- 7. trace ----

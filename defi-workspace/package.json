@@ -22,17 +22,21 @@
     "ws:sim": "bash scripts/sim-run.sh",
     "ws:sim-coverage": "tsx scripts/sim-coverage.ts",
     "ws:sim-report": "tsx scripts/sim-report.ts",
-    "ws:prove-sim": "tsx scripts/prove-sim.ts"
+    "ws:prove-sim": "tsx scripts/prove-sim.ts",
+    "ws:tape": "tsx scripts/market-tape.ts",
+    "ws:mcp": "tsx mcp-server/src/server.ts",
+    "ws:eth-shadow": "tsx scripts/eth-shadow.ts",
+    "ws:across-refunds": "tsx scripts/across-refunds.ts"
   },
   "dependencies": {
     "nim-skill": "github:phamdat721101/nim-skill#5f11f2ad9d866409313cc2870f766cac0527d25d",
+    "tsx": "^4.19.2",
     "viem": "^2.57.17",
     "xrpl": "^4.2.5",
     "yaml": "^2.6.1"
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
-    "tsx": "^4.19.2",
     "typescript": "^5.7.2"
   }
 }

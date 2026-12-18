@@ -8,6 +8,15 @@ rpc:
   "eip155:8453": ${BASE_RPC_URL:-https://base-rpc.publicnode.com}
   "eip155:42161": ${ARB_RPC_URL:-https://arb1.arbitrum.io/rpc}
   "eip155:14": ${FLARE_RPC_URL:-https://flare-api.flare.network/ext/C/rpc}
+  "eip155:4663": ${ROBINHOOD_RPC_URL:-https://rpc.mainnet.chain.robinhood.com/}
   "xrpl:0": wss://xrplcluster.com
+ws_rpc:
+  "eip155:8453": ${BASE_FLASHBLOCKS_WS_URL:-}
+  "eip155:8453:fallback": ${BASE_WS_URL:-}
+  "eip155:42161": ${ARB_WS_URL:-}
 uniswapx_api: https://api.uniswap.org/v2/orders
+tycho:
+  sidecar_url: ${TYCHO_SIDECAR_URL:-}
+  hosted_url: ${TYCHO_URL:-https://tycho-beta.propellerheads.xyz}
+  api_key: ${TYCHO_API_KEY:-}
 state_dir: ./state

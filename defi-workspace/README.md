@@ -8,9 +8,13 @@ New to DeFi? Start with **[docs/first-week.md](docs/first-week.md)**, a 7-day wa
 
 ## Quick start (about 10 minutes)
 
-Requires Node 20 or later.
+Requires Node 20 or later. No API keys and no wallet: it reads public RPCs by default.
+
+This folder is one component of the [`nim-team`](https://github.com/phamdat721101/nim-team) workspace. Fetch only this folder, without cloning the whole repo:
 
 ```bash
+npx degit phamdat721101/nim-team/defi-workspace my-desk
+cd my-desk
 npm install
 npm test                               # 44 checks, offline
 npm run ws:policy -- init              # creates config/USER_POLICY.yaml at LEVEL_1_DRAFT (simulate only)
@@ -58,7 +62,7 @@ The AI never signs anything. It reads the records, explains them, and proposes c
 | `SIMULATE` (default) | Any autonomy level below 3, an unlocked policy, or `DW_EXECUTION` not set to `live` | Simulated against live state and traced. Never broadcast. |
 | `LIVE_GATED` | `LEVEL_3_COORDINATE` or higher, policy locked, **and** `DW_EXECUTION=live` | Broadcast only if the target is on `allowed_targets` **and** the simulation succeeds. Everything else is blocked and traced. |
 
-The sim guard (`sim-preload.mjs`, `mcp-server/src/sim/guard.ts`) hooks viem/fetch, ethers v6, xrpl.js, the Sui gRPC client and the Limitless SDK, so you can wrap *any* Node script with it: `npm run ws:sim -- path/to/script.ts`. Kill switch: `npm run ws:kill -- --reason "..."` writes `state/HALT` and can revoke EIP-7702 and XLS-75 delegations.
+The sim guard (`sim-preload.mjs`, `mcp-server/src/sim/guard.ts`) hooks viem/fetch, ethers v6, xrpl.js and the Limitless SDK, so you can wrap *any* Node script with it: `npm run ws:sim -- path/to/script.ts`. Kill switch: `npm run ws:kill -- --reason "..."` writes `state/HALT` and can revoke EIP-7702 and XLS-75 delegations.
 
 ## Commands
 

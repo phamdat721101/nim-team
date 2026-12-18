@@ -11,7 +11,7 @@ import { critic } from '../src/critic/symbolicCritic.ts';
 import { loadPolicy, parsePolicy, policyHashOf, writeLock, PolicyError } from '../src/config/loadPolicy.ts';
 import { paths } from '../src/config/runtime.ts';
 import { StateStore } from '../src/state/stores.ts';
-import { decodeExclusivityOverrideBps } from '../src/adapters/uniswapx-order-decode.ts';
+import { decodeExclusivityOverrideBps, decayedLegAmount, v3DecayedAmount } from '../src/adapters/uniswapx-order-decode.ts';
 import { BASE, FILLER, FIX, NOW, USDC, basePolicy, candidate, ctx, deps, planTo, quoteOf } from './helpers.ts';
 
 // ---------- policy (M0-T6, EDGE-04) ----------
@@ -156,4 +156,45 @@ test('EDGE-05: trace append failure throws (daemon halts lane)', async () => {
   chmodSync(join(dir, 'traces'), 0o555);
   const t = await evaluateIntent(candidate({ deadlines: { fillDeadlineMs: NOW } }), ctx(), deps(undefined, new Error('x')));
   try { assert.throws(() => store.appendTrace(t)); } finally { chmodSync(join(dir, 'traces'), 0o755); }
+});
+
+// ---------- UniswapX fill gas gate (lane 6) ----------
+test('uniswapx fill profit: stables and WETH priced directly, other outputs at the order rate, unpriced holds', async () => {
+  const { fillProfitUsd, fillFloorRaw } = await import('../src/adapters/uniswapx-order-decode.ts');
+  const p = { stables: ['0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913'], weth: '0x4200000000000000000000000000000000000006', ethUsd: 2000 };
+  const usdc = '0x833589fcd6edb6e08f4c7c32d4f71b54bda02913', weth = p.weth, cbbtc = '0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf', meme = '0x1111111111111111111111111111111111111111';
+  // WETH out: 0.001 WETH at $2000 = $2
+  assert.equal(fillProfitUsd(10n ** 15n, { inToken: usdc, inAmt: 1n, outToken: weth, outAmt: 1n }, p), 2);
+  // USDC out: 1.5 USDC
+  assert.equal(fillProfitUsd(1_500_000n, { inToken: weth, inAmt: 1n, outToken: usdc, outAmt: 1n }, p), 1.5);
+  // cbBTC out, priced at the order's rate: 3000 USDC in for 0.05 cbBTC (5e6 raw) => 1000 raw = $0.6
+  const btcLegs = { inToken: usdc, inAmt: 3_000_000_000n, outToken: cbbtc, outAmt: 5_000_000n };
+  assert.ok(Math.abs(fillProfitUsd(1000n, btcLegs, p)! - 0.6) < 1e-9);
+  assert.equal(fillFloorRaw(0.6, btcLegs, p), 1000n);
+  // neither side priced: hold
+  assert.equal(fillProfitUsd(10n ** 18n, { inToken: meme, inAmt: 1n, outToken: cbbtc, outAmt: 1n }, p), undefined);
+  assert.equal(fillFloorRaw(0.1, { inToken: meme, inAmt: 1n, outToken: cbbtc, outAmt: 1n }, p), undefined);
+  // WETH floor: $0.08 at $2000 = 4e13 wei
+  assert.equal(fillFloorRaw(0.08, { inToken: usdc, inAmt: 1n, outToken: weth, outAmt: 1n }, p), 40_000_000_000_000n);
+});
+
+test('Dutch_V3 decay follows the curve; maxAmount/minAmount are caps, not end points', () => {
+  // Live Base junk order 0xf0c20ecb (2026-12-12): 0 USDC in (cap 50) for 0.017 ETH out (min 0), decay long over.
+  const ds = 69_222_087, block = 69_428_188;
+  const input = { startAmount: '0', maxAmount: '50000000', curve: { relativeBlocks: [40], relativeAmounts: ['1'] } };
+  const output = { startAmount: '17000000000000000', minAmount: '0', curve: { relativeBlocks: [40], relativeAmounts: ['10565'] } };
+  assert.equal(decayedLegAmount('input', input, '0', block, ds, ds + 40), 0n, 'input stays 0, never the 50 USDC cap');
+  assert.equal(decayedLegAmount('output', output, '0', block, ds, ds + 40), 17000000000000000n - 10565n, 'output does not fall to minAmount');
+
+  const one = { relativeBlocks: [10], relativeAmounts: ['100'] };
+  assert.equal(v3DecayedAmount('output', 1000n, one, 100, 105, 0n, 10_000n), 950n, 'output halfway down the curve');
+  assert.equal(v3DecayedAmount('input', 1000n, { relativeBlocks: [10], relativeAmounts: ['-100'] }, 100, 105, 0n, 1_030n), 1_030n, 'input rises, capped at maxAmount');
+  assert.equal(v3DecayedAmount('input', 1000n, { relativeBlocks: [10], relativeAmounts: ['-100'] }, 100, 105, 0n, 5_000n), 1_050n);
+  assert.equal(v3DecayedAmount('output', 1000n, { relativeBlocks: [10, 20], relativeAmounts: ['100', '300'] }, 100, 115, 0n, 10_000n), 800n, 'second segment');
+  assert.equal(v3DecayedAmount('output', 1000n, one, 100, 100, 0n, 10_000n), 1000n, 'not started');
+  assert.equal(v3DecayedAmount('output', 1000n, { relativeBlocks: [10], relativeAmounts: ['5000'] }, 100, 200, 300n, 10_000n), 300n, 'floored at minAmount');
+  // Rounding favours the swapper: a falling output rounds its decay down (swapper keeps more), as the reactor does.
+  assert.equal(v3DecayedAmount('output', 1000n, { relativeBlocks: [3], relativeAmounts: ['10'] }, 100, 101, 0n, 10_000n), 997n);
+  // V2 legs (no curve) keep linear start -> end decay.
+  assert.equal(decayedLegAmount('output', { startAmount: '1000', endAmount: '0' }, undefined, 105, 100, 110), 500n);
 });

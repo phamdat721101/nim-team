@@ -3,6 +3,16 @@
 Owner: **Pham** (BD/builder)
 Methodology: **Gstack** (Garry Tan framework) + **brain-skill** ingestion + **AutoResearch**
 
+## What's in this repo
+
+| Component | What it is | Try it |
+|---|---|---|
+| [**defi-workspace**](./defi-workspace/) | An AI-native DeFi desk you run locally: the model proposes, a 5-stage pipeline decides, simulate-only by default (no keys, no wallet) | `npx degit phamdat721101/nim-team/defi-workspace my-desk` |
+| [**nim-skill**](https://github.com/phamdat721101/nim-skill) (separate repo) | The agent harness this workspace runs on: verify-before-ship, error recovery, memory and write-time workspace gates | See its README |
+| [`research/`](./research/) | The research and BD log behind both, one dated session per folder | Browse the Recent sessions table below |
+
+If you only want the DeFi tool, start at [`defi-workspace/README.md`](./defi-workspace/README.md).
+
 ## Core vision (locked 2026-07-08)
 
 > **Two primitives. One outcome: the agentic internet where any AI agent can pay for + hire any service.**

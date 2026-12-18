@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-04T02:48:00.000Z",
+  "venues": [
+    {
+      "id": "uniswap-v3",
+      "kind": "cl",
+      "chains": ["base", "arbitrum", "ethereum"],
+      "quoterType": "quoter-v2",
+      "researchOnly": false,
+      "swapSignatures": [
+        "Swap(address,address,int256,int256,uint160,uint128,int24)"
+      ]
+    },
+    {
+      "id": "pancake-v3",
+      "kind": "cl",
+      "chains": ["base", "arbitrum", "ethereum"],
+      "quoterType": "quoter-v2",
+      "researchOnly": false,
+      "swapSignatures": [
+        "Swap(address,address,int256,int256,uint160,uint128,int24,uint128,uint128)"
+      ]
+    },
+    {
+      "id": "camelot-v3",
+      "kind": "algebra",
+      "chains": ["arbitrum"],
+      "quoterType": "quoter-v2",
+      "researchOnly": false,
+      "swapSignatures": [
+        "Swap(address,address,int256,int256,uint160,uint128,int24)"
+      ]
+    },
+    {
+      "id": "aerodrome",
+      "kind": "cl",
+      "chains": ["base"],
+      "quoterType": "quoter-v2",
+      "researchOnly": false,
+      "swapSignatures": [
+        "Swap(address,address,int256,int256,uint160,uint128,int24)",
+        "Swap(address,address,uint256,uint256,uint256,uint256)"
+      ]
+    },
+    {
+      "id": "uniswap-v4",
+      "kind": "v4-hook",
+      "chains": ["base", "arbitrum", "ethereum"],
+      "quoterType": "eth-call-sim",
+      "researchOnly": true,
+      "swapSignatures": [
+        "Swap(bytes32,address,int128,int128,uint160,uint128,int24,uint24)"
+      ]
+    },
+    {
+      "id": "dodo-pmm",
+      "kind": "pmm",
+      "chains": ["base", "arbitrum", "ethereum"],
+      "quoterType": "eth-call-sim",
+      "researchOnly": true,
+      "swapSignatures": [
+        "DODOSwap(address,address,uint256,uint256,address,address)"
+      ]
+    },
+    {
+      "id": "balancer-v3",
+      "kind": "balancer-v3",
+      "chains": ["base", "arbitrum", "ethereum"],
+      "vaultAddress": "0xbA1333333333a1BA1108E8412f11850A5C319bA9",
+      "quoterType": "eth-call-sim",
+      "researchOnly": true,
+      "swapSignatures": [
+        "Swap(address,address,address,uint256,uint256,uint256,uint256)"
+      ]
+    },
+    {
+      "id": "curve-ng",
+      "kind": "curve-ng",
+      "chains": ["base", "arbitrum", "ethereum"],
+      "quoterType": "eth-call-sim",
+      "researchOnly": true,
+      "swapSignatures": [
+        "TokenExchange(address,int128,uint256,int128,uint256)",
+        "TokenExchange(address,uint256,uint256,uint256,uint256)"
+      ]
+    },
+    {
+      "id": "fluid-dex",
+      "kind": "fluid-dex",
+      "chains": ["base", "arbitrum", "ethereum"],
+      "quoterType": "eth-call-sim",
+      "researchOnly": true,
+      "swapSignatures": [
+        "Swap(bool,uint256,uint256,address)"
+      ]
+    },
+    {
+      "id": "tempo-dex",
+      "kind": "cl",
+      "chains": ["tempo"],
+      "quoterType": "eth-call-sim",
+      "researchOnly": true,
+      "swapSignatures": [
+        "Swap(address,address,int256,int256,uint160,uint128,int24)"
+      ]
+    },
+    {
+      "id": "custom-solver-rfq",
+      "kind": "custom-rfq",
+      "chains": ["base", "arbitrum", "ethereum"],
+      "quoterType": "eth-call-sim",
+      "researchOnly": true,
+      "swapSignatures": []
+    },
+    {
+      "id": "uniswap-v2",
+      "kind": "cpamm",
+      "chains": ["base", "arbitrum", "ethereum"],
+      "quoterType": "eth-call-sim",
+      "researchOnly": true,
+      "swapSignatures": [
+        "Swap(address,uint256,uint256,uint256,uint256,address)"
+      ]
+    },
+    {
+      "id": "balancer-v2",
+      "kind": "balancer-v2",
+      "chains": ["base", "arbitrum", "ethereum"],
+      "vaultAddress": "0xBA12222222228d8Ba445958a75a0704d566BF2C8",
+      "quoterType": "eth-call-sim",
+      "researchOnly": true,
+      "swapSignatures": [
+        "Swap(bytes32,address,address,uint256,uint256)"
+      ]
+    }
+  ]
+}

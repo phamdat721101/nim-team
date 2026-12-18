@@ -3,7 +3,7 @@ import { createRequire } from 'node:module';
 import { basename, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import type { Hex } from 'viem';
-import { loadRegistry } from '../config/registry.ts';
+import { loadParams, loadRegistry } from '../config/registry.ts';
 import { host, paths, WS_ROOT } from '../config/runtime.ts';
 import { reconcile } from '../control-plane/reconcile.ts';
 import { StateStore } from '../state/stores.ts';
@@ -18,7 +18,7 @@ const EXTRA_XRPL = host.extraXrplPaths;
 const FEEDS: Record<number, string> = { 8453: '0x71041dddad3595F9CEd3DcCFBe3D1F4b0a16Bb70', 42161: '0x639Fe6ab55C921f74e7fac1ee960C0B6293ba612' };
 
 type G = typeof globalThis & { [FLAG]?: GuardState };
-interface GuardState { info: ModeInfo; process: string; simulated: Map<string, SimResult>; counts: { evm: number; xrpl: number; sui: number; limitless: number } }
+interface GuardState { info: ModeInfo; paramsHash: string; process: string; simulated: Map<string, SimResult>; counts: { evm: number; xrpl: number; limitless: number } }
 
 const store = () => new StateStore(join(WS_ROOT, 'state'));
 const say = (m: string) => console.log(`\x1b[36m[SIM-GUARD]\x1b[0m ${m}`);
@@ -31,7 +31,7 @@ function writeTrace(st: GuardState, chain: Caip2, ref: string, ok: boolean, reas
       { stage: 4, ok, reason: ok ? 'OK' : reason, ms: 0, metrics: { process: st.process, ...metrics } },
       { stage: 5, ok: verdict !== 'REJECTED_POLICY_VIOLATION', reason, ms: 0, metrics: { verdict, mode: st.info.mode } },
     ],
-    decision: { verdict, reason, policyHash: st.info.policyHash ?? '', paramsHash: '', expectedNetMicroUsd: netMicro, notionalMicroUsd: 0,
+    decision: { verdict, reason, policyHash: st.info.policyHash ?? '', paramsHash: st.paramsHash, expectedNetMicroUsd: netMicro, notionalMicroUsd: 0,
       costs: { dexMicroUsd: 0, flashMicroUsd: 0, jitMicroUsd: 0, gasMicroUsd: Number(metrics.gasMicroUsd ?? 0), proofMicroUsd: 0 }, simDeltas: [] },
   };
   try { store().appendTrace(t); } catch (e) { say(`trace write failed: ${(e as Error).message}`); }
@@ -204,26 +204,6 @@ function patchXrpl(st: GuardState): void {
   }
 }
 
-// ---------------- Sui (gRPC client) ----------------
-async function patchSui(st: GuardState): Promise<void> {
-  const file = join(SCRIPTS_DIR, 'node_modules', '@mysten', 'sui', 'dist', 'grpc', 'client.mjs');
-  if (!existsSync(file)) return;
-  const mod = await import(pathToFileURL(file).href) as { SuiGrpcClient?: { prototype: Record<string, unknown> } };
-  const proto = mod.SuiGrpcClient?.prototype as (Record<string, (...a: any[]) => Promise<any>> /* eslint-disable-line @typescript-eslint/no-explicit-any */ & { __dwPatched?: boolean }) | undefined;
-  if (!proto || proto.__dwPatched) return;
-  const orig = proto.signAndExecuteTransaction!;
-  proto.signAndExecuteTransaction = async function (this: { simulateTransaction(i: unknown): Promise<Record<string, unknown>> }, input: { transaction: unknown; include?: unknown }) {
-    if (st.info.mode === 'LIVE_GATED') return orig.call(this, input);
-    const sim = await this.simulateTransaction({ transaction: input.transaction, include: { effects: true } }) as { $kind?: string; Transaction?: { effects?: { status?: { success?: boolean } } } };
-    const ok = sim.$kind === 'Transaction' && !!sim.Transaction?.effects?.status?.success;
-    st.counts.sui++;
-    writeTrace(st, 'sui:mainnet', `sui:${Date.now()}`, ok, ok ? 'OK' : 'SIM_REVERT', 'SHADOW_ONLY', { chain: 'sui:mainnet' });
-    say(`${st.process} Sui signAndExecute SIMULATED success=${ok}`);
-    return { ...sim, Transaction: { ...(sim.Transaction ?? {}), digest: 'SIMULATED' }, simulated: true };
-  };
-  proto.__dwPatched = true;
-}
-
 // ---------------- Limitless (off-chain CLOB orders) ----------------
 async function patchLimitless(st: GuardState): Promise<void> {
   const file = join(SCRIPTS_DIR, 'node_modules', '@limitless-exchange', 'sdk', 'dist', 'index.mjs');
@@ -243,18 +223,23 @@ async function patchLimitless(st: GuardState): Promise<void> {
   proto.__dwPatched = true;
 }
 
+/** Hash of config/strategy-params.json, so process traces can be split by params version. Empty only if unreadable (reported). */
+function currentParamsHash(): string {
+  try { return loadParams(paths.params).paramsHash; } catch (e) { say(`paramsHash unavailable: ${(e as Error).message.slice(0, 100)}`); return ''; }
+}
+
 /** Idempotent. Installs every hook for the current process; returns the resolved mode. */
 export async function installSimulationGuard(): Promise<ModeInfo> {
   const g = globalThis as G;
   if (g[FLAG]) return g[FLAG]!.info;
   const info = resolveMode();
-  const st: GuardState = { info, process: basename(process.argv[1] ?? 'unknown'), simulated: new Map(), counts: { evm: 0, xrpl: 0, sui: 0, limitless: 0 } };
+  const st: GuardState = { info, paramsHash: currentParamsHash(), process: basename(process.argv[1] ?? 'unknown'), simulated: new Map(), counts: { evm: 0, xrpl: 0, limitless: 0 } };
   g[FLAG] = st;
   installFetch(st);
-  for (const [name, fn] of [['ethers', () => patchEthers(st)], ['xrpl', () => patchXrpl(st)], ['sui', () => patchSui(st)], ['limitless', () => patchLimitless(st)]] as const) {
+  for (const [name, fn] of [['ethers', () => patchEthers(st)], ['xrpl', () => patchXrpl(st)], ['limitless', () => patchLimitless(st)]] as const) {
     try { await fn(); } catch (e) { say(`${name} hook skipped: ${(e as Error).message.slice(0, 100)}`); }
   }
   say(`mode=${info.mode} (${info.why}) process=${st.process} — ${info.mode === 'SIMULATE' ? 'no transaction or order will leave this machine' : 'gated live sends'}`);
-  process.on('exit', () => { const c = st.counts; if (c.evm + c.xrpl + c.sui + c.limitless) say(`simulated: evm=${c.evm} xrpl=${c.xrpl} sui=${c.sui} limitless=${c.limitless}`); });
+  process.on('exit', () => { const c = st.counts; if (c.evm + c.xrpl + c.limitless) say(`simulated: evm=${c.evm} xrpl=${c.xrpl} limitless=${c.limitless}`); });
   return info;
 }

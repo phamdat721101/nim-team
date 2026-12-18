@@ -24,7 +24,7 @@ interface LocalConfig { hostScriptsDir?: string; contractsDir?: string; extraXrp
 const localPath = join(WS_ROOT, 'config/local.json');
 const local: LocalConfig = existsSync(localPath) ? (JSON.parse(readFileSync(localPath, 'utf8')) as LocalConfig) : {};
 
-/** Host scripts the sim guard also wraps (their ethers / xrpl / Sui / Limitless copies). Skipped when the folder is absent. */
+/** Host scripts the sim guard also wraps (their ethers / xrpl / Limitless copies). Skipped when the folder is absent. */
 export const host = {
   scriptsDir: process.env.DW_HOST_SCRIPTS_DIR || resolve(WS_ROOT, local.hostScriptsDir ?? '../scripts'),
   extraXrplPaths: [...(process.env.DW_EXTRA_XRPL ?? '').split(':').filter(Boolean), ...(local.extraXrplPaths ?? [])],
@@ -49,6 +49,7 @@ export function resolvePlaceholders(text: string, env: NodeJS.ProcessEnv = proce
 
 export interface Runtime {
   rpc: Record<string, string>;
+  wsRpc: Record<string, string>;
   uniswapxApi: string;
   stateDir: string;
   signers: { operator?: string; sessionKey?: string; xrplDelegateSeed?: string };
@@ -57,11 +58,14 @@ export interface Runtime {
 export function loadRuntime(env: NodeJS.ProcessEnv = process.env): Runtime {
   const doc = parse(resolvePlaceholders(readFileSync(paths.runtime, 'utf8'), env)) as {
     signers: { operator?: string; session_key?: string; xrpl_delegate_seed?: string };
-    rpc: Record<string, string>; uniswapx_api: string; state_dir: string;
+    rpc: Record<string, string>; ws_rpc?: Record<string, string>; uniswapx_api: string; state_dir: string;
   };
   const blank = (v?: string | null) => (v ? v : undefined);
+  const wsRpc: Record<string, string> = {};
+  for (const [k, v] of Object.entries(doc.ws_rpc ?? {})) if (v) wsRpc[k] = v;
+  if (!wsRpc['eip155:8453'] && wsRpc['eip155:8453:fallback']) wsRpc['eip155:8453'] = wsRpc['eip155:8453:fallback'];
   return {
-    rpc: doc.rpc, uniswapxApi: doc.uniswapx_api, stateDir: resolve(WS_ROOT, doc.state_dir),
+    rpc: doc.rpc, wsRpc, uniswapxApi: doc.uniswapx_api, stateDir: resolve(WS_ROOT, doc.state_dir),
     signers: { operator: blank(doc.signers.operator), sessionKey: blank(doc.signers.session_key), xrplDelegateSeed: blank(doc.signers.xrpl_delegate_seed) },
   };
 }
