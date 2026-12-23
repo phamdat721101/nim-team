@@ -21,7 +21,7 @@ Each gap is anchored to evidence from the research and validated against the 13-
 - **Tequ** has 40+ articles on Zenn / Qiita / Note in Japanese covering XRPL primitives at depth (Hooks, AMM, Clawback, MPT, DID, Clio, NFT, IOU, blackholing, XLS-20, XLS-14, etc.) — the Japanese-language standard
 - **Korean-language XRPL content** exists at moderate depth via XRP Seoul + Korea University / Yonsei UBRI partnerships
 - **Vietnamese-language XRPL content**: ZERO at Tequ-equivalent depth
-- **Brian Pham (Viet Builder Hub)** is listed as XRPL SEA Ambassador but operates as community organizer, not deep technical content producer
+- **[contact removed] (Viet Builder Hub)** is listed as XRPL SEA Ambassador but operates as community organizer, not deep technical content producer
 - **APAC DAO** does Twitter AMAs in English; Vietnamese coverage is light
 - **The empty room**: 100M-population Vietnamese-speaking developer market with active sqrDAO + Team1VN + SuperteamVN + Risein audiences but no Vietnamese-language XRPL primary-source corpus
 
@@ -93,10 +93,10 @@ Each gap is anchored to evidence from the research and validated against the 13-
 **The evidence**:
 
 - **sqrDAO**: 100+ active members, Solana + Lisk seasons of sqrBUIDL — no XRPL-primary Chad currently
-- **APAC DAO**: Nicole Yap is XRPL SEA co-founder but APAC DAO is multi-chain by design, not XRPL-primary
+- **APAC DAO**: [contact removed] is XRPL SEA co-founder but APAC DAO is multi-chain by design, not XRPL-primary
 - **Superteam VN**: Solana-only by mandate
 - **Rise In**: 25+ ecosystem partners, courses across Stellar / Solana / Sui / Celo / Flare / Aptos / Stacks / etc. — **no Build on XRPL course track currently**
-- **Brian Pham Viet Builder Hub**: XRPL SEA Ambassador but operates as community organizer, not technical DevRel inside the 4 ambassador surfaces
+- **[contact removed] Viet Builder Hub**: XRPL SEA Ambassador but operates as community organizer, not technical DevRel inside the 4 ambassador surfaces
 
 **Why this matters**: the Vietnamese builder graph runs on personal relationships + in-person vetting. An XRPL-primary DevRel who shows up at sqrDAO meetups, hosts APAC DAO ABC track sessions, places Earn bounties on Superteam VN, and authors a Build on XRPL course on Rise In becomes the **single most-connected Vietnamese-language XRPL technical voice** within 90-180 days. No competitor.
 
@@ -191,7 +191,7 @@ This is the role we propose to formalize and pitch. Defined precisely so it's pi
 - Wave 9/10 community-led initiative grant authorship (Anchor X3)
 - Cross-chain bridge content (XRPL ↔ Flare / Sui / Solana / Base)
 - AI-native DevRel operator stack (skills + brain federation; reduces 1 DevRel to 5-team-equivalent output)
-- XRPL APAC partner DM coordination (Phuc Incubeetor + Jonathan Bees + Nicole Yap APAC DAO + Brian Pham Viet Builder Hub)
+- XRPL APAC partner DM coordination ([contact removed] + [contact removed] + [contact removed] APAC DAO + [contact removed] Viet Builder Hub)
 
 **Out of scope** (explicitly):
 
@@ -277,11 +277,11 @@ The role can be funded through 4 different surfaces. Pursue all 4 in parallel; w
 
 **Pitch surface**:
 
-- Email Nicole Yap (`nicole@apacdao.net`) — leverage 2026-06-09 XRPFi DevRel proof-of-work email as the opening artifact
+- Email [contact removed] (`[contact removed]`) — leverage 2026-06-09 XRPFi DevRel proof-of-work email as the opening artifact
 - Pitch as: APAC DAO XRPL technical co-host for Tour 2.0 + ABC dev pillar XRPL track
 - Bundle: APAC DAO's GTM-as-a-service expertise + our technical specialty + Wave 9/10 funding
 
-**Pros**: most natural fit (same sub-graph); fastest close (Nicole Yap is approachable, APAC DAO is already running XRPL co-host infrastructure)
+**Pros**: most natural fit (same sub-graph); fastest close ([contact removed] is approachable, APAC DAO is already running XRPL co-host infrastructure)
 **Cons**: lowest compensation tier; APAC DAO is multi-chain (might dilute XRPL focus over time)
 **Probability of close**: 60% within 90 days (highest)
 
@@ -308,7 +308,7 @@ If the role lands in 90 days, here's what the first 90 days look like.
 | Day | Action | Output |
 |---|---|---|
 | 1-5 | Ship the 1-page DevRel-in-Residence proposal (PDF + Substack post + Notion page); send to all 4 paths simultaneously | Proposal sent to 4 surfaces |
-| 6-10 | Follow-up calls / Zooms with each surface that responds (Ripple DevRel + XRPL Foundation + Tenity + Nicole Yap) | 1-2 verbal soft-yes |
+| 6-10 | Follow-up calls / Zooms with each surface that responds (Ripple DevRel + XRPL Foundation + Tenity + [contact removed]) | 1-2 verbal soft-yes |
 | 11-20 | Ship XRPL Japan Community Day Jun 21 demo ($10K USD prize achievable) — proof of demo capability | $10K prize + Japan visibility |
 | 21-30 | Sign 1 of 4 path agreements; begin Wave 10 grant draft for whichever didn't sign | Path locked + Wave 10 in flight |
 
@@ -345,7 +345,7 @@ Qualitative:
 
 - Recognized XRPL APAC DevRel voice in Vietnamese-language ecosystem
 - Active in 4 ambassador surfaces (sqrDAO + APAC DAO + SuperteamVN + Risein with XRPL XRPL focus added)
-- Phuc Incubeetor + Jonathan + Nicole + Brian Pham + Tenity team all in 1 group chat
+- [contact removed] + [contact removed] + [contact removed] + [contact removed] + Tenity team all in 1 group chat
 - Ripple DevRel team aware (whether direct hire closed or not)
 
 ---
@@ -358,7 +358,7 @@ Below is the actual sendable text. Customize the salutation per recipient.
 
 **Subject**: XRPL APAC DevRel-in-Residence proposal — Vietnamese-language anchor + 12-week tutorial + standards authorship
 
-**To**: [Ripple DevRel / XRPL Foundation grants / Tenity team / Nicole Yap]
+**To**: [Ripple DevRel / XRPL Foundation grants / Tenity team / [contact removed]]
 
 Hi [Name],
 

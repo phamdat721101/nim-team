@@ -36,8 +36,8 @@
 ## Proposed CLAUDE.md diff
 
 ```diff
--1. **sqrDAO** — 100+ active members / 3,700+ builder network (Castelian/Leo Pham founder)
--2. **APAC DAO HCMC** — 3,000+ members / 4M+ enthusiasts (Nicole Yap founder; also XRPL SEA + 8SIAN)
+-1. **sqrDAO** — 100+ active members / 3,700+ builder network ([contact removed] founder)
+-2. **APAC DAO HCMC** — 3,000+ members / 4M+ enthusiasts ([contact removed] founder; also XRPL SEA + 8SIAN)
 -3. **Superteam VN** — 1,000+ members (Kevin dual-Chad bridge with sqrDAO)
 -4. **Risein** — 400K global developers / 60K APAC / free training school (Stellar Vietnam UniTour partner)
 +(Refreshed 2026-11-24 — research/cross-product/2026-11-24-web3-community-baseline-refresh/)

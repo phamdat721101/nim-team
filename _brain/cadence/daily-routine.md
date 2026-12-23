@@ -55,10 +55,10 @@ Each weekday has a primary chain-rail theme + a fixed lighthouse-DM target. **Th
 
 | Day | Primary theme | Secondary | DM rotation target | Cash gate |
 |---|---|---|---|---|
-| **Mon** | **Top-1 XRPL+Flare ship-day** + Substack publish | Top-3 arb-mem deploy | sqrDAO operator (Long Pham / Castelian) — Vietnamese-language opener | – |
-| **Tue** | Top-1 (Wave 9 work, XRPL contract testing) | Top-3 arb-mem PRs | Nicole Yap (APAC DAO + XRPL SEA) — English | – |
+| **Mon** | **Top-1 XRPL+Flare ship-day** + Substack publish | Top-3 arb-mem deploy | sqrDAO operator ([contact removed]) — Vietnamese-language opener | – |
+| **Tue** | Top-1 (Wave 9 work, XRPL contract testing) | Top-3 arb-mem PRs | [contact removed] (APAC DAO + XRPL SEA) — English | – |
 | **Wed** | Top-1 demo build + Top-2 GOAT BTC-LP demo | Top-3 | OverGuild HCMC operator — Vietnamese | – |
-| **Thu** | Top-2 Initia grant draft + Initia demo | Top-1 follow-ups | Brian Pham (XRPL Vietnam ambassador) — Vietnamese | – |
+| **Thu** | Top-2 Initia grant draft + Initia demo | Top-1 follow-ups | [contact removed] (XRPL Vietnam ambassador) — Vietnamese | – |
 | **Fri** | **Cash-gate retro** + grants polish + Substack #N+1 draft | Sui Overflow Walrus track work | 1 of 8 Cardano VN Builder Series alums (rotate weekly) — Vietnamese | **Friday cash gate runs 16:00-17:00** |
 | **Sat** | Special: Jun 21 demo / Sui Overflow submission / partner Loom calls | – | Optional: 1 in-person coffee (HCMC) | – |
 | **Sun** | **REST. No code. No DMs. No Substack writing.** Allowed: read, family, walk, journal. | – | – | – |

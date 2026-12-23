@@ -113,7 +113,7 @@ Title v2 (drafted): **"BTCFi × Agentic Payments: How HyperMove Sits at the Inte
 
 Plus **carryover sustained**: confirm Dev Advocates Program application submitted (T+6 days now) + DM @bxHyperMove handle clarification (T+8 days since first DM).
 
-**Justification:** Substack #17 launches Jul 1 alongside hypermove.dev Sprint 1 (per `research/hypermove/2026-06-24-deep-research-and-prd-package/`). BotanIX failure (Jun 25) lands today as the SIXTH compounding narrative — survivor-side framing. Drafting the sixth-pillar paragraph today gives 5 days for revision + bilingual VN translation + 5 sponsored-variant pitches (Frax Foundation + sqrDAO Castelian + Coin68 + Bigcoin) per `2026-06-24-stabled-up-38-stablecoin-agentic-ecommerce-1000-usd-24h.md`. Compounds **$1K-in-24h Stabled Up play** with **HyperMove launch arc** + **BTCFi-survivor positioning**.
+**Justification:** Substack #17 launches Jul 1 alongside hypermove.dev Sprint 1 (per `research/hypermove/2026-06-24-deep-research-and-prd-package/`). BotanIX failure (Jun 25) lands today as the SIXTH compounding narrative — survivor-side framing. Drafting the sixth-pillar paragraph today gives 5 days for revision + bilingual VN translation + 5 sponsored-variant pitches (Frax Foundation + sqrDAO [contact removed] + Coin68 + Bigcoin) per `2026-06-24-stabled-up-38-stablecoin-agentic-ecommerce-1000-usd-24h.md`. Compounds **$1K-in-24h Stabled Up play** with **HyperMove launch arc** + **BTCFi-survivor positioning**.
 
 **Time today**: 1.5h Substack #17 sixth-pillar paragraph drafting + 30 min DM follow-up @bxHyperMove + 15 min Dev Advocates confirmation = **~2.25h**.
 

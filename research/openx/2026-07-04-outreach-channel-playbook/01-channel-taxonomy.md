@@ -39,7 +39,7 @@ Priority = (Reach × Fit) / Effort. Higher = better.
 - Agent infra: @b3dotfun (AnySpend) + @MoonPay (OWS) + @merit_systems (AgentCash, mppscan) + @claw_ai + @cursor_ai
 - OSS: @jessevincent (obra) + @tim_smart (effect-mcp) + @gabedemesa
 - Web3: @dopplerfi + @s_alderoty + @Vet_X0 + @dennisonbertram + @maxluck95 + @fassko
-- Vietnamese: @castelian (sqrDAO) + @nicole_apacdao + @kevinsupervn + @tunguyen_team1vn
+- Vietnamese: [contact removed] (sqrDAO) + [contact removed] + @kevinsupervn + [contact removed]
 
 ### T1.3 LinkedIn (linkedin.com/in/phamnim)
 
@@ -148,9 +148,9 @@ Priority = (Reach × Fit) / Effort. Higher = better.
 **Priority**: **⭐⭐⭐⭐⭐** for Vietnamese personas (A + F)
 
 **Key Telegram contacts** (from Jun 13 APAC + Jun 22 Toku sessions):
-- @phucpy (Phuc Incubeetor — XRPL SEA org)
-- @castelian (sqrDAO founder)
-- @nicole_apac (Nicole Yap — APAC DAO)
+- [contact removed] ([contact removed] — XRPL SEA org)
+- [contact removed] (sqrDAO founder)
+- [contact removed] ([contact removed] — APAC DAO)
 - Superteam VN Telegram group
 - sqrDAO members group
 
@@ -278,7 +278,7 @@ Covered in T1.7 (target 1-2 interviews in Day-30 → Day-90 window post-PRD-U fl
 ### T5.3 Accelerator / cohort applications
 
 - **Tenity XRPL Accelerator Cohort VIII** — apply Mon Jul 20 (per Jun 30 GOAT-XRPL community leverage plan)
-- **APAC DAO Builder Tour 2.0** — pitch via Nicole Yap Q4 stop
+- **APAC DAO Builder Tour 2.0** — pitch via [contact removed] Q4 stop
 - **Superteam Breakout Batch** — apply for Q4 cohort
 - **Network School Ignition Season 3** — Solana-adjacent but agentic-AI overlap
 

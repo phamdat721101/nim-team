@@ -1,6 +1,6 @@
 # 00 — TL;DR
 
-> *"XRPL has 4 active APAC funnels — Japan (SBI institutional + ¥10B blockchain bond + Yoshitaka Kitao Ripple board), Korea (XRP Seoul + Korea Financial Innovation Program ₩32M + KBW co-located hackathons + K-Bank remittance partnership), SEA (XRPL SEA org + APAC DAO 4-city builder tour + Incubeetor Phuc Jonathan), and Singapore (Ripple × Tenity XRPL Accelerator $200K × cohort × 2/year + NUS UBRI Connect + MAS BLOOM). The combined APAC builder capital deployed in 2025-26 is $15M-$25M. Yet there is no Vietnamese-language XRPL ambassador surface, no Vietnam-only XRPL hackathon, and no agentic-payment SDK with native MPT support in the entire APAC builder pool. We close all three gaps in Q3-Q4 2026."*
+> *"XRPL has 4 active APAC funnels — Japan (SBI institutional + ¥10B blockchain bond + Yoshitaka Kitao Ripple board), Korea (XRP Seoul + Korea Financial Innovation Program ₩32M + KBW co-located hackathons + K-Bank remittance partnership), SEA (XRPL SEA org + APAC DAO 4-city builder tour + Incubeetor [contact removed] [contact removed]), and Singapore (Ripple × Tenity XRPL Accelerator $200K × cohort × 2/year + NUS UBRI Connect + MAS BLOOM). The combined APAC builder capital deployed in 2025-26 is $15M-$25M. Yet there is no Vietnamese-language XRPL ambassador surface, no Vietnam-only XRPL hackathon, and no agentic-payment SDK with native MPT support in the entire APAC builder pool. We close all three gaps in Q3-Q4 2026."*
 
 ## Direct answer to the user's three questions
 
@@ -12,7 +12,7 @@ Through **4 distinct national funnels** in 2025-26, each with its own capital po
 |---|---|---|---|---|
 | **Japan** | SBI Holdings (Yoshitaka Kitao Ripple board) + Ripple | ¥10B blockchain bond Feb 2026 + ¥100-200B at Ripple IPO + UBRI partnerships | XRP Tokyo 2026 (Apr) + XRPL Japan Community Day Jun 21 ($10K) | Continuous |
 | **Korea** | Seoul Fintech Lab + XRPL Korea + Yonsei + Korea University | ₩32M Korea Financial Innovation Program + Korea University $1.1M 6-year UBRI + Yonsei renewed UBRI | XRP Seoul 2025/2026 (KBW co-located, Sep) + XRPL Hackathon Seoul 2025 (150+ ppl, 30 teams) | Annual peak Sep (KBW) |
-| **SEA** (Vietnam/Thailand/Singapore/Indonesia) | Incubeetor (Phuc + Jonathan) + APAC DAO (Nicole Yap) | XRPL SEA Hackathon 2024 $10K + bounty pools | XRPL SEA Hackathon (last in Bangkok Nov 2024) + 4-city builder tour (Bali / Singapore / HCMC / Hanoi) | TBD 2026 cycle |
+| **SEA** (Vietnam/Thailand/Singapore/Indonesia) | Incubeetor ([contact removed] + [contact removed]) + APAC DAO ([contact removed]) | XRPL SEA Hackathon 2024 $10K + bounty pools | XRPL SEA Hackathon (last in Bangkok Nov 2024) + 4-city builder tour (Bali / Singapore / HCMC / Hanoi) | TBD 2026 cycle |
 | **Singapore** (institutional / corporate) | Ripple × Tenity + NUS + MAS | Tenity XRPL Accelerator $200K × 14 startups × 2 cohorts/year + UBRI Connect | XRPL Apex 2025 (Singapore Jun 10-13) + Apex 2026 NYC + UBRI Connect at NUS | Biannual (Tenity Mar + Sep) |
 
 Plus the **Hong Kong Financial Innovation Program (HFIP)** opened Jun 8, 2026 — Brinc × Ripple — a 5th funnel just spinning up.
@@ -29,8 +29,8 @@ Plus the **Hong Kong Financial Innovation Program (HFIP)** opened Jun 8, 2026 �
 
 **YES, multiple — at least 5 active APAC builder communities**:
 
-1. **XRPL SEA** (`xrplsea.org`) — operated by Incubeetor (`incubeetor.com`); Phuc on Telegram (`phucpy`) is the entry point; Jonathan is Managing Partner. 6 named ambassadors (Jonathan, **Nicole Yap APAC DAO**, Kenneth Lee WeAD, Cris Tweendee, Ryan Au Kima, Brian Pham Viet Builder Hub) plus 9 more. Run XRPL SEA Hackathon (last 2024 with $10K + $5K + $2K Mainnet track and $8K + $4K + $2K EVM Sidechain track), online quiz program, builder meetups across Indonesia / Singapore / HCMC / Hanoi.
-2. **APAC DAO** (`apacdao.net`) — Nicole Yap; HCMC HQ; 3,000+ members across 15+ countries; runs ABC (Always Building Code) dev pillar; co-host of 2024 XRPL SEA tour; cross-link with sqrDAO + Superteam VN.
+1. **XRPL SEA** (`xrplsea.org`) — operated by Incubeetor (`incubeetor.com`); [contact removed] on Telegram (`[contact removed]`) is the entry point; [contact removed] is Managing Partner. 6 named ambassadors ([contact removed], **[contact removed] APAC DAO**, Kenneth Lee WeAD, Cris Tweendee, Ryan Au Kima, [contact removed] Viet Builder Hub) plus 9 more. Run XRPL SEA Hackathon (last 2024 with $10K + $5K + $2K Mainnet track and $8K + $4K + $2K EVM Sidechain track), online quiz program, builder meetups across Indonesia / Singapore / HCMC / Hanoi.
+2. **APAC DAO** (`apacdao.net`) — [contact removed]; HCMC HQ; 3,000+ members across 15+ countries; runs ABC (Always Building Code) dev pillar; co-host of 2024 XRPL SEA tour; cross-link with sqrDAO + Superteam VN.
 3. **XRPL Japan** — active community (twitter `@XRPL_Japan` likely; Luma `luma.com/f6sqrx4j`); June 21 2026 Community Day + Demo Day with $10K USD prize + NFT giveaways.
 4. **XRP Seoul** (`xrp-seoul.com`) — annual KBW-co-located conference, 40+ countries, "Asia's largest XRP & Web3 conference" Sep 2025.
 5. **NUS XRPL Student Builder Residency** — 2026 cohort produced Verix (XRPL trust layer for agentic economy by Sumit). Singapore-academic surface.

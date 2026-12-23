@@ -50,7 +50,7 @@ The earn schedule is designed to:
 
 Per today's ecosystem-growth deep-dive + Jun 13 + Jun 19 XRPL APAC sessions:
 - **Tequ owns Japanese-language XRPL DevRel** (40+ Japanese posts, XLS-30d author, XRPLF + Xahau org member)
-- **Phuc Incubeetor + Nicole Yap own SEA-English XRPL DevRel** (XRPL SEA + APAC DAO)
+- **[contact removed] + [contact removed] own SEA-English XRPL DevRel** (XRPL SEA + APAC DAO)
 - **Yoshitaka Kitao (SBI) + Korea Financial Innovation Program partially fill Korean slot**
 - **Vietnamese-language XRPL DevRel slot is EMPTY across all 4 priority rooms** (sqrDAO + APAC DAO + Superteam VN + Risein)
 
@@ -165,7 +165,7 @@ Build-to-earn is **NOT another grants program**. It's a **graduated funnel that 
 
 ### §3.4 Stage 4 — ONBOARD (target: 5 Wave 9/10 grants + 1 Tenity admission Day-90)
 
-**Activity:** Builder applies for Wave 9/10 grant + Tenity Cohort VIII with their shipped project. Pham helps prepare applications + warm-relationship intros via existing XRPL contacts (@_tequ_ + @dangell7 + @RomThpt + @s_alderoty + Phuc + Nicole).
+**Activity:** Builder applies for Wave 9/10 grant + Tenity Cohort VIII with their shipped project. Pham helps prepare applications + warm-relationship intros via existing XRPL contacts (@_tequ_ + @dangell7 + @RomThpt + @s_alderoty + [contact removed] + [contact removed]).
 
 **Earn mechanism:** **Wave 9/10 grant up to $200K per project + Tenity Cohort VIII $200K** (program-level grant from XRPL itself; Pham facilitates but doesn't pay).
 
@@ -273,7 +273,7 @@ Methodology: 15 universal frames from `cross-product/2026-06-03-capitalflows-pur
 
 | Week | Deliverables | Pham hours | Acceptance criteria |
 |---|---|---|---|
-| **W1 (Mon Jun 29 - Sun Jul 5)** | xrpl-vn.phamnim.dev landing page live + Substack #18 Vietnamese launch post + 6 named warm DMs (Tequ + Phuc + Nicole + sqrDAO + Superteam VN + Tenity) + tutorial #1 published Vietnamese | 8h | Landing page live; ≥10 form completions; Substack #18 published |
+| **W1 (Mon Jun 29 - Sun Jul 5)** | xrpl-vn.phamnim.dev landing page live + Substack #18 Vietnamese launch post + 6 named warm DMs (Tequ + [contact removed] + [contact removed] + sqrDAO + Superteam VN + Tenity) + tutorial #1 published Vietnamese | 8h | Landing page live; ≥10 form completions; Substack #18 published |
 | **W2 (Jul 6-12)** | Wave 9/10 application submitted (program-level grant $75K + per-builder cohort prize $50K = $125K total ask) + Tutorial #2-3 published + tutorial completion x402 payouts wired | 6h | Wave 9/10 application submitted; ≥30 form completions; ≥5 tutorial #1 completions |
 | **W3 (Jul 13-19)** | Tenity Cohort VIII application submitted + Tutorial #4-6 published + first community Discord launched (xrpl-vn.discord.gg or similar) | 6h | Tenity application submitted; Discord live; ≥10 tutorial completions across W1-3 |
 | **W4 (Jul 20-26)** | Tutorial #7-9 published + first 5 builders begin Stage 3 (BUILD) + first stage-3 bounty payouts | 4h | 5 builders begin Stage 3; first $100 bounty paid |
@@ -324,7 +324,7 @@ Methodology: 15 universal frames from `cross-product/2026-06-03-capitalflows-pur
 
 | Source | Day-90 weighted EV | Probability | Notes |
 |---|---|---|---|
-| Wave 9/10 program-level grant ($125K ask) | $50K | 40% | Pre-relationship with @_tequ_ + @s_alderoty + Phuc warmth |
+| Wave 9/10 program-level grant ($125K ask) | $50K | 40% | Pre-relationship with @_tequ_ + @s_alderoty + [contact removed] warmth |
 | Tenity Cohort VIII admission ($200K + Demo Day) | $40K | 20% | Vietnamese-language angle differentiates |
 | Per-builder Wave 9/10 (5 builders × $50K avg) | $50K | 40% | 5 builders × 40% success rate × $50K avg grant size × Pham's 5% application fee = $5K direct |
 | Sponsored cohort bounties (Anthropic + Coinbase + Cloudflare) | $25K | 30% | Aligned with AgentKit sunset displacement window |
@@ -345,7 +345,7 @@ Methodology: 15 universal frames from `cross-product/2026-06-03-capitalflows-pur
 
 ### §8.1 5 Tigers (real risks)
 
-**T1 — No Vietnamese builders attract Day-30 (35% probability)**. Despite Pham's existing sqrDAO + Superteam VN + Risein relationships, Vietnamese builders may not respond. Mitigation: Substack #18 audience targeting + 12-DM cold outreach + APAC DAO Tour 2.0 first-stop demo + xrpl-vn.phamnim.dev SEO + Tequ + Phuc + Nicole cross-promotion.
+**T1 — No Vietnamese builders attract Day-30 (35% probability)**. Despite Pham's existing sqrDAO + Superteam VN + Risein relationships, Vietnamese builders may not respond. Mitigation: Substack #18 audience targeting + 12-DM cold outreach + APAC DAO Tour 2.0 first-stop demo + xrpl-vn.phamnim.dev SEO + Tequ + [contact removed] + [contact removed] cross-promotion.
 
 **T2 — Wave 9/10 rejects program-level grant (40% probability)**. Wave 9/10 has historically funded individual projects, not program-level grants. Mitigation: position program as "5 individual grants pre-vetted" + frame Pham as primary applicant with sub-grant structure + warm-relationship via @s_alderoty + @_tequ_ + reference HyperMove × GOAT funded Jun 16 as precedent.
 
@@ -400,7 +400,7 @@ Methodology: 15 universal frames from `cross-product/2026-06-03-capitalflows-pur
 **Mon Jun 29:**
 1. Register `xrpl-vn.phamnim.dev` (if not already; sister site to xrpl-hub.phamnim.dev validated Jun 19)
 2. Draft Substack #18 Vietnamese launch post — *"Vietnamese AI Builder Hub trên XRPL: Học, Xây dựng, Kiếm tiền"*
-3. Draft 8-DM warm outreach list: @_tequ_ + @phucpy (Phuc Incubeetor) + @nicole.yap (APAC DAO) + Castelian (sqrDAO) + Kevin (Superteam VN) + Risein team + Tenity team + @s_alderoty
+3. Draft 8-DM warm outreach list: @_tequ_ + [contact removed] ([contact removed]) + [contact removed] (APAC DAO) + [contact removed] (sqrDAO) + Kevin (Superteam VN) + Risein team + Tenity team + @s_alderoty
 
 **Tue-Wed Jun 30 - Jul 1:**
 4. xrpl-vn.phamnim.dev landing page MVP live: hero + 5-stage funnel diagram + Stage 1 form

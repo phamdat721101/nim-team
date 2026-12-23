@@ -88,15 +88,15 @@ XRPL has transitioned in 14 days from *"the agentic-payment-ready ledger if Ripp
 
 From the 06-19 synthesis session + today's data:
 
-1. **Vietnamese-language XRPL DevRel chair** — empty across all 4 priority APAC rooms (sqrDAO, APAC DAO, Superteam VN, Risein). Tequ owns Japanese; Phuc + Nicole own SEA in English; Korea has its own track; **Vietnamese ambassador surface = empty**. Pham is the only candidate with shipped code + 36 npm versions + 3 Substack guides.
+1. **Vietnamese-language XRPL DevRel chair** — empty across all 4 priority APAC rooms (sqrDAO, APAC DAO, Superteam VN, Risein). Tequ owns Japanese; [contact removed] + [contact removed] own SEA in English; Korea has its own track; **Vietnamese ambassador surface = empty**. Pham is the only candidate with shipped code + 36 npm versions + 3 Substack guides.
 2. **Client-side agent-callable XRPL dApp UX** — zero of 7 existing XRPL MCP servers (lgcarrier, tamago-labs, tedlikeskix, RomThpt/mcp-xrpl, AgentTrust, 9rese, Ripple's official AI Starter Kit Nov 2025) ship `.well-known/webmcp.json` or `<script>`-tag client-side surfaces. `@phamnim/web3-webmcp` v0.3 is the first with Mode A self-host (100% USDC) + Mode B hosted-proxy (90/10).
 
 ### The 4 priority APAC rooms (every Vietnam-anchored XRPL project funnels through these)
 
 | Room | Lead operator | Funnel role | Path to engage |
 |---|---|---|---|
-| **sqrDAO** | Castelian / Leo Pham (ex-VC) | Builder DAO — sqrBUIDL accelerator + Web3 Builders' Voice podcast | Submit to sqrBUIDL · attend W3BS · membership pipeline |
-| **APAC DAO** | Nicole Yap (XRPL SEA co-founder + 8SIAN + 3 000+ members) | GTM-as-a-service + 4-city builder tour template | Pitch APAC DAO XRPL Builder Tour 2.0 (Bali / Singapore / HCMC / Da Nang Q4 2026) |
+| **sqrDAO** | [contact removed] (ex-VC) | Builder DAO — sqrBUIDL accelerator + Web3 Builders' Voice podcast | Submit to sqrBUIDL · attend W3BS · membership pipeline |
+| **APAC DAO** | [contact removed] (XRPL SEA co-founder + 8SIAN + 3 000+ members) | GTM-as-a-service + 4-city builder tour template | Pitch APAC DAO XRPL Builder Tour 2.0 (Bali / Singapore / HCMC / Da Nang Q4 2026) |
 | **Superteam VN** | Kevin (sqrDAO ↔ SuperteamVN dual bridge) | Solana-anchored but cross-ecosystem; Earn + Breakout funnel | Cross-listing via Kevin warm intro |
 | **Risein** | Free training school (400 000+ devs / 25+ ecosystem partners) | Hill Journey to Mastery 12-week cohorts; Stellar VN UniTour live | Partner course track: *"Build agentic payment apps with n-payment SDK on XRPL"* 3-week curriculum |
 
@@ -104,10 +104,10 @@ From the 06-19 synthesis session + today's data:
 
 | # | Contact | Handle | Why now | Ask |
 |---|---|---|---|---|
-| 1 | **Phuc Incubeetor** | Telegram `@phucpy` | XRPL SEA operator + Incubeetor MP; we have shipped XRPL code | Coffee at HCMC + XRPL SEA ambassador candidacy + Tenity Cohort VIII intro |
-| 2 | **Nicole Yap** | `nicole@apacdao.net` | APAC DAO + 8SIAN founder; runs the 4-city tour template | Pitch APAC DAO Builder Tour 2.0 Q4 2026, anchored on XLS-x402 + MPT + agentic payment |
-| 3 | **Castelian / Leo Pham** | `@sqrDAO` on X | sqrDAO founder | sqrBUIDL submission + W3BS attendance Q3 |
-| 4 | **Tu Nguyen Team1VN** | `@houyaoi` on X | Avalanche Team1 Vietnam regional lead; cross-ecosystem bridge | Warm intro to sqrDAO + cross-ecosystem speaker exchange |
+| 1 | **[contact removed]** | Telegram `[contact removed]` | XRPL SEA operator + Incubeetor MP; we have shipped XRPL code | Coffee at HCMC + XRPL SEA ambassador candidacy + Tenity Cohort VIII intro |
+| 2 | **[contact removed]** | `[contact removed]` | APAC DAO + 8SIAN founder; runs the 4-city tour template | Pitch APAC DAO Builder Tour 2.0 Q4 2026, anchored on XLS-x402 + MPT + agentic payment |
+| 3 | **[contact removed]** | `@sqrDAO` on X | sqrDAO founder | sqrBUIDL submission + W3BS attendance Q3 |
+| 4 | **[contact removed] Team1VN** | `[contact removed]` on X | Avalanche Team1 Vietnam regional lead; cross-ecosystem bridge | Warm intro to sqrDAO + cross-ecosystem speaker exchange |
 | 5 | **Kevin (Superteam VN)** | Discord | Solana Foundation Vietnam; cross-listing path | Cross-listing of n-payment + xrpl-builder in Superteam VN earn |
 | 6 | **Yoshitaka Kitao** | LinkedIn | SBI CEO + Ripple board; SBI Ripple Asia regulated as JP 3rd-party prepaid issuer Q1 2026; pledged ¥10B blockchain bond | Long-term institutional intro; SBI-XRPL Vietnamese builder cohort |
 
@@ -116,7 +116,7 @@ From the 06-19 synthesis session + today's data:
 - **`@_tequ_`** (Tequ) — Vietnamese-analogue execution + XLS-x402 spec review (he authored XLS-30d AMM).
 - **t54.ai team** — XLS-x402 facilitator interop + cross-link from `xrpl-hub.phamnim.dev`.
 - **XRPL Foundation DevRel** (Wave 9/10 grant draft warm-intro for the closed-XRPL-Grants pivot).
-- **Brian Pham Viet Builder Hub** (XRPL SEA ambassador, distinct from our Pham, Vietnam-resident).
+- **[contact removed] Viet Builder Hub** (XRPL SEA ambassador, distinct from our Pham, Vietnam-resident).
 
 ### The binding surface: `xrpl-hub.phamnim.dev` + `xrpl-vn.phamnim.dev`
 

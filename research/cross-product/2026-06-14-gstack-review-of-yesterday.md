@@ -113,7 +113,7 @@ Every document assumes Pham can sell to:
 - 0 waitlist signups captured
 - 0 DMs sent to test response rates
 - 0 price-point validation (would a SaaS founder pay $25 for a 4-hour AI marketing campaign? unknown)
-- 0 partner conversations ("hi Castelian / Nicole / Tugce, would you accept this pitch?") even informally tested
+- 0 partner conversations ("hi [contact removed] / [contact removed] / Tugce, would you accept this pitch?") even informally tested
 
 This is the biggest gap. **All 7 docs are supply-side designs.** Demand-side validation is the missing column.
 
@@ -158,7 +158,7 @@ Honest priority weighting across the 5 plans, given a ~6-7h/day Pham cap:
 | **arb-mem GTM readiness sprint** (88h) | **YES — primary** | Real product, mainnet flip + Python SDK + first 10 buyers is the highest-leverage closing of F1 cash flow gap. Days 1-15 critical, Days 16-30 polish. |
 | **APAC ambassador outreach** (26h) | **YES — secondary** | Compounds with arb-mem (sqrDAO etc. become distribution surfaces for arb-mem). Run in 1h/day slots, opportunistically. |
 | **OpenX AI-agent repositioning** (47h) | **YES — partial (15h)** | Reorder priority: rewrite README + landing + Twitter bio (Days 1-3, ~7h) ships immediately and compounds with arb-mem mainnet launch. Defer the 5 lighthouse-agent buildouts (~30h) to Days 31-60. |
-| **XRPL APAC DevRel** (10h overlay) | **PARTIAL — 3h only** | Send the Tenity Cohort VIII application + 1 DM to Phuc Incubeetor + 1 DM to Nicole. Defer everything else to Q4. |
+| **XRPL APAC DevRel** (10h overlay) | **PARTIAL — 3h only** | Send the Tenity Cohort VIII application + 1 DM to [contact removed] + 1 DM to [contact removed]. Defer everything else to Q4. |
 | **Existing v0.26 / v0.27 / OpenLoop / arb-loop sprints** (150h) | **YES — keep on track** | Non-negotiable. v0.26 ships Sep 7, v0.27 ships Sep 28; cannot slip without re-triggering Q3 pipeline. |
 
 ### Integrated 30-day calendar (revised)
@@ -170,7 +170,7 @@ Honest priority weighting across the 5 plans, given a ~6-7h/day Pham cap:
 | 8-10 | OpenX `/arbloop` landing rewrite + Twitter bio update | 6h | repositioning |
 | 11-14 | Substack #11 launch announcement (combines arb-mem mainnet + repositioning) | 6h | repositioning + GTM |
 | 15-17 | OpenAPI auto-import + 1-click deploy template + waitlist form | 12h | arb-mem GTM |
-| 18-21 | DM Castelian + DM Nicole + DM Phuc + Risein partner application | 6h | APAC ambassador + XRPL DevRel |
+| 18-21 | DM [contact removed] + DM [contact removed] + DM [contact removed] + Risein partner application | 6h | APAC ambassador + XRPL DevRel |
 | 22-24 | Reputation system + dispute UI ship | 8h | arb-mem GTM |
 | 25-28 | Tenity Cohort VIII application submitted | 4h | XRPL DevRel |
 | 29-30 | Day-30 retrospective + decide which Q4 plans to run | 4h | meta |
@@ -182,7 +182,7 @@ This is **~70% reduction** vs the un-triaged 321h plan. Sustainable for Pham.
 
 - **Day 7**: if mainnet flip + domain swap aren't live by Day 7, escalate (something is technically blocking — revisit infra)
 - **Day 14**: if 0 buyers signed up via waitlist after launch, the AI-native repositioning didn't move the needle — pause Days 15-21 lighthouse-agent buildout, pivot to deeper buyer-interview work instead
-- **Day 21**: if 0 of (Castelian / Nicole / Phuc) responded to DMs, APAC ambassador strategy is too cold — drop the cold-DM approach, find warm-intro paths via existing network instead
+- **Day 21**: if 0 of ([contact removed] / [contact removed] / [contact removed]) responded to DMs, APAC ambassador strategy is too cold — drop the cold-DM approach, find warm-intro paths via existing network instead
 - **Day 30**: refresh the Q3 pipeline math against actual signals; cut anything below 30% closure probability
 
 ---

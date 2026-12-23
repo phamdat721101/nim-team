@@ -86,7 +86,7 @@ This ties us with Q3 unified pipeline (XRPL XLS-x402 + MPT + mcp-generator + OWS
 
 1. **First Vietnamese-language multichain agentic-payment SDK in the APAC builder graph** — 27 chains × 14 protocols × 5 stablecoin rails, with Vietnamese tutorial pipeline (12 weeks Anchor C). Other Vietnamese teams ship vertically (Sky Mavis = Ronin, Oraichain = Cosmos AI, Kyber = DEX). We are the only horizontal SDK.
 2. **First cross-community "Pham network" inside the APAC builder graph** — by Day 30 we'll be active in sqrDAO + APAC DAO + Superteam VN + Risein simultaneously, the only solo operator inside all 4 ambassador surfaces with shipped multi-chain code.
-3. **First XRPL Vietnamese-language ambassador surface** — APAC DAO + Phuc Incubeetor + Brian Pham Viet Builder Hub already cover XRPL SEA but in English. We add the Vietnamese-language layer through 12-week tutorial pipeline + Substack.
+3. **First XRPL Vietnamese-language ambassador surface** — APAC DAO + [contact removed] + [contact removed] Viet Builder Hub already cover XRPL SEA but in English. We add the Vietnamese-language layer through 12-week tutorial pipeline + Substack.
 
 ## Frames where we score lowest (and what closes the gap)
 

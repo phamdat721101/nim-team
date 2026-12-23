@@ -40,7 +40,7 @@ The 13 surfaces split into 4 archetypes:
 | **Joined X** | October 2020 (oldest brand in this graph; originally "Avalanche Vietnam") |
 | **Followers** | 7,550 |
 | **Posts** | 9,838 |
-| **Regional Lead** | **Tu Nguyen** (`@houyaoi` · also W3BS 2026 speaker) |
+| **Regional Lead** | **[contact removed]** (`[contact removed]` · also W3BS 2026 speaker) |
 | **Telegram** | `t.me/avalanche_vn` (general) + `t.me/Team1VNbuilders` (builders-only) |
 | **Luma** | `luma.com/Team1VN` |
 | **Mission** | "Building the home for community, builders, and startups in Vietnam" |
@@ -48,10 +48,10 @@ The 13 surfaces split into 4 archetypes:
 | **Programs** | AMAs (8+ years of weekly Telegram AMAs), gaming meetups (Battle Forge), Avalanche dev workshops, Builders Cup tournaments (Jun 11, 2026 most recent) |
 | **Format** | Telegram-first (community channel) + IRL meetups + content. Game-focused subnet. |
 | **Signature events** | Avalanche Vietnam meetup 2024 (150+ in-person), Battle Forge (100+ warriors web3 gaming), Team1 Builders Cup 2026, Gaming Adoption Vietnam #4 |
-| **Cross-links in graph** | Co-hosts with sqrDAO, NamLong DAO, GamingOnAvax, GaFin, Wikex Exchange. Tu Nguyen speaks at W3BS. |
+| **Cross-links in graph** | Co-hosts with sqrDAO, NamLong DAO, GamingOnAvax, GaFin, Wikex Exchange. [contact removed] speaks at W3BS. |
 | **Why it matters for us** | Largest active Vietnamese web3 dev Telegram channel for an EVM L1. arb-loop natural distribution. Avalanche C-Chain + Subnet education infrastructure already in place. |
 
-**Plug-in posture**: apply to Team1 (`team1.network/apply`) — Tu Nguyen is the warm intro. Pitch arb-loop / n-payment as Avalanche-friendly. Co-host an "Agentic Avalanche" workshop in HCMC.
+**Plug-in posture**: apply to Team1 (`team1.network/apply`) — [contact removed] is the warm intro. Pitch arb-loop / n-payment as Avalanche-friendly. Co-host an "Agentic Avalanche" workshop in HCMC.
 
 ---
 
@@ -133,7 +133,7 @@ The most important single surface in this graph.
 | | |
 |---|---|
 | **Site** | `sqrdao.com` |
-| **Founder / Head Chad** | **Castelian / Long "Leo" Pham** (ex-VC) |
+| **Founder / Head Chad** | **[contact removed]** (ex-VC) |
 | **Mission** | "BUIDL Web3 from Vietnam — a private community of founders, investors, and builders shipping the decentralized future from Vietnam and Southeast Asia" |
 | **Geography** | Vietnam + SEA (HCMC + Da Nang focus) |
 | **Membership model** | **Private + invite-only**, in-person vetting, "earned not bought" — meet at events to introduce yourself |
@@ -143,7 +143,7 @@ The most important single surface in this graph.
 **Initiatives**:
 
 - **Da Nang Blockchain Hub** (`danangblockchainhub.com`) — physical builders-first space in Central Vietnam
-- **Web3 Builders' Summit (W3BS)** annual — Da Nang, May 25 2026 LFBUIDL edition: 350+ attendees, 50+ speakers, 40+ partners. Headlined by Trung Nguyen (Sky Mavis CEO), Le Son Phong (Da Nang gov), Tu Nguyen (Team1VN), Stan Nguyen (Aptos), Nicole Yap (APAC DAO + 8SIAN)
+- **Web3 Builders' Summit (W3BS)** annual — Da Nang, May 25 2026 LFBUIDL edition: 350+ attendees, 50+ speakers, 40+ partners. Headlined by Trung Nguyen (Sky Mavis CEO), Le Son Phong (Da Nang gov), [contact removed] (Team1VN), Stan Nguyen (Aptos), [contact removed] (APAC DAO + 8SIAN)
 - **Web3 Builders' Voice** — weekly podcast interviewing impactful web3 builders (`blog.sqrdao.com/podcast`)
 
 **BUIDL Stack**:
@@ -158,7 +158,7 @@ The most important single surface in this graph.
 **Plug-in posture**: this is the **top priority** APAC ambassador play.
 
 1. Submit project (n-payment + OpenLoop) to next sqrBUIDL season (Lisk season currently active per site)
-2. DM Castelian / Leo Pham via X (`https://x.com/sqrDAO`)
+2. DM [contact removed] via X (`https://x.com/sqrDAO`)
 3. Attend next sqrDAO meetup (`https://lu.ma/sqrdao-events`)
 4. Pitch a Web3 Builders' Voice podcast episode on "agentic payment SDK shipping pipeline"
 5. Day-30 milestone: invited to private membership
@@ -190,8 +190,8 @@ The GTM-as-a-service partner + Ripple/XRPL bridge.
 | | |
 |---|---|
 | **HQ** | 363/11 Tan Ky Tan Quy, Tan Quy Ward, Tan Phu District, **Ho Chi Minh City, Vietnam** |
-| **Founder** | **Nicole Yap** (also founder of 8SIAN Magazine, **co-founder XRPL SEA ambassador program**) |
-| **Contacts** | `nicole@apacdao.net` + `apacdao@gmail.com` |
+| **Founder** | **[contact removed]** (also founder of 8SIAN Magazine, **co-founder XRPL SEA ambassador program**) |
+| **Contacts** | `[contact removed]` + `apacdao@gmail.com` |
 | **Mission** | "#1 Trusted Go-to-Market tech and web3 partner in Southeast Asia" — fostering thriving APAC web3 ecosystem |
 | **Numbers** | 3,000+ members · 800+ projects · 15+ countries · 4M+ enthusiasts impacted · 55+ co-hosted meetups · 3,000+ industry web3 market players in network |
 
@@ -217,15 +217,15 @@ The GTM-as-a-service partner + Ripple/XRPL bridge.
 **Cross-products with Ripple/XRPL** (this is the XRPL session bridge):
 
 - **Ripple × APAC DAO Builder Meetup tour 2024** — 4 cities: Bali (Aug 21), Singapore (Sep 19), Hanoi (Sep 23), HCMC (Oct 12)
-- **XRPL SEA co-launch** — Nicole is co-founder ambassador + APAC DAO is the host org
+- **XRPL SEA co-launch** — [contact removed] is co-founder ambassador + APAC DAO is the host org
 - AMA pipeline + content with XRPL
 
 **Why it matters for us**: this is the GTM partner Tier 1. Multi-chain agnostic (works with Ripple, Avalanche, Sui, Polygon, etc.). Already has the XRPL SEA infrastructure for our XLS-x402 + MPT pipeline.
 
 **Plug-in posture**:
 
-1. Email Nicole Yap (`nicole@apacdao.net`) with the n-payment proof-of-work email (adapted from 2026-06-09 XRPFi DevRel template)
-2. Pitch a 4-city XRPL Builder Meetup tour 2.0 (Bali / Singapore / HCMC / Hanoi) anchored on **XLS-x402 + MPT + agentic payment**, co-host with us as the technical lead, APAC DAO as the convening org, Phuc Incubeetor as the regional connector
+1. Email [contact removed] (`[contact removed]`) with the n-payment proof-of-work email (adapted from 2026-06-09 XRPFi DevRel template)
+2. Pitch a 4-city XRPL Builder Meetup tour 2.0 (Bali / Singapore / HCMC / Hanoi) anchored on **XLS-x402 + MPT + agentic payment**, co-host with us as the technical lead, APAC DAO as the convening org, [contact removed] as the regional connector
 3. Submit n-payment SDK to APAC DAO ABC dev track as the showcase agentic-payment SDK
 4. Day-30 milestone: signed pitch deck for the tour, target Q4 2026 launch
 
@@ -304,15 +304,15 @@ The meta-society player. Different category from everything else.
 | # | Handle | Type | Geography | Headline number | Plug-in posture | Priority |
 |---|---|---|---|---|---|---|
 | 1 | Team1USA_ | Avalanche localizer | USA | 780 followers, 0 posts | Monitor only | LOW |
-| 2 | Team1VN | Avalanche localizer | Vietnam | 7.5K followers / 9.8K posts | Apply via Tu Nguyen | MED |
+| 2 | Team1VN | Avalanche localizer | Vietnam | 7.5K followers / 9.8K posts | Apply via [contact removed] | MED |
 | 3 | SuiCommunity | Sui ambassador hub | Global | suifam.io gateway | Apply Sui Ambassador Program | MED |
 | 4 | SuiNetwork_VN | Sui localizer | Vietnam | meetup.com group | Attend next Hacker House | MED |
 | 5 | superteam | Solana Talent Layer | Global | 180K+ talent | Apply Breakout Batch + Ignition | HIGH |
 | 6 | SuperteamVN | Solana localizer | Vietnam | t.me/superteamvn | DM Kevin, propose Earn bounty | HIGH |
 | 7 | **sqrDAO** | Builder DAO | Vietnam + SEA | 100+ members / 3,700+ builders | **Apply sqrBUIDL + private membership** | **TOP** |
 | 8 | base_vietnam | Base localizer | Vietnam | Build Day HCMC + Hanoi | Demo arb-loop / Kinetic at next Build Day | MED |
-| 9 | apacdao + apacdao.net | Builder DAO | APAC | 3K+ members / 4M+ enthusiasts | **Email Nicole + pitch XRPL tour 2.0** | **TOP** |
+| 9 | apacdao + apacdao.net | Builder DAO | APAC | 3K+ members / 4M+ enthusiasts | **Email [contact removed] + pitch XRPL tour 2.0** | **TOP** |
 | 10 | riseinweb3 | Free training | Global | **400K+ devs** | **Partner course track** | **TOP** |
 | 11 | ns + ns.com | Network State | Malaysia | 70+ countries | Apply Build Station Q4 | MED |
 
-The **top 4 priorities** (sqrDAO + APAC DAO + Risein + Superteam) are the four ambassador surfaces every Vietnam-based web3 project must funnel through — confirmed by the personnel-graph analysis: Castelian (sqrDAO) + Nicole (APAC DAO) + Kevin (Superteam VN ↔ sqrDAO bridge) + Tugce / Risein founder + Tu (Team1VN ↔ sqrDAO speaker bridge) — these 5 people sit at the center of every Vietnamese builder pipeline.
+The **top 4 priorities** (sqrDAO + APAC DAO + Risein + Superteam) are the four ambassador surfaces every Vietnam-based web3 project must funnel through — confirmed by the personnel-graph analysis: [contact removed] (sqrDAO) + [contact removed] (APAC DAO) + Kevin (Superteam VN ↔ sqrDAO bridge) + Tugce / Risein founder + Tu (Team1VN ↔ sqrDAO speaker bridge) — these 5 people sit at the center of every Vietnamese builder pipeline.

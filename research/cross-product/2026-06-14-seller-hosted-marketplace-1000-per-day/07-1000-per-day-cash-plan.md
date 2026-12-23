@@ -32,10 +32,10 @@ Week-1 realistic = sources 1, 2, 3 stacked. Week-2-4 adds 4, 5, 6.
 | Day | Move | Expected outcome |
 |---|---|---|
 | Mon Jun 16 | Deploy `web3-webmcp` to mcp.phamnim.dev + ship 6 file edits in arb-mem behind FEATURE_SELLER_HOSTED=false + publish Substack #14 | 50-100 portal visits inbound |
-| Mon Jun 16 | DM #1 to Long Pham / Castelian (sqrDAO) with Loom demo + Silver tier $50/mo signup link | 1 reply expected |
-| Tue Jun 17 | DM #2 to Nicole Yap (APAC DAO) + Phuc Incubeetor (XRPL SEA) | 2 replies expected |
+| Mon Jun 16 | DM #1 to [contact removed] (sqrDAO) with Loom demo + Silver tier $50/mo signup link | 1 reply expected |
+| Tue Jun 17 | DM #2 to [contact removed] (APAC DAO) + [contact removed] (XRPL SEA) | 2 replies expected |
 | Tue Jun 17 | Migration 027 deployed to staging Postgres | Schema live |
-| Wed Jun 18 | DM #3-#4 to OverGuild HCMC + Brian Pham (XRPL Vietnam) | 2 replies; ai.overguild.com agrees to be lighthouse #1 |
+| Wed Jun 18 | DM #3-#4 to OverGuild HCMC + [contact removed] (XRPL Vietnam) | 2 replies; ai.overguild.com agrees to be lighthouse #1 |
 | Wed Jun 18 | XRPL Japan Community Day demo built (translator-agent on web-mcp + XRPL paywall) | Ready for Sat |
 | Thu Jun 19 | DM #5 to 5 Cardano VN Builder Series alums | 1-2 replies |
 | Thu Jun 19 | First Silver-tier signup processed (sqrDAO operator or APAC DAO operator) | **+$50/mo MRR** |
@@ -55,7 +55,7 @@ Week-1 realistic = sources 1, 2, 3 stacked. Week-2-4 adds 4, 5, 6.
 |---|---|
 | Mon Jun 23 | Tenity Cohort VIII application submitted ($200K weighted at 15% = $30K pipeline) |
 | Tue Jun 24 | Flare Foundation grant draft submitted ($25-50K weighted at 30% = $7 500 pipeline) |
-| Wed Jun 25 | DM rotation week 2: Trung Nguyen Sky Mavis, Kevin SuperteamVN ↔ sqrDAO bridge, Tu Nguyen Team1VN |
+| Wed Jun 25 | DM rotation week 2: Trung Nguyen Sky Mavis, Kevin SuperteamVN ↔ sqrDAO bridge, [contact removed] Team1VN |
 | Wed Jun 25 | `goat-lp.phamnim.dev/mcp` deployed (top-2 GOAT chain demo) |
 | Thu Jun 26 | Initia Foundation grant draft + 6 PRDs from v0.23 brief filed ($100K weighted 50%) |
 | Fri Jun 27 | Cabal + Echelon + Agora outreach DMs |
@@ -119,10 +119,10 @@ These are the **named** sellers we should onboard in week-1. Each has a public d
 | # | Lighthouse | Why | Outreach owner | Tier expected |
 |---|---|---|---|---|
 | 1 | OverGuild HCMC (ai.overguild.com) | Mentioned as lighthouse customer in v0.21-v0.25; community endpoint exists | Pham direct (existing relationship) | Silver $50/mo |
-| 2 | sqrDAO operator | Long Pham / Castelian; ex-VC, ships sqrBUIDL accelerator | DM Mon Jun 16 | Silver $50/mo |
+| 2 | sqrDAO operator | [contact removed]; ex-VC, ships sqrBUIDL accelerator | DM Mon Jun 16 | Silver $50/mo |
 | 3 | Cardano VN Builder Series alum (top 1 of 8) | Already responded warmly to prior DMs; pick most-engaged | DM Tue Jun 17 | Silver $50/mo |
 | 4 | One Vietnamese Web3 educator publishing on phamnim.substack.com | Audience overlap; already in our funnel | DM Thu Jun 19 | Silver $50/mo |
-| 5 | An XRPL Vietnam developer (Brian Pham Viet Builder Hub or alternate) | XRPL SEA ambassador surface | DM Wed Jun 18 | Silver $50/mo OR Gold $200/mo if KYA needed |
+| 5 | An XRPL Vietnam developer ([contact removed] Viet Builder Hub or alternate) | XRPL SEA ambassador surface | DM Wed Jun 18 | Silver $50/mo OR Gold $200/mo if KYA needed |
 
 Day-7 conversion target: **3 of 5 → Silver = $150/mo MRR.**
 Day-14 conversion target: **5 of 5 → 4 Silver + 1 Gold = $400/mo MRR.**

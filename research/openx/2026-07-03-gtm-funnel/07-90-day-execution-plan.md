@@ -52,7 +52,7 @@ Tue Oct 21 — Sun Nov 15 (26 days): Phase 4 RETENTION + ENTERPRISE
 
 **🚨 Wed Aug 27 — SUBSTACK #24 PUBLISHES + 8 DMs GO OUT + HN LAUNCH** (~5h)
 - **05:00 UTC**: Substack #24 publishes EN + VN
-- **05:15 UTC**: 8 named DMs sent in parallel (Anthropic Alex Albert + Sakana David Ha + Coinbase AgentKit team + 3 AgentKit stargazer founders + Nicole Yap APAC DAO + Castelian sqrDAO)
+- **05:15 UTC**: 8 named DMs sent in parallel (Anthropic Alex Albert + Sakana David Ha + Coinbase AgentKit team + 3 AgentKit stargazer founders + [contact removed] APAC DAO + [contact removed] sqrDAO)
 - **08:00 UTC (US Pacific 1am)**: HN launch prep goes live
 - **13:00 UTC (US Pacific 8am)**: **HN Show HN post goes live** — target front-page 100+ upvotes
 - **15:00 UTC**: Twitter/X thread #4 — Substack #24 announcement with 3 screenshot highlights

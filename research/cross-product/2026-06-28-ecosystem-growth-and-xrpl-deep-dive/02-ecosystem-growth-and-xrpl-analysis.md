@@ -92,7 +92,7 @@ A platform with <15 is **early** (Flare, GOAT, Somnia, most new L2s).
 
 | Pillar | XRPL state Jun 28 | Score |
 |---|---|---|
-| **1. Builder acquisition** | XRPL Grants (Wave 9/10 up to $200K per project) + Tenity XRPL Accelerator Cohort VIII ($200K × 14 startups × biannual since Sep 2025) + UBRI APAC $5M expansion across 6 countries + XRPL Commons Aquarium Residency 12-week + NUS XRPL Student Builder Residency + XRPL Korea + XRPL SEA + 6 named APAC operators (Phuc + Nicole + Castelian + Tu + Kevin + Yoshitaka Kitao). **Combined APAC builder capital deployed 2025-26: $15-25M**. | **3/3** |
+| **1. Builder acquisition** | XRPL Grants (Wave 9/10 up to $200K per project) + Tenity XRPL Accelerator Cohort VIII ($200K × 14 startups × biannual since Sep 2025) + UBRI APAC $5M expansion across 6 countries + XRPL Commons Aquarium Residency 12-week + NUS XRPL Student Builder Residency + XRPL Korea + XRPL SEA + 6 named APAC operators ([contact removed] + [contact removed] + [contact removed] + Tu + Kevin + Yoshitaka Kitao). **Combined APAC builder capital deployed 2025-26: $15-25M**. | **3/3** |
 | **2. Builder enablement** | **XRPL AI Starter Kit (Jun 10 2026)** = canonical agentic-AI toolkit (XRPL Docs MCP Server + Agent Wallet Skill + Payment Skill + x402 via t54). Plus `xrpl.js` SDK (8 years sustained) + Hooks for Xahau + 7 existing third-party XRPL MCP servers + RippleX Developer Hub. **Pham's n-payment is the only third-party agentic-payment SDK with production XRPL**. | **3/3** |
 | **3. Builder retention** | XRPL Commons Fall 2026 Residency cohort + XRPL Builder Tour (4 cities Bali/Singapore/HCMC/Da Nang Q4 2026 planned per Jun 13 session) + monthly community calls + Discord active. **Quantitative retention metric unclear** — anecdotal retention high per ecosystem chatter but no public dashboard. | **2/3** |
 | **4. Grants & funding** | **Wave 9/10 XRPL Grants up to $200K per project** + Tenity $200K × 14 = $2.8M biannual + UBRI $5M + Korea Financial Innovation Program ₩32M + Hong Kong FIP open Jun 8 + Ripple Ventures + DTCC partnership funding ($114T tokenization target). **2025-26 deployed: $15-25M across APAC alone**. | **3/3** |
@@ -165,7 +165,7 @@ Methodology: applying Gstack universal playbook (15 frames; max 45) specifically
 
 ### §5.1 Position Pham as XRPL DevRel ambassador (Vietnamese-language slot)
 
-**Trigger:** Pillar 9 (Education & content) Vietnamese-language slot empty across XRPL DevRel. Tequ owns Japanese. Phuc + Nicole own SEA in English. Korean partially filled. **Vietnamese is the empty quadrant only Pham occupies.**
+**Trigger:** Pillar 9 (Education & content) Vietnamese-language slot empty across XRPL DevRel. Tequ owns Japanese. [contact removed] + [contact removed] own SEA in English. Korean partially filled. **Vietnamese is the empty quadrant only Pham occupies.**
 
 **Action (Jul 1 → Sep 30 2026):** Per 2026-06-11 XRPL Tequ playbook (already mapped) + 2026-06-19 XRPL hub APAC synthesis. 9-year path compressed to 90 days via:
 - 12 Vietnamese tutorials at phamnim.substack.com (mirrors Tequ's 40+ Japanese posts)
@@ -196,7 +196,7 @@ Methodology: applying Gstack universal playbook (15 frames; max 45) specifically
 | **@s_alderoty** (Ripple Senior Counsel) | Pillar 8 (Co-marketing) | RLUSD-Japan + Halborn-cleared + Higgins multicurrency-FX-rail framing sync; Pham positions n-payment as the SDK that operationalizes Higgins's vision |
 | **Wave 9/10 XRPL Grants** | Pillar 4 (Grants & funding) | Apply with v0.24 AMM v2 + v0.26 MPT + XLS-x402-on-XRPL combined narrative; ask $75K weighted 50% |
 | **Tenity XRPL Accelerator Cohort VIII** | Pillar 1 (Builder acquisition) + Pillar 6 (Distribution) | Apply for $200K + Demo Day + warm-relationship with Mastercard AP4M / Ripple Prime cohort. Reference HyperMove × GOAT funded Jun 16 + 10 XRPL files in production |
-| **Phuc Incubeetor (XRPL SEA)** + **Nicole Yap (APAC DAO)** | Pillar 5 (Community) + Pillar 6 (Distribution) | Build hub: xrpl-vn.phamnim.dev + APAC DAO Builder Tour 2.0 4-city Q4 2026 anchored on XLS-x402 + MPT + agentic payment + Vietnamese DevRel ambassador slot |
+| **[contact removed] (XRPL SEA)** + **[contact removed] (APAC DAO)** | Pillar 5 (Community) + Pillar 6 (Distribution) | Build hub: xrpl-vn.phamnim.dev + APAC DAO Builder Tour 2.0 4-city Q4 2026 anchored on XLS-x402 + MPT + agentic payment + Vietnamese DevRel ambassador slot |
 | **@_tequ_** (Japanese XRPL DevRel + XLS-30d author + XRPLF + Xahau org member) | Pillar 9 (Education) | Vietnamese-analogue offer; mutual cross-linking; Tequ blesses Vietnamese DevRel path |
 
 ---

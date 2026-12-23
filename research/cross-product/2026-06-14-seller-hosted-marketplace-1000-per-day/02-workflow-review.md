@@ -111,10 +111,10 @@ If the line is `0 cash arrived / 0 MRR added / + $50K weighted pipeline`, the se
 
 Day-1 of every week: 1 named outbound DM to a known builder asking for a 15-min Loom demo or a $50/mo Silver tier signup. The DM target rotates through:
 
-- Mon: sqrDAO operator (Long Pham / Castelian)
-- Tue: APAC DAO operator (Nicole Yap)
+- Mon: sqrDAO operator ([contact removed])
+- Tue: APAC DAO operator ([contact removed])
 - Wed: OverGuild HCMC operator
-- Thu: XRPL Vietnam ambassador (Brian Pham Viet Builder Hub)
+- Thu: XRPL Vietnam ambassador ([contact removed] Viet Builder Hub)
 - Fri: Cardano VN Builder Series #1-#8 alum (rotate weekly)
 
 Tracked in `bd-team/_brain/sales/lighthouse-pipeline.md`. Day-30 KPI: 5 paying lighthouse sellers.

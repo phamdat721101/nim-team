@@ -12,14 +12,14 @@ Quick scoring (full breakdown in cross-product session `05-gstack-15-frame-apac-
 | F2 Convergence | 3 | 5 XRPL APAC funnels (Japan / Korea / SEA / Singapore / HK) all opening 2024-2026 simultaneously |
 | F3 "Only X" | 3 | Only Vietnamese-language XRPL agentic-payment SDK with v0.26 MPT + XLS-x402 standard authorship |
 | F4 Leader | 2 | Top 1-3 by shipped-XRPL-velocity (n-payment XRPL surface 9 files + 3 Substack guides + xrpl-builder 23 → 27 MCP tools) — but not yet recognized partner of any APAC org |
-| F5 Anti-establishment | 3 | Tequ + Brian Pham + us = bottom-up dev-led XRPL APAC pattern; counter to Ripple-HQ-led pattern |
+| F5 Anti-establishment | 3 | Tequ + [contact removed] + us = bottom-up dev-led XRPL APAC pattern; counter to Ripple-HQ-led pattern |
 | F6 Reflexive loop | 3 | Substack #11+ → npm v0.26 → APAC DAO Tour 2.0 demo → community recognition → more npm → loop |
 | F7 Burden of proof | 3 | n-payment XRPL = 9 files in production; xrpl-builder shipped; payment-skill on npm; OWS v0.27 multichain queues XRPL native via CAIP-2 |
 | F8 Tail optionality | 3 | 5 funnels × 4 anchors = 20 possible win paths; 1-2 wins compound |
 | F9 Structural forcing | 3 | June 21 XRPL Japan Demo Day, Sep XRP Seoul, Q3 Tenity Cohort VIII, ongoing — calendar-locked external forcing |
 | F10 Convenience moat | 3 | n-payment v0.26 MPT + XLS-x402 spec = both ship in Sep; one SDK install reaches all XRPL APAC funnels |
 | F11 Composability | 3 | XLS-x402 spec composes with MPT composes with v0.27 OWS multichain composes with mcp-generator Q3 stack |
-| F12 Contrarian-defensible | 3 | "Vietnam is the unfilled XRPL ambassador slot" is the contrarian read; Brian Pham + Phuc + Nicole are the validation |
+| F12 Contrarian-defensible | 3 | "Vietnam is the unfilled XRPL ambassador slot" is the contrarian read; [contact removed] + [contact removed] + [contact removed] are the validation |
 | F13 Low-float | 2 | Tenity Cohort VIII = ~14 startup slots (low-float); other surfaces are open |
 | F14 Rebalancing | 2 | KBW Sep / W3BS May / Apex Oct cycles; partial cyclical pattern |
 | F15 Reflexive momentum | 3 | XLS-x402 standardization + v0.26 MPT + APAC tour = each amplifies the others |
@@ -46,7 +46,7 @@ Quick scoring (full breakdown in cross-product session `05-gstack-15-frame-apac-
    - XRPL Specific: 9 files in `src/xrpl/`, vault.ts already returns MPTokenIssuanceID, XLS-x402 standard authorship in flight
    - Founder: Pham — solo operator with 7-product portfolio, AI-native operator stack (per Dan Martell + Theo Taba thesis)
    - Why Tenity / Singapore: physical presence at Demo Day; Singapore VC ecosystem reach; bridge to ASEAN-wide deployment
-3. **Day 8-15**: get application reviewed by Phuc Incubeetor (Tenity-adjacent), possibly Brian Pham Viet Builder Hub, Nicole Yap APAC DAO (cross-link with cross-product Anchor B)
+3. **Day 8-15**: get application reviewed by [contact removed] (Tenity-adjacent), possibly [contact removed] Viet Builder Hub, [contact removed] APAC DAO (cross-link with cross-product Anchor B)
 4. **Day 16-30**: submit application + send LinkedIn / email follow-up to Tenity team
 
 **Day 30 success**:
@@ -70,9 +70,9 @@ Quick scoring (full breakdown in cross-product session `05-gstack-15-frame-apac-
 1. Tour pitch deck includes XLS-x402 standard authorship as a content pillar
 2. Tour content for each city includes a **Vietnamese-language XLS-x402 + MPT + RLUSD demo workshop**
 3. Demo day prizes funded by Wave 9 community-led initiative grant (Anchor X3 below)
-4. APAC DAO + Phuc Incubeetor + sqrDAO + us = co-host quad
+4. APAC DAO + [contact removed] + sqrDAO + us = co-host quad
 
-**Day 30 success**: Tour 2.0 pitched, agreed in principle with Nicole + Phuc, Wave 9 grant draft started.
+**Day 30 success**: Tour 2.0 pitched, agreed in principle with [contact removed] + [contact removed], Wave 9 grant draft started.
 
 ---
 
@@ -146,16 +146,16 @@ Still inside the 1.2-1.5 hr/day cap that doesn't displace v0.26 / v0.27 / OpenLo
 **Quantitative**:
 
 - [ ] Tenity Cohort VIII application submitted (or queued for Spring 2027 if window closed)
-- [ ] APAC DAO Tour 2.0 pitch agreed in principle with Nicole + Phuc
+- [ ] APAC DAO Tour 2.0 pitch agreed in principle with [contact removed] + [contact removed]
 - [ ] Wave 9 / 10 community-led initiative grant draft v1 complete (submission queued)
 - [ ] XRPL Japan Demo Day Jun 21 registered + demo recorded
 - [ ] XRP Seoul 2026 + XRP Tokyo 2027 speaker proposals drafted
-- [ ] DM exchange with Phuc Incubeetor + Brian Pham Viet Builder Hub + Jonathan Bees Incubeetor
+- [ ] DM exchange with [contact removed] + [contact removed] Viet Builder Hub + [contact removed] Incubeetor
 
 **Qualitative**:
 
 - We are visibly present in the XRPL SEA ambassador graph (3 named DMs + 1 demo day registration)
-- Tour 2.0 has 4 named co-hosts (us + APAC DAO + Phuc/Incubeetor + sqrDAO)
+- Tour 2.0 has 4 named co-hosts (us + APAC DAO + [contact removed] + sqrDAO)
 - Wave 9 / 10 narrative locked: "Vietnamese-language XRPL agentic-payment ambassador hub"
 - 1-2 actual demo opportunities locked (Jun 21 + Sep XRP Seoul + Apr XRP Tokyo)
 
@@ -172,7 +172,7 @@ Still inside the 1.2-1.5 hr/day cap that doesn't displace v0.26 / v0.27 / OpenLo
 The XRPL APAC plan is the **highest-value-per-hour** allocation of Pham time in Q3 2026 because:
 
 1. The capital pools are concentrated and known ($200K Tenity + $50K Wave 9 + $10K Jun 21 demo + $25K Tour 2.0 sponsorships = ~$285K opportunity)
-2. The personnel graph is tight (Phuc + Jonathan + Nicole + Brian Pham = 4 DMs to rule them all)
+2. The personnel graph is tight ([contact removed] + [contact removed] + [contact removed] + [contact removed] = 4 DMs to rule them all)
 3. The product alignment is exact (our SDK is the missing primitive every XRPL APAC funnel needs)
 4. The competition is thin (no Vietnamese-language XRPL ambassador exists; 1 dev with v0.26 MPT support beats every other agentic SDK)
 5. The compounding effect is mechanical (XLS-x402 standard authorship + Vietnamese tutorials + APAC DAO Tour 2.0 + Tenity demo = each move makes the next move easier)

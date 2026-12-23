@@ -174,7 +174,7 @@ The strategic context: Ripple's June 2026 statement —
 
 > *"2026 marks a shift toward a more distributed model where independent organizations, regional hubs, venture partners, and community-led initiatives play a larger role in supporting builders."*
 
-This is the **load-bearing announcement** for our XRPL APAC strategy. It explicitly creates room for community-led initiatives like APAC DAO Tour 2.0 to apply for direct Wave 9 / Wave 10 grants instead of waiting for Ripple-sponsored events. It de-centralizes XRPL APAC capital from Ripple HQ to community organizers (Phuc + Nicole + Tenity + Brinc) — exactly the wedge we need.
+This is the **load-bearing announcement** for our XRPL APAC strategy. It explicitly creates room for community-led initiatives like APAC DAO Tour 2.0 to apply for direct Wave 9 / Wave 10 grants instead of waiting for Ripple-sponsored events. It de-centralizes XRPL APAC capital from Ripple HQ to community organizers ([contact removed] + [contact removed] + Tenity + Brinc) — exactly the wedge we need.
 
 ## Comparative attractiveness for us (which funnel to prioritize)
 

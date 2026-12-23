@@ -47,8 +47,8 @@ Named targets:
 4. **Coinbase AgentKit cohort founder #1**: identified via top-10 GitHub stargazers on coinbase/agentkit
 5. **Coinbase AgentKit cohort founder #2**: 2nd stargazer
 6. **Coinbase AgentKit cohort founder #3**: 3rd
-7. **Nicole Yap / APAC DAO + XRPL SEA** — Telegram DM re Vietnamese-language DevRel + XRPL Builder Tour 2.0 Q4 slot
-8. **Castelian / sqrDAO** — DM re sqrBUIDL submission + Substack #24 amplification in VN
+7. **[contact removed] / APAC DAO + XRPL SEA** — Telegram DM re Vietnamese-language DevRel + XRPL Builder Tour 2.0 Q4 slot
+8. **[contact removed] / sqrDAO** — DM re sqrBUIDL submission + Substack #24 amplification in VN
 
 **Response rate benchmark**: 3-5 replies within 7 days = 40-60% response rate for warm/named DMs
 

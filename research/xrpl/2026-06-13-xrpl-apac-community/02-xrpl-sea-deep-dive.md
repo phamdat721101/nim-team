@@ -10,7 +10,7 @@
 | **Operator** | **Incubeetor** (`incubeetor.com`) — SEA-focused Web3 incubator |
 | **Mission** | "Expand the XRPL ecosystem in Southeast Asia, especially in Thailand, Singapore and Vietnam, supporting developers and entrepreneurs by providing education, training, meetup, hackathons, and more." |
 | **Geography** | Thailand + Singapore + Vietnam (primary); Indonesia + Bangkok + Bali (secondary) |
-| **Lead contacts** | Email obfuscated at `xrplsea.org/cdn-cgi/l/email-protection`; **Telegram support: `t.me/phucpy`** (Phuc, primary entry point) |
+| **Lead contacts** | Email obfuscated at `xrplsea.org/cdn-cgi/l/email-protection`; **Telegram support: `[contact removed]`** ([contact removed], primary entry point) |
 
 ## The 4 entry points (what XRPL SEA offers)
 
@@ -67,8 +67,8 @@ XRPL SEA lists **15 ambassadors** explicitly on the site:
 
 | # | Ambassador | Role | Org |
 |---|---|---|---|
-| 1 | **Jonathan** | Managing Partner | **Bees Incubeetor** (operator org) |
-| 2 | **Nicole** | Co-founder | **APAC DAO** |
+| 1 | **[contact removed]** | Managing Partner | **[contact removed]** (operator org) |
+| 2 | **[contact removed]** | Co-founder | **APAC DAO** |
 | 3 | Kenneth Lee | CEO | WeAD |
 | 4 | Cris | CEO & Founder | Tweendee Ventures |
 | 5 | Ryan Au | Business Development Manager | Kima Network |
@@ -81,17 +81,17 @@ XRPL SEA lists **15 ambassadors** explicitly on the site:
 | 12 | Ishtelte | BDM | Verichains |
 | 13 | Teja Charan | Community Manager | PlutoPe |
 | 14 | Nicharat | Marketing Manager | SNPIT |
-| 15 | **Brian Pham** | **Founder** | **Viet Builder Hub** |
+| 15 | **[contact removed]** | **Founder** | **Viet Builder Hub** |
 | 16 | LEO | Sale Director | Sotatek |
 
-(LEO is listed as #16 in the actual ambassador grid — same name "Leo" as Castelian / Long "Leo" Pham of sqrDAO, but **likely a different person** — Sotatek is a Vietnamese blockchain studio, distinct from sqrDAO.)
+(LEO is listed as #16 in the actual ambassador grid — same name "Leo" as [contact removed] of sqrDAO, but **likely a different person** — Sotatek is a Vietnamese blockchain studio, distinct from sqrDAO.)
 
 **The 4 names that matter most for our Vietnam-leg play**:
 
-1. **Phuc** (Incubeetor / Telegram `phucpy`) — XRPL SEA operator
-2. **Jonathan** — XRPL SEA Managing Partner (Bees Incubeetor)
-3. **Nicole Yap** — APAC DAO co-founder + XRPL SEA co-founder
-4. **Brian Pham** — Viet Builder Hub (Vietnamese-language XRPL ambassador, distinct from our Pham — disambiguate carefully in DMs)
+1. **[contact removed]** (Incubeetor / Telegram `[contact removed]`) — XRPL SEA operator
+2. **[contact removed]** — XRPL SEA Managing Partner ([contact removed])
+3. **[contact removed]** — APAC DAO co-founder + XRPL SEA co-founder
+4. **[contact removed]** — Viet Builder Hub (Vietnamese-language XRPL ambassador, distinct from our Pham — disambiguate carefully in DMs)
 
 The remaining 11 ambassadors are warm intros via the 4 above.
 
@@ -116,7 +116,7 @@ The remaining 11 ambassadors are warm intros via the 4 above.
 | Prize pool | $31K | $25K-$50K (Wave 9 community-led initiative grant) |
 | Dev content | Generic XRPL fundamentals | **Vietnamese-language tutorials** + n-payment SDK demos + xrpl-builder MCP integrations |
 | Tracks | Mainnet + EVM Sidechain | Add: Agentic Payment (x402 + MPT) track |
-| Co-hosts | APAC DAO + Coinfest | APAC DAO + **sqrDAO** + Phuc Incubeetor + us as technical co-host |
+| Co-hosts | APAC DAO + Coinfest | APAC DAO + **sqrDAO** + [contact removed] + us as technical co-host |
 | Output | Network expansion | **2-3 production XRPL agentic-payment apps** + Vietnamese tutorial corpus + APAC DAO ABC track integration |
 
 ## Sponsor + ecosystem partner network (already in place)
@@ -135,15 +135,15 @@ The Vietnamese cluster inside XRPL SEA (Fizen + OpenGuild + W3DN + Verichains + 
 ## Why XRPL SEA is the right entry point (not Tenity directly)
 
 - **Tenity is enterprise-fintech filter** — applications are competitive, $200K capital is enterprise-scale, demo day is for VCs not builders. Hard to crack as solo operator.
-- **XRPL SEA is community-relationship filter** — Phuc + Jonathan + Nicole accept warm intros, $10K hackathon prizes are accessible, builder meetups are open registration. Easy to crack.
+- **XRPL SEA is community-relationship filter** — [contact removed] + [contact removed] + [contact removed] accept warm intros, $10K hackathon prizes are accessible, builder meetups are open registration. Easy to crack.
 - The path is: XRPL SEA Hackathon win → ambassador status → introduction to Tenity Cohort → $200K accelerator. We work bottom-up.
 
 ## Action items (cross-link to `04-positioning-and-30-day-moves.md`)
 
-- [ ] DM Phuc (`phucpy` Telegram) with concise opener about XRPL SEA Tour 2.0 + n-payment v0.26 MPT preview
-- [ ] DM Jonathan (Bees Incubeetor) for Managing Partner sign-off on Tour 2.0
-- [ ] DM Brian Pham (Viet Builder Hub) for cross-Vietnamese-language collaboration (specifically the 12-week Vietnamese tutorial pipeline)
+- [ ] DM [contact removed] (`[contact removed]` Telegram) with concise opener about XRPL SEA Tour 2.0 + n-payment v0.26 MPT preview
+- [ ] DM [contact removed] ([contact removed]) for Managing Partner sign-off on Tour 2.0
+- [ ] DM [contact removed] (Viet Builder Hub) for cross-Vietnamese-language collaboration (specifically the 12-week Vietnamese tutorial pipeline)
 - [ ] Apply to whatever the next XRPL SEA program is (Hackathon 2026 if running, or builder meetup TX program)
 - [ ] Submit XLS-x402 standard authorship as XRPL SEA ambassador application angle (Tequ-style pattern)
 
-Day 30 success: Phuc + Jonathan + Nicole + Brian Pham all in 1 group chat with Tour 2.0 deck.
+Day 30 success: [contact removed] + [contact removed] + [contact removed] + [contact removed] all in 1 group chat with Tour 2.0 deck.

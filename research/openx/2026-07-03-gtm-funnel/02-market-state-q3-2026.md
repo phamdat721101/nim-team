@@ -100,8 +100,8 @@ Three patterns identified:
 Per bd-team Jun 13 APAC community research:
 
 ### 4 priority ambassador rooms
-1. **sqrDAO** — 100+ active members, 3 700+ builders attended events, 58 local events, 35 co-hosts, 55 speakers; Founder Castelian (Long "Leo" Pham); DAVAS 2026 gravity well
-2. **APAC DAO** — HCMC HQ, 3 000+ members, 800+ projects, 15+ countries, **4M+ enthusiasts impacted**, 55+ meetups; Founder Nicole Yap (also XRPL SEA co-founder + 8SIAN)
+1. **sqrDAO** — 100+ active members, 3 700+ builders attended events, 58 local events, 35 co-hosts, 55 speakers; Founder [contact removed] ([contact removed]); DAVAS 2026 gravity well
+2. **APAC DAO** — HCMC HQ, 3 000+ members, 800+ projects, 15+ countries, **4M+ enthusiasts impacted**, 55+ meetups; Founder [contact removed] (also XRPL SEA co-founder + 8SIAN)
 3. **Superteam VN** — Solana-anchored; Kevin (SuperteamVN ↔ sqrDAO dual-Chad bridge); Solana Breakout Batch funnel
 4. **Risein** — 400 000+ developers via free training; 25+ ecosystem partners; Stellar Vietnam UniTour Jun 10-11 2026
 

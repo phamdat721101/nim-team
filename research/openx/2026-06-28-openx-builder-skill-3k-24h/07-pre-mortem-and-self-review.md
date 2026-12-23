@@ -64,7 +64,7 @@ Standard 3-section stress test for the 24-hour plan, plus an explicit ship-gate 
 **Mitigation:**
 - Make the EN version free + the VN version paywalled — VN paywall is the experiment, not the revenue base.
 - If 0 VN paywall reads by H+18:00, drop paywall and republish as free with a "VN deep-dive — donate via paid MCP if you found it useful" CTA.
-- VN sponsored repost via OverGuild HCMC or sqrDAO Castelian is the parallel-path (Tigers T5 ≠ T5'): even if VN paywall reads are 0, the VN-sponsored repost may still hit.
+- VN sponsored repost via OverGuild HCMC or sqrDAO [contact removed] is the parallel-path (Tigers T5 ≠ T5'): even if VN paywall reads are 0, the VN-sponsored repost may still hit.
 
 **Weighted risk:** 45 % × low impact = 0.45
 

@@ -32,7 +32,7 @@ Workspace 3rd-tier ship-ready.
 **Evidence** — Vietnamese/SEA XRPL ownership is empty:
 - Tequ owns Japan
 - Joel Mun owns Korea
-- Nicole Yap + Phuc Incubeetor own SEA English-first
+- [contact removed] + [contact removed] own SEA English-first
 - NO ONE owns Vietnamese/SEA XRPL developer relations
 
 Pham's 4-priority-room presence (sqrDAO + APAC DAO + Superteam VN + Risein) = only-X positioning.

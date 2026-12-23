@@ -207,8 +207,8 @@ Each post auto-distributes to:
 - phamnim.dev (Notion mirror)
 - @phamnim Twitter/X thread
 - LinkedIn (English only, professional audience)
-- sqrDAO Telegram (Vietnamese — coordinate with Castelian/Leo Pham)
-- APAC DAO Telegram (Vietnamese — coordinate with Nicole Yap)
+- sqrDAO Telegram (Vietnamese — coordinate with [contact removed])
+- APAC DAO Telegram (Vietnamese — coordinate with [contact removed])
 - OverGuild HCMC discord (Vietnamese)
 - Risein discord (general)
 - Hacker News (English, Sunday post timing)

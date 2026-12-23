@@ -15,7 +15,7 @@ The 06-13 XRPL APAC + 06-13 cross-product APAC sessions enumerated the four prio
 | **Superteam VN** | Solana-localizer; Earn → Breakout → Ignition funnel | ❌ (Solana-only) | ❌ |
 | **Risein** | 400,000+ devs; Hill Journey to Mastery 12-week cadence; Stellar UniTour Jun 10-11 | partial (multi-chain partner courses) | ❌ |
 
-Plus the closest existing **Vietnamese XRPL surface** — Brian Pham's *Viet Builder Hub* (XRPL SEA ambassador, distinct from our Pham). Brian Pham runs general XRPL community in Vietnam but **does not run a dedicated content track in Vietnamese with shipped tutorials at the cadence Tequ runs in Japanese**.
+Plus the closest existing **Vietnamese XRPL surface** — [contact removed]'s *Viet Builder Hub* (XRPL SEA ambassador, distinct from our Pham). [contact removed] runs general XRPL community in Vietnam but **does not run a dedicated content track in Vietnamese with shipped tutorials at the cadence Tequ runs in Japanese**.
 
 ### What "filling it" means in measurable terms
 
@@ -37,8 +37,8 @@ The 06-13 session already wrote the empty-chair claim. The 06-14 hub-operations-
 ### Why no one else fills it
 
 - **Tequ** is the obvious template and has 9 years of compounding in Japan; switching languages is a different person's job.
-- **Phuc Incubeetor + Nicole Yap** run XRPL SEA and APAC DAO in *English* — they are the GTM partners, not the content chair.
-- **Brian Pham (Viet Builder Hub)** runs general Vietnamese web3 community organizing and doesn't have a dedicated XRPL technical track at Tequ-cadence.
+- **[contact removed] + [contact removed]** run XRPL SEA and APAC DAO in *English* — they are the GTM partners, not the content chair.
+- **[contact removed] (Viet Builder Hub)** runs general Vietnamese web3 community organizing and doesn't have a dedicated XRPL technical track at Tequ-cadence.
 - **Vietnamese ambassador slot is open at every other chain too** (Solana via Superteam VN exists but for XRPL it's empty) — so anyone could fill it for *any* chain. Pham filling it specifically for XRPL is a strategic choice; the question is who will execute. The 30-day proof-of-work (n-payment v0.6.0 → v0.28.0, 36 published versions, ~765 weekly npm downloads, xrpl-builder, xrpl-cli-ng, payment-skill, 3 Substack guides, OverGuild HCMC presence) is the credential.
 
 ## Slot 2 — Client-side agent-callable XRPL dApp UX
@@ -92,7 +92,7 @@ This is the **structural reason** the synthesis is hub-shaped: the two slots rei
 
 | Slot | Claim | Confidence | Falsifier |
 |---|---|---|---|
-| 1 | Vietnamese-language XRPL DevRel chair is empty | **High** | If Brian Pham / Viet Builder Hub publishes 12+ Vietnamese XRPL tutorials at Tequ-cadence in the next 90 days, claim weakens. Mitigation: collaborate, not compete; Brian Pham can be a curriculum mentor per 06-14 hub-operations-plan §1.2. |
+| 1 | Vietnamese-language XRPL DevRel chair is empty | **High** | If [contact removed] / Viet Builder Hub publishes 12+ Vietnamese XRPL tutorials at Tequ-cadence in the next 90 days, claim weakens. Mitigation: collaborate, not compete; [contact removed] can be a curriculum mentor per 06-14 hub-operations-plan §1.2. |
 | 2 | Zero of 7 existing XRPL MCP servers ship client-side WebMCP | **High** | If any of the 7 ships a `.well-known/webmcp.json` + `<script>` surface in the next 30 days, claim weakens. Mitigation: WebMCP v0.2 is npm-installable today; even if a competitor ships, ours is shipped first and is multi-chain (15 web3 primitives, not XRPL-only). |
 | Combined | Both slots are simultaneously open *only this stack closes both* | **Medium-high** | If Tequ open-sources a Vietnamese localization of his `*.tequ.dev` cluster + adopts WebMCP, the unique-stack claim weakens. Mitigation: this would still be a win — Tequ is the sensei, not the competitor; 06-11 explicitly frames Pham as the Vietnamese-language analogue. |
 

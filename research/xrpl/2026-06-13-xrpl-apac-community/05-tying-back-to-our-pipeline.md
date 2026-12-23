@@ -32,7 +32,7 @@ The pattern: 5 sessions established the **technical work** (RLUSD multichain, AM
 ### Compounds with 2026-06-09 XRPFi DevRel proof-of-work email
 
 - **The email template directly adapts** to every XRPL APAC partner DM in this 30-day plan
-- DM Phuc / DM Jonathan / DM Nicole / DM Brian Pham / Tenity application cover note all use the same skeleton:
+- DM [contact removed] / DM [contact removed] / DM [contact removed] / DM [contact removed] / Tenity application cover note all use the same skeleton:
   - 2-line opener
   - Working flow primer (one TS code block)
   - 6-row n-payment XRPL versions table
@@ -106,14 +106,14 @@ The single largest aggregate Q3 2026 pipeline ever stacked across **7 sessions i
 - **We don't try to crack all 5 XRPL APAC funnels simultaneously** — Hong Kong HFIP + Korea Financial Innovation Program are Tier-2 priority, applied to but not heavily worked
 - **We don't move to Singapore for Tenity** — application is virtual; Demo Day requires 1 trip ($1-2K) but no relocation
 - **We don't displace the European XRPL Tequ pattern** — XRPL Commons + Paris-based Aquarium Residency stay on the long-tail list
-- **We don't compete with Brian Pham (Viet Builder Hub)** — he's a community organizer; we're a technical SDK builder. We **collaborate** rather than compete (likely outcome: he co-hosts our Vietnamese-language tutorial pipeline)
+- **We don't compete with [contact removed] (Viet Builder Hub)** — he's a community organizer; we're a technical SDK builder. We **collaborate** rather than compete (likely outcome: he co-hosts our Vietnamese-language tutorial pipeline)
 
 ## Open follow-ups (for next session in this topic)
 
 - Confirm Tenity XRPL Accelerator Cohort VIII application window — by Day 7 we should know if it's open / when
 - Confirm Wave 10 XRPL Grants opening date (Spring 2026 teased; could be Q3 2026 actual)
 - Confirm XRPL Japan Community Day Jun 21 registration + demo submission complete
-- Confirm DM exchange status with Phuc Incubeetor + Jonathan Bees + Brian Pham + Nicole Yap
+- Confirm DM exchange status with [contact removed] + [contact removed] + [contact removed] + [contact removed]
 - Confirm Hong Kong HFIP application path (HK-resident eligibility check)
 - Plan XRPL Apex NYC Oct 27-29 attendance (non-APAC but XRPL community high-density event)
 

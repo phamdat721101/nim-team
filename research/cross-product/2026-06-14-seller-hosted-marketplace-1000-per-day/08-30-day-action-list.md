@@ -37,11 +37,11 @@
 
 | # | Task | Done-criteria | ETA |
 |---|---|---|---|
-| C-1 | DM #1 — Long Pham / Castelian (sqrDAO) with 90s Loom + Silver tier signup link | DM sent; logged | 0.5h Mon |
-| C-2 | DM #2 — Nicole Yap (APAC DAO + XRPL SEA + 8SIAN) | DM sent; logged | 0.5h Tue |
-| C-3 | DM #3 — Phuc Incubeetor (XRPL SEA) | DM sent; logged | 0.5h Tue |
+| C-1 | DM #1 — [contact removed] (sqrDAO) with 90s Loom + Silver tier signup link | DM sent; logged | 0.5h Mon |
+| C-2 | DM #2 — [contact removed] (APAC DAO + XRPL SEA + 8SIAN) | DM sent; logged | 0.5h Tue |
+| C-3 | DM #3 — [contact removed] (XRPL SEA) | DM sent; logged | 0.5h Tue |
 | C-4 | DM #4 — OverGuild HCMC operator (existing rel; ai.overguild.com) | DM sent; meeting booked | 0.5h Wed |
-| C-5 | DM #5 — Brian Pham Viet Builder Hub (XRPL Vietnam) | DM sent; logged | 0.5h Wed |
+| C-5 | DM #5 — [contact removed] Viet Builder Hub (XRPL Vietnam) | DM sent; logged | 0.5h Wed |
 | C-6 | DM #6-#10 — 5 Cardano VN Builder Series #1-#8 alums | 5 DMs sent | 1h Thu |
 | C-7 | First lighthouse Loom call (~30min) — convert 1 to Silver $50/mo | charge processed | 1.5h Thu/Fri |
 

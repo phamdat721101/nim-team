@@ -324,7 +324,7 @@ Phần 5 — Kết luận + CTA (100 words)
 
 ### V-2 — X thread bằng Vietnamese (Wed Sep 24)
 
-7-tweet thread reprising the English Aug 27 X thread but Vietnamese-native. Tags @castelian @nicole_apacdao @kevinsupervn @tunguyen_team1vn.
+7-tweet thread reprising the English Aug 27 X thread but Vietnamese-native. Tags [contact removed] [contact removed] @kevinsupervn [contact removed].
 
 ### V-3 — sqrDAO Weekly All-Hands (Fri Aug 22 + Fri Sep 5 + Fri Sep 26)
 

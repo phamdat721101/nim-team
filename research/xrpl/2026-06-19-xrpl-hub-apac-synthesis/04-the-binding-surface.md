@@ -131,7 +131,7 @@ The hub is *just* the index page for an existing graph. Doing less is the right 
 | Substack #N announcement published in English + Vietnamese | – | yes | published URL |
 | Submission form receiving ≥1 builder | – | yes | Notion DB count |
 | `xrpl-hub.phamnim.dev` indexed by Google | – | yes | site:xrpl-hub.phamnim.dev returns >0 results |
-| ≥3 outbound DMs sent linking to the hub | – | yes | Pham confirms (Phuc, Nicole, sqrDAO) |
+| ≥3 outbound DMs sent linking to the hub | – | yes | Pham confirms ([contact removed], [contact removed], sqrDAO) |
 
 If 6 of 8 are green by end of Day-7, the binding surface is live. The rest of the 90-day plan ([`05-90-day-binding-plan.md`](./05-90-day-binding-plan.md)) is then runnable.
 

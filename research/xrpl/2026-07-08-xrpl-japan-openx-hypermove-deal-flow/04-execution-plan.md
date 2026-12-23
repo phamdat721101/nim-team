@@ -169,8 +169,8 @@ If Week 4 shows ≥3-of-5 KPI success:
 - Sprint 1 landing page includes Japanese-language deep-link consideration
 
 **Sync with Vietnamese DevRel channels**:
-- APAC DAO HCMC (Nicole Yap) already runs XRPL SEA + 8SIAN — bilateral bridge is real
-- sqrDAO Vietnam (Castelian) publishes bilingual (EN+VN) content — potential template for JP+EN
+- APAC DAO HCMC ([contact removed]) already runs XRPL SEA + 8SIAN — bilateral bridge is real
+- sqrDAO Vietnam ([contact removed]) publishes bilingual (EN+VN) content — potential template for JP+EN
 - Superteam VN (Kevin) has warm relationships with Japanese Solana community — cross-region intro possible
 
 ## Success metrics tracked in `_brain/sales/lighthouse-pipeline.md`

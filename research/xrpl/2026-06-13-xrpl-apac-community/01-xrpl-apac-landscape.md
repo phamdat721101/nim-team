@@ -181,14 +181,14 @@ Adjacent program (Solana, not XRPL) — feb 23 2026 cohort 1 — but cited becau
 ### D2 — Incubeetor (`incubeetor.com`)
 
 - **HQ**: SEA-focused (Singapore + Vietnam + Thailand)
-- **Lead operators**: **Phuc** (Telegram `phucpy`) + **Jonathan Bees** (Managing Partner)
+- **Lead operators**: **[contact removed]** (Telegram `[contact removed]`) + **[contact removed]** (Managing Partner)
 - **Mandate**: operate XRPL SEA org + run XRPL SEA Hackathon + builder meetup tours
-- **Why it matters**: the only XRPL community-org with deep Vietnam reach. Phuc is the one DM that compounds.
+- **Why it matters**: the only XRPL community-org with deep Vietnam reach. [contact removed] is the one DM that compounds.
 
 ### D3 — APAC DAO (`apacdao.net`)
 
 - **HQ**: HCMC, Vietnam
-- **Lead operator**: **Nicole Yap** (also XRPL SEA co-founder + 8SIAN Magazine founder)
+- **Lead operator**: **[contact removed]** (also XRPL SEA co-founder + 8SIAN Magazine founder)
 - **Mandate**: GTM-as-a-service for web3 projects entering APAC + ABC dev pillar + co-host of Ripple × APAC DAO 4-city builder tour 2024
 - **Why it matters**: lead XRPL APAC partner DM (cross-product Anchor B)
 

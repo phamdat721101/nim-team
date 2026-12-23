@@ -92,7 +92,7 @@ I expect to hear back this week. Either way, the work is already underway.
 
 ## 5. The Vietnamese ambassador angle
 
-The empty Vietnamese-language slot in BTCFi/agentic-payment ecosystems is structural. Cardano has Cardano Vietnam. Solana has Superteam VN. XRPL has Brian Pham (Viet Builder Hub) and incubeetors-led XRPL SEA. **BTCFi has nobody in Vietnamese.**
+The empty Vietnamese-language slot in BTCFi/agentic-payment ecosystems is structural. Cardano has Cardano Vietnam. Solana has Superteam VN. XRPL has [contact removed] (Viet Builder Hub) and incubeetors-led XRPL SEA. **BTCFi has nobody in Vietnamese.**
 
 ETH Vietnam covers Ethereum. HoldStation covers DeFi. Kyros Ventures covers VC commentary. None of them produce Vietnamese-language BTCFi developer education. The GOAT Connect Night on September 12, 2025 in Ho Chi Minh City brought all three groups + the GOAT Foundation Team into the same room. The relationship floor exists. The audience exists. The empty surface is content.
 

@@ -74,8 +74,8 @@
 
 | Surface | Lead/Contact | Status | Engagement plan |
 |---|---|---|---|
-| **XRPL SEA** (xrplsea.org) | Phuc Incubeetor (@phucpy Telegram) + Nicole Yap + Jonathan Bees | 15 named ambassadors | Cold DM Phuc + Nicole Mon Jul 6 with Substack #17 cross-link + hypermove.dev/portal/openclaw-template + Vietnamese tutorial Week-7 alignment |
-| **APAC DAO** (apacdao.net) | Nicole Yap (also XRPL SEA + 8SIAN co-founder) | HCMC HQ + 3000+ members + 4M+ enthusiasts | DM Nicole Mon Jul 6 with APAC DAO Builder Tour 2.0 4-city pitch refresh (Bali + Singapore + HCMC + Da Nang Q4 2026 anchored on XLS-x402 + MPT + agentic payment) |
+| **XRPL SEA** (xrplsea.org) | [contact removed] ([contact removed] Telegram) + [contact removed] + [contact removed] | 15 named ambassadors | Cold DM [contact removed] + [contact removed] Mon Jul 6 with Substack #17 cross-link + hypermove.dev/portal/openclaw-template + Vietnamese tutorial Week-7 alignment |
+| **APAC DAO** (apacdao.net) | [contact removed] (also XRPL SEA + 8SIAN co-founder) | HCMC HQ + 3000+ members + 4M+ enthusiasts | DM [contact removed] Mon Jul 6 with APAC DAO Builder Tour 2.0 4-city pitch refresh (Bali + Singapore + HCMC + Da Nang Q4 2026 anchored on XLS-x402 + MPT + agentic payment) |
 | **XRPL Japan Community + Demo Day** | Yoshitaka Kitao (SBI CEO + Ripple board) + Tequ + JP team | XRPL Japan Community Day Jun 21 happened ($10K USD prize) | Sustained: monitor XRP Tokyo 2027 (Apr 2027) + XRP Seoul (KBW-co-located) speaker pitches; cold email SBI Ripple Asia BD team Mon Jul 20 |
 | **XRP Seoul + KFIP** | Korean institutional rail | KFIP Demo Day Jun 25 happened (winners pending T+5 today) | Sustained: re-check Sun Jul 5 + Sun Jul 12 for English-press winner announcements |
 | **Tequ** (@_tequ_ + tequdev) | Japan's most prolific XRPL Protocol Ecosystem Developer; XLS-30d author; XRPLF + Xahau orgs | Tequ playbook baseline | Cold DM Mon Jul 13 with Vietnamese-language analogue framing + XLS-x402-on-XRPL spec review request + offer cross-product collaboration |
@@ -123,7 +123,7 @@
 - ☐ DM @maxluck95 + @fassko + @ConnorSullie (Flare team) — congrats + FAssets timing alignment + Substack #14 preview
 - ☐ DM @MetisL2 + ClawUp + OpenClaw community team — Bootcamp Stage 1 Day-7 progress check
 - ☐ DM @dopplerfi (Doppler Finance) — n-payment v0.27 treasury.ts integration partnership refresh
-- ☐ DM Phuc Incubeetor (@phucpy Telegram) + Nicole Yap (XRPL SEA + APAC DAO) — Substack #17 cross-link + APAC DAO Tour 2.0 pitch refresh
+- ☐ DM [contact removed] ([contact removed] Telegram) + [contact removed] (XRPL SEA + APAC DAO) — Substack #17 cross-link + APAC DAO Tour 2.0 pitch refresh
 
 **Tue Jul 7** = lighthouse seed agents ship day:
 - ☐ Ship 5 lighthouse seed agents on OpenX + cross-list to 5 marketplaces (en-vi-translator + xrpl-rlusd-balance-checker + n-payment-sdk-helper + payment-skill-onboarder + flare-fxrp-helper) — ~5h
@@ -301,7 +301,7 @@ n-payment: npmjs.com/package/n-payment
 HyperMove × GOAT funded: goat.network/news (Jun 16)
 ```
 
-### Template C: XRPL APAC Community DM (Phuc Incubeetor / Nicole Yap / Tequ)
+### Template C: XRPL APAC Community DM ([contact removed] / [contact removed] / Tequ)
 
 ```
 Hi [name] — context: Pham Nim, n-payment SDK author + HyperMove × GOAT 
@@ -311,8 +311,8 @@ I just published Substack #17 (HyperMove × GOAT × Confidential AI
 convergence) — would love your help cross-posting to [XRPL SEA / APAC DAO / 
 Vietnamese DevRel community] if it's a fit.
 
-Specific ask: [one specific ask per recipient — Phuc = XRPL SEA newsletter 
-mention / Nicole = APAC DAO Builder Tour 2.0 4-city pitch refresh / Tequ = 
+Specific ask: [one specific ask per recipient — [contact removed] = XRPL SEA newsletter 
+mention / [contact removed] = APAC DAO Builder Tour 2.0 4-city pitch refresh / Tequ = 
 XLS-x402-on-XRPL spec review + Vietnamese-language Tequ-analogue framing 
 introduction].
 
@@ -396,6 +396,6 @@ Combined with other Q3 sprint efforts (n-payment v0.30 + hypermove.dev Sprint 1-
 
 ## 9. The single locked sentence
 
-> *"Leverage GOAT community via 5 tracks — (1) Foundation Team DM cadence (Kevin Liu + Ben + @bxHyperMove sustained T+12-T+19 escalation watch; @MetisL2 + ClawUp + OpenClaw community team Bootcamp Stage 1 LIVE Jun 29 congrats); (2) Bootcamp Stage 1 cohort distribution via hypermove.dev/portal/openclaw-template + npx github:phamdat721701/n-payment-bootcamp-onboard ship Thu Jul 17; (3) GOAT Prime ambassador track + Dev Advocates Program application Mon Jul 6; (4) 3rd Builder Grant cohort-graduate theory tracked Jul 20-25 Stage 2 entry window; (5) Federation as 7th marketplace target in n-payment v0.30 paidTool().publishTo() primitive. Leverage XRPL community via 5 tracks — (1) Ripple BD via @JoelKatz Schwartz cold DM Mon Jul 7 + Ripple Insights 3rd-party-dev-reference email Wed Jul 1 + @MikeHigginsXRP Higgins outreach Wed Jul 8; (2) XRPLF org membership via Tequ playbook (XLS-x402-on-XRPL spec authoring Mon Jul 7 + rippled C++ PR Aug 1-15 + Vietnamese-language analogue framing Mon Jul 13 Tequ DM); (3) Tenity Cohort VIII application Mon Jul 20 + Wave 9/10 grant pivot path + XRPL Commons Aquarium application Mon Aug 31; (4) APAC DAO Builder Tour 2.0 first stop confirmed Q4 via Nicole Yap + Phuc Incubeetor outreach Mon Jul 6; (5) Doppler + SOIL + Halborn + t54.ai partnership outreach Mon Jul 13 + SBI Ripple Asia BD email Mon Jul 20 for XRP Tokyo 2027 speaker pitch + Pham XRPL Apex 2026 NYC early-bird registration Fri Jul 11. Cross-cutting synergies: HyperMove × GOAT funded (Jun 16) as warm-relationship floor for ALL XRPL outreach (2-3x conversion uplift); Bootcamp Stage 1 cohort = 1-cohort-feeds-5-products multiplier (GOAT + n-payment + HyperMove + XRPL + OpenX); XRPLF org membership = 2-3x credibility for APAC DAO Tour + Tenity + XRPL Apex + XRP Tokyo + Wave 9/10; Substack #17 + #14 + #18 trifecta publish Mon Jul 7 = compound narrative density; GOAT Prime tier promotion Day-90 = Q4 co-marketing + speaker priority + ambassador-tier introduction graph. Pham-time budget: ~128h over 90 days = ~10h/wk additional within 60h/wk cap (combined with 177h Q3 sprint + 30h OpenX 100-buyer = ~335h total over 90 days = ~26h/wk with 34h buffer). Pre-mortem 5 Tigers weighted 4.40/15 within 6/15 ship-it threshold. The community leverage cadence is the multiplier on the unified HyperMove × n-payment Top-1 product positioning; without it, the product wins on technical moats but loses on speed-of-adoption; with it, Q3 unified pipeline closes at ~$1.05M floor / ~$2.45M with-pilots Day-90 with Year-1 ARR target $1.5-3M de-risked."*
+> *"Leverage GOAT community via 5 tracks — (1) Foundation Team DM cadence (Kevin Liu + Ben + @bxHyperMove sustained T+12-T+19 escalation watch; @MetisL2 + ClawUp + OpenClaw community team Bootcamp Stage 1 LIVE Jun 29 congrats); (2) Bootcamp Stage 1 cohort distribution via hypermove.dev/portal/openclaw-template + npx github:phamdat721701/n-payment-bootcamp-onboard ship Thu Jul 17; (3) GOAT Prime ambassador track + Dev Advocates Program application Mon Jul 6; (4) 3rd Builder Grant cohort-graduate theory tracked Jul 20-25 Stage 2 entry window; (5) Federation as 7th marketplace target in n-payment v0.30 paidTool().publishTo() primitive. Leverage XRPL community via 5 tracks — (1) Ripple BD via @JoelKatz Schwartz cold DM Mon Jul 7 + Ripple Insights 3rd-party-dev-reference email Wed Jul 1 + @MikeHigginsXRP Higgins outreach Wed Jul 8; (2) XRPLF org membership via Tequ playbook (XLS-x402-on-XRPL spec authoring Mon Jul 7 + rippled C++ PR Aug 1-15 + Vietnamese-language analogue framing Mon Jul 13 Tequ DM); (3) Tenity Cohort VIII application Mon Jul 20 + Wave 9/10 grant pivot path + XRPL Commons Aquarium application Mon Aug 31; (4) APAC DAO Builder Tour 2.0 first stop confirmed Q4 via [contact removed] + [contact removed] outreach Mon Jul 6; (5) Doppler + SOIL + Halborn + t54.ai partnership outreach Mon Jul 13 + SBI Ripple Asia BD email Mon Jul 20 for XRP Tokyo 2027 speaker pitch + Pham XRPL Apex 2026 NYC early-bird registration Fri Jul 11. Cross-cutting synergies: HyperMove × GOAT funded (Jun 16) as warm-relationship floor for ALL XRPL outreach (2-3x conversion uplift); Bootcamp Stage 1 cohort = 1-cohort-feeds-5-products multiplier (GOAT + n-payment + HyperMove + XRPL + OpenX); XRPLF org membership = 2-3x credibility for APAC DAO Tour + Tenity + XRPL Apex + XRP Tokyo + Wave 9/10; Substack #17 + #14 + #18 trifecta publish Mon Jul 7 = compound narrative density; GOAT Prime tier promotion Day-90 = Q4 co-marketing + speaker priority + ambassador-tier introduction graph. Pham-time budget: ~128h over 90 days = ~10h/wk additional within 60h/wk cap (combined with 177h Q3 sprint + 30h OpenX 100-buyer = ~335h total over 90 days = ~26h/wk with 34h buffer). Pre-mortem 5 Tigers weighted 4.40/15 within 6/15 ship-it threshold. The community leverage cadence is the multiplier on the unified HyperMove × n-payment Top-1 product positioning; without it, the product wins on technical moats but loses on speed-of-adoption; with it, Q3 unified pipeline closes at ~$1.05M floor / ~$2.45M with-pilots Day-90 with Year-1 ARR target $1.5-3M de-risked."*
 
 End of community leverage plan.

@@ -96,7 +96,7 @@ Currently at Ripple APAC:
 **Warm intro paths**:
 - Via Ripple's XRPL Apex 2026 NYC event (Oct 27-29) — meet in person
 - Via Tequ (introduce Pham to Joel via Tequ warm intro after Pham's C++ patch or XLS-x402 draft)
-- Via APAC DAO (Nicole Yap) — she likely has direct line to Ripple's APAC team
+- Via APAC DAO ([contact removed]) — she likely has direct line to Ripple's APAC team
 - Via Ripple's official Developer program contact form
 
 **Recommended DM template** (send within first 30 days):
@@ -146,7 +146,7 @@ Different tactics per person:
 
 ### For Joel Mun (@9oelM)
 - **Cold DM Day-1**: via X or Korean Telegram, structured pitch (see template above)
-- **Warm intro Day-30**: via Nicole Yap (APAC DAO) or via Tequ post-C++ patch
+- **Warm intro Day-30**: via [contact removed] (APAC DAO) or via Tequ post-C++ patch
 - **In-person meet Q4 2026**: XRPL Apex 2026 NYC (Oct 27-29) or XRP Seoul 2026 (if attended)
 - **Content collaboration**: propose Vietnamese-language DevRel resources for Ripple APAC's use
 - **Formal application**: apply for Ripple APAC DevRel role when opening becomes public (target Q2 2027)

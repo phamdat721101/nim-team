@@ -6,13 +6,13 @@
 
 ### T1 — sqrDAO is private + invite-only; cold DM may go nowhere (probability: 35 %)
 
-**Risk**: Castelian / Leo Pham might ignore a cold DM. sqrDAO's private membership is gated by in-person vetting at events — Twitter DM is a weak channel. Without warm intro, Anchor A could stall at "DM read but no reply".
+**Risk**: [contact removed] might ignore a cold DM. sqrDAO's private membership is gated by in-person vetting at events — Twitter DM is a weak channel. Without warm intro, Anchor A could stall at "DM read but no reply".
 
 **Mitigation**:
 
 1. Attend sqrDAO meetup in person (Day 8-14 budget) regardless of DM response
 2. Use Kevin (SuperteamVN ↔ sqrDAO bridge) as warm-intro path if direct DM fails
-3. Tu Nguyen (Team1VN) is a W3BS speaker — secondary warm-intro if Kevin path slow
+3. [contact removed] (Team1VN) is a W3BS speaker — secondary warm-intro if Kevin path slow
 4. Don't lead with "I want to join" — lead with "I'd like to demo n-payment SDK for sqrDAO podcast / sqrBUIDL Solana season"
 5. **Floor**: even without sqrDAO membership, sqrBUIDL application is open to non-members — Anchor A still ships at lower-tier success
 
@@ -37,7 +37,7 @@
 
 **Mitigation**:
 
-1. Frame our role as **technical co-host** (n-payment + xrpl-builder demos) not **convening partner** — APAC DAO + Phuc Incubeetor stay primary
+1. Frame our role as **technical co-host** (n-payment + xrpl-builder demos) not **convening partner** — APAC DAO + [contact removed] stay primary
 2. Anchor pitch on **the gap**: nobody has run an XRPL APAC tour anchored on agentic payment / x402 / MPT in Vietnamese language. We fill that vertical.
 3. Cross-link to XRPL Commons (xrpl-commons.org) early — get them in the loop as a courtesy (not a request)
 4. **Floor**: if APAC DAO declines co-host, we shift to a single-city demo workshop in HCMC during Q4 2026 — much smaller but still ships
@@ -92,23 +92,23 @@
 
 ### P5 — "If we engage all 4 communities at once, they'll see us as not committed to any one"
 
-**Why this is paper**: the personnel graph proves the opposite. Kevin is dual SuperteamVN + sqrDAO Chad. Tu Nguyen speaks at W3BS while running Team1VN. Nicole runs APAC DAO + 8SIAN + XRPL SEA simultaneously. **Multi-community engagement is the norm, not the exception**, in the Vietnamese builder graph.
+**Why this is paper**: the personnel graph proves the opposite. Kevin is dual SuperteamVN + sqrDAO Chad. [contact removed] speaks at W3BS while running Team1VN. [contact removed] runs APAC DAO + 8SIAN + XRPL SEA simultaneously. **Multi-community engagement is the norm, not the exception**, in the Vietnamese builder graph.
 
 ---
 
 ## 5 ELEPHANTS — unspoken worries
 
-### E1 — Pham's identity confusion with Brian Pham (Viet Builder Hub, XRPL SEA ambassador)
+### E1 — Pham's identity confusion with [contact removed] (Viet Builder Hub, XRPL SEA ambassador)
 
-**The unspoken worry**: there's already a "Pham" in the XRPL SEA ambassador graph — Brian Pham, founder of Viet Builder Hub, listed as an XRPL SEA ambassador. Could create confusion when our Pham starts engaging XRPL APAC.
+**The unspoken worry**: there's already a "Pham" in the XRPL SEA ambassador graph — [contact removed], founder of Viet Builder Hub, listed as an XRPL SEA ambassador. Could create confusion when our Pham starts engaging XRPL APAC.
 
-**Address it**: lead with **full name (Pham Nim or Pham Dat — whichever is on npm + Substack)** in every DM and email. Differentiate from Brian Pham via product narrative — n-payment SDK + XLS-x402 work is technically distinct from Viet Builder Hub's community-event focus. Likely complementary, not competitive. **Possible upside**: Brian Pham could become a warm intro into XRPL SEA ambassador tier.
+**Address it**: lead with **full name (Pham Nim or Pham Dat — whichever is on npm + Substack)** in every DM and email. Differentiate from [contact removed] via product narrative — n-payment SDK + XLS-x402 work is technically distinct from Viet Builder Hub's community-event focus. Likely complementary, not competitive. **Possible upside**: [contact removed] could become a warm intro into XRPL SEA ambassador tier.
 
-### E2 — Castelian / Leo Pham has explicit ex-VC posture; may filter solo operators
+### E2 — [contact removed] has explicit ex-VC posture; may filter solo operators
 
 **The unspoken worry**: ex-VCs sometimes carry a bias toward "fundable team" shape vs solo-builder shape. sqrDAO's investment portfolio (Harmonix, Xitadel, Paradise Tycoon, Midas.trade) shows they fund teams — could read solo operator as less serious.
 
-**Address it**: lead with **shipped code velocity** — 36 npm releases, 27 chains, 7 products is a "team output" from a solo operator. Frame Pham as "solo CTO + Pham-as-team via AI-native operator stack" (per 2026-06-07 Dan Martell + 2026-06-09 AI-native upgrade thesis). Castelian as ex-VC may actually appreciate the narrative if framed correctly.
+**Address it**: lead with **shipped code velocity** — 36 npm releases, 27 chains, 7 products is a "team output" from a solo operator. Frame Pham as "solo CTO + Pham-as-team via AI-native operator stack" (per 2026-06-07 Dan Martell + 2026-06-09 AI-native upgrade thesis). [contact removed] as ex-VC may actually appreciate the narrative if framed correctly.
 
 ### E3 — APAC DAO 2024 XRPL tour was Ripple-funded; 2026 tour might require Ripple buy-in we can't get
 
@@ -154,7 +154,7 @@ If reading this in Q3 2026 retrospective:
 - The 4-priority decision (sqrDAO + APAC DAO + Superteam VN + Risein) should have held as the right priorities. If it didn't, the most likely reason is Network State / Solana Network State residency turned out to be the surprise winner — that would be a Q3 lesson worth re-prioritizing for Q4.
 - The Anchor A → B → C ordering should have held; Anchor B (XRPL Tour) is the longest-tail (Q4 2026) so it's intentionally last.
 - If sqrBUIDL Cohort 3 was Solana season vs Lisk season, that affects which product we lead with. Solana season → Kinetic; Lisk season → arb-loop or n-payment generalist.
-- If Tu Nguyen Team1VN warm intro proved more valuable than expected, factor that into Q3 priorities (Avalanche pipeline gets bigger weight).
+- If [contact removed] Team1VN warm intro proved more valuable than expected, factor that into Q3 priorities (Avalanche pipeline gets bigger weight).
 - If Network School Solana Build Station Spring 2026 closed, target Spring 2027 application window in Q4 2026 (apply 6 months out).
 
 End of pre-mortem.

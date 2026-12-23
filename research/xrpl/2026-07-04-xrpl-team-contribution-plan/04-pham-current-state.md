@@ -34,7 +34,7 @@ Verify Pham's current XRPL contribution corpus against Tequ's Feb 2022 baseline 
 | Community | Membership | Activity |
 |---|---|---|
 | sqrDAO Vietnam | ✅ Member | Fri weekly all-hands attended regularly |
-| APAC DAO HCMC | ✅ Warm contact via Nicole Yap | Coordinating Q4 2026 Tour 2.0 pitch |
+| APAC DAO HCMC | ✅ Warm contact via [contact removed] | Coordinating Q4 2026 Tour 2.0 pitch |
 | Superteam Vietnam | ✅ Aware / attended events | Occasional engagement |
 | Risein | 🟡 Applicant status | Applied for partner course track |
 | XRPL Devs Discord | 🟡 Member | Occasional posts |

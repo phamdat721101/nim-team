@@ -24,7 +24,7 @@
 **Where it fits our 30-day plan**:
 
 - Apply to **Sui Ambassador Program** (suifam.io) with OpenLoop + MemWal evidence
-- Apply to **Avalanche Team1** (`team1.network`) with Tu Nguyen as warm intro + arb-loop evidence
+- Apply to **Avalanche Team1** (`team1.network`) with [contact removed] as warm intro + arb-loop evidence
 - Apply to **Stellar Ambassadors** via Risein with our SCF v7 history
 
 ---

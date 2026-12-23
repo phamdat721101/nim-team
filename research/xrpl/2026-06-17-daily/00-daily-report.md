@@ -78,7 +78,7 @@
 | 1 | XRPL Grants AI Fund status ambiguous | **bd-team** + **n-payment** | **CRITICAL** — email today |
 | 2 | XRPL v3.2.0 regression test still pending | **n-payment SDK** (`src/xrpl/client.ts`) | Test by Sun Jun 21 (~2h) |
 | 3 | Ripple-Flutterwave Africa rails | **n-payment** + **payment-skill** + **bd-team** | Africa-region ambassador parallel; add to v0.26 release-notes |
-| 4 | K Bank Korea collaboration | **n-payment** + **APAC pipeline** | DM K Bank ecosystem via XRPL Korea contacts (Castelian / Phuc per APAC session) |
+| 4 | K Bank Korea collaboration | **n-payment** + **APAC pipeline** | DM K Bank ecosystem via XRPL Korea contacts ([contact removed] / [contact removed] per APAC session) |
 | 5 | RLUSD distribution Eth→XRPL trend | **n-payment** + **payment-skill** | Update landing page hero copy |
 | 6 | RLUSD on Gate/Binance/OKX | **n-payment** + **\*.phamnim.dev** | Add liquidity-availability badge to landing page |
 | 7 | DTCC 50+ firms Jul 2026 | **n-payment v0.26 MPT** + **XLS-x402-on-XRPL** | Adjust v0.26 PR pipeline so MPT testnet by **Jul 30** (1 week after DTCC soft-launch starts) |

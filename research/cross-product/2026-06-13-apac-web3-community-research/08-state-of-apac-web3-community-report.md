@@ -23,7 +23,7 @@ The 7 headline numbers from this report:
 4. **400,000+ developers** trained free by Rise In across 25+ ecosystem partners (Stellar, Solana, Sui, Celo, Flare, Aptos, …)
 5. **$15M-$25M** XRPL APAC builder capital deployed 2025-26 alone (Tenity Cohort VII 14 startups × $200K + UBRI APAC $5M + Korea Financial Innovation Program ₩32M + HFIP just opened Jun 8 2026)
 6. **5 government-backed APAC web3 zones** converging 2024-2030: Da Nang VIFC + Singapore MAS BLOOM + Hong Kong HFIP + Seoul Fintech Lab + Forest City Malaysia (Network School)
-7. **6 named operators** sit at the center of the Vietnamese builder graph: Castelian / Long "Leo" Pham (sqrDAO), Nicole Yap (APAC DAO + 8SIAN + XRPL SEA), Tu Nguyen (Team1VN), Kevin (Superteam VN ↔ sqrDAO bridge), Trung Nguyen (Sky Mavis CEO + W3BS keynote), Phuc Incubeetor (XRPL SEA)
+7. **6 named operators** sit at the center of the Vietnamese builder graph: [contact removed] (sqrDAO), [contact removed] (APAC DAO + 8SIAN + XRPL SEA), [contact removed] (Team1VN), Kevin (Superteam VN ↔ sqrDAO bridge), Trung Nguyen (Sky Mavis CEO + W3BS keynote), [contact removed] (XRPL SEA)
 
 ---
 
@@ -91,7 +91,7 @@ Each archetype runs a different mix of operating mechanics. Across the 13 surfac
 - **Team1VN** — 9,838 posts on X since 2020, mostly Vietnamese-language; weekly Telegram AMAs; gaming meetups + tournaments. Vietnam's longest-running localized Avalanche pipeline.
 - **Sui Ambassador Program** (Apr 2023, re-launched Feb 2024) — global, with dedicated Vietnamese chapter (SuiNetwork_VN + Sui Network Vietnam meetup.com group)
 - **Stellar Ambassadors** (via Rise In) — formal slot for top performers in the 12-week Hill Journey to Mastery
-- **Vietnamese-language XRPL ambassador slot** — the empty room: there is currently NO Vietnamese-language XRPL ambassador, despite Brian Pham (Viet Builder Hub) being a generic XRPL SEA ambassador. The 12-week tutorial pipeline (per the [`../2026-06-11-xrpl-developer-ecosystem-pipeline/`](../../xrpl/2026-06-11-xrpl-developer-ecosystem-pipeline/) Anchor C) fills this gap.
+- **Vietnamese-language XRPL ambassador slot** — the empty room: there is currently NO Vietnamese-language XRPL ambassador, despite [contact removed] (Viet Builder Hub) being a generic XRPL SEA ambassador. The 12-week tutorial pipeline (per the [`../2026-06-11-xrpl-developer-ecosystem-pipeline/`](../../xrpl/2026-06-11-xrpl-developer-ecosystem-pipeline/) Anchor C) fills this gap.
 
 **Cost**: ~$0.10-$1 per audience touch (content economics)
 
@@ -152,7 +152,7 @@ Each archetype runs a different mix of operating mechanics. Across the 13 surfac
 
 **Examples in practice**:
 
-- **Web3 Builders' Summit (W3BS)** — sqrDAO co-host, annual in Da Nang since 2024; LFBUIDL 2026 edition (May 25, 2026): **350+ builders, 50+ speakers, 40+ partners**, headlined by Trung Nguyen (Sky Mavis CEO), Le Son Phong (Da Nang gov), Tu Nguyen (Team1VN), Stan Nguyen (Aptos), Nicole Yap (APAC DAO + 8SIAN). Da Nang VIFC executive agency keynote. 8 startups pitched at Blockchain × AI Demo Day. Free entry but curated.
+- **Web3 Builders' Summit (W3BS)** — sqrDAO co-host, annual in Da Nang since 2024; LFBUIDL 2026 edition (May 25, 2026): **350+ builders, 50+ speakers, 40+ partners**, headlined by Trung Nguyen (Sky Mavis CEO), Le Son Phong (Da Nang gov), [contact removed] (Team1VN), Stan Nguyen (Aptos), [contact removed] (APAC DAO + 8SIAN). Da Nang VIFC executive agency keynote. 8 startups pitched at Blockchain × AI Demo Day. Free entry but curated.
 - **DAVAS 2026** (Da Nang Annual Venture & Angel Summit) — sqrDAO + DSAC co-host, Q3-Q4 2026 — Vietnam International Financial Center ecosystem push
 - **XRP Seoul 2025/2026** (`xrp-seoul.com`) — annual KBW-co-located, **40+ countries**, "Asia's largest XRP & Web3 conference" (Sep 2025 edition)
 - **XRPL Hackathon Seoul 2025** (Sep 20-21, Dreamplus Gangnam) — 150+ participants, 30 teams, official KBW 2025 kickoff
@@ -187,7 +187,7 @@ Each archetype runs a different mix of operating mechanics. Across the 13 surfac
 **Examples in practice**:
 
 - **APAC DAO** (`apacdao.net`) — explicit 3-pillar offering: Community Building + Meetup + GTM Planning + Execution + Incubation + Acceleration. 3,000+ industry players in network for matching. Pricing informal: KOL/KOC booking ~$500-$5,000 per post; AMA hosting ~$1K-$10K; full launch package ~$25K-$200K
-- **8SIAN Magazine** (Nicole Yap, also APAC DAO founder) — magazine + KOL infrastructure
+- **8SIAN Magazine** ([contact removed], also APAC DAO founder) — magazine + KOL infrastructure
 - **Suci Blockchain Hub** (`suci.io`) — "#1 Web3 Innovation Hub Worldwide" packaged GTM
 - **Bigcoin Vietnam, Coin68, Sotamedia, BlockDevID** — crypto media + content distribution layer
 
@@ -251,7 +251,7 @@ Free course (e.g., Build on Stellar, Solidity Fundamentals)
 
 Time: 3-6 months. Output: a free-trained dev with foundation-recognized status.
 
-These four funnels are not mutually exclusive. A skilled builder runs 2-3 in parallel, with primary identity in one community and secondary roles in the others. The personnel graph proves this — Kevin (SuperteamVN ↔ sqrDAO) and Nicole Yap (APAC DAO ↔ XRPL SEA ↔ 8SIAN) are dual-identity examples.
+These four funnels are not mutually exclusive. A skilled builder runs 2-3 in parallel, with primary identity in one community and secondary roles in the others. The personnel graph proves this — Kevin (SuperteamVN ↔ sqrDAO) and [contact removed] (APAC DAO ↔ XRPL SEA ↔ 8SIAN) are dual-identity examples.
 
 ---
 
@@ -267,7 +267,7 @@ The single most-used user-onboarding mechanic. Foundation pays / sponsors local-
 
 - **Team1VN**: 9,838 posts since 2020 in Vietnamese — equivalent to a 100M-population country's longest-running localized Avalanche pipeline
 - **APAC DAO**: 4M+ enthusiasts impacted (lifetime), 55+ co-hosted meetups, KOL/KOC packaged service
-- **8SIAN Magazine** (Nicole Yap): long-form web3 magazine for APAC narratives
+- **8SIAN Magazine** ([contact removed]): long-form web3 magazine for APAC narratives
 - **Rise In Stellar Ambassadors**: formal rotation of top performers via the 12-week Hill Journey
 - **Korean / Japanese Sui content** via Sui Foundation Ambassador Program (regionally-tuned)
 
@@ -505,7 +505,7 @@ Of the 13 surfaces analyzed, **6 are Vietnam-anchored or Vietnam-led**:
 - SuperteamVN (Vietnam Solana localizer)
 - sqrDAO (Vietnam-headquartered builder DAO)
 - base_vietnam (Vietnam Base/Coinbase localizer)
-- APAC DAO (HCMC HQ, Nicole Yap)
+- APAC DAO (HCMC HQ, [contact removed])
 
 That's 46% of the named ecosystem concentrated in one country of 100M people, with a solo builder cost-of-living of $500-$1.5K/month.
 
@@ -540,7 +540,7 @@ A builder who is recognized in **2 of the 4** has effectively cleared the Vietna
 
 The Vietnamese builder graph collapses to ~6 named operators who sit at the intersection of every funnel:
 
-### 7.1 Castelian / Long "Leo" Pham (sqrDAO Founder, Head Chad)
+### 7.1 [contact removed] (sqrDAO Founder, Head Chad)
 
 - Ex-VC, building sqrDAO
 - Curates the private builder DAO (100+ active members)
@@ -548,17 +548,17 @@ The Vietnamese builder graph collapses to ~6 named operators who sit at the inte
 - Runs sqrDAO investment portfolio (Harmonix, Xitadel, Paradise Tycoon, Midas.trade, etc.)
 - W3BS LFBUIDL 2026 host
 
-### 7.2 Nicole Yap (APAC DAO Founder + 8SIAN Magazine Founder + XRPL SEA Co-Founder)
+### 7.2 [contact removed] (APAC DAO Founder + 8SIAN Magazine Founder + XRPL SEA Co-Founder)
 
 - HCMC-based, runs APAC DAO from `363/11 Tan Ky Tan Quy, Tan Phu District`
-- Direct contact: `nicole@apacdao.net`
+- Direct contact: `[contact removed]`
 - Triple-identity: APAC DAO (web3 GTM-as-a-service) + 8SIAN (web3 magazine + KOL infrastructure) + XRPL SEA (Ripple-aligned ambassador)
 - Co-host of 2024 Ripple × APAC DAO 4-city builder tour (Bali → Singapore → HCMC → Hanoi)
 - W3BS LFBUIDL 2026 speaker
 
-### 7.3 Tu Nguyen (Team1 Vietnam Regional Lead)
+### 7.3 [contact removed] (Team1 Vietnam Regional Lead)
 
-- X handle `@houyaoi`
+- X handle `[contact removed]`
 - Runs Avalanche Team1 Vietnam since 2020 (when it was "Avalanche Vietnam")
 - 7,550 X followers, 9,838 posts
 - Battle Forge gaming organizer; Builders Cup host
@@ -578,11 +578,11 @@ The Vietnamese builder graph collapses to ~6 named operators who sit at the inte
 - The "graduated successful builder" anchor of the Vietnamese ecosystem
 - Bridge from Vietnam to global VCs / institutional capital
 
-### 7.6 Phuc Incubeetor (XRPL SEA Operator)
+### 7.6 [contact removed] (XRPL SEA Operator)
 
-- Telegram contact: `phucpy`
+- Telegram contact: `[contact removed]`
 - Operator of Incubeetor (`incubeetor.com`) — runs XRPL SEA org + 4-city builder meetup tour
-- Jonathan Bees Incubeetor is Managing Partner; Phuc is the day-to-day contact
+- [contact removed] Incubeetor is Managing Partner; [contact removed] is the day-to-day contact
 - Cross-chain ambassador between APAC DAO + Ripple/XRPL ecosystem
 
 These 6 form the **center of the Vietnamese builder graph in 2026**. A new entrant who lands warm DMs with any 3 of them within 30 days has effectively cleared the gatekeeper layer of Vietnamese web3.
@@ -590,7 +590,7 @@ These 6 form the **center of the Vietnamese builder graph in 2026**. A new entra
 Adjacent secondary names (worth knowing):
 
 - Yoshitaka Kitao (SBI Holdings CEO + Ripple board) — Japan institutional anchor; not Vietnam-specific but relevant for XRPL-Asia macro
-- Brian Pham (Viet Builder Hub, XRPL SEA Ambassador) — separate from the 6 above; Vietnamese-language XRPL community organizer, distinct from foundation-led
+- [contact removed] (Viet Builder Hub, XRPL SEA Ambassador) — separate from the 6 above; Vietnamese-language XRPL community organizer, distinct from foundation-led
 - Long Nguyen (Tentou Labs founder), Tu Chu (Oraichain CPO), Danny Doan (Blurred Lines Lab) — sqrDAO Chads Council members; secondary access path
 
 ---

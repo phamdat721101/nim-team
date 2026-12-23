@@ -64,9 +64,9 @@ This is the F1 cash-flow / F7 burden-of-proof framing applied to community work.
 **Surfaces**:
 - **Monthly XRPL Update Live** (1.5 hours, online) — Vietnamese-language walkthrough of latest XRPLF releases, XLS proposals, Ripple announcements, ecosystem launches. Live + recorded + archived in Notion. Format: 30 min release notes + 30 min live demo + 30 min Q&A.
 - **Weekly XRPL Office Hours** (60 min, online) — open Q&A for any Vietnamese developer touching XRPL. Async-friendly: questions can be posted in Telegram and answered in next session.
-- **Quarterly XRPL Vietnam Build Day** (full-day in HCMC at sqrDAO Da Nang Blockchain Hub or APAC DAO meetup space) — workshop + lightning talks + project showcase + dinner. Co-hosted with sqrDAO + APAC DAO + Phuc Incubeetor.
+- **Quarterly XRPL Vietnam Build Day** (full-day in HCMC at sqrDAO Da Nang Blockchain Hub or APAC DAO meetup space) — workshop + lightning talks + project showcase + dinner. Co-hosted with sqrDAO + APAC DAO + [contact removed].
 - **Annual XRPL Vietnam Demo Day** (flagship event Q4 each year) — graduation ceremony for Cohort 4 builders + ecosystem partner showcase + Tenity / Pantera / Dragonfly / Franklin Templeton remote panel + community awards.
-- **AMA series** (4-6/year) — guests: Tequ, Denis Angell, Roman Thpt, Yoshitaka Kitao team, Phuc Incubeetor, XRPLF DevRel, Ripple regional reps.
+- **AMA series** (4-6/year) — guests: Tequ, Denis Angell, Roman Thpt, Yoshitaka Kitao team, [contact removed], XRPLF DevRel, Ripple regional reps.
 
 **Output**: 30-50 high-quality awareness touches per builder per year (vs typical 1-2 from a Discord-only model).
 
@@ -156,7 +156,7 @@ This is the **highest Gstack score** of any single bd-team proposal in the works
 | 0:05 - 0:25 | XRPLF release notes + new XLS proposals (Vietnamese summary) | Track Lead |
 | 0:25 - 0:45 | Live demo of one new feature (e.g., XLS-547 AMM v2 routing using n-payment SDK) | Track Lead or guest |
 | 0:45 - 1:00 | Cohort progress update (current builders showcase) | Cohort builders (rotating) |
-| 1:00 - 1:20 | Guest interview (sometimes Tequ / Phuc / XRPLF DevRel via remote video) | Track Lead + guest |
+| 1:00 - 1:20 | Guest interview (sometimes Tequ / [contact removed] / XRPLF DevRel via remote video) | Track Lead + guest |
 | 1:20 - 1:30 | Q&A from Telegram + community announcements | All |
 
 ### 4.3 Build Day flagship format (quarterly)
@@ -489,10 +489,10 @@ If you decide to ship this:
 1. **Hour 1-2**: Register `xrpl-vn.phamnim.dev` subdomain + create Telegram channel `t.me/xrplvietnam` + create Twitter handle `@xrplvietnam` (or similar)
 2. **Hour 3-5**: Draft Substack post #1 — "Announcing XRPL Vietnam Builder Hub: a 90-day path from web2 to mainnet XRPL." Publish.
 3. **Hour 6-8**: Send 4 simultaneous DMs:
-   - **Phuc Incubeetor** (`phucpy` Telegram): co-host pitch + XRPL SEA partnership
-   - **Brian Pham** (Viet Builder Hub): Vietnamese content collaboration
-   - **Castelian / Long "Leo" Pham** (sqrDAO via Twitter `@sqrDAO`): Da Nang Blockchain Hub partnership
-   - **Nicole Yap** (`nicole@apacdao.net`): APAC DAO meetup space partnership
+   - **[contact removed]** (`[contact removed]` Telegram): co-host pitch + XRPL SEA partnership
+   - **[contact removed]** (Viet Builder Hub): Vietnamese content collaboration
+   - **[contact removed]** (sqrDAO via Twitter `@sqrDAO`): Da Nang Blockchain Hub partnership
+   - **[contact removed]** (`[contact removed]`): APAC DAO meetup space partnership
 4. **Day 2**: Draft outline of the 8 cookbooks (just the structure + 5-line demos per cookbook — no full content yet). Aim for 1-page each.
 5. **Day 3-7**: Module 1 (Payments + RLUSD multichain) drafted using existing `n-payment/src/xrpl/payments.ts` code
 

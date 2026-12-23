@@ -58,10 +58,10 @@ Tenity's Cohort VIII application typically prioritizes regulated-market readines
 
 **Probability:** 35%. **Impact:** Medium — kills the "live demo at each stop" line in the synthesis pitch.
 
-APAC DAO is independently busy (3,000+ members, 800+ projects, 4M+ enthusiasts). They run their own Tour cadence; getting them to anchor a Tour 2.0 specifically on Pham's stack requires (a) Nicole Yap personal champion, (b) clear value to APAC DAO members beyond Pham's interest, (c) calendar slot.
+APAC DAO is independently busy (3,000+ members, 800+ projects, 4M+ enthusiasts). They run their own Tour cadence; getting them to anchor a Tour 2.0 specifically on Pham's stack requires (a) [contact removed] personal champion, (b) clear value to APAC DAO members beyond Pham's interest, (c) calendar slot.
 
 **Mitigation in this session**:
-1. Day-1 DM #2 to Nicole Yap is the critical send. Specific ask: "Tour 2.0 4 cities anchored on XLS-x402 + MPT + agentic payment Q4 2026; Pham handles demo prep + provides hub-discoverability for Vietnamese builders post-Tour."
+1. Day-1 DM #2 to [contact removed] is the critical send. Specific ask: "Tour 2.0 4 cities anchored on XLS-x402 + MPT + agentic payment Q4 2026; Pham handles demo prep + provides hub-discoverability for Vietnamese builders post-Tour."
 2. Fallback if APAC DAO Tour 2.0 stalls: solo HCMC demo at sqrDAO meetup (T5 partial — sqrDAO membership pipeline) — single-stop, lower scale, but ships Day-60.
 3. Defer Bali / Singapore / Da Nang stops to Q1 2027 if needed; Day-90 measurement adjusts to "1 stop shipped" instead of "2 stops shipped" — still passes minimum bar.
 

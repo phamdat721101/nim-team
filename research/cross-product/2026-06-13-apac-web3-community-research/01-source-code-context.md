@@ -1,6 +1,6 @@
 # 01 — Source-code context: what we ship today (the credentials we walk into APAC rooms with)
 
-The APAC web3 community has one explicit currency for trust: **shipped code at a public meetup**. Decks lose. npm versions, Sui Move modules, deployed contracts, working MCP servers, and Substack walkthroughs win. This file is the inventory of credentials we already have when we DM Castelian / Nicole / Kevin / Tu / Phuc / Tugce in the next 30 days.
+The APAC web3 community has one explicit currency for trust: **shipped code at a public meetup**. Decks lose. npm versions, Sui Move modules, deployed contracts, working MCP servers, and Substack walkthroughs win. This file is the inventory of credentials we already have when we DM [contact removed] / [contact removed] / Kevin / Tu / [contact removed] / Tugce in the next 30 days.
 
 ## n-payment SDK (the agentic-payment rail)
 
@@ -81,7 +81,7 @@ This workspace itself. Re-scanned `/Users/phamdat/biz-team/bd-team/`:
 
 ## What this means for the APAC ambassador play
 
-Walking into Castelian's DM with: "I'm Pham, I ship n-payment SDK with 27 chains × 14 protocols. We deployed on Somnia testnet on Jun 9. xrpl-builder has 23 MCP tools. v0.25 shipped to npm two days ago. Here's a 60-second demo of `fetchWithPayment` paying for a Solana API in RLUSD on XRPL." — that's a Day-1 opener that walks past 99 % of the Vietnamese builder noise, because almost nobody in the graph ships at this velocity. The 2025 sqrDAO numbers (3,700+ builders attended events, 58 events) are the relevant denominator: out of ~3,700 builders, maybe 5-10 ship npm packages with comparable velocity. **We are inside the top 1 % of the Vietnamese builder graph by shipped-code-per-month — we just haven't shown up at the in-person rooms yet.**
+Walking into [contact removed]'s DM with: "I'm Pham, I ship n-payment SDK with 27 chains × 14 protocols. We deployed on Somnia testnet on Jun 9. xrpl-builder has 23 MCP tools. v0.25 shipped to npm two days ago. Here's a 60-second demo of `fetchWithPayment` paying for a Solana API in RLUSD on XRPL." — that's a Day-1 opener that walks past 99 % of the Vietnamese builder noise, because almost nobody in the graph ships at this velocity. The 2025 sqrDAO numbers (3,700+ builders attended events, 58 events) are the relevant denominator: out of ~3,700 builders, maybe 5-10 ship npm packages with comparable velocity. **We are inside the top 1 % of the Vietnamese builder graph by shipped-code-per-month — we just haven't shown up at the in-person rooms yet.**
 
 That's the gap this session closes.
 

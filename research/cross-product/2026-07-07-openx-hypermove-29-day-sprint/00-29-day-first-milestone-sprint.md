@@ -159,7 +159,7 @@ Your 4-phase framework describes ~7 months of work. **The insight**: OpenX has a
 - **3 warm agency DMs** to Vietnamese digital marketing agencies (via sqrDAO + APAC DAO warm intro requests):
  - Ecogig (HCMC Vietnamese digital marketing) — pitch white-labeled marketing agent bundle
  - Newing Vietnam (digital agency) — pitch marketing agent white-label
- - APAC agency network via Nicole Yap intro
+ - APAC agency network via [contact removed] intro
 - Offer: 15% revenue share on agent hires driven by their client base
 - Ship `/agency/apply` form + `agencies` table
 

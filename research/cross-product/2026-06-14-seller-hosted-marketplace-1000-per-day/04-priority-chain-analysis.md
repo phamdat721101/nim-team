@@ -34,7 +34,7 @@
 3. **Fri Jun 20 — Wave 9 alpha submission** for $25-50K combined `web3-webmcp` + `arb-mem seller-hosted catalog` + `XLS-x402-on-XRPL` reference impl. Filed under XRPL Grants community-led initiative track.
 4. **Mon Jun 23 — Tenity Cohort VIII application** (~4h, $200K full grant) — pitch deck reuses 2026-06-04 OpenX YC v2 + 2026-06-13 XRPL APAC personnel graph.
 5. **Tue Jun 24 — Flare Foundation grant draft** for `flare-fxrp.phamnim.dev/mcp` first-operational-Flare-MCP claim + `web3-webmcp` Flare adapter showcase.
-6. **Wed Jun 25 — DM Brian Pham (XRPL SEA Vietnam) + Phuc Incubeetor + Nicole Yap** with a 15-min Loom of the seller-hosted XRPL flow + Silver-tier $50/mo signup link.
+6. **Wed Jun 25 — DM [contact removed] (XRPL SEA Vietnam) + [contact removed] + [contact removed]** with a 15-min Loom of the seller-hosted XRPL flow + Silver-tier $50/mo signup link.
 
 ### XRPL+Flare cash trajectory (30-day)
 

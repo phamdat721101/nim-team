@@ -8,7 +8,7 @@
 
 ## A · The single highest-probability move (do this first, today)
 
-**Sell 1 paid integration build to a warm Vietnamese builder for $1500-3500, with 50% deposit upfront ($750-1750) by Wed Jun 18.** Single sale hits $1000 minimum with 65%+ probability based on the warm pool (OverGuild HCMC, Cardano VN Builder Series #1-#8, sqrDAO via Long Pham). The deliverable: "I integrate `@phamnim/n-payment` + `@phamnim/web3-webmcp` into your app, deploy your first paid AI agent on mcp.phamnim.dev, train your team in 1 working day, and you keep 100% of buyer revenue forever." Total seller effort = ~6-8 hours of Pham's time inside the existing Mon Jun 16 ship-day work.
+**Sell 1 paid integration build to a warm Vietnamese builder for $1500-3500, with 50% deposit upfront ($750-1750) by Wed Jun 18.** Single sale hits $1000 minimum with 65%+ probability based on the warm pool (OverGuild HCMC, Cardano VN Builder Series #1-#8, sqrDAO via [contact removed]). The deliverable: "I integrate `@phamnim/n-payment` + `@phamnim/web3-webmcp` into your app, deploy your first paid AI agent on mcp.phamnim.dev, train your team in 1 working day, and you keep 100% of buyer revenue forever." Total seller effort = ~6-8 hours of Pham's time inside the existing Mon Jun 16 ship-day work.
 
 If this lands by Wed → done. If not → fan out to Tracks B + C below.
 
@@ -33,7 +33,7 @@ If this lands by Wed → done. If not → fan out to Tracks B + C below.
 **Target list (5 warm contacts to pitch by Tue 18:00):**
 1. OverGuild HCMC (existing rel; ai.overguild.com explicitly cited as lighthouse)
 2. 3 most-engaged Cardano VN Builder Series alums (rotate from list)
-3. 1 sqrDAO operator pitched via Long Pham warm intro
+3. 1 sqrDAO operator pitched via [contact removed] warm intro
 
 ### Lever 2 · Paid workshop in HCMC (Sat Jun 21 evening, before XRPL Japan demo)
 
@@ -259,7 +259,7 @@ Then enact Plan B (steeper discounts + tighter scope):
 2. **Drop workshop ticket to $69** (instead of $99) and add a "founding learner" bonus = lifetime $25/mo Silver tier (vs $50/mo). Re-promote.
 3. **Drop founding-seller annual to $400** (vs $500) for the next 24h only.
 4. **Cold-pitch 3 Cardano Vietnam Builder Series alums you have NOT yet contacted** — your existing audience.
-5. **Personal Loom video** to Long Pham (sqrDAO) asking for a single warm intro to a paying customer in his network.
+5. **Personal Loom video** to [contact removed] (sqrDAO) asking for a single warm intro to a paying customer in his network.
 6. **Defer Anchor D demo build to Thu** so Plan B sales gets the Wed afternoon slot.
 
 If by Fri Jun 19 17:00 you still have <$1000 secured → take Sat-Sun normally (do the demo + workshop), accept that **the 7-day cash target was missed, switch to the Day-30 plan**, and document the gap in `_brain/cadence/cash-arrival-log.md` for next-week's planning.

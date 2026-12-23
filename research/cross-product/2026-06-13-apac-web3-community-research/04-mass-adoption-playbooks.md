@@ -24,7 +24,7 @@ Each of the 5 motions targets at least 2 of these audiences. The 13 surfaces mix
 - **SuiCommunity** + **SuiNetwork_VN** — formal Ambassador Program (Sui Foundation, Apr 2023, re-launched Feb 2024) routes ambassadors to local meetups + content.
 - **APAC DAO** — Twitter AMAs, business matching as content, KOL/KOC booking as packaged service.
 - **Risein** — courses in 25+ ecosystem languages with mentor-led video content + Stellar Ambassadors program (`risein.com/stellar-ambassadors`).
-- **8SIAN Magazine** (Nicole Yap, also APAC DAO founder) — long-form web3 magazine for APAC narratives.
+- **8SIAN Magazine** ([contact removed], also APAC DAO founder) — long-form web3 magazine for APAC narratives.
 
 **What it produces**:
 
@@ -49,7 +49,7 @@ Each of the 5 motions targets at least 2 of these audiences. The 13 surfaces mix
 - **Solana Breakout Hackathon** — annual flagship, fed by Superteam Breakout Batch
 - **Sui Overflow** — annual, $70K Walrus track Jun 21 2026 deadline
 - **EasyA × Ripple Apex Hackathon** — Singapore Jun 2025, $20K prizes per track
-- **XRPL SEA Hackathon 2024** — Mainnet ($10K/$5K/$2K) + EVM Sidechain ($8K/$4K/$2K) tracks, run by Incubeetor (Phuc) + APAC DAO co-host
+- **XRPL SEA Hackathon 2024** — Mainnet ($10K/$5K/$2K) + EVM Sidechain ($8K/$4K/$2K) tracks, run by Incubeetor ([contact removed]) + APAC DAO co-host
 - **XRPL Hackathon Seoul 2025** — Sep 20-21 Dreamplus Gangnam, 150+ participants, KBW kickoff
 - **W3BS Blockchain × AI Demo Day** — sqrDAO-hosted, 8 startups pitching to VCs on stage
 - **Avalanche Team1 Builders Cup** — Vietnam, Jun 11 2026
@@ -121,7 +121,7 @@ Each of the 5 motions targets at least 2 of these audiences. The 13 surfaces mix
 **Practitioners**:
 
 - **APAC DAO** — explicit 3-pillar offering: Community Building & Meetup + GTM Planning & Execution + Incubation & Acceleration. Has 3,000+ industry players in network for matching.
-- **8SIAN Magazine** (Nicole Yap) — magazine + KOL infrastructure
+- **8SIAN Magazine** ([contact removed]) — magazine + KOL infrastructure
 - **sqrDAO** (lite version) — investments + ecosystem partnerships, but not packaged as a paid service
 - **Suci Blockchain Hub** (`suci.io`) — "#1 Web3 Innovation Hub Worldwide" — packaged GTM
 - **Bigcoin Vietnam, Coin68, Sotamedia, BlockDevID** — crypto media + content distribution layer

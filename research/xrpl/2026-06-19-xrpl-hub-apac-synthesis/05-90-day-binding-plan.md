@@ -43,10 +43,10 @@ The personnel graph (from 06-13 cross-product + 06-13 XRPL APAC sessions) collap
 
 | # | Name | Role | Channel | Specific ask |
 |---|---|---|---|---|
-| 1 | **Phuc Incubeetor** | XRPL SEA partnership lead | Telegram `phucpy` | XRPL Japan Community Day demo registration confirmation + introduction to Tenity Cohort VIII applicant track |
-| 2 | **Nicole Yap** | APAC DAO co-founder + XRPL SEA + 8SIAN | Email `nicole@apacdao.net` + Twitter | APAC DAO XRPL Builder Tour 2.0 pitch — 4 cities (Bali / Singapore / HCMC / Da Nang) Q4 2026 anchored on `xrpl-hub.phamnim.dev` |
-| 3 | **Castelian / Long "Leo" Pham** | sqrDAO founder | Twitter DM `@sqrDAO` + sqrDAO meetup | sqrBUIDL submission for `xrpl-hub.phamnim.dev` + sqrDAO membership pipeline |
-| 4 | **Tu Nguyen** | Team1VN Regional Lead | Twitter `@houyaoi` | Risein partner course track for "Build agentic payment apps with n-payment SDK" 3-week curriculum (multi-chain, XRPL-anchored) |
+| 1 | **[contact removed]** | XRPL SEA partnership lead | Telegram `[contact removed]` | XRPL Japan Community Day demo registration confirmation + introduction to Tenity Cohort VIII applicant track |
+| 2 | **[contact removed]** | APAC DAO co-founder + XRPL SEA + 8SIAN | Email `[contact removed]` + Twitter | APAC DAO XRPL Builder Tour 2.0 pitch — 4 cities (Bali / Singapore / HCMC / Da Nang) Q4 2026 anchored on `xrpl-hub.phamnim.dev` |
+| 3 | **[contact removed]** | sqrDAO founder | Twitter DM `@sqrDAO` + sqrDAO meetup | sqrBUIDL submission for `xrpl-hub.phamnim.dev` + sqrDAO membership pipeline |
+| 4 | **[contact removed]** | Team1VN Regional Lead | Twitter `[contact removed]` | Risein partner course track for "Build agentic payment apps with n-payment SDK" 3-week curriculum (multi-chain, XRPL-anchored) |
 | 5 | **Kevin** | SuperteamVN ↔ sqrDAO bridge | Twitter / Telegram | Cross-listing on Superteam VN's content + bounty surfaces; specifically the `payment.x402`-on-XRPL bounty |
 | 6 | **Yoshitaka Kitao** (or his team) | SBI CEO + Ripple board | Email via SBI Ripple Asia | Long-shot warm intro for XRP Tokyo 2027 speaker slot + SBI institutional perspective on Vietnamese-language XRPL DevRel |
 

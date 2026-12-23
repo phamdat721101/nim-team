@@ -59,7 +59,7 @@ To reproduce: read those folders in order; this session is a *lens*, not a fresh
 
 - Confirm `xrpl-hub.phamnim.dev` vs the existing `xrpl-vn.phamnim.dev` (from 2026-06-14 hub-operations-plan) — recommendation in `04-the-binding-surface.md`: ship both, with `xrpl-hub` as APAC-broad index and `xrpl-vn` as the Vietnamese deep-link.
 - Decide whether to pitch the synthesis as a *single grant* (Wave 9/10 community-led, $50-75K) or as a *bundle of separate asks* (Tenity Cohort VIII $200K + APAC DAO Tour 2.0 $25-50K + Wave 9/10 $50-75K).
-- Confirm with Phuc Incubeetor (XRPL SEA Telegram) whether XRPL Japan Community Day Jun 21 demo registration is still open — the 2026-06-13 session noted "1 week from this session" so by Jun 19 it's T+2 days.
+- Confirm with [contact removed] (XRPL SEA Telegram) whether XRPL Japan Community Day Jun 21 demo registration is still open — the 2026-06-13 session noted "1 week from this session" so by Jun 19 it's T+2 days.
 - Track the @bxHyperMove handle clarification (per 2026-06-18 GOAT briefing) before publishing the Substack #N announcement post — relevant because HyperMove × n-payment is part of the synthesis pitch.
 
 ## Cross-references

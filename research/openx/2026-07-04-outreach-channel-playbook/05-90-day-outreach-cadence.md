@@ -113,7 +113,7 @@
 - **Mon Sep 8** — Substack #29 30-day retro post (draft; publishes Sun Sep 28)
 - **Tue Sep 9** — Post Day-15 progress on X: "OpenX PRD-U live 6 days. [N] external OAP registrations. [M] Sub-agent workflows completed. Substack #30 retro Sun Sep 28 with full data." (30min)
 - **Fri Sep 12** — PRD-V mid-sprint gate. sqrDAO all-hands post-gate update (30min)
-- **Sat Sep 13** — Vietnamese X thread by @castelian if warm-response received to Aug 27 launch. Coordinated repost. (30min)
+- **Sat Sep 13** — Vietnamese X thread by [contact removed] if warm-response received to Aug 27 launch. Coordinated repost. (30min)
 
 ### Week Sep 15-19 (PRD-V W2 + Ship Gate) (~4h)
 
@@ -169,7 +169,7 @@
 **Timing**: Q4 2026 stop (target Nov 15 or Dec 5)
 
 **Activities** (if triggered):
-- 4h coordination call with Nicole Yap (APAC DAO)
+- 4h coordination call with [contact removed] (APAC DAO)
 - 8h presentation prep (Vietnamese-native slides + demo)
 - 4h travel prep + logistics
 - 12h event attendance + Q&A + follow-up

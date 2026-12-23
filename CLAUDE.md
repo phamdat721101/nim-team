@@ -116,8 +116,8 @@ Different products have different **magic verbs** that anchor their user story. 
 ### Vietnamese DevRel channels (priority order)
 
 The 4 priority ambassador rooms for Vietnamese web3 builder distribution:
-1. **sqrDAO** — 100+ active members / 3,700+ builder network (Castelian/Leo Pham founder)
-2. **APAC DAO HCMC** — 3,000+ members / 4M+ enthusiasts (Nicole Yap founder; also XRPL SEA + 8SIAN)
+1. **sqrDAO** — 100+ active members / 3,700+ builder network ([contact removed] founder)
+2. **APAC DAO HCMC** — 3,000+ members / 4M+ enthusiasts ([contact removed] founder; also XRPL SEA + 8SIAN)
 3. **Superteam VN** — 1,000+ members (Kevin dual-Chad bridge with sqrDAO)
 4. **Risein** — 400K global developers / 60K APAC / free training school (Stellar Vietnam UniTour partner)
 

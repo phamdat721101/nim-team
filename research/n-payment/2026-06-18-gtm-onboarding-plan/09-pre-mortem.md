@@ -20,7 +20,7 @@
 **Mitigations:**
 - Sunday is **mandatory rest day** (workspace rule from 6/9 AI-native session)
 - Substack cadence **drops to fortnightly** after Day-30 if Friday review shows risk
-- 1 named ambassador candidate to take Vietnamese DevRel duties on Day-60+ (Castelian/Leo Pham at sqrDAO)
+- 1 named ambassador candidate to take Vietnamese DevRel duties on Day-60+ ([contact removed] at sqrDAO)
 - Daily 30-min morning routine creates a **floor**, not ceiling — can't slip further
 
 **Trigger to act:** at Day-30 review, if Pham reports >65h/wk worked, immediately drop A3 cadence to fortnightly + re-allocate 5h to product + 5h to rest.

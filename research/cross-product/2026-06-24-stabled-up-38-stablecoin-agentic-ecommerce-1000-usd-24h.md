@@ -139,7 +139,7 @@ This is **higher than the 06-14 a16z play scored** (41/45) because today's stack
 
 The transcript IS sponsored by FRA / Frax. Vietnamese-language deep-dive of Stabled Up #38 + Pham's n-payment integration angle = naturally sponsored variant. Pitch to:
 - Frax Foundation / FRA team via Sam Kazemian intro (per prior 2026-06-10 Frax × payment-stablecoin session in `cross-product/`)
-- sqrDAO Web3 Builders Voice podcast (Castelian; sponsored co-publication)
+- sqrDAO Web3 Builders Voice podcast ([contact removed]; sponsored co-publication)
 - Coin68 / Bigcoin Vietnamese crypto media (ad revenue or sponsored variant)
 
 **Cash sources**:
@@ -211,7 +211,7 @@ Play A delivers the highest single-play probability (62%). Play B's 5 hours of V
 | H+5–7 | Vietnamese Substack mirror translation; **add Frax/frxUSD positioning paragraph** (the podcast is sponsored by Frax — Vietnamese readers will respond to frxUSD as the agentic-treasury asset) | Vietnamese draft (stacks both anchors) |
 | H+7–8 | Twitter thread (12 tweets); tag `@walletconnect`, `@jhogan`, `@FraxFinance`, `@StabledUp`, `@a16zcrypto`, `@bxHyperMove`, `@GOATNetwork` | Twitter thread |
 | H+8 | Cold DM Jess Hogan via LinkedIn (highest channel; X DMs not seen) | DM sent |
-| H+8–9 | Pitch Vietnamese sponsored variant to Frax Foundation (warm via prior 06-10 Frax cross-product session) + sqrDAO Castelian + Coin68 / Bigcoin editor | 3 sponsored-pitch DMs sent |
+| H+8–9 | Pitch Vietnamese sponsored variant to Frax Foundation (warm via prior 06-10 Frax cross-product session) + sqrDAO [contact removed] + Coin68 / Bigcoin editor | 3 sponsored-pitch DMs sent |
 | H+9–11 | DM 5 founder friends in agent space with $200/hr × 4-5h pilot offer | 5 founder DMs sent |
 | H+11–12 | Cross-post 6 distribution surfaces (LinkedIn, sqrDAO Telegram, APAC DAO Discord, bd-team Discord, Hacker News, Coin68) | Distribution hit |
 | H+12–13 | Buffer for inbound + close 1-2 friend deals + draft invoice | Cash close |

@@ -153,8 +153,8 @@
 ### Week 2 (Aug 8-14): 20-buyer seed cohort
 
 **Distribution (~10h)**:
-- **Fri Aug 8**: sqrDAO Weekly All-Hands presentation — live BudgetVault demo (Le "Castelian" Pham warm intro request)
-- **Sat Aug 9**: APAC DAO HCMC meetup — in-person demo (Nicole Yap warm intro request)
+- **Fri Aug 8**: sqrDAO Weekly All-Hands presentation — live BudgetVault demo (Le [contact removed] warm intro request)
+- **Sat Aug 9**: APAC DAO HCMC meetup — in-person demo ([contact removed] warm intro request)
 - **Mon-Fri Aug 10-14**: 10 named DMs to Vietnamese SMB owners with $10 vault-deposit voucher (via `credit_transactions` table — buyer's first deposit gets $10 bonus)
 
 **5 lighthouse agents** pre-seeded on marketplace for allowlists:

@@ -59,7 +59,7 @@
 | Hour | Target | Channel | Pitch |
 |---|---|---|---|
 | H+10:00 | **Coin68 / Bigcoin** editorial | Email + Twitter DM | *"Sponsored Vietnamese variant of my new Substack post on AI Research OS × on-chain memory marketplace — $1,000-$1,500 for cross-post + 1-week feature. Audience: ~50K-100K VN web3 readers."* |
-| H+10:20 | **sqrDAO Castelian** | Telegram DM | *"Want to fund the Vietnamese variant for sqrDAO blog + 30-day sqrBUIDL feature? $500-$1,000. Targets sqrDAO 100+ member builder audience."* |
+| H+10:20 | **sqrDAO [contact removed]** | Telegram DM | *"Want to fund the Vietnamese variant for sqrDAO blog + 30-day sqrBUIDL feature? $500-$1,000. Targets sqrDAO 100+ member builder audience."* |
 | H+10:40 | **OverGuild HCMC** | Telegram DM | *"Vietnamese tutorial sponsored slot — 'how to build a paid AI research memory on Sui in 1 day' — $500. Targets HCMC AI dev community + Cardano Vietnam Builder Series alumni."* |
 
 **End-of-segment checkpoint:** 3 pitches out; 0-1 fast confirm; targets respond H+12-24.

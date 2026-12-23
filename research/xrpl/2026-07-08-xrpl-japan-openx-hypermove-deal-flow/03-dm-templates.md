@@ -51,7 +51,7 @@ Would you have 30 minutes for a CTO-to-founder technical call this week or next?
 2. Would XRPL Japan Association consider HyperMove + OpenX as a recommended technical stack for community members building agent-callable XRPL dApps?
 3. Japanese-language technical tutorials — I can draft Japanese mirrors of the 3 tutorials (or co-write with XRPL Japan Association community credit). Zenn / Qiita / awajofficial.substack — whichever channel you prefer.
 
-I'm also happy to introduce APAC DAO HCMC (Nicole Yap, 3K+ members, who also co-founded XRPL SEA) + sqrDAO Vietnam (Castelian, 100+ builders) if a Vietnam-Japan XRPL builder bridge is interesting to XRPL Japan Association.
+I'm also happy to introduce APAC DAO HCMC ([contact removed], 3K+ members, who also co-founded XRPL SEA) + sqrDAO Vietnam ([contact removed], 100+ builders) if a Vietnam-Japan XRPL builder bridge is interesting to XRPL Japan Association.
 
 Calendly attached: calendly.com/phamdat721101/30min
 Email: phamdat721101@gmail.com
@@ -162,7 +162,7 @@ Together they collapse Japanese XRPL builder's Learn → Build → Earn path to 
 Would AWAJ consider a 30-min call to discuss:
 (a) Adding HyperMove + OpenX + n-payment SDK as recommended stack for Web3 Salon grant applicants
 (b) SBI Ripple Asia's Jul 7 XRPL prepaid-token launch as first-cohort OpenX-listable use case
-(c) Bilateral introduction: I can bring APAC DAO HCMC (Nicole Yap, 3K+ members) + sqrDAO Vietnam (Castelian, 100+ builders) to AWAJ if there's interest in a Vietnam-Japan XRPL builder bridge
+(c) Bilateral introduction: I can bring APAC DAO HCMC ([contact removed], 3K+ members) + sqrDAO Vietnam ([contact removed], 100+ builders) to AWAJ if there's interest in a Vietnam-Japan XRPL builder bridge
 
 Proof-points: n-payment v0.29.1 shipped Jun 21 with 2 on-chain XRPL testnet `tesSUCCESS` settlements via T54 facilitator (Ripple-backed); HyperMove funded by GOAT Network 2nd Builder Grant Jun 16; xrpl-builder MCP surfaces 27 tools spanning `account_info` → XLS-56 Batch → XLS-65 vault → XLS-66 lending.
 
@@ -362,8 +362,8 @@ I'm Pham Nim. In 30 days I've built and shipped a stack that maps directly to yo
    - openx.the-valley.xyz — the marketplace where Japanese XRPL builders publish agents + earn per-query USDC 70/25/5 split
 
 3. Vietnamese DevRel infrastructure I'd love to bridge to Japan:
-   - sqrDAO Vietnam (Castelian): 100+ builders
-   - APAC DAO HCMC (Nicole Yap): 3K+ members  
+   - sqrDAO Vietnam ([contact removed]): 100+ builders
+   - APAC DAO HCMC ([contact removed]): 3K+ members  
    - Superteam VN (Kevin): 1K+ members
    - Risein: 60K APAC developers
 

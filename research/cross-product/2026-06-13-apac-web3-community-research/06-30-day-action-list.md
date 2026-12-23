@@ -10,10 +10,10 @@
 
 | Day | Action | Time | Output |
 |---|---|---|---|
-| 1-2 | Read entire sqrDAO website + sqrBUIDL site + W3BS recap. Note Castelian / Leo Pham + Kaitlyn (Event Chad) + Faros (Community & Partnership Chad) X handles. | 1 hr | Notion target list |
-| 3 | DM Castelian / Leo Pham via X with concise opener: "Pham, n-payment SDK 27 chains v0.25 just shipped, OpenLoop Sui-native loop v1, looking to plug into sqrDAO + sqrBUIDL. Saw W3BS recap — extraordinary work. Free for a 15-min call?" | 30 min | DM sent, awaiting reply |
+| 1-2 | Read entire sqrDAO website + sqrBUIDL site + W3BS recap. Note [contact removed] + Kaitlyn (Event Chad) + Faros (Community & Partnership Chad) X handles. | 1 hr | Notion target list |
+| 3 | DM [contact removed] via X with concise opener: "Pham, n-payment SDK 27 chains v0.25 just shipped, OpenLoop Sui-native loop v1, looking to plug into sqrDAO + sqrBUIDL. Saw W3BS recap — extraordinary work. Free for a 15-min call?" | 30 min | DM sent, awaiting reply |
 | 4-7 | RSVP to next sqrDAO Vietnam meetup via `lu.ma/sqrdao-events`. Plan to attend in person (HCMC if available). | 30 min | RSVP confirmed |
-| 8-14 | Attend sqrDAO meetup in person. Bring laptop with `fetchWithPayment` demo. Introduce to Castelian / Faros / Kaitlyn / any Certified Chads. | 4 hr (event-time) | In-person introduction |
+| 8-14 | Attend sqrDAO meetup in person. Bring laptop with `fetchWithPayment` demo. Introduce to [contact removed] / Faros / Kaitlyn / any Certified Chads. | 4 hr (event-time) | In-person introduction |
 | 15-21 | Follow up via X DM with 60-second screen-recording of n-payment Solana adapter demo (Solana = active sqrBUIDL season). Pitch Web3 Builders' Voice podcast episode. | 1 hr | Podcast pitch in flight |
 | 22-30 | Submit sqrBUIDL application (next season open) with Kinetic + n-payment combined pitch: "Build an agentic prediction market on Solana, settled in RLUSD via n-payment SDK." | 2 hr | Application submitted |
 
@@ -22,7 +22,7 @@
 **Anchor A success criteria** (Day 30):
 
 - [ ] sqrDAO meetup attended in person
-- [ ] DM exchanged with Castelian / Leo (or invited Chad)
+- [ ] DM exchanged with [contact removed] (or invited Chad)
 - [ ] sqrBUIDL application submitted
 - [ ] Web3 Builders' Voice podcast pitch (yes/no/queue) confirmed
 
@@ -30,23 +30,23 @@
 
 ### Anchor B — APAC DAO + XRPL Builder Tour 2.0 pitch
 
-**Goal**: signed pitch for a 4-city XRPL builder tour (Bali / Singapore / HCMC / Hanoi) in Q4 2026, anchored on **XLS-x402 + MPT + agentic payment**, co-host between us + APAC DAO + Phuc Incubeetor (XRPL SEA).
+**Goal**: signed pitch for a 4-city XRPL builder tour (Bali / Singapore / HCMC / Hanoi) in Q4 2026, anchored on **XLS-x402 + MPT + agentic payment**, co-host between us + APAC DAO + [contact removed] (XRPL SEA).
 
 | Day | Action | Time | Output |
 |---|---|---|---|
-| 2-3 | Email Nicole Yap (`nicole@apacdao.net`) with subject "n-payment SDK + XRPL APAC builder tour 2.0 proposal" — include n-payment proof-of-work email (adapted from 2026-06-09 XRPFi DevRel template) + 1-paragraph tour vision. | 1 hr | Email sent |
-| 4 | DM Phuc (`phucpy` Telegram) with parallel pitch: "Following up on 2024 XRPL SEA builder tour, would love to do a 2.0 anchored on XLS-x402 + MPT + agentic. APAC DAO + you + me as core, Q4 2026 target." | 20 min | DM sent |
+| 2-3 | Email [contact removed] (`[contact removed]`) with subject "n-payment SDK + XRPL APAC builder tour 2.0 proposal" — include n-payment proof-of-work email (adapted from 2026-06-09 XRPFi DevRel template) + 1-paragraph tour vision. | 1 hr | Email sent |
+| 4 | DM [contact removed] (`[contact removed]` Telegram) with parallel pitch: "Following up on 2024 XRPL SEA builder tour, would love to do a 2.0 anchored on XLS-x402 + MPT + agentic. APAC DAO + you + me as core, Q4 2026 target." | 20 min | DM sent |
 | 5-7 | Build a 1-page Notion / PDF tour pitch deck: 4 cities × 1 day each × $10K-$15K total budget × target 200-300 builders × deliverables (n-payment workshop + RLUSD onboarding + XRPL MPT issuance). | 3 hr | Pitch deck ready |
-| 8-14 | Follow up Nicole if no response by Day 7. Offer to do a 30-min Zoom intro. | 30 min | Follow-up sent |
-| 15-21 | If Nicole engages: schedule 30-min call. Walk through tour pitch. Sign on for co-host. | 1 hr | Verbal agreement |
+| 8-14 | Follow up [contact removed] if no response by Day 7. Offer to do a 30-min Zoom intro. | 30 min | Follow-up sent |
+| 15-21 | If [contact removed] engages: schedule 30-min call. Walk through tour pitch. Sign on for co-host. | 1 hr | Verbal agreement |
 | 22-30 | Sign formal partnership letter (informal email is fine for first pass). Begin city-1 (HCMC) venue scoping with sqrDAO + APAC DAO Discord business-matching zone. | 2 hr | Day-30 partnership lock |
 
 **Anchor B budget**: ~8 hours over 30 days
 
 **Anchor B success criteria** (Day 30):
 
-- [ ] Nicole responded to email (yes/no)
-- [ ] Phuc Incubeetor in the loop (yes/no)
+- [ ] [contact removed] responded to email (yes/no)
+- [ ] [contact removed] in the loop (yes/no)
 - [ ] Tour pitch deck v1 published
 - [ ] HCMC city-1 partnership scoping initiated
 
@@ -76,13 +76,13 @@
 
 ## The 5 ride-along moves (lower-touch, parallel)
 
-### Ride-along R1 — Avalanche Team1 application via Tu Nguyen (warm intro)
+### Ride-along R1 — Avalanche Team1 application via [contact removed] (warm intro)
 
 **Time**: 1 hr
 
-DM Tu Nguyen (`@houyaoi` X handle) with: "Hi Tu, met you at W3BS LFBUIDL on Twitter. n-payment SDK includes Avalanche C-Chain + Subnet support. I'd like to apply to Team1. Can you intro me to Team1 application path?" → if positive, fill `team1.network/apply` form.
+DM [contact removed] (`[contact removed]` X handle) with: "Hi Tu, met you at W3BS LFBUIDL on Twitter. n-payment SDK includes Avalanche C-Chain + Subnet support. I'd like to apply to Team1. Can you intro me to Team1 application path?" → if positive, fill `team1.network/apply` form.
 
-**Day 30 target**: Team1 application submitted with Tu Nguyen referral.
+**Day 30 target**: Team1 application submitted with [contact removed] referral.
 
 ---
 
@@ -133,7 +133,7 @@ Sign up at `ns.com` to ns.com tasks-for-crypto. Test 1-2 tasks. Establish a pres
 | Slot | Title | Drops | Cross-channel |
 |---|---|---|---|
 | Substack #14 | "The 13-room map of APAC web3 community in 2026" — synthesis of this session, public-facing | Day 7 | Vietnamese translation Week-1 of 12-week pipeline |
-| Substack #15 | "How sqrDAO turned Vietnam into the densest web3 builder graph in APAC" — long-form Castelian / Leo Pham profile + W3BS recap from outside-in | Day 14 | LinkedIn share + sqrDAO Telegram |
+| Substack #15 | "How sqrDAO turned Vietnam into the densest web3 builder graph in APAC" — long-form [contact removed] profile + W3BS recap from outside-in | Day 14 | LinkedIn share + sqrDAO Telegram |
 | Substack #16 | "Building an agentic-payment SDK from a HCMC bedroom — n-payment v0.25 to v0.27 sprint plan" — show-don't-tell shipping post | Day 28 | npm release notes + Twitter thread |
 
 Each Substack is ~2-3 hours to write; 9 hours total writing budget across the month.
@@ -158,14 +158,14 @@ Combined Q3 2026 pipeline now ~$203K-$668K across 6 sessions in 28 hours.
 | Day | Activity | Hours |
 |---|---|---|
 | 1 (Sat 6/13) | Read this session + 02-13-communities-deep-dive in detail. Identify 2-3 sqrDAO meetups in next 14 days. | 1 |
-| 2 (Sun 6/14) | Email Nicole Yap APAC DAO + apply Risein partner-with-us | 1.5 |
-| 3 (Mon 6/15) | DM Castelian sqrDAO + DM Phuc Incubeetor + DM Tu Nguyen Team1 | 1 |
+| 2 (Sun 6/14) | Email [contact removed] APAC DAO + apply Risein partner-with-us | 1.5 |
+| 3 (Mon 6/15) | DM [contact removed] sqrDAO + DM [contact removed] + DM [contact removed] Team1 | 1 |
 | 4-7 | Build APAC DAO XRPL Tour 2.0 pitch deck + RSVP sqrDAO meetup + Substack #14 draft | 5 |
 | 8 (Mon 6/22) | Substack #14 publishes; Vietnamese translation Week-1 (also doubles as Anchor C XRPL tutorial) | 1.5 |
-| 9-14 | Attend sqrDAO meetup in person + follow up calls with Nicole + Risein + Castelian | 5 |
+| 9-14 | Attend sqrDAO meetup in person + follow up calls with [contact removed] + Risein + [contact removed] | 5 |
 | 15 (Mon 6/29) | Substack #15 publishes (sqrDAO long-form) | 1.5 |
 | 16-21 | Apply Sui Ambassador + Apply Solana Breakout Batch + Apply Team1 + ns.com sign-up + RSVP Base Build Day | 3 |
-| 22-27 | Build course outline v1 for Risein + sign sqrBUIDL + co-host pitch lock with Nicole | 5 |
+| 22-27 | Build course outline v1 for Risein + sign sqrBUIDL + co-host pitch lock with [contact removed] | 5 |
 | 28 (Sun 7/12) | Substack #16 publishes (shipping retro) | 1.5 |
 | 29-30 (Mon 7/13) | Day-30 retrospective + write `07-pre-mortem.md` retrospective notes if course-correction needed | 1.5 |
 

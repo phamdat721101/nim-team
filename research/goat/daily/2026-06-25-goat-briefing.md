@@ -102,7 +102,7 @@ Title (draft): **"BTCFi × Agentic Payments: How HyperMove Sits at the Intersect
 
 Plus **carryover sustained**: confirm Dev Advocates Program application submitted (T+5 days now) + DM @bxHyperMove handle clarification (T+7 days since first DM).
 
-**Justification:** Substack #17 launches Jul 1 alongside hypermove.dev Sprint 1 (per `research/hypermove/2026-06-24-deep-research-and-prd-package/`). The 5-pillar narrative is now publicly stacked + quoteable. Drafting it Thu Jun 25 gives 6 days for revision + bilingual VN translation + 5 sponsored-variant pitches (Frax Foundation + sqrDAO Castelian + Coin68 + Bigcoin) per `2026-06-24-stabled-up-38-stablecoin-agentic-ecommerce-1000-usd-24h.md`. Compounds the **$1K-in-24h Stabled Up play** with the **HyperMove launch arc**.
+**Justification:** Substack #17 launches Jul 1 alongside hypermove.dev Sprint 1 (per `research/hypermove/2026-06-24-deep-research-and-prd-package/`). The 5-pillar narrative is now publicly stacked + quoteable. Drafting it Thu Jun 25 gives 6 days for revision + bilingual VN translation + 5 sponsored-variant pitches (Frax Foundation + sqrDAO [contact removed] + Coin68 + Bigcoin) per `2026-06-24-stabled-up-38-stablecoin-agentic-ecommerce-1000-usd-24h.md`. Compounds the **$1K-in-24h Stabled Up play** with the **HyperMove launch arc**.
 
 **Time today**: 3-4h drafting + 30 min DM follow-up + 15 min Dev Advocates confirmation = **~4.5h**.
 

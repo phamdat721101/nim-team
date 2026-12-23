@@ -20,7 +20,7 @@
 6. https://x.com/SuperteamVN — Solana Talent Layer Vietnam
 7. https://x.com/sqrDAO — Vietnam premier private builder DAO (W3BS host)
 8. https://x.com/base_vietnam_ — Base/Coinbase L2 Vietnam community
-9. https://x.com/apacdao + https://apacdao.net/ — APAC DAO HCMC (Nicole Yap, 3K+ members)
+9. https://x.com/apacdao + https://apacdao.net/ — APAC DAO HCMC ([contact removed], 3K+ members)
 10. https://x.com/riseinweb3 — Rise In bootcamp platform (400K+ devs, free)
 11. https://ns.com/about + https://x.com/ns — Network School / Network State (Balaji)
 
@@ -67,11 +67,11 @@ BRAIN_OUTPUT_DIR=/Users/phamdat/biz-team/bd-team/_ingest \
 
 1. **The 13 surfaces split into 4 archetypes**: chain-foundation localizers (Team1USA + Team1VN + SuiCommunity + SuiNetwork_VN + Superteam + SuperteamVN + base_vietnam) · independent builder DAOs (sqrDAO + APAC DAO) · ecosystem-agnostic learn-to-earn schools (riseinweb3) · meta-society / network-state players (Network School `@ns`). The mechanics vary; the funnel-shape is identical: **ambassador / content → meetup / workshop → hackathon → accelerator / residency → grant + GTM**.
 2. **Vietnam is the densest APAC web3 builder geography** (proxy for the user's location and ours). 6 of the 13 surfaces are Vietnam-anchored or Vietnam-led (Team1VN, SuiNetwork_VN, SuperteamVN, sqrDAO, base_vietnam, APAC DAO). Da Nang's Vietnam International Financial Center (VIFC) push gives sqrDAO + DAVAS a 24-month runway as the central node.
-3. **sqrDAO is the central neural node we should partner with first** — 100+ private members, 3,700+ builders attended events in 2025, Da Nang Blockchain Hub physical space, sqrBUIDL accelerator (Solana + Lisk seasons), W3BS annual summit (350+ attendees), Web3 Builders' Voice podcast. Founder Castelian = Long "Leo" Pham, ex-VC. Their builder + investor + ops trio (Ops / Certified Chads / Chads Council) is the template every Vietnamese web3 community is converging on.
-4. **APAC DAO is the GTM layer + the bridge to Ripple/XRPL** — 3,000+ members, 800+ projects, 4M+ enthusiasts impacted, 55+ co-hosted meetups, 3-pillar model (Community + GTM + Incubation) plus the **Always Building Code (ABC) initiative**. Founder Nicole Yap is also XRPL SEA co-founder and ran the 4-city XRPL builder meetup tour with Ripple in 2024 (Bali / Singapore / HCMC / Hanoi). Anchor for our XRPL APAC ambassador play.
+3. **sqrDAO is the central neural node we should partner with first** — 100+ private members, 3,700+ builders attended events in 2025, Da Nang Blockchain Hub physical space, sqrBUIDL accelerator (Solana + Lisk seasons), W3BS annual summit (350+ attendees), Web3 Builders' Voice podcast. Founder [contact removed], ex-VC. Their builder + investor + ops trio (Ops / Certified Chads / Chads Council) is the template every Vietnamese web3 community is converging on.
+4. **APAC DAO is the GTM layer + the bridge to Ripple/XRPL** — 3,000+ members, 800+ projects, 4M+ enthusiasts impacted, 55+ co-hosted meetups, 3-pillar model (Community + GTM + Incubation) plus the **Always Building Code (ABC) initiative**. Founder [contact removed] is also XRPL SEA co-founder and ran the 4-city XRPL builder meetup tour with Ripple in 2024 (Bali / Singapore / HCMC / Hanoi). Anchor for our XRPL APAC ambassador play.
 5. **Risein is the only at-scale free training pipeline that works with all the chains we touch** (Stellar, Solana, Sui, Celo, Flare, Aptos, Stacks, Algorand, Circle, Animoca, Near, Polkadot, IOTA, Internet Computer, BNB, MultiversX, etc.) — 400K+ devs, currently running Stellar Vietnam UniTour SaigonTech + HUTECH Jun 10-11 plus the 12-week Stellar Builder Challenge (Hill Journey to Mastery, $20K). It's the only surface that can route Vietnamese students into our SDK overnight.
 6. **Superteam + Network School form a Solana funnel** — Breakout Batch (4-week online Apr-May) → Solana Breakout Hackathon → Ignition Season 3 (5-week offline at Network School in Forest City Malaysia) → Instagrants. Network State Conference. That's the cleanest example in web3 of a **virtual-to-physical-to-funded** builder pipeline. Our cross-product equivalent should mirror it inside Vietnam: Substack education → sqrBUIDL → Da Nang Blockchain Hub residency → grants from XRPL/Stellar/Solana/Sui ecosystem foundations.
-7. **Avalanche Team1 is the most-funded builder-community network in Vietnam right now** but Tu Nguyen (Vietnam Regional Lead, also W3BS speaker) treats it as one node in the broader builder graph — Team1VN co-hosts with sqrDAO, Superteam VN, GamingOnAvax, NamLong DAO. There's no exclusivity culture; partnership across communities is the norm.
+7. **Avalanche Team1 is the most-funded builder-community network in Vietnam right now** but [contact removed] (Vietnam Regional Lead, also W3BS speaker) treats it as one node in the broader builder graph — Team1VN co-hosts with sqrDAO, Superteam VN, GamingOnAvax, NamLong DAO. There's no exclusivity culture; partnership across communities is the norm.
 8. **The locked sentence**: APAC web3 community is not 13 disconnected accounts — it's one tightly-overlapping graph with **sqrDAO + APAC DAO + Superteam VN + Risein** as the four named-rooms we have to be in by Day 30, anchored by W3BS / DAVAS / Stellar UniTour / sqrBUIDL Cohort 3 application. Our existing 7-product portfolio (n-payment SDK + Kinetic + OpenX + OpenLoop + arb-loop + xrpl-builder + payment-skill) gives us the only **show-don't-tell** evidence pack any APAC ambassador needs to elevate us inside their own funnel — we ship 27 chains × 14 protocols × 5 stablecoin rails before we DM.
 
 ## Locked sentence
@@ -80,9 +80,9 @@ BRAIN_OUTPUT_DIR=/Users/phamdat/biz-team/bd-team/_ingest \
 
 ## Open follow-ups
 
-- Confirm sqrBUIDL Cohort 3 application window (Solana season ended; Lisk season status?). Reach out via Castelian / Long "Leo" Pham DM.
+- Confirm sqrBUIDL Cohort 3 application window (Solana season ended; Lisk season status?). Reach out via [contact removed] DM.
 - Verify Risein partner-application path for an n-payment / OpenX / Kinetic course track: contact `info@risein.com` or via partner-with-us page.
-- Confirm whether Tu Nguyen (Team1VN Regional Lead) accepts cross-ecosystem builders into Team1 — given Team1VN co-hosts with sqrDAO + Superteam VN, the answer is likely yes; need formal Team1 application process from blockchain.news 2026-01 announcement.
+- Confirm whether [contact removed] (Team1VN Regional Lead) accepts cross-ecosystem builders into Team1 — given Team1VN co-hosts with sqrDAO + Superteam VN, the answer is likely yes; need formal Team1 application process from blockchain.news 2026-01 announcement.
 - DAVAS 2026 dates & application window — sqrDAO co-host, Da Nang VIFC push, Q3-Q4 2026 timing.
 - Network School Solana Network State [Spring 2026] application window — Superteam Ignition Season 3 fast-track.
 - W3BS 2027 partner / speaker application window — 12-month-out planning.

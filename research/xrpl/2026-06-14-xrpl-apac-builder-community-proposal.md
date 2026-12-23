@@ -82,11 +82,11 @@ Source: ripple.com/insights/supporting-innovation-on-the-xrp-ledger + binance.co
 
 ### 2.3 APAC web3 community state (refreshed from 2026-06-13 session)
 
-The 13 APAC surfaces split into 4 archetypes (Chain-foundation localizers / Independent builder DAOs / Free-training schools / Network-state campuses). The 4 priority Vietnam ambassador surfaces are **sqrDAO + APAC DAO + Superteam VN + Rise In**. The personnel graph collapses to 6 named operators (Castelian / Nicole Yap / Tu Nguyen / Kevin / Trung Nguyen / Phuc Incubeetor).
+The 13 APAC surfaces split into 4 archetypes (Chain-foundation localizers / Independent builder DAOs / Free-training schools / Network-state campuses). The 4 priority Vietnam ambassador surfaces are **sqrDAO + APAC DAO + Superteam VN + Rise In**. The personnel graph collapses to 6 named operators ([contact removed] / [contact removed] / [contact removed] / Kevin / Trung Nguyen / [contact removed]).
 
 **XRPL-specific APAC capital deployed 2025-26**: $15M-$25M aggregate (Tenity $2.7M-$5.6M/yr + UBRI $5M expansion + Korea Financial Innovation Program ₩32M + Wave 9 + HFIP just opened).
 
-**The empty room** (validated again today): **no Vietnamese-language XRPL builder track exists.** Brian Pham (Viet Builder Hub) is community organizer, not technical curriculum lead. Tequ is Japanese. Korea has Yonsei + Seoul Fintech Lab. Singapore has Tenity. Vietnam has nothing XRPL-DNA-aligned.
+**The empty room** (validated again today): **no Vietnamese-language XRPL builder track exists.** [contact removed] (Viet Builder Hub) is community organizer, not technical curriculum lead. Tequ is Japanese. Korea has Yonsei + Seoul Fintech Lab. Singapore has Tenity. Vietnam has nothing XRPL-DNA-aligned.
 
 ---
 
@@ -140,12 +140,12 @@ Week 1–4 (Free training, Mechanic A+D)
    ↓
 Week 4 (First IRL workshop, Mechanic C)
    • 1-day "XRPL Vietnam Build Day" in HCMC at Da Nang Blockchain Hub or sqrDAO meetup space
-   • Co-host: APAC DAO + sqrDAO + Phuc Incubeetor (XRPL SEA)
+   • Co-host: APAC DAO + sqrDAO + [contact removed] (XRPL SEA)
    • Format: morning workshop (ship MPT issuance live) + afternoon team formation
    ↓
 Week 5–8 (Hackathon entry, Mechanic E)
    • 4-week project sprint targeting one of: Sui Overflow XRPL track / Vega House / EasyA Apex / XRPL Japan Demo Day
-   • Mentorship from Pham + Phuc + Brian Pham + Castelian (sqrDAO)
+   • Mentorship from Pham + [contact removed] + [contact removed] + [contact removed] (sqrDAO)
    • Output: 1 hackathon submission per team
    ↓
 Week 8–12 (Multi-week cohort, Mechanic D)
@@ -229,7 +229,7 @@ This is the "look at what's already shipped" anchor that recruits Cohort 1 appli
 | Days | Action | Output |
 |---|---|---|
 | 1-3 | Apply for **XAO DAO Wave 10 community-led grant** ($75K) for Cohort 1 funding | Application submitted |
-| 4-7 | DM **Phuc Incubeetor + Castelian sqrDAO + Nicole APAC DAO** with track proposal | 3 verbal partnerships |
+| 4-7 | DM **[contact removed] + [contact removed] sqrDAO + [contact removed] APAC DAO** with track proposal | 3 verbal partnerships |
 | 8-14 | Draft **6-exercise curriculum** with code references to n-payment / xrpl-builder / examples/translator | Curriculum v1 published as 6 Substack posts |
 | 15-21 | Open **Cohort 1 applications** via xrpl-vn.phamnim.dev (or APAC DAO Discord) — target 50+ applications, accept 12-20 | Cohort 1 admitted |
 
@@ -256,7 +256,7 @@ This is the "look at what's already shipped" anchor that recruits Cohort 1 appli
 
 ## 7. The single sentence to remember
 
-> *"Vietnam has 6 of 13 APAC web3 surfaces, the densest builder graph in the region, and zero XRPL-DNA-aligned builder track. Ripple's Feb 2026 distributed-funding shift opened XAO DAO + Wave 10 community-led grants specifically to fund this exact play. The 90-day Track v1 — 4-week curriculum + 1-day workshop + 4-week hackathon + 4-week production sprint + grant submission — combines proven Superteam mechanics with XRPL's real-world-finance DNA, runs out of HCMC at sqrDAO Da Nang Blockchain Hub or APAC DAO meetup space, anchored by Pham as track lead with Phuc Incubeetor + Castelian + Nicole + Brian Pham as co-mentors, funded $80K-$350K per cohort × 4 cohorts/year = ~$320K-$1.4M annually deployed, producing 12-20 XRPL-DNA-locked builders per cohort feeding Tenity Singapore + Wave 10 + XRPL Foundation org membership pipelines, scoring Gstack 43/45 with all 13 critical frames at 3/3."*
+> *"Vietnam has 6 of 13 APAC web3 surfaces, the densest builder graph in the region, and zero XRPL-DNA-aligned builder track. Ripple's Feb 2026 distributed-funding shift opened XAO DAO + Wave 10 community-led grants specifically to fund this exact play. The 90-day Track v1 — 4-week curriculum + 1-day workshop + 4-week hackathon + 4-week production sprint + grant submission — combines proven Superteam mechanics with XRPL's real-world-finance DNA, runs out of HCMC at sqrDAO Da Nang Blockchain Hub or APAC DAO meetup space, anchored by Pham as track lead with [contact removed] + [contact removed] + [contact removed] + [contact removed] as co-mentors, funded $80K-$350K per cohort × 4 cohorts/year = ~$320K-$1.4M annually deployed, producing 12-20 XRPL-DNA-locked builders per cohort feeding Tenity Singapore + Wave 10 + XRPL Foundation org membership pipelines, scoring Gstack 43/45 with all 13 critical frames at 3/3."*
 
 ---
 

@@ -45,7 +45,7 @@
 
 ### T4 — Vietnamese sponsored variant target rejects $500-$1.5K (probability ~70%)
 
-**Failure mode:** Coin68 / Bigcoin / sqrDAO Castelian all decline or quote outside budget.
+**Failure mode:** Coin68 / Bigcoin / sqrDAO [contact removed] all decline or quote outside budget.
 
 **Impact:** A2 sponsored channel contributes $0. Substack #15 lives as a free post only.
 

@@ -45,7 +45,7 @@ The hook is where 60% of cold DMs die. If the first 2 sentences aren't obviously
 **Categories of offers** (pick 1 per DM):
 - **Content offer**: "I'll draft a Japanese-language version of Tutorial 1 (Paid HTTP for Agents) and credit you as reviewer" (~2h Pham cost; high acceptance)
 - **Demo offer**: "Give me 15 minutes on Zoom and I'll show a Japanese XRPL builder onboarding OpenX in <60 seconds live" (compact commitment; low friction)
-- **Introduction offer**: "I can introduce you to Kevin/Nicole at APAC DAO HCMC for XRPL SEA cross-region collaboration" (bilateral value)
+- **Introduction offer**: "I can introduce you to Kevin/[contact removed] at APAC DAO HCMC for XRPL SEA cross-region collaboration" (bilateral value)
 - **Partnership offer**: "Would AWAJ consider adding HyperMove + OpenX + n-payment SDK as recommended stack for Web3 Salon grant applicants?" (institutional; higher stakes)
 - **Grant-alignment offer**: "Pham's stack is grant-recipient-ready for Ripple × Web3 Salon $200K program — would you consider a technical-stack recommendation?" (indirect institutional)
 

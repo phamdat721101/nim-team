@@ -41,11 +41,11 @@ These are the named people we recruit *first*. All exist; warm-intro paths are v
 
 | Mentor | Role | Specialty | Outreach path |
 |---|---|---|---|
-| **Phuc Incubeetor** (`phucpy` Telegram) | XRPL SEA partnership lead | SEA community + hackathons | Direct DM (relationship from XRPL SEA) |
-| **Brian Pham** (Viet Builder Hub) | Vietnamese-language content co-host | XRPL community organizing in Vietnam | Direct DM via Viet Builder Hub channels |
-| **Castelian / Long "Leo" Pham** (sqrDAO) | Multi-chain technical advisor + W3BS co-host | Solana / Lisk / Vietnam VC | Twitter DM `@sqrDAO` + sqrDAO meetup attendance |
-| **Nicole Yap** (APAC DAO) | GTM-as-a-service partner | KOL booking + Vietnamese launchpad | Email `nicole@apacdao.net` |
-| **Tu Nguyen** (Team1VN, `@houyaoi`) | EVM cross-chain bridge advisor | Avalanche / cross-chain | Twitter DM (W3BS speaker connection) |
+| **[contact removed]** (`[contact removed]` Telegram) | XRPL SEA partnership lead | SEA community + hackathons | Direct DM (relationship from XRPL SEA) |
+| **[contact removed]** (Viet Builder Hub) | Vietnamese-language content co-host | XRPL community organizing in Vietnam | Direct DM via Viet Builder Hub channels |
+| **[contact removed]** (sqrDAO) | Multi-chain technical advisor + W3BS co-host | Solana / Lisk / Vietnam VC | Twitter DM `@sqrDAO` + sqrDAO meetup attendance |
+| **[contact removed]** (APAC DAO) | GTM-as-a-service partner | KOL booking + Vietnamese launchpad | Email `[contact removed]` |
+| **[contact removed]** (Team1VN, `[contact removed]`) | EVM cross-chain bridge advisor | Avalanche / cross-chain | Twitter DM (W3BS speaker connection) |
 | **External: Tequ** (`@_tequ_`) | Standards authoring sensei | XLS authorship + rippled C++ | DM via Twitter; cite NFTokenMintOffer + XLS-30d as connection |
 | **External: Denis Angell + Roman Thpt** | XLS-547 + AMM v2 specialists | AMM curve design | DM via XRPLF Discord |
 
@@ -78,7 +78,7 @@ This is the bootstrap phase. **Zero builders enrolled, zero infrastructure live,
 | 1 | Register `xrpl-vn.phamnim.dev` subdomain + Notion workspace + Telegram channel `t.me/xrplvietnam` + Twitter handle `@xrplvietnam` (or similar) | Digital home live | 3 |
 | 2 | Draft hub manifesto (1-page Substack post) — "Why XRPL, Why Vietnam, Why Now" | Manifesto published | 3 |
 | 3 | Apply for **XAO DAO Wave 10 community-led grant** ($75K, Cohort 1 funding) when window opens — meanwhile draft application | Application drafted | 4 |
-| 4 | DM Phuc Incubeetor + Brian Pham + Castelian + Nicole + Tu Nguyen (5 simultaneous DMs) | 5 DMs sent, 2-3 verbal commitments | 2 |
+| 4 | DM [contact removed] + [contact removed] + [contact removed] + [contact removed] + [contact removed] (5 simultaneous DMs) | 5 DMs sent, 2-3 verbal commitments | 2 |
 | 5 | Setup CI: testnet faucet links (Arbitrum + XRPL Sepolia + Fhenix), RPC provider account (QuickNode or Alchemy), Pinata IPFS account | Tooling stack live | 3 |
 | 6 | Create Notion-based curriculum skeleton (6 modules outlined, no content yet) | Curriculum v0 | 4 |
 | 7 | First public Substack post — "XRPL APAC Builder Hub: launching soon, applications open" | Initial signal pushed | 3 |
@@ -113,7 +113,7 @@ This is the bootstrap phase. **Zero builders enrolled, zero infrastructure live,
 
 | Day | Action | Output | Hours |
 |---|---|---|---|
-| 22 | Pre-Cohort Meetup HCMC — keynote by Pham + 5-min lightning talks from Phuc + Castelian + Brian | 30-50 in-person attendees, 15+ Cohort 1 builders show up IRL | 4 |
+| 22 | Pre-Cohort Meetup HCMC — keynote by Pham + 5-min lightning talks from [contact removed] + [contact removed] + Brian | 30-50 in-person attendees, 15+ Cohort 1 builders show up IRL | 4 |
 | 23-25 | Submit XAO DAO Wave 10 grant application + Tenity reciprocal listing inquiry + apply for Sui Overflow / Vega House / Hack the Block hackathon partnerships as cohort destination | 3 grants/partnerships in flight | 6 |
 | 26-27 | Setup Cohort 1 Telegram supergroup + onboarding doc + Calendar invites for 13 weekly modules | Cohort 1 ready to start | 3 |
 | 28 | Substack #2 — "Cohort 1 admitted: meet the 12-20 builders shipping XRPL projects in Vietnam" | Public signal of momentum | 2 |
@@ -138,7 +138,7 @@ This is the bootstrap phase. **Zero builders enrolled, zero infrastructure live,
 **Qualitative**:
 
 - Vietnamese builder graph notices the hub exists
-- 4 named operators (Phuc + Brian Pham + Castelian + Nicole) treat hub as legitimate sister-org
+- 4 named operators ([contact removed] + [contact removed] + [contact removed] + [contact removed]) treat hub as legitimate sister-org
 - Cohort 1 builders are excited and Telegram-active before Day 31
 
 **Total Pham hours over 30 days**: ~85 hours = ~2.8 hours/day. Sustainable for solo build with the AI-native operator stack from prior bd-team plans.
@@ -207,7 +207,7 @@ This is the core 13-week journey. Each builder enters at Phase A knowing nothing
 
 - Each team submits to a partnered hackathon: **Sui Overflow XRPL track** (if running) / **Vega House Hackathon** (XRPL, $25K prizes) / **EasyA × Ripple Apex** / **Hack the Block 2026** / **XRPL Japan Community Day**
 - Track Lead writes 1 op-ed Substack on cohort progress for visibility
-- Top hackathon submissions get amplified on hub Twitter + Phuc Incubeetor's network + APAC DAO
+- Top hackathon submissions get amplified on hub Twitter + [contact removed]'s network + APAC DAO
 
 **Quality gate to advance to Phase C**: each team must have a hackathon submission filed (regardless of placement) + a working demo video + a public GitHub repo. Pass-rate target: 90%+ (3-7 of 4-7 teams advance).
 
@@ -232,14 +232,14 @@ This is the core 13-week journey. Each builder enters at Phase A knowing nothing
 **Week 11 — Grant application + pitch coaching**:
 
 - Each team drafts a **XAO DAO Wave 10 community-led grant application** ($10K-$50K per project)
-- Pitch deck workshop (1 day, 6 hours): Track Lead + Castelian (sqrDAO investment perspective) review every team's deck
+- Pitch deck workshop (1 day, 6 hours): Track Lead + [contact removed] (sqrDAO investment perspective) review every team's deck
 - Submit grant applications by end of Week 11
 
 **Week 12 — Demo Day**:
 
 - **In-person Demo Day in HCMC** at sqrDAO Da Nang Blockchain Hub or APAC DAO meetup space
 - Format: each team gets 8 minutes (5-min demo + 3-min Q&A), 4-7 teams = ~80-min event
-- Audience: Tenity Singapore (remote/in-person), Pantera + Dragonfly + Franklin Templeton (FinTech Builder Program partners, recorded), XRPL Foundation, Phuc Incubeetor + 30-50 in-person Vietnamese builders
+- Audience: Tenity Singapore (remote/in-person), Pantera + Dragonfly + Franklin Templeton (FinTech Builder Program partners, recorded), XRPL Foundation, [contact removed] + 30-50 in-person Vietnamese builders
 - Top 3 teams: invited to apply Tenity Cohort VIII as fast-track; mentioned on hub Twitter
 
 **Week 13 — Ambassador onboarding + post-cohort transition**:
@@ -297,8 +297,8 @@ This is the *output* the proposal §4.3 of yesterday's session promised. Now gro
 
 | Space | Partner | Use |
 |---|---|---|
-| **sqrDAO Da Nang Blockchain Hub** (`danangblockchainhub.com`) | sqrDAO partnership (Castelian) | Quarterly Demo Days + flagship events; day-pass for Cohort builders attending DAVAS |
-| **APAC DAO meetup space HCMC** | APAC DAO partnership (Nicole Yap) | Pre-Cohort meetups + Build Day workshops + Cohort-1 in-person sessions |
+| **sqrDAO Da Nang Blockchain Hub** (`danangblockchainhub.com`) | sqrDAO partnership ([contact removed]) | Quarterly Demo Days + flagship events; day-pass for Cohort builders attending DAVAS |
+| **APAC DAO meetup space HCMC** | APAC DAO partnership ([contact removed]) | Pre-Cohort meetups + Build Day workshops + Cohort-1 in-person sessions |
 | **SaigonTech / HUTECH** (university partners) | Co-host with Rise In Stellar UniTour pattern | University outreach — recruit Cohort applicants from CS programs |
 | **Online (default)** | – | All weekly delivery happens online; physical only for kickoff + Build Day + Demo Day |
 
@@ -442,7 +442,7 @@ If you want to start tomorrow:
 
 1. **Day 1 morning** (2h): Register `xrpl-vn.phamnim.dev` + Telegram channel + Twitter handle + Notion workspace
 2. **Day 1 afternoon** (3h): Draft hub manifesto Substack post — "Why XRPL, Why Vietnam, Why Now" — publish
-3. **Day 2** (2h): DM Phuc Incubeetor (`phucpy` Telegram) + Brian Pham (Viet Builder Hub) + Castelian sqrDAO + Nicole APAC DAO (4 simultaneous DMs)
+3. **Day 2** (2h): DM [contact removed] (`[contact removed]` Telegram) + [contact removed] (Viet Builder Hub) + [contact removed] sqrDAO + [contact removed] APAC DAO (4 simultaneous DMs)
 4. **Day 3-7**: Module 1 (Payments + RLUSD multichain) drafted using existing `n-payment/src/xrpl/` code references
 5. **Day 8-14**: Modules 2-6 drafted; mentor onboarding call held
 6. **Day 15-21**: Cohort 1 applications open; first 30 applications received
@@ -454,7 +454,7 @@ If you want to start tomorrow:
 
 ## 9. The locked sentence
 
-> *"The XRPL APAC Builder Hub starts as 1 person (Pham), 1 domain (xrpl-vn.phamnim.dev), 1 manifesto Substack post, and 4 simultaneous DMs to Phuc + Brian + Castelian + Nicole on Day 1. By Day 30 it has 4 confirmed mentors, 6 published curriculum modules, 12-20 admitted builders, 1 IRL meetup with 30-50 attendees, and 1 XAO DAO grant in flight. By Day 91 (Cohort 1 graduation) it has shipped 4-7 mainnet XRPL-DNA-aligned projects, secured Wave 10 grants for top teams, placed top 3 builders into Tenity XRPL Accelerator Cohort VIII application, and graduated 3-5 Vietnamese ambassadors into the XRPL SEA + XRPLF org pipelines — turning Vietnam into the only APAC region with a complete Stage 0 → Stage 5 builder funnel for XRPL real-world-finance projects, operated by 1 solo Track Lead at ~11 hours/week during active cohort and ~5 hours/week off-cohort, funded $80K-$350K per cohort × 4 cohorts/year = $320K-$1.4M annually."*
+> *"The XRPL APAC Builder Hub starts as 1 person (Pham), 1 domain (xrpl-vn.phamnim.dev), 1 manifesto Substack post, and 4 simultaneous DMs to [contact removed] + Brian + [contact removed] + [contact removed] on Day 1. By Day 30 it has 4 confirmed mentors, 6 published curriculum modules, 12-20 admitted builders, 1 IRL meetup with 30-50 attendees, and 1 XAO DAO grant in flight. By Day 91 (Cohort 1 graduation) it has shipped 4-7 mainnet XRPL-DNA-aligned projects, secured Wave 10 grants for top teams, placed top 3 builders into Tenity XRPL Accelerator Cohort VIII application, and graduated 3-5 Vietnamese ambassadors into the XRPL SEA + XRPLF org pipelines — turning Vietnam into the only APAC region with a complete Stage 0 → Stage 5 builder funnel for XRPL real-world-finance projects, operated by 1 solo Track Lead at ~11 hours/week during active cohort and ~5 hours/week off-cohort, funded $80K-$350K per cohort × 4 cohorts/year = $320K-$1.4M annually."*
 
 ---
 
