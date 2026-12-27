@@ -41,6 +41,34 @@ Sample `ws:explain` output:
   Result: REJECTED_UNPROFITABLE at stage 3. Nothing was sent.
 ```
 
+## Connect your agent
+
+The workspace has an MCP server, so an agent can use it as a set of tools. After the quick start, run this from the `my-desk` folder (Claude Code shown):
+
+```bash
+claude mcp add defi-desk -- npm --prefix "$PWD" run -s ws:mcp
+```
+
+Any other MCP client can start the same command: `npm --prefix /path/to/my-desk run -s ws:mcp`.
+
+Then ask: *"Replay the last 5 filled orders on Base and explain each no."*
+
+| Tool | What the agent can answer with it |
+|---|---|
+| `ws_replay` | Would this desk have filled recent UniswapX orders on Base or Arbitrum, and if not, why? Uses today's prices, so a positive number does not prove a missed profit |
+| `ws_explain` | What did the desk decide today, in plain words? |
+| `ws_ledger` | What did the transactions I reconciled really earn? |
+
+These three only read and report. The other tools (`ws_funnel`, `ws_census`, `ws_near_misses`, `ws_lessons`, `ws_autopilot`) need strategies of your own before they return anything useful.
+
+To let an agent preview the transactions in its own script, without sending them:
+
+```bash
+DW_HOST_SCRIPTS_DIR=/path/to/your-bot npm run ws:sim -- swap.mjs
+```
+
+For an xrpl.js script, also set `DW_EXTRA_XRPL=/path/to/your-bot/node_modules/xrpl`. Each transaction is previewed on its own, so a swap does not see the approval before it.
+
 ## How a decision is made
 
 Every candidate goes through the same five stages. The first stage that says no ends the evaluation, and the record of that decision is appended to `state/traces/<date>.jsonl`.
