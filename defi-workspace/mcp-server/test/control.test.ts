@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { reconcile, type ReceiptLike } from '../src/control-plane/reconcile.ts';
 import { SlaMonitor } from '../src/control-plane/slaMonitor.ts';
+import { splitOffersByCreator } from '../src/chains/killswitch.ts';
 import type { LedgerEntry } from '../src/types.ts';
 import { FILLER, FIX, basePolicy, registry } from './helpers.ts';
 
@@ -83,4 +84,15 @@ test('SLA: halt persists across restart until owner clears', () => {
   assert.equal(b.halted, true);
   b.clear('reviewed');
   assert.equal(new SlaMonitor(f, basePolicy()).halted, false);
+});
+
+test('kill switch: only offers placed by the revoked delegate are cancelled; unidentified ones are reported', () => {
+  const txs = [
+    { type: 'OfferCreate', account: 'rOwner', seq: 1, delegate: 'rBot' },
+    { type: 'OfferCreate', account: 'rOwner', seq: 2 },
+    { type: 'OfferCreate', account: 'rOwner', seq: 3, delegate: 'rOtherBot' },
+    { type: 'OfferCreate', account: 'rTaker', seq: 4, delegate: 'rBot' }, // someone else's offer with the same number
+    { type: 'Payment', account: 'rOwner', seq: 5, delegate: 'rBot' },
+  ];
+  assert.deepEqual(splitOffersByCreator([1, 2, 3, 4, 5], txs, 'rOwner', 'rBot'), { cancel: [1], keep: [2, 3], unknown: [4, 5] });
 });

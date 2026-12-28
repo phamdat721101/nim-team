@@ -101,7 +101,7 @@ The sim guard (`sim-preload.mjs`, `mcp-server/src/sim/guard.ts`) hooks viem/fetc
 | `npm run ws:explain -- [YYYY-MM-DD] [--last N]` | Plain-language summary of a day's decisions |
 | `npm run ws:replay -- 8453 15` | Replay recently *filled* orders through live quotes and simulation (writes nothing) |
 | `npm run ws:reconcile -- eip155:8453 <tx> [holder ...]` | Turn a mined receipt into a ledger line in `state/ledger.jsonl` (the only source of realized profit) |
-| `npm run ws:kill -- [--evm] [--xrpl] --reason "..."` / `ws:clear-halt -- --note "..."` | Stop everything / resume after review |
+| `npm run ws:kill -- [--evm] [--xrpl] --reason "..."` / `ws:clear-halt -- --note "..."` | Stop the daemon; `--evm` and `--xrpl` also revoke the delegate, and `--xrpl` cancels the offers it left open. Escrows, channels and checks are listed for you to review / resume after review |
 | `npm run ws:sim -- <script>` · `ws:sim-report` · `ws:sim-coverage` · `ws:prove-sim` | Run, summarize, audit and prove the sim guard on host scripts |
 | `npm run ws:prove-kill -- evm-local \| xrpl-testnet` | Kill-switch proofs (local anvil; XRPL testnet faucet) |
 | `npm test` · `npm run typecheck` | Unit fixtures (including 25 real receipts) · `tsc --strict` |
